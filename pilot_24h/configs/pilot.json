@@ -1,0 +1,42 @@
+{
+  "run": "pilot_20261225",
+  "budget_origin": "2026-12-25T17:13:00+05:00",
+  "stop_at": "2026-12-26T16:55:00+05:00",
+  "reserve_for_qc_seconds": 1500,
+  "free_GiB_min": 10,
+  "model": "mat-pro-omat",
+  "weights_sha256": "58e3945bf223e5943722dcd57ff06c8ae7e9ea4e575a7aeb3917c84a945df730",
+  "precision": "fp16",
+  "T_hot_K": 2300,
+  "tdamp_fs": 200,
+  "pdamp_fs": 2000,
+  "systems": {
+    "Ni_P1": [
+      550,
+      300,
+      150,
+      19.6
+    ],
+    "Cu_P1": [
+      550,
+      300,
+      150,
+      20
+    ],
+    "Ni_P2": [
+      450,
+      470,
+      80,
+      17.8
+    ],
+    "Cu_P2": [
+      450,
+      470,
+      80,
+      18.2
+    ]
+  },
+  "seed_base": 920000,
+  "nve_thermostat_fs": 2500,
+  "nve_fs": 5000
+}
