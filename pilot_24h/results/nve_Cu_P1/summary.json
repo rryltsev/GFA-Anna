@@ -1,0 +1,146 @@
+{
+  "passed": true,
+  "status": "pass",
+  "reasons": [],
+  "n_atoms": 400,
+  "branches": {
+    "1.0": {
+      "T_mean_K": 2379.913589075794,
+      "T_min_K": 2121.277021173445,
+      "T_max_K": 2584.569573241042,
+      "drift_eV_atom_5ps": -2.2414750714245964e-06,
+      "drift_kBT": 1.0929488450650484e-05,
+      "limit_eV_atom": 0.0020508508532173725,
+      "drift_pass": true,
+      "endpoint_eV_atom": 1.4884835206885327e-06,
+      "end_blocks_eV_atom": -2.049483078285448e-06,
+      "range_eV_atom": 4.488574237939247e-05,
+      "largest_step_kBT": 0.0001126422844326116,
+      "fmax_eV_A": 10.105321933898459,
+      "fmax_time_fs": 4434.0,
+      "fmax_p99_eV_A": 8.38971399053092,
+      "rmin_A": 1.826327431492487,
+      "rmin_time_fs": 4434.0,
+      "rmin_p01_A": 1.8844993089136541,
+      "vcom_max_A_fs": 1.2613795325738794e-10,
+      "spectra": {
+        "Al": {
+          "peak_THz": 8.0,
+          "centroid_THz": 7.207292448426875,
+          "p90_THz": 11.0
+        },
+        "Cu": {
+          "peak_THz": 3.0,
+          "centroid_THz": 4.1955634905641865,
+          "p90_THz": 7.0
+        },
+        "Zr": {
+          "peak_THz": 3.0,
+          "centroid_THz": 3.709874760300754,
+          "p90_THz": 6.0
+        }
+      }
+    },
+    "0.5": {
+      "T_mean_K": 2390.107481810614,
+      "T_min_K": 2165.6079529736344,
+      "T_max_K": 2619.055528699103,
+      "drift_eV_atom_5ps": -4.044111334114747e-06,
+      "drift_kBT": 1.9635084873568146e-05,
+      "limit_eV_atom": 0.002059635270310823,
+      "drift_pass": true,
+      "endpoint_eV_atom": -8.867042529345781e-06,
+      "end_blocks_eV_atom": -3.949220818140021e-06,
+      "range_eV_atom": 3.964948646171251e-05,
+      "largest_step_kBT": 9.63933421477313e-05,
+      "fmax_eV_A": 9.526562002678547,
+      "fmax_time_fs": 2291.0,
+      "fmax_p99_eV_A": 8.240373532926904,
+      "rmin_A": 1.858236896375634,
+      "rmin_time_fs": 2291.0,
+      "rmin_p01_A": 1.904883434535836,
+      "vcom_max_A_fs": 9.328895482499622e-11,
+      "spectra": {
+        "Al": {
+          "peak_THz": 8.0,
+          "centroid_THz": 7.248421140234266,
+          "p90_THz": 11.0
+        },
+        "Cu": {
+          "peak_THz": 3.0,
+          "centroid_THz": 4.245840085357288,
+          "p90_THz": 7.0
+        },
+        "Zr": {
+          "peak_THz": 3.0,
+          "centroid_THz": 3.722607843885082,
+          "p90_THz": 6.0
+        }
+      }
+    }
+  },
+  "comparison": {
+    "initial_match": true,
+    "initial_delta_eV_atom": 1.4432810735343082e-06,
+    "initial_max_dv_A_fs": 0.0,
+    "initial_delta_rmin_A": 0.0,
+    "spectra_pass": true,
+    "spectra": {
+      "Al": {
+        "total_variation": 0.009329302456361946,
+        "centroid_delta_THz": 0.041128691807391426,
+        "centroid_limit_THz": 0.7248421140234267,
+        "fine_tail_fraction": 1.3394814093497345e-13,
+        "passed": true
+      },
+      "Cu": {
+        "total_variation": 0.014587467606394261,
+        "centroid_delta_THz": 0.050276594793101204,
+        "centroid_limit_THz": 0.5,
+        "fine_tail_fraction": 3.772931400369099e-14,
+        "passed": true
+      },
+      "Zr": {
+        "total_variation": 0.0049679269403255805,
+        "centroid_delta_THz": 0.012733083584327787,
+        "centroid_limit_THz": 0.5,
+        "fine_tail_fraction": 8.26369370437447e-14,
+        "passed": true
+      }
+    },
+    "stability_pass": true,
+    "relative_changes": {
+      "T_mean_K": 0.004265035280797405,
+      "fmax_p99_eV_A": 0.01812302039552948,
+      "rmin_p01_A": 0.010700983195409517
+    }
+  },
+  "timing": {
+    "1.0": {
+      "wall_s": 293.0167636410001,
+      "save_s": 0.7702445820002595,
+      "steps": 5000,
+      "rate_sps": 17.063870127669308,
+      "restart": {
+        "xyz_A": 4.527194974457416e-08,
+        "momentum_ase": 3.42504766654983e-05,
+        "cell_A": 0.0,
+        "passed": true
+      },
+      "drift_linear_meV_atom": -0.002241475074519809
+    },
+    "0.5": {
+      "wall_s": 578.3270112529999,
+      "save_s": 1.4516720830006307,
+      "steps": 10000,
+      "rate_sps": 17.291255302660097,
+      "restart": {
+        "xyz_A": 8.234049886368666e-09,
+        "momentum_ase": 9.538904120809377e-06,
+        "cell_A": 0.0,
+        "passed": true
+      },
+      "drift_linear_meV_atom": -0.004044111343850225
+    }
+  }
+}
