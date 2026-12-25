@@ -1,0 +1,6 @@
+model,nframes,inversion_max_eV_A
+dpa,24,0.09501247615
+mat-flash,24,3.635883331e-06
+mat-flash-omat,24,9.536743164e-07
+mat-pro,24,7.152557373e-07
+mat-pro-omat,24,1.072883606e-06
