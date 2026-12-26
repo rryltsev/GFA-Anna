@@ -1,0 +1,90 @@
+{
+  "status": "insufficient",
+  "flags": [
+    "order_shift_over_two_se",
+    "short_window"
+  ],
+  "duration_ps": 13.75,
+  "gap_count": 0,
+  "jump_count": 0,
+  "segments": 1,
+  "common_grid_fs": 5,
+  "static_frames": 72,
+  "density_g_cm3": 6.198580322529987,
+  "q_peak_Ainv": 2.6004467767367916,
+  "q_resolved": true,
+  "q_vectors": 48,
+  "S_peak_shell": 2.854851578715305,
+  "rdf": {
+    "Zr-Zr": {
+      "peak_A": 3.22,
+      "cutoff_A": 4.26,
+      "resolved": true
+    },
+    "Zr-Ni": {
+      "peak_A": 2.66,
+      "cutoff_A": 3.9,
+      "resolved": true
+    },
+    "Zr-Al": {
+      "peak_A": 2.98,
+      "cutoff_A": 4.02,
+      "resolved": true
+    },
+    "Ni-Ni": {
+      "peak_A": 2.54,
+      "cutoff_A": 3.3400000000000003,
+      "resolved": true
+    },
+    "Ni-Al": {
+      "peak_A": 2.5,
+      "cutoff_A": 3.5,
+      "resolved": true
+    },
+    "Al-Al": {
+      "peak_A": 2.74,
+      "cutoff_A": 3.54,
+      "resolved": true
+    }
+  },
+  "species": {
+    "Zr": {
+      "tau_alpha_ps": 2.6,
+      "tau_lower_bound_ps": null,
+      "tau_status": "observed_pilot",
+      "msd_last_A2": 2.0153112735165615,
+      "Fs_last": 0.18539576127747048,
+      "cn_mean": 15.033055555555556
+    },
+    "Ni": {
+      "tau_alpha_ps": 1.475,
+      "tau_lower_bound_ps": null,
+      "tau_status": "observed_pilot",
+      "msd_last_A2": 3.00427442104579,
+      "Fs_last": 0.13414544496093533,
+      "cn_mean": 10.410231481481482
+    },
+    "Al": {
+      "tau_alpha_ps": 2.5,
+      "tau_lower_bound_ps": null,
+      "tau_status": "observed_pilot",
+      "msd_last_A2": 2.1419935990343424,
+      "Fs_last": 0.19313614008646937,
+      "cn_mean": 11.907222222222222
+    }
+  },
+  "tau_slowest_ps": 2.6,
+  "last_lag_ps": 6.875,
+  "min_observation_ps": 100.0,
+  "largest_cluster_max": 0,
+  "q6_fraction_mean": 0.0,
+  "ico_fraction_mean": 0.0,
+  "min_distance_A": 1.9899287783261455,
+  "cluster_alert_fs": null,
+  "cluster_growth_fs": null,
+  "bragg_alert_fs": null,
+  "structural_shifts": [
+    "S_peak_shell",
+    "Al_cn_mean"
+  ]
+}

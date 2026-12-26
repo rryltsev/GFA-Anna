@@ -1,0 +1,123 @@
+{
+  "status": "insufficient",
+  "flags": [
+    "short_window"
+  ],
+  "duration_ps": 13.75,
+  "gap_count": 0,
+  "jump_count": 0,
+  "segments": 1,
+  "common_grid_fs": 5,
+  "static_frames": 72,
+  "density_g_cm3": 6.609733151496951,
+  "q_peak_Ainv": 2.691195019773221,
+  "q_resolved": true,
+  "q_vectors": 144,
+  "S_peak_shell": 2.131580830702885,
+  "rdf": {
+    "Zr-Zr": {
+      "peak_A": 3.2600000000000002,
+      "cutoff_A": 4.22,
+      "resolved": true
+    },
+    "Zr-Ni": {
+      "peak_A": 2.66,
+      "cutoff_A": 3.86,
+      "resolved": true
+    },
+    "Zr-Al": {
+      "peak_A": 2.98,
+      "cutoff_A": 3.98,
+      "resolved": true
+    },
+    "Ni-Ni": {
+      "peak_A": 2.54,
+      "cutoff_A": 3.38,
+      "resolved": true
+    },
+    "Ni-Al": {
+      "peak_A": 2.5,
+      "cutoff_A": 3.5,
+      "resolved": true
+    },
+    "Al-Al": {
+      "peak_A": 2.7800000000000002,
+      "cutoff_A": 3.7800000000000002,
+      "resolved": true
+    }
+  },
+  "species": {
+    "Zr": {
+      "tau_alpha_ps": 0.6,
+      "tau_lower_bound_ps": null,
+      "tau_status": "observed_pilot",
+      "msd_last_A2": 6.084260315049819,
+      "Fs_last": 0.007856326334398351,
+      "cn_mean": 15.54179012345679
+    },
+    "Ni": {
+      "tau_alpha_ps": 0.4,
+      "tau_lower_bound_ps": null,
+      "tau_status": "observed_pilot",
+      "msd_last_A2": 8.874851288523983,
+      "Fs_last": 0.0032163432153650274,
+      "cn_mean": 10.644001182033097
+    },
+    "Al": {
+      "tau_alpha_ps": 0.525,
+      "tau_lower_bound_ps": null,
+      "tau_status": "observed_pilot",
+      "msd_last_A2": 8.353676078627569,
+      "Fs_last": 0.002418551523970941,
+      "cn_mean": 12.419965277777777
+    }
+  },
+  "tau_slowest_ps": 0.6,
+  "last_lag_ps": 6.875,
+  "min_observation_ps": 100.0,
+  "largest_cluster_max": 0,
+  "q6_fraction_mean": 0.0,
+  "ico_fraction_mean": 0.0,
+  "min_distance_A": 1.9434048552266658,
+  "cluster_alert_fs": null,
+  "cluster_growth_fs": null,
+  "bragg_alert_fs": null,
+  "structural_shifts": [],
+  "system": "Ni_P2",
+  "T_target": 1600,
+  "frames": 10751,
+  "origin": "real_md",
+  "sample": "pilot",
+  "n_starts": 1,
+  "T_K": 1594.3195931166508,
+  "p_GPa": 0.012985938461343454,
+  "thermo_shifts": [
+    "NVT_T_K"
+  ],
+  "density_npt": 6.60802269878365,
+  "D_diag": {
+    "Al": {
+      "D_apparent_1e9_m2_s": 2.0249313256718287,
+      "exponent": 1.0055188092646656,
+      "t_min_ps": 3.45,
+      "t_max_ps": 6.875,
+      "near_linear": true
+    },
+    "Ni": {
+      "D_apparent_1e9_m2_s": 2.0532303481171468,
+      "exponent": 0.9375452748630236,
+      "t_min_ps": 3.45,
+      "t_max_ps": 6.875,
+      "near_linear": true
+    },
+    "Zr": {
+      "D_apparent_1e9_m2_s": 1.366310803371563,
+      "exponent": 0.9017374841068069,
+      "t_min_ps": 3.45,
+      "t_max_ps": 6.875,
+      "near_linear": true
+    }
+  },
+  "velocity_rms_A_fs": 3.029462618542311e-07,
+  "elapsed_s": 13.70059441000194
+}

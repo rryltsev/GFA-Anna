@@ -1,0 +1,90 @@
+{
+  "status": "insufficient",
+  "flags": [
+    "order_shift_over_two_se",
+    "short_window"
+  ],
+  "duration_ps": 13.75,
+  "gap_count": 0,
+  "jump_count": 0,
+  "segments": 1,
+  "common_grid_fs": 5,
+  "static_frames": 72,
+  "density_g_cm3": 6.119993693975018,
+  "q_peak_Ainv": 2.572149487838401,
+  "q_resolved": true,
+  "q_vectors": 48,
+  "S_peak_shell": 2.635901075558111,
+  "rdf": {
+    "Zr-Zr": {
+      "peak_A": 3.18,
+      "cutoff_A": 4.3,
+      "resolved": true
+    },
+    "Zr-Cu": {
+      "peak_A": 2.7800000000000002,
+      "cutoff_A": 3.9,
+      "resolved": true
+    },
+    "Zr-Al": {
+      "peak_A": 2.98,
+      "cutoff_A": 4.02,
+      "resolved": true
+    },
+    "Cu-Cu": {
+      "peak_A": 2.54,
+      "cutoff_A": 3.5,
+      "resolved": true
+    },
+    "Cu-Al": {
+      "peak_A": 2.54,
+      "cutoff_A": 3.54,
+      "resolved": true
+    },
+    "Al-Al": {
+      "peak_A": 2.74,
+      "cutoff_A": 3.62,
+      "resolved": true
+    }
+  },
+  "species": {
+    "Zr": {
+      "tau_alpha_ps": 1.5,
+      "tau_lower_bound_ps": null,
+      "tau_status": "observed_pilot",
+      "msd_last_A2": 3.2463075557355485,
+      "Fs_last": 0.06197412851435711,
+      "cn_mean": 14.709166666666667
+    },
+    "Cu": {
+      "tau_alpha_ps": 0.925,
+      "tau_lower_bound_ps": null,
+      "tau_status": "observed_pilot",
+      "msd_last_A2": 5.127321219684052,
+      "Fs_last": 0.04175028899143726,
+      "cn_mean": 10.82800925925926
+    },
+    "Al": {
+      "tau_alpha_ps": 1.4,
+      "tau_lower_bound_ps": null,
+      "tau_status": "observed_pilot",
+      "msd_last_A2": 3.4003610509629234,
+      "Fs_last": 0.06619292332784989,
+      "cn_mean": 11.65148148148148
+    }
+  },
+  "tau_slowest_ps": 1.5,
+  "last_lag_ps": 6.875,
+  "min_observation_ps": 100.0,
+  "largest_cluster_max": 1,
+  "q6_fraction_mean": 2.777777777777778e-05,
+  "ico_fraction_mean": 1.388888888888889e-05,
+  "min_distance_A": 2.001091866440722,
+  "cluster_alert_fs": null,
+  "cluster_growth_fs": null,
+  "bragg_alert_fs": null,
+  "structural_shifts": [
+    "q6_mean",
+    "Al_cn_mean"
+  ]
+}

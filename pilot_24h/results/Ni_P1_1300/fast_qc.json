@@ -1,0 +1,546 @@
+{
+  "status": "unresolved",
+  "event_convergence": false,
+  "event_test": "not_assessed",
+  "recommended_stride_fs": null,
+  "tau_v_fs": null,
+  "seed": 25122026,
+  "shell_size": 12,
+  "species": {
+    "Zr": {
+      "tau_v_fs": null,
+      "spectral_peak_THz": 4,
+      "spectral_period_fs": 250.0,
+      "comparable_peaks_THz": [
+        4
+      ],
+      "period_range_fs": [
+        183.46016476594522,
+        524.239941831104
+      ],
+      "acf_period_fs": null,
+      "acf_first_min_fs": 115,
+      "half_peak_THz": [
+        4.008016032064128,
+        4.008016032064128
+      ],
+      "reason": [
+        "broad_peak",
+        "acf_not_confirmed",
+        "early_neighbor_loss"
+      ],
+      "centers": 64,
+      "velocity_rms_A_fs": 0.0063733223998094935,
+      "retained_fraction_end": 0.0,
+      "by_stride_fs": {
+        "1": {
+          "phases": 1,
+          "peak_THz": [
+            4,
+            4
+          ],
+          "phases_with_peak": 1,
+          "acf_period_fs": null,
+          "phases_with_acf": 0,
+          "velocity_nrmse": [
+            0.0,
+            0.0
+          ],
+          "acf_rmse": [
+            0.0,
+            0.0
+          ],
+          "spectrum_tv": [
+            0.0,
+            0.0
+          ],
+          "above_nyquist_fraction": 0.0,
+          "fewer_than_ten_samples_fraction": 5.721967716558935e-09,
+          "samples_per_period_range": [
+            183.46016476594522,
+            524.239941831104
+          ],
+          "ten_samples_across_band": null
+        },
+        "2": {
+          "phases": 2,
+          "peak_THz": [
+            4,
+            4
+          ],
+          "phases_with_peak": 2,
+          "acf_period_fs": null,
+          "phases_with_acf": 0,
+          "velocity_nrmse": [
+            0.0005980566968028147,
+            0.0005982572629219188
+          ],
+          "acf_rmse": [
+            0.00014921080156633267,
+            0.00020453729563413192
+          ],
+          "spectrum_tv": [
+            0.0002648886599154697,
+            0.0003009199534157011
+          ],
+          "above_nyquist_fraction": 2.9687745683099833e-09,
+          "fewer_than_ten_samples_fraction": 6.569313782164411e-09,
+          "samples_per_period_range": [
+            91.73008238297261,
+            262.119970915552
+          ],
+          "ten_samples_across_band": null
+        },
+        "5": {
+          "phases": 5,
+          "peak_THz": [
+            4,
+            4
+          ],
+          "phases_with_peak": 5,
+          "acf_period_fs": null,
+          "phases_with_acf": 0,
+          "velocity_nrmse": [
+            0.0047166919833932204,
+            0.00471878550855193
+          ],
+          "acf_rmse": [
+            0.001137767030194502,
+            0.0012590392404936855
+          ],
+          "spectrum_tv": [
+            0.001965752098886385,
+            0.002056618895738657
+          ],
+          "above_nyquist_fraction": 5.721967716558935e-09,
+          "fewer_than_ten_samples_fraction": 4.135145066874849e-05,
+          "samples_per_period_range": [
+            36.69203295318904,
+            104.8479883662208
+          ],
+          "ten_samples_across_band": null
+        },
+        "10": {
+          "phases": 10,
+          "peak_THz": [
+            4,
+            4
+          ],
+          "phases_with_peak": 10,
+          "acf_period_fs": null,
+          "phases_with_acf": 0,
+          "velocity_nrmse": [
+            0.01920495717785873,
+            0.019218818010249807
+          ],
+          "acf_rmse": [
+            0.00459233048369837,
+            0.004786904496295897
+          ],
+          "spectrum_tv": [
+            0.00811110058632757,
+            0.00837739481780361
+          ],
+          "above_nyquist_fraction": 6.569313782164411e-09,
+          "fewer_than_ten_samples_fraction": 0.00819205423770791,
+          "samples_per_period_range": [
+            18.34601647659452,
+            52.4239941831104
+          ],
+          "ten_samples_across_band": null
+        },
+        "20": {
+          "phases": 20,
+          "peak_THz": [
+            4,
+            4
+          ],
+          "phases_with_peak": 20,
+          "acf_period_fs": null,
+          "phases_with_acf": 0,
+          "velocity_nrmse": [
+            0.07369975693744217,
+            0.07376932935614221
+          ],
+          "acf_rmse": [
+            0.017910564991425033,
+            0.01823014645585552
+          ],
+          "spectrum_tv": [
+            0.031677473401691275,
+            0.03237875149327991
+          ],
+          "above_nyquist_fraction": 4.9715848605264484e-06,
+          "fewer_than_ten_samples_fraction": 0.18627118496056827,
+          "samples_per_period_range": [
+            9.17300823829726,
+            26.2119970915552
+          ],
+          "ten_samples_across_band": null
+        }
+      }
+    },
+    "Ni": {
+      "tau_v_fs": null,
+      "spectral_peak_THz": 4,
+      "spectral_period_fs": 250.0,
+      "comparable_peaks_THz": [
+        4
+      ],
+      "period_range_fs": [
+        157.62762162500212,
+        561.1359414488403
+      ],
+      "acf_period_fs": null,
+      "acf_first_min_fs": 103,
+      "half_peak_THz": [
+        4.008016032064128,
+        4.008016032064128
+      ],
+      "reason": [
+        "broad_peak",
+        "acf_not_confirmed",
+        "early_neighbor_loss"
+      ],
+      "centers": 64,
+      "velocity_rms_A_fs": 0.007790885046533796,
+      "retained_fraction_end": 0.0625,
+      "by_stride_fs": {
+        "1": {
+          "phases": 1,
+          "peak_THz": [
+            4,
+            4
+          ],
+          "phases_with_peak": 1,
+          "acf_period_fs": null,
+          "phases_with_acf": 0,
+          "velocity_nrmse": [
+            0.0,
+            0.0
+          ],
+          "acf_rmse": [
+            0.0,
+            0.0
+          ],
+          "spectrum_tv": [
+            0.0,
+            0.0
+          ],
+          "above_nyquist_fraction": 0.0,
+          "fewer_than_ten_samples_fraction": 4.554735019565969e-09,
+          "samples_per_period_range": [
+            157.62762162500212,
+            561.1359414488403
+          ],
+          "ten_samples_across_band": null
+        },
+        "2": {
+          "phases": 2,
+          "peak_THz": [
+            4,
+            4
+          ],
+          "phases_with_peak": 2,
+          "acf_period_fs": null,
+          "phases_with_acf": 0,
+          "velocity_nrmse": [
+            0.0007020200842146155,
+            0.0007021293909287057
+          ],
+          "acf_rmse": [
+            0.0002469159650338507,
+            0.0004282693954765237
+          ],
+          "spectrum_tv": [
+            0.0002700180007998778,
+            0.0002767665160840546
+          ],
+          "above_nyquist_fraction": 2.408934421563396e-09,
+          "fewer_than_ten_samples_fraction": 8.11969506359049e-09,
+          "samples_per_period_range": [
+            78.81381081250106,
+            280.56797072442015
+          ],
+          "ten_samples_across_band": null
+        },
+        "5": {
+          "phases": 5,
+          "peak_THz": [
+            4,
+            4
+          ],
+          "phases_with_peak": 5,
+          "acf_period_fs": null,
+          "phases_with_acf": 0,
+          "velocity_nrmse": [
+            0.00555412545215332,
+            0.005556445218042448
+          ],
+          "acf_rmse": [
+            0.0016222847431623067,
+            0.0021464835819331248
+          ],
+          "spectrum_tv": [
+            0.0022015814400629173,
+            0.00232151933602717
+          ],
+          "above_nyquist_fraction": 4.554735019565969e-09,
+          "fewer_than_ten_samples_fraction": 0.00014611817679044712,
+          "samples_per_period_range": [
+            31.525524325000426,
+            112.22718828976807
+          ],
+          "ten_samples_across_band": null
+        },
+        "10": {
+          "phases": 10,
+          "peak_THz": [
+            4,
+            4
+          ],
+          "phases_with_peak": 10,
+          "acf_period_fs": null,
+          "phases_with_acf": 0,
+          "velocity_nrmse": [
+            0.022525999428801555,
+            0.022554119487665777
+          ],
+          "acf_rmse": [
+            0.006019732912849243,
+            0.0069450602072080375
+          ],
+          "spectrum_tv": [
+            0.00937124457051122,
+            0.00974155785258334
+          ],
+          "above_nyquist_fraction": 8.11969506359049e-09,
+          "fewer_than_ten_samples_fraction": 0.014035872111377514,
+          "samples_per_period_range": [
+            15.762762162500213,
+            56.11359414488403
+          ],
+          "ten_samples_across_band": null
+        },
+        "20": {
+          "phases": 20,
+          "peak_THz": [
+            4,
+            4
+          ],
+          "phases_with_peak": 20,
+          "acf_period_fs": null,
+          "phases_with_acf": 0,
+          "velocity_nrmse": [
+            0.08537752765721117,
+            0.08560410238904026
+          ],
+          "acf_rmse": [
+            0.022134403302428482,
+            0.02315522666273531
+          ],
+          "spectrum_tv": [
+            0.03770034862903732,
+            0.03883319703395063
+          ],
+          "above_nyquist_fraction": 2.2980593492329243e-05,
+          "fewer_than_ten_samples_fraction": 0.27089682655183106,
+          "samples_per_period_range": [
+            7.881381081250106,
+            28.056797072442016
+          ],
+          "ten_samples_across_band": null
+        }
+      }
+    },
+    "Al": {
+      "tau_v_fs": 125.0,
+      "spectral_peak_THz": 8,
+      "spectral_period_fs": 125.0,
+      "comparable_peaks_THz": [
+        8
+      ],
+      "period_range_fs": [
+        100.68809963666995,
+        179.19588481017558
+      ],
+      "acf_period_fs": 121,
+      "acf_first_min_fs": 62,
+      "half_peak_THz": [
+        8.016032064128256,
+        8.016032064128256
+      ],
+      "reason": [
+        "oscillation_proxy_only"
+      ],
+      "centers": 64,
+      "velocity_rms_A_fs": 0.011187766583296722,
+      "retained_fraction_end": 0.25,
+      "by_stride_fs": {
+        "1": {
+          "phases": 1,
+          "peak_THz": [
+            8,
+            8
+          ],
+          "phases_with_peak": 1,
+          "acf_period_fs": [
+            121,
+            121
+          ],
+          "phases_with_acf": 1,
+          "velocity_nrmse": [
+            0.0,
+            0.0
+          ],
+          "acf_rmse": [
+            0.0,
+            0.0
+          ],
+          "spectrum_tv": [
+            0.0,
+            0.0
+          ],
+          "above_nyquist_fraction": 0.0,
+          "fewer_than_ten_samples_fraction": 2.1569319987927515e-09,
+          "samples_per_period_range": [
+            100.68809963666995,
+            179.19588481017558
+          ],
+          "ten_samples_across_band": true
+        },
+        "2": {
+          "phases": 2,
+          "peak_THz": [
+            8,
+            8
+          ],
+          "phases_with_peak": 2,
+          "acf_period_fs": [
+            122,
+            122
+          ],
+          "phases_with_acf": 2,
+          "velocity_nrmse": [
+            0.0014389016856891433,
+            0.0014390573074872881
+          ],
+          "acf_rmse": [
+            0.0002125067047670636,
+            0.00022099111355276598
+          ],
+          "spectrum_tv": [
+            0.0005501169187502283,
+            0.0005590861549706868
+          ],
+          "above_nyquist_fraction": 1.1234406048806454e-09,
+          "fewer_than_ten_samples_fraction": 1.3919333474637283e-08,
+          "samples_per_period_range": [
+            50.34404981833497,
+            89.59794240508779
+          ],
+          "ten_samples_across_band": true
+        },
+        "5": {
+          "phases": 5,
+          "peak_THz": [
+            8,
+            8
+          ],
+          "phases_with_peak": 5,
+          "acf_period_fs": [
+            120,
+            120
+          ],
+          "phases_with_acf": 5,
+          "velocity_nrmse": [
+            0.011442602697289219,
+            0.01144897250894643
+          ],
+          "acf_rmse": [
+            0.0016762469602453684,
+            0.0018421400598538534
+          ],
+          "spectrum_tv": [
+            0.004168309541845244,
+            0.004605589581336443
+          ],
+          "above_nyquist_fraction": 2.1569319987927515e-09,
+          "fewer_than_ten_samples_fraction": 0.0005569674565138168,
+          "samples_per_period_range": [
+            20.13761992733399,
+            35.83917696203512
+          ],
+          "ten_samples_across_band": true
+        },
+        "10": {
+          "phases": 10,
+          "peak_THz": [
+            8,
+            8
+          ],
+          "phases_with_peak": 10,
+          "acf_period_fs": [
+            120,
+            120
+          ],
+          "phases_with_acf": 10,
+          "velocity_nrmse": [
+            0.04631585416156567,
+            0.0463732009113116
+          ],
+          "acf_rmse": [
+            0.007760019977065143,
+            0.007983734903106639
+          ],
+          "spectrum_tv": [
+            0.01743364623129322,
+            0.018634518455525027
+          ],
+          "above_nyquist_fraction": 1.3919333474637283e-08,
+          "fewer_than_ten_samples_fraction": 0.07192193036113276,
+          "samples_per_period_range": [
+            10.068809963666995,
+            17.91958848101756
+          ],
+          "ten_samples_across_band": true
+        },
+        "20": {
+          "phases": 20,
+          "peak_THz": [
+            8,
+            8
+          ],
+          "phases_with_peak": 20,
+          "acf_period_fs": [
+            120,
+            120
+          ],
+          "phases_with_acf": 20,
+          "velocity_nrmse": [
+            0.1736780594578095,
+            0.17415516263836137
+          ],
+          "acf_rmse": [
+            0.03424940884510432,
+            0.03498042185717092
+          ],
+          "spectrum_tv": [
+            0.07220504208945494,
+            0.07486586748120455
+          ],
+          "above_nyquist_fraction": 8.546657613791115e-05,
+          "fewer_than_ten_samples_fraction": 0.7825948317091365,
+          "samples_per_period_range": [
+            5.0344049818334975,
+            8.95979424050878
+          ],
+          "ten_samples_across_band": false
+        }
+      }
+    }
+  },
+  "t_start_fs": 0.0,
+  "t_end_fs": 1000.0,
+  "n_dense_frames": 1001
+}

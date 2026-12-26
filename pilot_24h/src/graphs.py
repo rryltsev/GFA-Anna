@@ -77,4 +77,33 @@ def dynamics():
             if i==len(systems)-1:a.set_xlabel('Лаг, пс',fontsize=9)
     fig.savefig('reports/relaxation.png',dpi=180)
     plt.close(fig)
-if __name__=='__main__':nve();dynamics()
+def structure():
+    systems=['Ni_P1','Cu_P1','Ni_P2','Cu_P2']
+    if not all((R/f'{s}_{t}/sq.csv').exists() for s in systems for t in (1300,1600)):return
+    ts={1300:'#925121',1600:'#176f89'}
+    keys=[Line2D([0],[0],color=c,lw=2,label=f'{t} К') for t,c in ts.items()]
+    fig,axes=setup(4,2,'Локальная структура и рассеяние',
+        'Парциальная радиальная функция Zr–X и сглаженный S(q) без весов рассеяния   ·   X соответствует Ni или Cu',keys)
+    for i,s in enumerate(systems):
+        x,y=axes[i]
+        x.set_title(s+'    g(r) для Zr–'+s[:2],loc='left',fontsize=11)
+        y.set_title('Структурный фактор S(q)',loc='left',fontsize=11)
+        for t,c in ts.items():
+            folder=R/f'{s}_{t}'
+            rows=read(folder/'rdf.csv')
+            r,g=np.array([(float(a['r_A']),float(a['g_Zr-'+s[:2]])) for a in rows]).T
+            x.plot(r,g,lw=1.55,color=c)
+            rows=read(folder/'sq.csv')
+            q,sq=np.array([(float(a['q_Ainv']),float(a['S_smooth'])) for a in rows]).T
+            y.plot(q,sq,lw=1.75,color=c)
+        x.set_xlim(1.75,7.5); y.set_xlim(.3,6.5)
+        x.set_ylim(bottom=0);y.set_ylim(bottom=0)
+        if i==3:
+            x.set_xlabel('r, Å'); y.set_xlabel('q, Å⁻¹')
+    for j in [0,1]:
+        top=max(ax.get_ylim()[1] for ax in axes[:,j])
+        for ax in axes[:,j]:ax.set_ylim(0,top)
+    fig.savefig('reports/structure.png',dpi=160)
+    plt.close(fig)
+
+if __name__=='__main__':nve();dynamics();structure()
