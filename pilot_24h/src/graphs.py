@@ -62,6 +62,10 @@ def dynamics():
         for j,T in enumerate(['1300','1600']):
             a=axes[i,j]
             a.set_title(f"{s}     {T} К",loc='left',fontsize=11)
+            if not any(r['window']==s+'_'+T for r in rows):
+                a.set_axis_off()
+                a.text(.5,.5,'Окно ещё не обработано',ha='center',va='center',transform=a.transAxes,color='#637583')
+                continue
             a.axhline(np.exp(-1),lw=.9,color='#647682',ls='--')
             for el,c in colors.items():
                 data=[r for r in rows if r['window']==s+'_'+T and r['element']==el]

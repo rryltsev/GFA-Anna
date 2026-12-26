@@ -1,0 +1,22 @@
+{
+  "dt_fs": 1.0,
+  "hot": 22000,
+  "cool_per100": 2750,
+  "hold": 11000,
+  "equil": 8250,
+  "obs": 13750,
+  "total_ps_per_system": 115.5,
+  "K_ps": 36.36363636363637,
+  "steps_total": 462000,
+  "estimated_seconds": 68422.79426174538,
+  "estimated_system_s": {
+    "Ni_P1": 16827.88443524288,
+    "Cu_P1": 16546.55226934448,
+    "Ni_P2": 17681.62645459902,
+    "Cu_P2": 17366.73110255901
+  },
+  "time_available_s": 79932.58895516396,
+  "overhead_estimate_s": 674.2648405490008,
+  "source": "1000 atoms 2300 K, NPT + dense NVT with output",
+  "created": "2026-12-25T18:17:47+05:00"
+}
