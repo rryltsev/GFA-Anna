@@ -1,0 +1,35 @@
+entry,label,doi,implementation,confirmation,independence,declared_points,variants,strict,strict_full,strict_full_mm,blocked,diagnostic,phase,first_available,qualifiers,predictors
+X20_SR,Xiong 2020 gamma1/2/3,10.1016/j.matdes.2019.108378,formula_verified,reference_pass,not_applicable,120,6,4,4,4,2,0,0,lit01,,gamma1 gamma2 gamma3 gamma3_clip
+X20_RF,Xiong 2020 SFS6,10.1016/j.matdes.2019.108378,adapted,partial,clear,120,2,1,1,1,1,0,0,lit01,,X20_RF
+X21_C,Xiong 2021 XGBC,10.1016/j.commatsci.2021.110362,recipe_refit,partial,clear,120,2,1,1,0,1,0,0,lit01,,X21_C
+X21_R,Xiong 2021 XGBR,10.1016/j.commatsci.2021.110362,adapted,partial,clear,120,4,2,2,1,2,0,0,lit01,,X21_R X21_mix
+D05,Ward 2018 BMG,10.1016/j.actamat.2018.08.002,adapted,partial,clear,120,8,4,4,3,4,0,0,lit04,,D05_GFA D05_Ward D05_fixed D05_plain
+M13,Samavatian 2021 CBNN,10.1016/j.commatsci.2020.110025,author_weights,reference_pass,overlap,63,6,2,2,2,2,2,0,lit01,,M13_CBNN M13_MLP M13_author M13_author_project_h
+M09,Gong 2024,10.1103/PhysRevMaterials.8.055602,adapted,partial,clear,120,4,2,2,2,2,0,0,lit01,,M09_RF16 M09_RF16_pruned
+M05,Zhou 2021,10.1038/s41524-021-00607-4,adapted,partial,clear,120,2,1,1,1,1,0,0,lit01,,M05_RQGPR
+DU22,Durdy 2022,10.1039/D2DD00039C,recipe_refit,partial,clear,120,8,4,4,4,4,0,0,lit01,,DU22_CompVec DU22_Magpie DU22_Oliynyk DU22_RP88
+D20,Forrest and Greer 2022,10.1039/D2DD00026A,adapted,partial,clear,120,4,2,2,2,2,0,0,lit02,,D20_multi D20_single
+Z22,Zhang 2022 CNN,10.1016/j.jnoncrysol.2022.121846,adapted,partial,clear,120,6,3,3,3,3,0,0,lit03,,Z22_CNN Z22_all Z22_clip
+Z23,Zeng 2023 Stack-Dmax,10.1016/j.jnoncrysol.2023.122693,adapted,partial,clear,120,8,4,4,4,4,0,0,lit01,,Z23_DNN Z23_KNN Z23_XGB Z23_stack
+M10,Dmax-ProtoNet 2026,10.1088/1402-4896/ae8ac8,adapted,reference_pass,clear,120,6,2,2,2,2,2,0,lit01,,M10_DPN M10_RF M10_base M10_mixup
+M11,GMR-Net 2026,10.1016/j.jnoncrysol.2026.124254,adapted,partial,clear,120,7,2,2,2,2,3,0,lit03,,M11_NN M11_XGB M11_archive_cutmix M11_archive_full M11_archive_mixup
+M08,CrabNet,10.5281/zenodo.4633866,adapted,partial,clear,120,4,1,1,1,1,2,0,lit02,,M08_CrabNet M08_mat2vec
+PHS,Bhatt 2007,10.1016/j.intermet.2006.10.018,adapted,partial,not_applicable,120,10,5,5,5,5,0,0,lit01,,PHS PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate
+PHSS,Rao 2012,10.1007/s12666-012-0215-9,adapted,partial,not_applicable,120,4,2,2,2,2,0,0,lit01,,PHSS_Gallego negP
+LMF15,Laws Miracle Ferry 2015,10.1038/ncomms9123,adapted,partial,not_applicable,120,3,2,2,1,1,0,0,lit01,"Laws17, Shamlaye17",LMF15_dev LMF15_mask
+APE,AtomicPackingEfficiency,,adapted,reference_pass,not_applicable,120,4,2,2,2,2,0,0,lit01,"Laws17, Shamlaye17",APE_cluster APE_mean
+W14,Wang 2014,10.3390/met4040519,adapted,failed,not_applicable,120,5,3,2,2,2,0,0,lit01,,W14_gamma W14_margin W14_negHam
+G20,Gabski 2020,10.3390/e22030292,formula_verified,reference_pass,not_applicable,90,2,2,0,0,0,0,0,lit01,,G20 G20_mask
+KIM,Kiminami et al.,10.2320/matertrans.MJ200745,adapted,partial,not_applicable,17,1,0,0,0,0,0,1,lit01,,KIM
+M12,Liu 2023,10.1016/j.actamat.2022.118497,adapted,partial,clear,120,14,7,7,7,7,0,0,lit01,,M12_frac M12_phys22 M12_phys5 M12_random M12_random22 M12_random5 RF_base
+D07,Ghorbani 2022,10.1038/s41598-022-15981-2,unavailable,partial,unknown,0,0,0,0,0,0,0,0,,,
+D08,Fan 2026,10.1016/j.matdes.2026.116466,unavailable,partial,unknown,0,0,0,0,0,0,0,0,,,
+M07,Schultz,,unavailable,partial,unknown,0,0,0,0,0,0,0,0,,,
+D11,Palumbo 2025,10.3390/met15070763,unavailable,partial,not_applicable,0,0,0,0,0,0,0,0,,,
+M01,Ward 2016,10.1038/npjcompumats.2016.28,unavailable,partial,not_applicable,0,0,0,0,0,0,0,0,,,
+M02,MODNet,10.5281/zenodo.5109941,unavailable,partial,not_applicable,0,0,0,0,0,0,0,0,,,
+M03,Automatminer,10.1038/s41524-020-00406-3,unavailable,partial,not_applicable,0,0,0,0,0,0,0,0,,,
+M04,TRIADS,,unavailable,partial,unknown,0,0,0,0,0,0,0,0,,,
+M06,Yao,10.1016/j.scriptamat.2021.114366,unavailable,partial,not_applicable,0,0,0,0,0,0,0,0,,,
+D04,Xie 2025,10.1016/j.mtla.2025.102375,unavailable,partial,not_applicable,0,0,0,0,0,0,0,0,,,
+D21,Predicted maps 2025,10.1088/1674-1056/ad8ec8,unavailable,partial,not_applicable,0,0,0,0,0,0,0,0,,,

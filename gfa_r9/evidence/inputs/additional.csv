@@ -1,0 +1,7 @@
+model,system,test,expected,observed,status
+M13,,MSE SI3,0.61589733,0.6158973296093114,reference_pass
+M13,,RMSE test SI3,3.77397,3.773971282404272,reference_pass
+G20,,Pd40Ni40P20 K/s,7.1,7.116249392,reference_pass
+M10,,base,0.8811,0.881055000432532,reference_pass
+M10,,mixup,0.8941,0.8940869771845621,reference_pass
+W14,,Al-Cu-Y peak,Al72Cu10Y18,Al32Cu27Y41,failed

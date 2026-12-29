@@ -1,0 +1,6 @@
+variant,combinations,in_lit04,registered,entries,full,full_mm,full_mm_entries,score_values,missing_scores
+blocked,74,35,52,21,74,71,20,8880,0
+diagnostic,8,3,8,4,2,2,2,583,377
+diagnostic_blocked,1,0,1,1,1,1,1,120,0
+phase_adaptation,1,0,1,1,0,0,0,17,103
+strict,82,38,58,22,78,73,20,9673,167

@@ -1,0 +1,137 @@
+stage,model_id,implementation,confirmation,independence,points,predictors
+lit01,X20_SR,formula_verified,reference_pass,not_applicable,120,gamma1 gamma2 gamma3
+lit01,X20_RF,adapted,partial,clear,120,X20_RF
+lit01,X21_C,recipe_refit,partial,clear,120,X21_C
+lit01,X21_R,adapted,partial,clear,120,X21_R
+lit01,D05,unavailable,partial,unknown,0,
+lit01,M13,author_weights,reference_pass,overlap,63,M13_author M13_author_project_h M13_CBNN M13_MLP
+lit01,M09,adapted,partial,clear,120,M09_RF16 M09_RF16_pruned
+lit01,M05,adapted,partial,clear,120,M05_RQGPR
+lit01,DU22,recipe_refit,partial,clear,120,DU22_CompVec DU22_RP88 DU22_Magpie DU22_Oliynyk
+lit01,D20,unavailable,partial,unknown,0,
+lit01,Z22,unavailable,partial,unknown,0,
+lit01,Z23,adapted,partial,clear,120,Z23_stack
+lit01,M10,author_weights,reference_pass,overlap,56,M10_base M10_mixup
+lit01,M11,unavailable,partial,unknown,0,
+lit01,M08,unavailable,partial,unknown,0,
+lit01,PHS,adapted,partial,not_applicable,120,PHS
+lit01,PHSS,adapted,partial,not_applicable,120,negP
+lit01,LMF15,adapted,partial,not_applicable,120,LMF15_mask LMF15_dev
+lit01,APE,adapted,reference_pass,not_applicable,120,APE_mean APE_cluster
+lit01,W14,adapted,failed,not_applicable,120,W14_margin W14_negHam W14_gamma
+lit01,G20,formula_verified,reference_pass,not_applicable,90,G20 G20_mask
+lit01,KIM,adapted,partial,not_applicable,17,KIM
+lit01,M12,adapted,partial,clear,120,M12_frac M12_random RF_base
+lit01,D07,unavailable,partial,unknown,0,
+lit01,D08,unavailable,partial,unknown,0,
+lit01,M07,unavailable,partial,unknown,0,
+lit01,D11,unavailable,partial,not_applicable,0,
+lit01,M01,unavailable,partial,not_applicable,0,
+lit01,M02,unavailable,partial,not_applicable,0,
+lit01,M03,unavailable,partial,not_applicable,0,
+lit01,M04,unavailable,partial,unknown,0,
+lit01,M06,unavailable,partial,not_applicable,0,
+lit01,D04,unavailable,partial,not_applicable,0,
+lit01,D21,unavailable,partial,not_applicable,0,
+lit02,X20_SR,formula_verified,reference_pass,not_applicable,120,gamma1 gamma2 gamma3
+lit02,X20_RF,adapted,partial,clear,120,X20_RF
+lit02,X21_C,recipe_refit,partial,clear,120,X21_C
+lit02,X21_R,adapted,partial,clear,120,X21_R X21_mix
+lit02,D05,unavailable,partial,unknown,0,
+lit02,M13,author_weights,reference_pass,overlap,63,M13_author M13_author_project_h M13_CBNN M13_MLP
+lit02,M09,adapted,partial,clear,120,M09_RF16 M09_RF16_pruned
+lit02,M05,adapted,partial,clear,120,M05_RQGPR
+lit02,DU22,recipe_refit,partial,clear,120,DU22_CompVec DU22_RP88 DU22_Magpie DU22_Oliynyk
+lit02,D20,adapted,partial,clear,120,D20_multi D20_single
+lit02,Z22,unavailable,partial,unknown,0,
+lit02,Z23,adapted,partial,clear,120,Z23_stack Z23_KNN Z23_XGB Z23_DNN
+lit02,M10,adapted,reference_pass,clear,120,M10_DPN M10_RF
+lit02,M11,unavailable,partial,unknown,0,
+lit02,M08,adapted,partial,clear,120,M08_CrabNet M08_mat2vec
+lit02,PHS,adapted,partial,not_applicable,120,PHS
+lit02,PHSS,adapted,partial,not_applicable,120,negP
+lit02,LMF15,adapted,partial,not_applicable,120,LMF15_mask LMF15_dev
+lit02,APE,adapted,reference_pass,not_applicable,120,APE_mean APE_cluster
+lit02,W14,adapted,failed,not_applicable,120,W14_margin W14_negHam W14_gamma
+lit02,G20,formula_verified,reference_pass,not_applicable,90,G20 G20_mask
+lit02,KIM,adapted,partial,not_applicable,17,KIM
+lit02,M12,adapted,partial,clear,120,M12_frac M12_phys5 M12_random5 M12_phys22 M12_random22 M12_random RF_base
+lit02,D07,unavailable,partial,unknown,0,
+lit02,D08,unavailable,partial,unknown,0,
+lit02,M07,unavailable,partial,unknown,0,
+lit02,D11,unavailable,partial,not_applicable,0,
+lit02,M01,unavailable,partial,not_applicable,0,
+lit02,M02,unavailable,partial,not_applicable,0,
+lit02,M03,unavailable,partial,not_applicable,0,
+lit02,M04,unavailable,partial,unknown,0,
+lit02,M06,unavailable,partial,not_applicable,0,
+lit02,D04,unavailable,partial,not_applicable,0,
+lit02,D21,unavailable,partial,not_applicable,0,
+lit03,X20_SR,formula_verified,reference_pass,not_applicable,120,gamma1 gamma2 gamma3
+lit03,X20_RF,adapted,partial,clear,120,X20_RF
+lit03,X21_C,recipe_refit,partial,clear,120,X21_C
+lit03,X21_R,adapted,partial,clear,120,X21_R X21_mix
+lit03,D05,unavailable,partial,unknown,0,
+lit03,M13,author_weights,reference_pass,overlap,63,M13_author M13_author_project_h M13_CBNN M13_MLP
+lit03,M09,adapted,partial,clear,120,M09_RF16 M09_RF16_pruned
+lit03,M05,adapted,partial,clear,120,M05_RQGPR
+lit03,DU22,recipe_refit,partial,clear,120,DU22_CompVec DU22_RP88 DU22_Magpie DU22_Oliynyk
+lit03,D20,adapted,partial,clear,120,D20_multi D20_single
+lit03,Z22,adapted,partial,clear,120,Z22_CNN Z22_all Z22_clip
+lit03,Z23,adapted,partial,clear,120,Z23_stack Z23_KNN Z23_XGB Z23_DNN
+lit03,M10,adapted,reference_pass,clear,120,M10_DPN M10_RF
+lit03,M11,adapted,partial,clear,120,M11_NN M11_XGB
+lit03,M08,adapted,partial,clear,120,M08_CrabNet M08_mat2vec
+lit03,PHS,adapted,partial,not_applicable,120,PHS PHS_Bhatt_gate PHS_Bhatt_Gallego PHS_Gallego PHS_Gallego_gate
+lit03,PHSS,adapted,partial,not_applicable,120,PHSS_Gallego negP
+lit03,LMF15,adapted,partial,not_applicable,120,LMF15_mask LMF15_dev
+lit03,APE,adapted,reference_pass,not_applicable,120,APE_mean APE_cluster
+lit03,W14,adapted,failed,not_applicable,120,W14_margin W14_negHam W14_gamma
+lit03,G20,formula_verified,reference_pass,not_applicable,90,G20 G20_mask
+lit03,KIM,adapted,partial,not_applicable,17,KIM
+lit03,M12,adapted,partial,clear,120,M12_frac M12_phys5 M12_random5 M12_phys22 M12_random22 M12_random RF_base
+lit03,D07,unavailable,partial,unknown,0,
+lit03,D08,unavailable,partial,unknown,0,
+lit03,M07,unavailable,partial,unknown,0,
+lit03,D11,unavailable,partial,not_applicable,0,
+lit03,M01,unavailable,partial,not_applicable,0,
+lit03,M02,unavailable,partial,not_applicable,0,
+lit03,M03,unavailable,partial,not_applicable,0,
+lit03,M04,unavailable,partial,unknown,0,
+lit03,M06,unavailable,partial,not_applicable,0,
+lit03,D04,unavailable,partial,not_applicable,0,
+lit03,D21,unavailable,partial,not_applicable,0,
+lit04,X20_SR,formula_verified,reference_pass,not_applicable,120,gamma1 gamma2 gamma3
+lit04,X20_RF,adapted,partial,clear,120,X20_RF
+lit04,X21_C,recipe_refit,partial,clear,120,X21_C
+lit04,X21_R,adapted,partial,clear,120,X21_R X21_mix
+lit04,D05,adapted,partial,clear,120,D05_Ward D05_plain D05_GFA D05_fixed
+lit04,M13,author_weights,reference_pass,overlap,63,M13_author M13_author_project_h M13_CBNN M13_MLP
+lit04,M09,adapted,partial,clear,120,M09_RF16 M09_RF16_pruned
+lit04,M05,adapted,partial,clear,120,M05_RQGPR
+lit04,DU22,recipe_refit,partial,clear,120,DU22_CompVec DU22_RP88 DU22_Magpie DU22_Oliynyk
+lit04,D20,adapted,partial,clear,120,D20_multi D20_single
+lit04,Z22,adapted,partial,clear,120,Z22_CNN Z22_all Z22_clip
+lit04,Z23,adapted,partial,clear,120,Z23_stack Z23_KNN Z23_XGB Z23_DNN
+lit04,M10,adapted,reference_pass,clear,120,M10_DPN M10_RF
+lit04,M11,adapted,partial,clear,120,M11_NN M11_XGB
+lit04,M08,adapted,partial,clear,120,M08_CrabNet M08_mat2vec
+lit04,PHS,adapted,partial,not_applicable,120,PHS PHS_Bhatt_gate PHS_Bhatt_Gallego PHS_Gallego PHS_Gallego_gate
+lit04,PHSS,adapted,partial,not_applicable,120,PHSS_Gallego negP
+lit04,LMF15,adapted,partial,not_applicable,120,LMF15_mask LMF15_dev
+lit04,APE,adapted,reference_pass,not_applicable,120,APE_mean APE_cluster
+lit04,W14,adapted,failed,not_applicable,120,W14_margin W14_negHam W14_gamma
+lit04,G20,formula_verified,reference_pass,not_applicable,90,G20 G20_mask
+lit04,KIM,adapted,partial,not_applicable,17,KIM
+lit04,M12,adapted,partial,clear,120,M12_frac M12_phys5 M12_random5 M12_phys22 M12_random22 M12_random RF_base
+lit04,D07,unavailable,partial,unknown,0,
+lit04,D08,unavailable,partial,unknown,0,
+lit04,M07,unavailable,partial,unknown,0,
+lit04,D11,unavailable,partial,not_applicable,0,
+lit04,M01,unavailable,partial,not_applicable,0,
+lit04,M02,unavailable,partial,not_applicable,0,
+lit04,M03,unavailable,partial,not_applicable,0,
+lit04,M04,unavailable,partial,unknown,0,
+lit04,M06,unavailable,partial,not_applicable,0,
+lit04,D04,unavailable,partial,not_applicable,0,
+lit04,D21,unavailable,partial,not_applicable,0,
