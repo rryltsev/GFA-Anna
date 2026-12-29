@@ -9,6 +9,7 @@ def run(*args):
                    env=dict(os.environ,PYTHONUTF8='1',PYTHONNOUSERSITE='1',PYTHONPATH=''))
 
 def main():
+    run('integrity/audit.py')
     run('verify.py')
     run('all_rounds/check.py')
     run('seeds/offline.py')
