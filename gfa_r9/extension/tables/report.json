@@ -1,0 +1,20 @@
+{
+  "technical_only": true,
+  "n_test": 135,
+  "external": 26,
+  "sets": 8,
+  "rows": 1080,
+  "individual": 2700,
+  "identical_models": 81,
+  "gfa_rows": 4341,
+  "gfa_sha256": "9e9663b0428b7772603f8d1d38497ba2709f0fc64a8c1fd6ab6f89427de0e178",
+  "features": 209,
+  "passed": true,
+  "folds": 11,
+  "element_permutations": 6,
+  "max_abs_feature_permutation": 1.8189894035458565e-12,
+  "gfa_holdout_matches": 0,
+  "gfa_identical_forest": true,
+  "gfa_held_out": 161,
+  "excluded_challenges": 44
+}

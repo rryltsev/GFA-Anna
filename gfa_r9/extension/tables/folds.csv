@@ -1,0 +1,12 @@
+﻿fold,train,test,train_sources,test_sources,shared_sources,shared_keys,shared_ids,perturbed,max_score_change,identical_forest,blocked_probes
+Ag-Mg-Yb,106,7,7,1,0,0,0,7,0,True,4
+Al-C-La,130,5,7,1,0,0,0,5,0,True,4
+Al-Co-Ho,118,17,7,1,0,0,0,17,0,True,4
+B-Co-Mo,120,15,7,1,0,0,0,15,0,True,4
+B-Co-W,118,17,7,1,0,0,0,17,0,True,4
+Ca-Mg-Pd,106,9,7,1,0,0,0,9,0,True,4
+Ce-Cu-Ga,127,8,7,1,0,0,0,8,0,True,4
+Cu-Mg-Yb,107,28,7,1,0,0,0,28,0,True,4
+Mg-Pd-Yb,106,13,7,1,0,0,0,13,0,True,4
+Mg-Yb-Zn,119,16,7,1,0,0,0,16,0,True,4
+blocked,26,135,5,8,0,0,0,135,0,True,4
