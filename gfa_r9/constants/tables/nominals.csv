@@ -1,0 +1,4 @@
+record,status,sum_at_pct,rounding_budget,compatible,Cu,Mg,Yb,shift_at_pct
+T1.8,retained,100.1,0.15,True,0.363636363636,0.407592407592,0.228771228771,0
+text,sensitivity_only,100.06,0.105,True,0.363381970818,0.407755346792,0.228862682391,0.0254392818854
+T2.6,excluded,99.5,0.15,False,,,,
