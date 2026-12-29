@@ -1,0 +1,39 @@
+﻿variant,metric,family,reference,members,n_tests,min_p_exact,min_p_holm,n_raw_005,n_holm_005
+blocked,C,H_other,H,CTRL_CNN100 CTRL_S4_RF D05_GFA D05_fixed D05_plain D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M10_RF M11_NN M11_XGB Median PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate W Z22_CNN Z22_all Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2,29,0.046875,1,1,0
+blocked,C,H_protocol,H,B_delta_Hmix RF X20_RF negP,4,0.59375,1,0,0
+blocked,C,Ward_controls,D05_Ward,D05_GFA D05_fixed D05_plain,3,0.28125,0.84375,0,0
+blocked,C,Ward_external,D05_Ward,H M10_RF Median RF X20_RF negP,6,0.609375,1,0,0
+blocked,C,Ward_other,D05_Ward,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M11_NN M11_XGB PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate W Z22_CNN Z22_all Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2,25,0.078125,1,0,0
+blocked,hit2,H_other,H,CTRL_CNN100 CTRL_S4_RF D05_GFA D05_fixed D05_plain D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M10_RF M11_NN M11_XGB Median PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate W Z22_CNN Z22_all Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2,29,0.125,1,0,0
+blocked,hit2,H_protocol,H,B_delta_Hmix RF X20_RF negP,4,0.71875,1,0,0
+blocked,hit2,Ward_controls,D05_Ward,D05_GFA D05_fixed D05_plain,3,0.5,1,0,0
+blocked,hit2,Ward_external,D05_Ward,H M10_RF Median RF X20_RF negP,6,0.125,0.75,0,0
+blocked,hit2,Ward_other,D05_Ward,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M11_NN M11_XGB PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate W Z22_CNN Z22_all Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2,25,0.375,1,0,0
+blocked,mae,H_other,H,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D05_fixed D05_plain D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M10_RF M11_NN M11_XGB PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate RF W Z22_CNN Z22_all Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2 negP,30,0.03125,0.9375,3,0
+blocked,mae,H_protocol,H,Median X20_RF,2,0.265625,0.53125,0,0
+blocked,mae,Ward_controls,D05_Ward,D05_fixed D05_plain,2,0.640625,1,0,0
+blocked,mae,Ward_external,D05_Ward,H M10_RF Median RF X20_RF negP,6,0.09375,0.5625,0,0
+blocked,mae,Ward_other,D05_Ward,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M11_NN M11_XGB PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate W Z22_CNN Z22_all Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2,25,0.078125,1,0,0
+blocked,regret2,H_other,H,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D05_GFA D05_fixed D05_plain D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M10_RF M11_NN M11_XGB Median PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate RF W X20_RF Z22_CNN Z22_all Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2 negP,33,0.0625,1,0,0
+blocked,regret2,Ward_controls,D05_Ward,D05_GFA D05_fixed D05_plain,3,0.25,0.75,0,0
+blocked,regret2,Ward_external,D05_Ward,H M10_RF Median RF X20_RF negP,6,0.09375,0.5625,0,0
+blocked,regret2,Ward_other,D05_Ward,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M11_NN M11_XGB PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate W Z22_CNN Z22_all Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2,25,0.125,1,0,0
+strict,C,H_other,H,CTRL_CNN100 CTRL_S4_RF D05_GFA D05_fixed D05_plain D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M10_RF M11_NN M11_XGB Median PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate Random W Z22_CNN Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2 gamma3,30,0.046875,1,2,0
+strict,C,H_protocol,H,B_delta_Hmix RF X20_RF negP,4,0.65625,1,0,0
+strict,C,Ward_controls,D05_Ward,D05_GFA D05_fixed D05_plain,3,0.4375,1,0,0
+strict,C,Ward_external,D05_Ward,H M10_RF Median RF X20_RF negP,6,0.3125,1,0,0
+strict,C,Ward_other,D05_Ward,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M11_NN M11_XGB PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate Random W Z22_CNN Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2 gamma3,26,0.046875,1,1,0
+strict,hit2,H_other,H,CTRL_CNN100 CTRL_S4_RF D05_GFA D05_fixed D05_plain D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M10_RF M11_NN M11_XGB Median PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate Random W Z22_CNN Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2 gamma3,30,0.125,1,0,0
+strict,hit2,H_protocol,H,B_delta_Hmix RF X20_RF negP,4,1,1,0,0
+strict,hit2,Ward_controls,D05_Ward,D05_GFA D05_fixed D05_plain,3,0.5,1,0,0
+strict,hit2,Ward_external,D05_Ward,H M10_RF Median RF X20_RF negP,6,0.875,1,0,0
+strict,hit2,Ward_other,D05_Ward,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M11_NN M11_XGB PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate Random W Z22_CNN Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2 gamma3,26,0.25,1,0,0
+strict,mae,H_other,H,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D05_fixed D05_plain D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M10_RF M11_NN M11_XGB PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate RF W Z22_CNN Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2 gamma3 negP,30,0.078125,1,0,0
+strict,mae,H_protocol,H,Median X20_RF,2,0.0625,0.125,0,0
+strict,mae,Ward_controls,D05_Ward,D05_fixed D05_plain,2,0.03125,0.0625,1,0
+strict,mae,Ward_external,D05_Ward,H M10_RF Median RF X20_RF negP,6,0.046875,0.28125,1,0
+strict,mae,Ward_other,D05_Ward,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M11_NN M11_XGB PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate W Z22_CNN Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2 gamma3,25,0.015625,0.390625,3,0
+strict,regret2,H_other,H,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D05_GFA D05_fixed D05_plain D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M10_RF M11_NN M11_XGB Median PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate RF Random W X20_RF Z22_CNN Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2 gamma3 negP,34,0.09375,1,0,0
+strict,regret2,Ward_controls,D05_Ward,D05_GFA D05_fixed D05_plain,3,0.71875,1,0,0
+strict,regret2,Ward_external,D05_Ward,H M10_RF Median RF X20_RF negP,6,0.375,1,0,0
+strict,regret2,Ward_other,D05_Ward,B_delta_Hmix CTRL_CNN100 CTRL_S4_RF D20_multi HE M05_RQGPR M08_CrabNet M10_DPN M11_NN M11_XGB PHS PHSS_Gallego PHS_Bhatt_Gallego PHS_Bhatt_gate PHS_Gallego PHS_Gallego_gate Random W Z22_CNN Z22_clip Z23_DNN Z23_stack entropy gamma1 gamma2 gamma3,26,0.0625,1,0,0

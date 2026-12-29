@@ -1,0 +1,30 @@
+{
+  "any_omission_reversal": 278,
+  "contrasts": 538,
+  "families": 38,
+  "family_hits": 0,
+  "global_hits": 0,
+  "input_sha256": {
+    "by_series.csv": "173d582b6900aef70ad69532bcc9c39f55b2854963654ca0870b982ef482301e",
+    "by_system.csv": "7d4a78dd5b55b9270c178daf7d687255c9a3870cf87d2b99fdddfce1ca467507",
+    "model_registry.tsv": "7f410a1037e55a399630c024629fa2d9a84c88aa6ceefdd486aeb95739977682",
+    "summary.csv": "49cc3df2ce39155fa3feff4ebfb9201e528f142aa687ddddf5da6f19e23f06b4"
+  },
+  "observations": 120,
+  "output_sha256": {
+    "contrasts.csv": "70288ac993104aa5d12d443f0edd64809da8459ce2b74163afcfce03e415067e",
+    "equal_sources.csv": "3194d321419087afd50a3159b4ea98e76fe11689ca77942d2ab5b7022e05d172",
+    "families.csv": "f86cc7a5c39554f9270c679daf08fe6c6a139acf59f20b8c28fbc17da826fa7b",
+    "methods.csv": "dea93679b6b0cc5f185c35789dc6f673016771063d103ccfab1eb97554f290bc",
+    "source_influence.csv": "d5265dc8d9356935db74c5aeb00cec022c94e9225721c9b9506ea1f6fc561632",
+    "source_omissions.csv": "a7c2657df7f566c07c6a30a34c514bb20a900ca3dfde459768e2f84fd894230e",
+    "source_scores.csv": "19670cbd259a21aebb3a74937ceb1baa7ad7ccc033067d85f72f37a552a01d84",
+    "source_weights.csv": "454ce7f1518cab37e4a9ed100e92c2a7ea5b1ea6e363ba7aad7cf4992ddf3551"
+  },
+  "series": 9,
+  "sources": 7,
+  "stable_nonzero": 229,
+  "systems": 9,
+  "unadjusted_hits": 12,
+  "weighting_reversals": 25
+}

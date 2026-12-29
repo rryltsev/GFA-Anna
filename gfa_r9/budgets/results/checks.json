@@ -1,0 +1,32 @@
+{
+  "hit2_changed_if_exact": 8,
+  "hit2_lit04_max_error": 4.440892098500626e-16,
+  "inputs": {
+    "labels.csv": "3a6bac979319d816bd5501b52fac353b5c13cad1b74a0753cddbb1a6b797e390",
+    "predictions.csv": "cb387e3c138ab86a628e1cb1b458d8016c8dbfc212255b824658f5d0c2465470",
+    "summary.csv": "49cc3df2ce39155fa3feff4ebfb9201e528f142aa687ddddf5da6f19e23f06b4"
+  },
+  "n_models": 76,
+  "outputs": {
+    "by_system.csv": "73e61444fd194f55b9365fc5bed708f187f7f679f223dac35e04bd6c0d5ee663",
+    "candidates.csv": "1fe420f9054d794f8aee6a0dfc8c97e1f90c2ea4e1f576b7b7bb2f8ce9cecf1c",
+    "common.csv": "d0c59391c48e4aa6c8b8b9edc28dcf615c41af7c53c422c3bdbb314781c66932",
+    "coverage.csv": "b1f86b447dda8d6b9e30e31def6b84851b776f14cae77f7d07cf4d41b440ad72",
+    "full.csv": "b1c5c8bd6f4e5ba360a26092dd0c5148ab70be312cd1a87e53fbda2df05cc921",
+    "hit2_check.csv": "ce2916793689d4e9a37d4c007c33a0064ae36226955603f165966b1405bce7d1",
+    "leaders.csv": "1b4be007ff1f937defb2de19cfe07d9820b6bced2e2a8a535a646c13811921a3",
+    "panels.csv": "0f40270bff60cd757f2390a65d93ed0a0a978bde8a9da209f17c67caed1a31fb",
+    "tie_changes.csv": "0623469e1e14f94710178d7f620b0688596c9966ef7f4bf0eebcaa7a6462f439"
+  },
+  "rows": {
+    "by_system.csv": 5384,
+    "candidates.csv": 120,
+    "common.csv": 1224,
+    "coverage.csv": 76,
+    "full.csv": 584,
+    "hit2_check.csv": 76,
+    "leaders.csv": 16,
+    "panels.csv": 3,
+    "tie_changes.csv": 8
+  }
+}

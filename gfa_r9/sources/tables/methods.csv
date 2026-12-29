@@ -1,0 +1,77 @@
+﻿variant,model_id,role,registry_id,implementation,confirmation,independence,gate,points,complete_points,systems,series,sources,full,eligible_metrics
+blocked,B_delta_Hmix,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,CTRL_CNN100,control,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,CTRL_S4_RF,control,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,D05_GFA,rank_only,D05,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2
+blocked,D05_Ward,literature,D05,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,D05_fixed,control,D05,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,D05_plain,control,D05,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,D20_multi,literature,D20,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,H,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,HE,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,M05_RQGPR,literature,M05,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,M08_CrabNet,literature,M08,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,M10_DPN,literature,M10,adapted,reference_pass,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,M10_RF,control,M10,adapted,reference_pass,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,M11_NN,literature,M11,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,M11_XGB,literature,M11,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,Median,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,PHS,literature,PHS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,PHSS_Gallego,literature,PHSS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,PHS_Bhatt_Gallego,literature,PHS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,PHS_Bhatt_gate,literature,PHS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,PHS_Gallego,literature,PHS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,PHS_Gallego_gate,literature,PHS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,RF,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,W,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,X20_RF,literature,X20_RF,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,Z22_CNN,literature,Z22,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,Z22_all,literature,Z22,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,Z22_clip,literature,Z22,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,Z23_DNN,literature,Z23,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,Z23_stack,literature,Z23,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,entropy,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,gamma1,literature,X20_SR,formula_verified,reference_pass,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,gamma2,literature,X20_SR,formula_verified,reference_pass,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+blocked,negP,project,PHSS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+diagnostic,M11_archive_cutmix,archive_weights,,,,,diagnostic+incomplete,56,56,5,5,5,False,
+diagnostic,M11_archive_full,archive_weights,,,,,diagnostic+incomplete,56,56,5,5,5,False,
+diagnostic,M11_archive_mixup,archive_weights,,,,,diagnostic+incomplete,56,56,5,5,5,False,
+strict,B_delta_Hmix,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,CTRL_CNN100,control,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,CTRL_S4_RF,control,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,D05_GFA,rank_only,D05,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2
+strict,D05_Ward,literature,D05,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,D05_fixed,control,D05,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,D05_plain,control,D05,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,D20_multi,literature,D20,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,H,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,H15,project,,,,,incomplete,17,17,1,1,1,False,
+strict,HE,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,M05_RQGPR,literature,M05,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,M08_CrabNet,literature,M08,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,M10_DPN,literature,M10,adapted,reference_pass,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,M10_RF,control,M10,adapted,reference_pass,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,M11_NN,literature,M11,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,M11_XGB,literature,M11,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,Median,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,PHS,literature,PHS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,PHSS_Gallego,literature,PHSS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,PHS_Bhatt_Gallego,literature,PHS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,PHS_Bhatt_gate,literature,PHS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,PHS_Gallego,literature,PHS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,PHS_Gallego_gate,literature,PHS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,RF,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,Random,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2
+strict,W,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,X20_RF,literature,X20_RF,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,Z22_CNN,literature,Z22,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,Z22_all,literature,Z22,adapted,partial,clear,same_series_metrics_as_Z22_CNN,120,120,9,9,7,True,
+strict,Z22_clip,literature,Z22,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,Z23_DNN,literature,Z23,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,Z23_stack,literature,Z23,adapted,partial,clear,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,entropy,project,,,,,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,gamma1,literature,X20_SR,formula_verified,reference_pass,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,gamma2,literature,X20_SR,formula_verified,reference_pass,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,gamma3,literature,X20_SR,formula_verified,reference_pass,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae
+strict,negP,project,PHSS,adapted,partial,not_applicable,eligible,120,120,9,9,7,True,C hit2 regret2 mae

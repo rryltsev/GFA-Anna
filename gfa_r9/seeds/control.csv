@@ -1,0 +1,12 @@
+﻿stage,fold,n,values,max_abs,model_identical,inputs_identical
+GFA,pool,161,483,0,True,True
+Dmax,Ag-Mg-Yb,7,7,0,True,True
+Dmax,Al-C-La,5,5,0,True,True
+Dmax,Al-Co-Ho,17,17,0,True,True
+Dmax,B-Co-W,17,17,0,True,True
+Dmax,Ca-Mg-Pd,9,9,0,True,True
+Dmax,Ce-Cu-Ga,8,8,0,True,True
+Dmax,Cu-Mg-Yb,28,28,0,True,True
+Dmax,Mg-Pd-Yb,13,13,0,True,True
+Dmax,Mg-Yb-Zn,16,16,0,True,True
+Dmax,blocked,120,120,0,True,True

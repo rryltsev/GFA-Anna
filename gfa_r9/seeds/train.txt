@@ -1,0 +1,10 @@
+Compiled LIT04 Forests.java. Pool 4341, regression matrix (161, 209).
+GFA 31 fits. Control exact. Elapsed 17.963 s.
+Dmax 20261228..20261228 completed. Elapsed 2.086 s.
+Dmax 20261301..20261305 completed. Elapsed 9.903 s.
+Dmax 20261306..20261310 completed. Elapsed 17.786 s.
+Dmax 20261311..20261315 completed. Elapsed 25.729 s.
+Dmax 20261316..20261320 completed. Elapsed 33.909 s.
+Dmax 20261321..20261325 completed. Elapsed 41.732 s.
+Dmax 20261326..20261330 completed. Elapsed 49.676 s.
+All 341 fits validated. Elapsed 68.258 s. Peak measured scratch 55829037 bytes.

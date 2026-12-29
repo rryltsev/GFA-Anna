@@ -1,0 +1,42 @@
+{
+  "n_single": 30,
+  "n_triple": 10,
+  "source_seeds": [
+    20261228,
+    20261229,
+    20261230
+  ],
+  "refits_control": 20261228,
+  "observations": 120,
+  "rows": 10800,
+  "summary_rows": 90,
+  "pairs_per_variant": 641,
+  "reference_max_abs": 8.881784197001252e-16,
+  "independent_pair_checks": 720,
+  "metric_tie": 1e-09,
+  "effect_equality": 1e-12,
+  "ddof": 1,
+  "quantile_method": "linear",
+  "analysis_seconds": 1.066019200021401,
+  "overall_seconds": 69.32354460004717,
+  "code_sha256": "eac8b579378f7d7e930331b73a5ab0eb89008142a6278a59cf4b8be7a432b371",
+  "outputs_sha256": {
+    "control.csv": "40479f067f59eef7515af85810a1065f1bc635329bb1d61b92e3e41b245d0a6d",
+    "fits.csv": "b5aaaab6dcdecb8d0a802bf0b6ee7b768c353e7227e774f2502020f904d0c1d5",
+    "gfa_counts.csv": "8614c1014b151a607929fc8cfda11da6f8f4fd8fef8cbf979ba383841cd3f934",
+    "gfa_predictions.csv": "4fe4ca7f4e438826ad6ddd2d762ddc65d8261b356da855a411d97f8095b20b5e",
+    "groups.csv": "16c019ac0424386b66225c166c69505e4b141b0bea51aea2ae1a4e323a6347ef",
+    "metrics.csv": "d8794c654cf3a3822ffe86154bed31c0072ed9f02c85192d1973c50bb9f20c77",
+    "observations.csv": "a091ce7332a6e9fc81e4cfa996afdb9fe8e6035d44d0fd2dc180ea97963ab1a4",
+    "pair_summary.csv": "e053f83df1c2ac7756783645a678cbd38f26f5d2910fec29ba8ce56c36517084",
+    "pairs.csv": "ea6ed1e54a47214dae5a49aa092d3ee3ce16eae1e9abf9090e87e2a38fcc185e",
+    "predictions.csv": "449cbc91925a831dc4d0883e60b26309469dd88a62e600caa5c134d901837104",
+    "reference_check.csv": "98a96ada292a146fef6ee2911007e8e4646c44d5cea3b18117bb84e48c347f59",
+    "series.csv": "e291aa2eb2d41dbd9e048949260187d5dbb2303b9a5ad4334462b870da5e8def",
+    "splits.csv": "1a5ef7378413c243f0248974eab56ca8a361b0d00adf5e30de06583df06a8d67",
+    "spread.csv": "a408d66936b1d38690f5d701bb0fb5eb8bd07918a62ebf380f540ee8eeeb567c",
+    "spread_systems.csv": "e6abd90155ec0ecd4edc07f7c3b7f031e587f39147d173681894f0ba31a328b5",
+    "systems.csv": "8ad73096da23b5247794220d5c8f5537aac6d4296fba73544324e20da97cf9ac",
+    "ward_predictions.csv": "de251159d52b04c3b9ea38cb51f5771ab18889c0679f5e1416dc07a15fcbc4e1"
+  }
+}

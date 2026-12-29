@@ -1,0 +1,17 @@
+{
+  "exact_input_files": [
+    "labels.csv",
+    "predictions.csv",
+    "summary.csv"
+  ],
+  "explicit_enumerations": 5237,
+  "identical_replay_files": 10,
+  "macro_rows": 1808,
+  "passed": true,
+  "script_sha256": {
+    "analyze.py": "27efd289e28b6dcb1cb2a425f7dc14a0652e5b0fdad67b12003934ee82098a86",
+    "verify.py": "9fcfe17cb57fafd527c3ea5c6b81c88e095f1b859db8bf041e321ac25d0e8d02"
+  },
+  "summary_rows": 76,
+  "system_rows": 5384
+}

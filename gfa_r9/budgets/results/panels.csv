@@ -1,0 +1,4 @@
+﻿panel,systems,points,sources,included,excluded,native_models
+full,9,120,7,Ag-Mg-Yb Al-C-La Al-Co-Ho B-Co-W Ca-Mg-Pd Ce-Cu-Ga Cu-Mg-Yb Mg-Pd-Yb Mg-Yb-Zn,,72
+common_5,5,56,5,Al-C-La Al-Co-Ho B-Co-W Ca-Mg-Pd Ce-Cu-Ga,Ag-Mg-Yb Cu-Mg-Yb Mg-Pd-Yb Mg-Yb-Zn,3
+common_1,1,17,1,B-Co-W,Ag-Mg-Yb Al-C-La Al-Co-Ho Ca-Mg-Pd Ce-Cu-Ga Cu-Mg-Yb Mg-Pd-Yb Mg-Yb-Zn,1
