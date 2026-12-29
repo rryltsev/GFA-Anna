@@ -31,6 +31,7 @@ def main():
     run('evidence/audit.py','--check')
     run('reference/audit.py','--check')
     run('physical/audit.py','--check')
+    run('m05/audit.py','--check')
     with TemporaryDirectory(prefix='r9_audit_') as tmp:
         for name in ['budgets','filter']:
             dest=Path(tmp)/name
@@ -42,5 +43,5 @@ def main():
             if not expected or expected!=regenerated:raise ValueError((name,expected,regenerated))
             for n in expected:
                 if (dest/n).read_bytes()!=(saved/n).read_bytes():raise ValueError((name,n))
-    print('OK | R9 snapshot, four-round union, sources, seeds, triples, budgets, inversions, diameter threshold, spatial coverage, filter, unified budgets and sources, M12, H features, matched fits, calibration, X21_C, filter costs, chemistry, M09 refits, extension, evidence, reference replays, physical criteria')
+    print('OK | R9 snapshot, four-round union, sources, seeds, triples, budgets, inversions, diameter threshold, spatial coverage, filter, unified budgets and sources, M12, H features, matched fits, calibration, X21_C, filter costs, chemistry, M09 refits, extension, evidence, reference replays, physical criteria, M05 order')
 if __name__=='__main__':main()
