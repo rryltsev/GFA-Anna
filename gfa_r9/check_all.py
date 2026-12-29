@@ -23,6 +23,7 @@ def main():
     run('matched/evaluate.py','--check')
     run('calibration/test_lad.py')
     run('calibration/audit.py','--check')
+    run('conditional/audit.py','--check')
     with TemporaryDirectory(prefix='r9_audit_') as tmp:
         for name in ['budgets','filter']:
             dest=Path(tmp)/name
@@ -34,5 +35,5 @@ def main():
             if not expected or expected!=regenerated:raise ValueError((name,expected,regenerated))
             for n in expected:
                 if (dest/n).read_bytes()!=(saved/n).read_bytes():raise ValueError((name,n))
-    print('OK | R9 snapshot, four-round union, sources, seeds, triples, budgets, inversions, diameter threshold, spatial coverage, filter, unified budgets and sources, M12, H features, matched fits, calibration')
+    print('OK | R9 snapshot, four-round union, sources, seeds, triples, budgets, inversions, diameter threshold, spatial coverage, filter, unified budgets and sources, M12, H features, matched fits, calibration, X21_C')
 if __name__=='__main__':main()
