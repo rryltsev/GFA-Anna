@@ -1,0 +1,6 @@
+test_only,points,systems,series,variants,predictions,usable,series_rows,system_rows,numeric_fields,max_error_lt_1e_minus11
+constructed,16,2,3,3,48,31,9,4,215,True
+technical_10,135,10,10,8,1080,1080,80,80,3134,True
+technical_11,135,10,11,8,1080,1080,88,80,3294,True
+technical_12,135,10,12,8,1080,1080,96,80,3454,True
+technical_13,135,10,13,8,1080,1080,104,80,3614,True

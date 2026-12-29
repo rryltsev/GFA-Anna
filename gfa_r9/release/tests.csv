@@ -1,0 +1,31 @@
+case,expected,actual
+renamed_multi_series,pass,pass
+overwrite,output already exists,output already exists
+nested,nested in input,nested in input
+repeated_run,four distinct runs,four distinct runs
+old_panel,protected snapshot,protected snapshot
+technical_panel,protected snapshot,protected snapshot
+unsafe_tag,snapshot or id,snapshot or id
+driver_stub,pass,pass
+no_rerun,already exists,already exists
+edited_bundle,bundle checksum,bundle checksum
+parent,broken parent chain,broken parent chain
+config,configuration mismatch,configuration mismatch
+conflict,conflict,conflict
+duplicate,duplicate or empty key,duplicate or empty key
+missing,prediction grid,prediction grid
+extra,prediction grid,prediction grid
+panel,panel changed,panel changed
+fold,fold,fold
+source,metadata,metadata
+nonfinite,nonfinite,nonfinite
+status,status,status
+bad_score,metric,metric
+wrong_system,metric,metric
+bad_ties,metric,metric
+missing_series,coverage,coverage
+wrong_average,metric,metric
+extra_summary,coverage,coverage
+unsealed,unsealed input,unsealed input
+path,invalid manifest path,invalid manifest path
+checksum,checksum,checksum
