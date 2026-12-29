@@ -1,0 +1,7 @@
+weight,scope,n,lower_mae_vs_H,better_pair_vs_random,higher_hit2_vs_random,higher_C_vs_H,both,models,all_omissions,stable_models
+system,all_mm,73,6,11,14,35,3,M10_RF W14_margin delta,1,delta
+system,eligible,70,5,10,12,32,2,M10_RF delta,1,delta
+system,literature,30,0,5,7,15,0,,0,
+source_group,all_mm,73,17,11,12,33,5,M10_RF M12_random M12_random22 W14_margin delta,1,delta
+source_group,eligible,70,16,10,10,30,4,M10_RF M12_random M12_random22 delta,1,delta
+source_group,literature,30,2,5,5,15,0,,0,
