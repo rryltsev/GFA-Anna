@@ -1,0 +1,10 @@
+panel,systems,sources,n,pairs,Mg,Yb,ge5,maximum,random_hit2,random_best2,members
+all,9,7,120,641,5,4,9,3.88888888889,0.399861939078,2.88775085058,Ag-Mg-Yb Al-C-La Al-Co-Ho B-Co-W Ca-Mg-Pd Ce-Cu-Ga Cu-Mg-Yb Mg-Pd-Yb Mg-Yb-Zn
+packing,4,2,57,383,4,3,0,2.75,0.290445665446,1.84578500204,Ag-Mg-Yb Ca-Mg-Pd Cu-Mg-Yb Mg-Pd-Yb
+other,5,5,63,258,1,1,9,4.8,0.487394957983,3.72132352941,Al-C-La Al-Co-Ho B-Co-W Ce-Cu-Ga Mg-Yb-Zn
+laws,3,1,29,73,3,2,0,2.5,0.363451363451,1.6770960521,Ag-Mg-Yb Ca-Mg-Pd Mg-Pd-Yb
+shamlaye,1,1,28,310,1,1,0,3.5,0.0714285714286,2.35185185185,Cu-Mg-Yb
+packing_plus_B,5,3,74,465,4,3,0,2.6,0.317650650004,1.78618682516,Ag-Mg-Yb B-Co-W Ca-Mg-Pd Cu-Mg-Yb Mg-Pd-Yb
+other_without_B,4,4,46,176,1,1,9,5.5,0.50262605042,4.26470588235,Al-C-La Al-Co-Ho Ce-Cu-Ga Mg-Yb-Zn
+other_without_lines,3,3,50,229,1,1,4,3.66666666667,0.298039215686,2.31887254902,Al-Co-Ho B-Co-W Mg-Yb-Zn
+other_without_ge5,3,3,38,127,1,1,0,2.33333333333,0.558823529412,1.93259803922,Al-C-La B-Co-W Mg-Yb-Zn

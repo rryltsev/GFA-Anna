@@ -1,0 +1,7 @@
+variant,metric,eligible,all_above,packing_above,other_above,both_above,above_all_but_not_both,both_models
+strict,C,78,55,51,51,39,16,APE_cluster B_delta_Hmix D05_GFA D20_multi LMF15_dev LMF15_mask M05_RQGPR M09_RF16 M09_RF16_pruned M10_DPN M10_RF M12_frac M12_random22 M12_random5 PHS PHS_Bhatt_Gallego RF RF_BP RF_BPH RF_BPW RF_BPfixed RF_base W14_margin W14_negHam X20_RF Z22_CNN Z22_all Z22_clip Z23_DNN Z23_KNN delta entropy gamma1 gamma2 gamma3 gamma3_clip minus3 negP plus1
+strict,hit_gain,78,17,13,16,4,13,LMF15_mask M10_RF M12_frac M12_random22
+strict,mm_gain,78,14,30,18,6,8,D05_GFA D20_multi LMF15_mask W14_margin X20_RF delta
+blocked,C,74,50,40,52,31,19,APE_cluster B_delta_Hmix CTRL_S4_RF D05_GFA D20_single DU22_RP88 LMF15_dev M08_CrabNet M11_XGB M12_random M12_random22 M12_random5 M13_MLP PHS PHS_Bhatt_Gallego RF RF_BP RF_BPH RF_BPW RF_BPfixed W14_margin W14_negHam X20_RF X21_C delta entropy gamma1 gamma2 minus3 negP plus1
+blocked,hit_gain,74,16,5,17,0,16,
+blocked,mm_gain,74,19,22,24,8,11,D05_GFA D20_multi M10_DPN M12_random RF_BP W14_margin X21_C delta
