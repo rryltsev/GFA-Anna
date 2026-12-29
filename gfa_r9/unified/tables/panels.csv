@@ -1,0 +1,7 @@
+﻿panel,systems,points,sources,included,excluded,native_models
+full,9,120,7,Ag-Mg-Yb Al-C-La Al-Co-Ho B-Co-W Ca-Mg-Pd Ce-Cu-Ga Cu-Mg-Yb Mg-Pd-Yb Mg-Yb-Zn,,155
+common_8,8,104,6,Ag-Mg-Yb Al-C-La Al-Co-Ho B-Co-W Ca-Mg-Pd Ce-Cu-Ga Cu-Mg-Yb Mg-Pd-Yb,Mg-Yb-Zn,1
+common_6,6,90,4,Ag-Mg-Yb B-Co-W Ca-Mg-Pd Cu-Mg-Yb Mg-Pd-Yb Mg-Yb-Zn,Al-C-La Al-Co-Ho Ce-Cu-Ga,2
+common_5_3,5,63,3,Ag-Mg-Yb Al-Co-Ho B-Co-W Ca-Mg-Pd Mg-Pd-Yb,Al-C-La Ce-Cu-Ga Cu-Mg-Yb Mg-Yb-Zn,1
+common_5_4,5,56,5,Al-C-La Al-Co-Ho B-Co-W Ca-Mg-Pd Ce-Cu-Ga,Ag-Mg-Yb Cu-Mg-Yb Mg-Pd-Yb Mg-Yb-Zn,5
+common_1,1,17,1,B-Co-W,Ag-Mg-Yb Al-C-La Al-Co-Ho Ca-Mg-Pd Ce-Cu-Ga Cu-Mg-Yb Mg-Pd-Yb Mg-Yb-Zn,2

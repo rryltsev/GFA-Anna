@@ -1,0 +1,53 @@
+{
+  "extra_005": 0,
+  "family_005": 0,
+  "global_005": 0,
+  "n_new_contrasts": 586,
+  "omission_reversals": 535,
+  "raw_005": 30,
+  "reconciled_budgets": {
+    "by_system": 5384,
+    "candidates": 120,
+    "common": 1224,
+    "coverage": 76,
+    "full": 584,
+    "hit2_check": 76,
+    "tie_changes": 8
+  },
+  "reconciled_source_results": {
+    "contrasts": 538,
+    "equal_sources": 300,
+    "source_omissions": 3766,
+    "source_scores": 2058
+  },
+  "rows": {
+    "by_system": 11648,
+    "common": 6416,
+    "contrasts": 1124,
+    "equal_sources": 651,
+    "families": 38,
+    "full": 1248,
+    "gains": 1216,
+    "hit2_check": 166,
+    "leaders": 32,
+    "methods": 166,
+    "panels": 6,
+    "source_omissions": 7868,
+    "source_scores": 4444,
+    "tie_changes": 8
+  },
+  "verification": {
+    "exact_input_files": [
+      "labels.csv",
+      "predictions.csv",
+      "summary.csv"
+    ],
+    "explicit_enumerations": 11270,
+    "identical_replay_files": 10,
+    "macro_rows": 7664,
+    "passed": true,
+    "summary_rows": 166,
+    "system_rows": 11648
+  },
+  "weighting_reversals": 54
+}
