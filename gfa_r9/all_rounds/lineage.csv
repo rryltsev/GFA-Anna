@@ -1,0 +1,167 @@
+variant,model_id,stages,in_lit04
+blocked,APE_cluster,lit01,False
+blocked,APE_mean,lit01,False
+blocked,B_delta_Hmix,lit01 lit02 lit03 lit04,True
+blocked,CTRL_CNN100,lit02 lit03 lit04,True
+blocked,CTRL_S4_RF,lit02 lit03 lit04,True
+blocked,D05_GFA,lit04,True
+blocked,D05_Ward,lit04,True
+blocked,D05_fixed,lit04,True
+blocked,D05_plain,lit04,True
+blocked,D20_multi,lit02 lit03 lit04,True
+blocked,D20_single,lit02,False
+blocked,DU22_CompVec,lit01,False
+blocked,DU22_Magpie,lit01 lit02,False
+blocked,DU22_Oliynyk,lit01,False
+blocked,DU22_RP88,lit01,False
+blocked,H,lit01 lit02 lit03 lit04,True
+blocked,HE,lit01 lit02 lit03 lit04,True
+blocked,LMF15_dev,lit01,False
+blocked,M05_RQGPR,lit01 lit02 lit03 lit04,True
+blocked,M08_CrabNet,lit02 lit03 lit04,True
+blocked,M09_RF16,lit01,False
+blocked,M09_RF16_pruned,lit01,False
+blocked,M10_DPN,lit02 lit03 lit04,True
+blocked,M10_RF,lit02 lit03 lit04,True
+blocked,M11_NN,lit03 lit04,True
+blocked,M11_XGB,lit03 lit04,True
+blocked,M12_frac,lit01 lit02,False
+blocked,M12_phys22,lit02,False
+blocked,M12_phys5,lit02,False
+blocked,M12_random,lit01 lit02,False
+blocked,M12_random22,lit02,False
+blocked,M12_random5,lit02,False
+blocked,M13_CBNN,lit01,False
+blocked,M13_MLP,lit01,False
+blocked,Median,lit01 lit02 lit03 lit04,True
+blocked,PHS,lit01 lit03 lit04,True
+blocked,PHSS_Gallego,lit03 lit04,True
+blocked,PHS_Bhatt_Gallego,lit03 lit04,True
+blocked,PHS_Bhatt_gate,lit03 lit04,True
+blocked,PHS_Gallego,lit03 lit04,True
+blocked,PHS_Gallego_gate,lit03 lit04,True
+blocked,RF,lit01 lit02 lit03 lit04,True
+blocked,RF_BP,lit01,False
+blocked,RF_BPH,lit01,False
+blocked,RF_BPW,lit01,False
+blocked,RF_BPfixed,lit01,False
+blocked,RF_base,lit01 lit02,False
+blocked,W,lit01 lit02 lit03 lit04,True
+blocked,W14_margin,lit01,False
+blocked,W14_negHam,lit01,False
+blocked,X20_RF,lit01 lit02 lit03 lit04,True
+blocked,X21_C,lit01 lit02,False
+blocked,X21_R,lit01 lit02,False
+blocked,X21_mix,lit02,False
+blocked,Z22_CNN,lit03 lit04,True
+blocked,Z22_all,lit03 lit04,True
+blocked,Z22_clip,lit03 lit04,True
+blocked,Z23_DNN,lit02 lit03 lit04,True
+blocked,Z23_KNN,lit02,False
+blocked,Z23_XGB,lit02,False
+blocked,Z23_stack,lit01 lit02 lit03 lit04,True
+blocked,delta,lit01,False
+blocked,entropy,lit01 lit02 lit03 lit04,True
+blocked,gamma1,lit01 lit02 lit03 lit04,True
+blocked,gamma2,lit01 lit02 lit03 lit04,True
+blocked,major,lit01,False
+blocked,minus1,lit01,False
+blocked,minus2,lit01,False
+blocked,minus3,lit01,False
+blocked,negHR,lit01,False
+blocked,negP,lit01 lit02 lit03 lit04,True
+blocked,plus1,lit01,False
+blocked,plus2,lit01,False
+blocked,plus3,lit01,False
+diagnostic,M08_mat2vec,lit02,False
+diagnostic,M10_base,lit01 lit02,False
+diagnostic,M10_mixup,lit01 lit02,False
+diagnostic,M11_archive_cutmix,lit03 lit04,True
+diagnostic,M11_archive_full,lit03 lit04,True
+diagnostic,M11_archive_mixup,lit03 lit04,True
+diagnostic,M13_author,lit01,False
+diagnostic,M13_author_project_h,lit01,False
+diagnostic_blocked,M08_mat2vec,lit02,False
+phase_adaptation,KIM,lit01,False
+strict,APE_cluster,lit01,False
+strict,APE_mean,lit01,False
+strict,B_delta_Hmix,lit01 lit02 lit03 lit04,True
+strict,CTRL_CNN100,lit02 lit03 lit04,True
+strict,CTRL_S4_RF,lit02 lit03 lit04,True
+strict,D05_GFA,lit04,True
+strict,D05_Ward,lit04,True
+strict,D05_fixed,lit04,True
+strict,D05_plain,lit04,True
+strict,D20_multi,lit02 lit03 lit04,True
+strict,D20_single,lit02,False
+strict,DU22_CompVec,lit01,False
+strict,DU22_Magpie,lit01 lit02,False
+strict,DU22_Oliynyk,lit01,False
+strict,DU22_RP88,lit01,False
+strict,G20,lit01,False
+strict,G20_mask,lit01,False
+strict,H,lit01 lit02 lit03 lit04,True
+strict,H15,lit01 lit02 lit03 lit04,True
+strict,HE,lit01 lit02 lit03 lit04,True
+strict,LMF15_dev,lit01,False
+strict,LMF15_mask,lit01,False
+strict,M05_RQGPR,lit01 lit02 lit03 lit04,True
+strict,M08_CrabNet,lit02 lit03 lit04,True
+strict,M09_RF16,lit01,False
+strict,M09_RF16_pruned,lit01,False
+strict,M10_DPN,lit02 lit03 lit04,True
+strict,M10_RF,lit02 lit03 lit04,True
+strict,M11_NN,lit03 lit04,True
+strict,M11_XGB,lit03 lit04,True
+strict,M12_frac,lit01 lit02,False
+strict,M12_phys22,lit02,False
+strict,M12_phys5,lit02,False
+strict,M12_random,lit01 lit02,False
+strict,M12_random22,lit02,False
+strict,M12_random5,lit02,False
+strict,M13_CBNN,lit01,False
+strict,M13_MLP,lit01,False
+strict,Median,lit01 lit02 lit03 lit04,True
+strict,PHS,lit01 lit03 lit04,True
+strict,PHSS_Gallego,lit03 lit04,True
+strict,PHS_Bhatt_Gallego,lit03 lit04,True
+strict,PHS_Bhatt_gate,lit03 lit04,True
+strict,PHS_Gallego,lit03 lit04,True
+strict,PHS_Gallego_gate,lit03 lit04,True
+strict,RF,lit01 lit02 lit03 lit04,True
+strict,RF_BP,lit01,False
+strict,RF_BPH,lit01,False
+strict,RF_BPW,lit01,False
+strict,RF_BPfixed,lit01,False
+strict,RF_base,lit01 lit02,False
+strict,Random,lit01 lit02 lit03 lit04,True
+strict,W,lit01 lit02 lit03 lit04,True
+strict,W14_gamma,lit01,False
+strict,W14_margin,lit01,False
+strict,W14_negHam,lit01,False
+strict,X20_RF,lit01 lit02 lit03 lit04,True
+strict,X21_C,lit01 lit02,False
+strict,X21_R,lit01 lit02,False
+strict,X21_mix,lit02,False
+strict,Z22_CNN,lit03 lit04,True
+strict,Z22_all,lit03 lit04,True
+strict,Z22_clip,lit03 lit04,True
+strict,Z23_DNN,lit02 lit03 lit04,True
+strict,Z23_KNN,lit02,False
+strict,Z23_XGB,lit02,False
+strict,Z23_stack,lit01 lit02 lit03 lit04,True
+strict,delta,lit01,False
+strict,entropy,lit01 lit02 lit03 lit04,True
+strict,gamma1,lit01 lit02 lit03 lit04,True
+strict,gamma2,lit01 lit02 lit03 lit04,True
+strict,gamma3,lit01 lit02 lit03 lit04,True
+strict,gamma3_clip,lit01,False
+strict,major,lit01,False
+strict,minus1,lit01,False
+strict,minus2,lit01,False
+strict,minus3,lit01,False
+strict,negHR,lit01,False
+strict,negP,lit01 lit02 lit03 lit04,True
+strict,plus1,lit01,False
+strict,plus2,lit01,False
+strict,plus3,lit01,False

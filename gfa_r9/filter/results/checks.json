@@ -1,0 +1,55 @@
+{
+  "all_rounds_sha256": "e14fa8ad964ea92bfbb87e04bcaa9f7b2dee932386aec32c2a4124925e781651",
+  "archive_atol": 1e-10,
+  "incomplete_filters": [
+    "H15"
+  ],
+  "inner_selected": {
+    "Ag-Mg-Yb": "DU22_Magpie",
+    "Al-C-La": "DU22_Magpie",
+    "Al-Co-Ho": "DU22_Magpie",
+    "B-Co-W": "DU22_Magpie",
+    "Ca-Mg-Pd": "DU22_Magpie",
+    "Ce-Cu-Ga": "X20_RF",
+    "Cu-Mg-Yb": "DU22_Magpie",
+    "Mg-Pd-Yb": "DU22_Magpie",
+    "Mg-Yb-Zn": "DU22_Magpie"
+  },
+  "max_abs_errors": {
+    "funnel": 1.7763568394002505e-15,
+    "funnel_summary": 4.440892098500626e-16,
+    "summary": 4.440892098500626e-16
+  },
+  "output": {
+    "by_system.csv": "dd47648f90a9bfd2d741e459aeb22bdf8c05597543a2a00e92f569d82afe48f0",
+    "costs.csv": "d2e4a4f5d4009b3900cff968287002feeb0092ccacf496778d241806d7a25e7d",
+    "direct.csv": "40a08773bc61ac7e135e3b5cd8b2ae596fe4b5355ae79f043e3a7c672381323b",
+    "filters.csv": "fe7bd53fc376e13c4a1c09fec9d6904067e5a197dd23896304654e6c8f80930e",
+    "paired.csv": "89cc472cd0dd2d9c4385427accc43fd2d98a0b444ece56b4a9876d36805029b4",
+    "stages.csv": "cf54f1d046cb7bdb19ac0fd7640719a91492c38a9e3f25c40e70fb50c0624885"
+  },
+  "points": 120,
+  "rows": {
+    "by_system.csv": 486,
+    "costs.csv": 6,
+    "direct.csv": 17,
+    "filters.csv": 438,
+    "paired.csv": 54,
+    "stages.csv": 432
+  },
+  "sha256_input": {
+    "funnel.csv": "9a0b358840c54e28eb57308f83d8fdf69edb47ed4baa2307491cbb556d67a6af",
+    "funnel_summary.csv": "e32e468b320a577e5bfff32e0ad0fa4dcc393b06a010cf640bac395c3022c45b",
+    "labels.csv": "3a6bac979319d816bd5501b52fac353b5c13cad1b74a0753cddbb1a6b797e390",
+    "predictions.csv": "cb387e3c138ab86a628e1cb1b458d8016c8dbfc212255b824658f5d0c2465470",
+    "summary.csv": "49cc3df2ce39155fa3feff4ebfb9201e528f142aa687ddddf5da6f19e23f06b4"
+  },
+  "skipped_incomplete": 144,
+  "sources": 7,
+  "strict_summary_rows": 38,
+  "systems": 9,
+  "threshold_systems": 2,
+  "tie_absolute": 1e-09,
+  "verified_funnel_rows": 9090,
+  "verified_funnel_summary_rows": 1026
+}

@@ -1,0 +1,11 @@
+variant,fold,n_train,n_test,min_train,median_train,max_train,high_train,high_train_systems,max_test,high_test,test_above_train
+blocked,blocked,41,120,0.5,1.0,28.0,6,Cu-P-Pt,10.0,9,0
+strict,Ag-Mg-Yb,91,7,1.0,2.0,10.0,9,Al-Co-Ho Ce-Cu-Ga,1.5,0,0
+strict,Al-C-La,115,5,1.0,1.5,10.0,9,Al-Co-Ho Ce-Cu-Ga,3.0,0,0
+strict,Al-Co-Ho,103,17,1.0,1.5,10.0,5,Ce-Cu-Ga,7.0,4,0
+strict,B-Co-W,103,17,1.0,1.5,10.0,9,Al-Co-Ho Ce-Cu-Ga,2.0,0,0
+strict,Ca-Mg-Pd,91,9,1.0,2.0,10.0,9,Al-Co-Ho Ce-Cu-Ga,3.0,0,0
+strict,Ce-Cu-Ga,112,8,1.0,1.5,7.0,4,Al-Co-Ho,10.0,5,5
+strict,Cu-Mg-Yb,92,28,1.0,1.5,10.0,9,Al-Co-Ho Ce-Cu-Ga,3.5,0,0
+strict,Mg-Pd-Yb,91,13,1.0,2.0,10.0,9,Al-Co-Ho Ce-Cu-Ga,3.0,0,0
+strict,Mg-Yb-Zn,104,16,1.0,1.75,10.0,9,Al-Co-Ho Ce-Cu-Ga,2.0,0,0

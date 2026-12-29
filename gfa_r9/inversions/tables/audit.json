@@ -1,0 +1,35 @@
+{
+  "active_series_by_gap": {
+    "0": 9,
+    "0.5": 8,
+    "1": 5,
+    "2": 3
+  },
+  "checked_model_variants": 76,
+  "checked_predictions": 9120,
+  "checked_series": 684,
+  "checked_systems": 664,
+  "input_sha256": {
+    "by_series.csv": "173d582b6900aef70ad69532bcc9c39f55b2854963654ca0870b982ef482301e",
+    "by_system.csv": "7d4a78dd5b55b9270c178daf7d687255c9a3870cf87d2b99fdddfce1ca467507",
+    "labels.csv": "3a6bac979319d816bd5501b52fac353b5c13cad1b74a0753cddbb1a6b797e390",
+    "predictions.csv": "cb387e3c138ab86a628e1cb1b458d8016c8dbfc212255b824658f5d0c2465470",
+    "summary.csv": "49cc3df2ce39155fa3feff4ebfb9201e528f142aa687ddddf5da6f19e23f06b4"
+  },
+  "n_comparison_rows": 1680,
+  "n_observations": 120,
+  "n_series": 9,
+  "output_sha256": {
+    "H_Ward_by_series.csv": "ef0e7f4838f53d98e9deac57d812bc8c2d10f228ff29822f9278e39b36e31cc1",
+    "coverage.csv": "a35e35a1a1a044bad10a56be6187692fcc900a0a3ea807e854af459de3c1698b",
+    "joint.csv": "80945541559de2d20e514d69fa2dc2ac49ce126ad3aff8f8fce72adc640470a4",
+    "model_scores.csv": "a2563b15aba0a58f3b49e778423f80bca60ffb7e57182b400842ba666fe6438a",
+    "pair_outcomes.csv": "686ec7d538f68880388fb743a43f4b0511b2d222819dee577646f7d86723c958"
+  },
+  "pairs_by_gap": {
+    "0": 641,
+    "0.5": 464,
+    "1": 240,
+    "2": 69
+  }
+}

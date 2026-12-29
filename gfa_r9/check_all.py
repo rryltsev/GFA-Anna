@@ -1,0 +1,31 @@
+"""Offline checks for the R9 comparison. Read-only for the repository. Python 3.10+."""
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import subprocess, sys, os
+ROOT=Path(__file__).resolve().parent
+
+def run(*args):
+    subprocess.run([sys.executable,'-B',*args],cwd=ROOT,check=True,
+                   env=dict(os.environ,PYTHONUTF8='1',PYTHONNOUSERSITE='1',PYTHONPATH=''))
+
+def main():
+    run('verify.py')
+    run('all_rounds/check.py')
+    run('seeds/offline.py')
+    run('triples/run.py')
+    for name in ['sources','inversions']:
+        run(f'{name}/{name}.py','--input','results','--out',f'{name}/tables','--check')
+    run('tail/run.py','--input','.','--out','tail/tables','--check')
+    with TemporaryDirectory(prefix='r9_audit_') as tmp:
+        for name in ['budgets','filter']:
+            dest=Path(tmp)/name
+            for task in ['analyze','verify']:
+                run(f'{name}/{task}.py','--input','results','--out',dest)
+            saved=ROOT/name/'results'
+            expected={f.name for f in saved.glob('*.csv')}
+            regenerated={f.name for f in dest.glob('*.csv')}
+            if not expected or expected!=regenerated:raise ValueError((name,expected,regenerated))
+            for n in expected:
+                if (dest/n).read_bytes()!=(saved/n).read_bytes():raise ValueError((name,n))
+    print('OK | R9 snapshot, four-round union, sources, seeds, triples, budgets, inversions, diameter threshold, filter')
+if __name__=='__main__':main()

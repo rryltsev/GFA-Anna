@@ -1,0 +1,14 @@
+{
+  "H_exhaustive_checks": 486,
+  "H_subsets_with_multiplicity": 2124,
+  "atol": 1e-12,
+  "max_abs_error": 8.881784197001252e-16,
+  "passed": true,
+  "random_exhaustive_checks": 396,
+  "random_position_checks": 486,
+  "random_subsets_with_multiplicity": 102015,
+  "scripts": {
+    "analyze.py": "1abc61e8995adc6b68cd1b637acc0b2ab99e04b7ef691ee4bdcc287a6a6551d7",
+    "verify.py": "ca3ce4072148bf6aef5b1d0198e290d1c079dbbbceb3d6a4b527a20f15e159fe"
+  }
+}
