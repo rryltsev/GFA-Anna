@@ -18,6 +18,7 @@ def main():
     run('tail/run.py','--input','.','--out','tail/tables','--check')
     run('spatial/run.py','--check')
     run('unified/run.py','--check')
+    run('unified/random_features/score.py','--check')
     with TemporaryDirectory(prefix='r9_audit_') as tmp:
         for name in ['budgets','filter']:
             dest=Path(tmp)/name
