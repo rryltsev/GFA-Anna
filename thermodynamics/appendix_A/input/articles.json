@@ -1,0 +1,130 @@
+[
+ {
+  "id": "1",
+  "authors": "V. T. Witusiewicz et al.",
+  "journal": "Z. Metallkd. 89 (1998) 704–713",
+  "title": "Thermodynamics of Liquid Al-Cu-Zr Alloys",
+  "doi": "10.3139/ijmr-1998-0134",
+  "sha256": "586874ac6c32eef8eaca15b70d0d39479a8a5c8055462227c356d52012e07569"
+ },
+ {
+  "id": "2",
+  "authors": "V. T. Witusiewicz, F. Sommer.",
+  "journal": "J. Alloys Compd. 289 (1999) 152–167",
+  "title": "Thermodynamics of liquid Al–Ni–Zr and Al–Cu–Ni–Zr alloys",
+  "doi": "10.1016/s0925-8388(99)00180-2",
+  "sha256": "e465fc59d6c42b2b42d0fc322dec7b47ae7ce53aa5a2a6ebcf45203afc2ee904"
+ },
+ {
+  "id": "3",
+  "authors": "V. T. Witusiewicz, F. Sommer.",
+  "journal": "Metall. Mater. Trans. B 31 (2000) 277–284",
+  "title": "Enthalpy of mixing of liquid Ni-Zr and Cu-Ni-Zr alloys",
+  "doi": "10.1007/s11663-000-0046-7",
+  "sha256": "47d6d066c5710093b799224cebcc31eb6dd1d235298a496ffa05748e3e60a979"
+ },
+ {
+  "id": "7",
+  "authors": "O. J. Kleppa, S. Watanabe.",
+  "journal": "Metall. Trans. B 13 (1982) 391–401",
+  "title": "Thermochemistry of alloys of transition metals. Part III. Copper-Silver, -Titanium, Zirconium, and -Hafnium at 1373 K",
+  "doi": "10.1007/bf02667755",
+  "sha256": "07da677515ba694bd1425fd9601bf766c1c70dcc7adc228501c57b70af541d6e"
+ },
+ {
+  "id": "13",
+  "authors": "Ю. О. Есин, О. Ю. Сидоров, М. Г. Валишев, П. В. Гельд.",
+  "journal": "Теплофизика высоких температур. 27 (1989) № 2, 394–396",
+  "title": "Парциальные и интегральные энтальпии образования жидких сплавов циркония с кобальтом",
+  "doi": null,
+  "sha256": "24267baf46ee094b0a511034748e2128ad5ea88e4c93c1ff448b7ff497e60624"
+ },
+ {
+  "id": "16",
+  "authors": "M. O. Shevchenko et al.",
+  "journal": "J. Phase Equilib. Diffus. 36 (2015) 39–52",
+  "title": "Thermodynamic Properties of Alloys of the Binary Al-Sm, Sm-Sn and Ternary Al-Sm-Sn Systems",
+  "doi": "10.1007/s11669-014-0353-3",
+  "sha256": "5665944489eb345f6ec06ba6c367ab650422140781d091178e7c3dbf2850a656"
+ },
+ {
+  "id": "27",
+  "authors": "G. Cacciamani, R. Ferro.",
+  "journal": "Calphad 25 (2001) 583–597",
+  "title": "Thermodynamic modeling of some aluminium-rare earth binary systems: Al-La, Al-Ce and Al-Nd",
+  "doi": "10.1016/s0364-5916(02)00009-3",
+  "sha256": "526a7155c46b693276e027898862091c6f7dbd115c10876e9f67076fcc90fee0"
+ },
+ {
+  "id": "31",
+  "authors": "T. Kang, R. Castanet",
+  "journal": "J. Less-Common Met. 51 (1977) 125–135",
+  "title": "Étude thermodynamique du système binaire cuivre-indium I. Étude calorimétrique",
+  "doi": "10.1016/0022-5088(77)90180-1",
+  "sha256": "0e1f1d1497f7b2c95359bef842f0af2829581197875b4a78001def7dcc7c4be6"
+ },
+ {
+  "id": "34",
+  "authors": "B. Predel, D. W. Stein.",
+  "journal": "Acta Metall. 20 (1972) 515–522",
+  "title": "Thermodynamische untersuchung der binären systeme des Galliums mit Kupfer, Silber und Gold",
+  "doi": "10.1016/0001-6160(72)90007-7",
+  "sha256": "039610597f2a2cc4a2180c0734edcd7f049927b09f68c233b317a50e641fc1fd"
+ },
+ {
+  "id": "36",
+  "authors": "D. Jendrzejczyk-Handzlik et al.",
+  "journal": "Calphad 44 (2014) 39–47",
+  "title": "Enthalpies of mixing of liquid Ag–Ga, Cu–Ga and Ag–Cu–Ga alloys",
+  "doi": "10.1016/j.calphad.2013.07.009",
+  "sha256": "0eb014f63b0c8a15eed0defa850795aa90f9fdecb1fb37a72880c99ab7cbc909"
+ },
+ {
+  "id": "38",
+  "authors": "Yu. Plevachuk et al.",
+  "journal": "J. Phase Equilib. Diffus. 35 (2014) 359–368",
+  "title": "The Enthalpies of Mixing of Liquid Ni-Sn-Zn Alloys",
+  "doi": "10.1007/s11669-014-0288-8",
+  "sha256": "544a88374a44dbde8b99964f63538be7ddfcbe5ff86ebe2a2023a344bdc50bec"
+ },
+ {
+  "id": "51",
+  "authors": "D. S. Kanibolotsky et al.",
+  "journal": "J. Chem. Thermod. 38 (2006) 1150–1163",
+  "title": "Calorimetric study of enthalpies of mixing in liquid (aluminium–gallium–yttrium) alloys",
+  "doi": "10.1016/j.jct.2005.11.002",
+  "sha256": "3dafc0d63b3209ce8d5fa7b0ce59694477a661f1c9f656ff9942e63fafdfb065"
+ },
+ {
+  "id": "52",
+  "authors": "D. S. Kanibolotsky et al.",
+  "journal": "Thermochim. Acta 438 (2005) 51–62",
+  "title": "Calorimetric study of enthalpies of mixing in liquid gallium–germanium–yttrium alloys",
+  "doi": "10.1016/j.tca.2005.08.004",
+  "sha256": "caf2334674bff458704590a089abb9315b16ad0df9164d4af1b9788a8fd82f2b"
+ },
+ {
+  "id": "53",
+  "authors": "D. S. Kanibolotsky et al.",
+  "journal": "Z. Metallkd. 94 (2003) 1280–1292",
+  "title": "Enthalpies of mixing of liquid Al–Fe–Ge alloys",
+  "doi": "10.1515/ijmr-2003-0232",
+  "sha256": "6ecc6d60f187de486c57e04455905f9bb043f64c8323ebb73b092d69a19e9802"
+ },
+ {
+  "id": "54",
+  "authors": "D. Jendrzejczyk-Handzlik, P. Handzlik.",
+  "journal": "Journal of Molecular Liquids 301 (2020) 112439",
+  "title": "Mixing enthalpies of liquid Au-Ga-In alloys",
+  "doi": "10.1016/j.molliq.2019.112439",
+  "sha256": "2cbeb7fe1be67d3f36ed3209a5027ed2d2bd214abe9b457620e57b24c36abd8c"
+ },
+ {
+  "id": "55",
+  "authors": "M. Bugajska et al.",
+  "journal": "Journal of Molecular Liquids 269 (2018) 501–510",
+  "title": "Enthalpy of mixing of liquid Ag-Li-Sb alloys",
+  "doi": "10.1016/j.molliq.2018.08.067",
+  "sha256": "1b7293dd799910400732ebe8e53f1c2095a1d1ebd5df81b21b07738647ebd7d9"
+ }
+]

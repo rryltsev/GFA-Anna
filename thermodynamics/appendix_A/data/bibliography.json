@@ -1,0 +1,389 @@
+[
+ {
+  "priority": "1",
+  "key": "Al-Nd",
+  "system": "Al-Nd",
+  "rows": "292, 293, 294, 295, 296, 297",
+  "T_K": "1550",
+  "reference": "G. N. Zviadadze, L. A. Chkhikvadze, M. V. Kereselidze. Сообщ. АН Груз. ССР 81 (1976) 149",
+  "task": "Квадраты при 1550 К. 1500 К в подписи относится к расчётным кривым. Не смешивать с треугольниками 1250 К."
+ },
+ {
+  "priority": "1",
+  "key": "Al-Sc",
+  "system": "Al-Sc",
+  "rows": "299, 300, 301, 302, 303, 304, 305, 306",
+  "T_K": "1873.15",
+  "reference": "В. В. Литовский и др. Энтальпии образования жидких бинарных сплавов алюминия со скандием. Журн. физ. химии 60 (1986) № 9, с. 2310–2311",
+  "task": "1600 °C = 1873,15 К. Проверить первичные концентрации и состояние жидкости."
+ },
+ {
+  "priority": "1",
+  "key": "Bi-In",
+  "system": "Bi-In",
+  "rows": "347, 348, 349, 350, 351, 352, 353, 354, 355",
+  "T_K": "900",
+  "reference": "R. Hultgren, R. L. Orr, P. D. Anderson, K. K. Kelley. Selected Values of Thermodynamic Properties of Metals and Alloys. Wiley, 1963.",
+  "task": "Есть только гладкая кривая в проекте. Проверить страницу сводки, далее проследить цепочку до калориметрии при 900 К."
+ },
+ {
+  "priority": "1",
+  "key": "Bi-In 1973 / WS 17 / BK 16",
+  "system": "Bi-In, Cu-Sb, In-Sn",
+  "rows": "347, 348, 349, 350, 351, 352, 353, 354, 355, 392, 409",
+  "T_K": "700, 900, 1108",
+  "reference": "R. Hultgren et al. Selected Values of the Thermodynamic Properties of Binary Alloys. ASM, 1973",
+  "task": "Сопоставить оба издания и установить первичную ссылку для изотермы 900 К. Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp. Сверить состав и температуру исходного значения H."
+ },
+ {
+  "priority": "1",
+  "key": "BK 35",
+  "system": "Bi-Pb, Cd-Pb",
+  "rows": "356, 359",
+  "T_K": "623, 680",
+  "reference": "O. J. Kleppa. J. Phys. Chem. 59 (1955) 354",
+  "task": "Сверить состав и температуру исходного значения H и диапазон ΔCp. xBi = 0,52 для H, в приложении 0,50. Сверить состав и температуру исходного значения H."
+ },
+ {
+  "priority": "1",
+  "key": "BK 2",
+  "system": "Cu-In, Cu-Sn",
+  "rows": "389, 394",
+  "T_K": "988, 1250",
+  "reference": "R. Beja. Thèse, Univ. de Provence, Marseille (1969)",
+  "task": "В табл. 1 Kang и Castanet нет 988 К. На рис. 1 приведены данные Beja при 988 К. Нужен оригинал диссертации. Сверить состав и температуру исходного значения H и диапазон ΔCp. Нижняя граница ΔCp равна 1123 К, исходная H при 1113 К."
+ },
+ {
+  "priority": "1",
+  "key": "BK 93",
+  "system": "In-Na",
+  "rows": "405",
+  "T_K": "750",
+  "reference": "A. Rais, N. E. Cusack, F. E. Neale. J. Phys. F 12 (1982) 1091",
+  "task": "Сверить состав и температуру исходного значения H и диапазон ΔCp. xIn = 0,65 для ΔCp и 0,55 для H."
+ },
+ {
+  "priority": "1",
+  "key": "BK 65",
+  "system": "In-Sb, Sn-Zn",
+  "rows": "407, 435",
+  "T_K": "923",
+  "reference": "K. Itagaki, A. Yazawa. Nippon Kinzoku Gakkaishi 39 (1975) 880",
+  "task": "Сверить состав и температуру исходного значения H. WS даёт одновременно −3,5 и −9,1 при том же x и T. В BK −3,5 дано для xIn = 0,55. Второе значение подозрительно совпадает с In–Na. Сверить состав и температуру исходного значения H."
+ },
+ {
+  "priority": "1",
+  "key": "WS 44 / BK 76",
+  "system": "Mg-Sn",
+  "rows": "415, 416, 417, 418",
+  "T_K": "1073, 1133, 1150, 1213",
+  "reference": "F. Sommer, J.-J. Lee, B. Predel. Z. Metallkd. 71 (1980) 818",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp. Сверить состав и температуру исходного значения H и диапазон ΔCp. xMg = 0,64 для H и 0,65 для ΔCp. Из −14,9 при 1073 К и том же x получается −14,0992 при 1150 К."
+ },
+ {
+  "priority": "2",
+  "key": "BK 4",
+  "system": "Ag-Sb",
+  "rows": "279",
+  "T_K": "1100",
+  "reference": "R. Castanet et al. Rev. Int. Hautes Tempér. et Réfract. (1970) 51",
+  "task": "Сверить состав и температуру исходного значения H и диапазон ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "BK 7",
+  "system": "Al-Bi",
+  "rows": "280",
+  "T_K": "1000",
+  "reference": "F. E. Wittig, G. Keil. Z. Metallkd. 54, 576. Уточнить год по указателю",
+  "task": "Сверить состав и температуру исходного значения H и диапазон ΔCp. Контролировать расслоение."
+ },
+ {
+  "priority": "2",
+  "key": "BK 10",
+  "system": "Al-Ga",
+  "rows": "281",
+  "T_K": "952",
+  "reference": "J.-P. Bros, P. Leydet. J. Less-Common Met. 64 (1979) 31",
+  "task": "Сверить состав и температуру исходного значения H."
+ },
+ {
+  "priority": "2",
+  "key": "WS 26",
+  "system": "Al-Li",
+  "rows": "291",
+  "T_K": "879",
+  "reference": "Z. Moser et al. Z. Metallkd. 79 (1988) 705",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 27",
+  "system": "Al-Ni",
+  "rows": "298",
+  "T_K": "1923",
+  "reference": "K. V. Grigorovitch, A. S. Krylov. Thermochim. Acta 314 (1998) 255",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 28",
+  "system": "Au-Ge",
+  "rows": "340",
+  "T_K": "630",
+  "reference": "G. Schluckebier, B. Predel. Z. Metallkd. 71 (1980) 638",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 29",
+  "system": "Au-Sn",
+  "rows": "341, 342",
+  "T_K": "698, 1070",
+  "reference": "E. Hayer et al. Z. Metallkd. 72 (1981) 109",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "BK 31",
+  "system": "Ba-Mg",
+  "rows": "343",
+  "T_K": "1000",
+  "reference": "F. Sommer. Личное сообщение в BK, открытая публикация не указана",
+  "task": "Сверить состав и температуру исходного значения H и диапазон ΔCp. ΔCp восходит к личному сообщению."
+ },
+ {
+  "priority": "2",
+  "key": "BK 32",
+  "system": "Ba-Mg",
+  "rows": "343",
+  "T_K": "1000",
+  "reference": "F. Sommer. Z. Metallkd. (1980) 120",
+  "task": "Сверить состав и температуру исходного значения H и диапазон ΔCp. ΔCp восходит к личному сообщению."
+ },
+ {
+  "priority": "2",
+  "key": "WS 30",
+  "system": "Bi-Ga",
+  "rows": "344, 345, 346",
+  "T_K": "550, 650, 700",
+  "reference": "F. Sommer. Z. Metallkd. 87 (1996) 865",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 25",
+  "system": "Bi-Ga",
+  "rows": "346",
+  "T_K": "700",
+  "reference": "F. Sommer. Heat capacity of liquid alloys. Thermodynamics of Alloy Formation, 1997, p. 99",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 31",
+  "system": "Bi-Ga, Cu-Sb",
+  "rows": "345, 392",
+  "T_K": "650, 1108",
+  "reference": "E. Hayer, K. L. Komarek, R. Castanet. Z. Metallkd. 68 (1977) 688",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 23",
+  "system": "Ca-Mg",
+  "rows": "357",
+  "T_K": "1080",
+  "reference": "R. Agarwal et al. Z. Metallkd. 86 (1995) 103",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 32",
+  "system": "Ca-Mg",
+  "rows": "357",
+  "T_K": "1080",
+  "reference": "F. Sommer. Z. Metallkd. 70 (1979) 545",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 33",
+  "system": "Ca-Mg",
+  "rows": "357",
+  "T_K": "1080",
+  "reference": "F. Sommer. Z. Metallkd. 73 (1982) 77",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 34",
+  "system": "Cd-Ga",
+  "rows": "358",
+  "T_K": "610",
+  "reference": "R. N. Singh, F. Sommer. Rep. Prog. Phys. 60 (1997) 57",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 35",
+  "system": "Cd-Ga",
+  "rows": "358",
+  "T_K": "610",
+  "reference": "F. Sommer. J. Alloys Compd. 220 (1995) 174",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 36",
+  "system": "Cd-Sb",
+  "rows": "360",
+  "T_K": "640",
+  "reference": "G. Schick, K. L. Komarek. Z. Metallkd. 65 (1974) 112",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 38",
+  "system": "Ce-Cu",
+  "rows": "361",
+  "T_K": "1850",
+  "reference": "F. Sommer. Miner. Process. Extr. Metall. Rev. 9 (1992) 195",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 37",
+  "system": "Ce-Cu, Cu-Zr",
+  "rows": "361, 398",
+  "T_K": "1500, 1850",
+  "reference": "F. Sommer. J. Non-Cryst. Solids 117/118 (1990) 505",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 39",
+  "system": "Ce-Mg",
+  "rows": "362",
+  "T_K": "1050",
+  "reference": "K. Nagarajan, F. Sommer. J. Less-Common Met. 142 (1988) 319",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 53",
+  "system": "Cu-Si",
+  "rows": "393",
+  "T_K": "1281",
+  "reference": "V. Witusiewicz et al. Z. Metallkd. 91 (2000) 128",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 42",
+  "system": "Cu-Ti",
+  "rows": "395",
+  "T_K": "1500",
+  "reference": "F. Sommer et al. Z. Metallkd. 73 (1982) 581",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "BK 55",
+  "system": "Ga-In",
+  "rows": "404",
+  "T_K": "423",
+  "reference": "J.-P. Bros, R. Castanet, M. Laffitte. C. R. Acad. Sci. Paris 264 (1967) 1804",
+  "task": "Сверить состав и температуру исходного значения H."
+ },
+ {
+  "priority": "2",
+  "key": "WS 41",
+  "system": "In-Sb",
+  "rows": "406, 408",
+  "T_K": "971, 1158",
+  "reference": "C. J. Rosa et al. Z. Metallkd. 71 (1980) 320",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "BK 73",
+  "system": "Li-Mg",
+  "rows": "410",
+  "T_K": "800",
+  "reference": "H. Ruppersberg et al. J. de Phys. 41 (1980) C8-595",
+  "task": "Сверить состав и температуру исходного значения H и диапазон ΔCp. ΔCp заявлена для 800–900 К. Экстраполяция от 940 К."
+ },
+ {
+  "priority": "2",
+  "key": "BK 94",
+  "system": "Li-Mg",
+  "rows": "410",
+  "T_K": "800",
+  "reference": "F. Sommer. Z. Metallkd. 70 (1979) 359",
+  "task": "Сверить состав и температуру исходного значения H и диапазон ΔCp. ΔCp заявлена для 800–900 К. Экстраполяция от 940 К."
+ },
+ {
+  "priority": "2",
+  "key": "WS 43",
+  "system": "Li-Sn",
+  "rows": "411, 412",
+  "T_K": "900, 1200",
+  "reference": "R. N. Singh, F. Sommer. J. Phys. Condens. Matter 4 (1992) 5345",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 45",
+  "system": "Mg-Pb, Pd-Si",
+  "rows": "413, 414, 433",
+  "T_K": "943, 1033, 1600",
+  "reference": "I. Arpshofen et al. Z. Metallkd. 72 (1981) 776",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "BK 77",
+  "system": "Na-Tl",
+  "rows": "419",
+  "T_K": "673",
+  "reference": "I. Ishiguro, S. Tamaki. J. Phys. F (1981) L199",
+  "task": "Сверить состав и температуру исходного значения H и диапазон ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "BK 78",
+  "system": "Na-Tl",
+  "rows": "419",
+  "T_K": "673",
+  "reference": "P. Gray et al. Phys. Chem. Liquids (1980) 307",
+  "task": "Сверить состав и температуру исходного значения H и диапазон ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "WS 54",
+  "system": "Ni-Si",
+  "rows": "420",
+  "T_K": "1575",
+  "reference": "А. Н. Шлапак, Е. А. Белобородова, Г. И. Баталин. Укр. хим. журн. 46 (1980) 209",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ },
+ {
+  "priority": "2",
+  "key": "BK 80",
+  "system": "Pb-Sn",
+  "rows": "432",
+  "T_K": "623",
+  "reference": "O. J. Kleppa. J. Phys. Chem. (1955) 175",
+  "task": "Сверить состав и температуру исходного значения H."
+ },
+ {
+  "priority": "2",
+  "key": "WS 46",
+  "system": "Sb-Sn",
+  "rows": "434",
+  "T_K": "950",
+  "reference": "F. Sommer et al. Mater. Res. Bull. 18 (1983) 621",
+  "task": "Воспроизведено по WS. Получить исходную таблицу ΔH и проверить, при каких x и T взяты H и ΔCp."
+ }
+]

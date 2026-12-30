@@ -1,0 +1,1721 @@
+[
+ {
+  "block": "binary",
+  "key": "Ag/Ag_900K",
+  "form": "Ag",
+  "T_file": 900,
+  "T_record": 892.9792584268536,
+  "H_record": -239.3399724011006,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ag/Ag_1000K",
+  "form": "Ag",
+  "T_file": 1000,
+  "T_record": 992.0706365296232,
+  "H_record": -236.0446351267115,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ag/Ag_1100K",
+  "form": "Ag",
+  "T_file": 1100,
+  "T_record": 1098.2748225329335,
+  "H_record": -232.7102540076867,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ga/Ga_423K",
+  "form": "Ga",
+  "T_file": 423,
+  "T_record": 422.8546711111673,
+  "H_record": -277.8687095285204,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ga/Ga_550K",
+  "form": "Ga",
+  "T_file": 550,
+  "T_record": 546.8222261667889,
+  "H_record": -274.7193059226137,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ga/Ga_610K",
+  "form": "Ga",
+  "T_file": 610,
+  "T_record": 601.9843908637571,
+  "H_record": -273.245729915854,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ga/Ga_650K",
+  "form": "Ga",
+  "T_file": 650,
+  "T_record": 648.0704383342924,
+  "H_record": -272.1777820171863,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ga/Ga_700K",
+  "form": "Ga",
+  "T_file": 700,
+  "T_record": 695.6667030299442,
+  "H_record": -270.922937197347,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ga/Ga_750K",
+  "form": "Ga",
+  "T_file": 750,
+  "T_record": 745.2894901530998,
+  "H_record": -269.5861031487036,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ga/Ga_900K",
+  "form": "Ga",
+  "T_file": 900,
+  "T_record": 894.763124641803,
+  "H_record": -265.891037973029,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ga/Ga_952K",
+  "form": "Ga",
+  "T_file": 952,
+  "T_record": 948.4780068045704,
+  "H_record": -264.6374277587599,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ga/Ga_972K",
+  "form": "Ga",
+  "T_file": 972,
+  "T_record": 963.9170121224724,
+  "H_record": -264.0756008879993,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ga/Ga_1050K",
+  "form": "Ga",
+  "T_file": 1050,
+  "T_record": 1044.3625164150278,
+  "H_record": -262.0415493988504,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_423K",
+  "form": "In",
+  "T_file": 423,
+  "T_record": 419.0268170211708,
+  "H_record": -248.4616206284005,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_700K",
+  "form": "In",
+  "T_file": 700,
+  "T_record": 701.9841764040691,
+  "H_record": -240.8612804932989,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_750K",
+  "form": "In",
+  "T_file": 750,
+  "T_record": 753.2886001197571,
+  "H_record": -239.4463175889636,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_850K",
+  "form": "In",
+  "T_file": 850,
+  "T_record": 834.6086853898069,
+  "H_record": -236.7113392888082,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_923K",
+  "form": "In",
+  "T_file": 923,
+  "T_record": 911.8778162988948,
+  "H_record": -234.858981566799,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_971K",
+  "form": "In",
+  "T_file": 971,
+  "T_record": 967.3877517940982,
+  "H_record": -233.4654901960296,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_988K",
+  "form": "In",
+  "T_file": 988,
+  "T_record": 984.6933846977804,
+  "H_record": -233.1603932154881,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_1000K",
+  "form": "In",
+  "T_file": 1000,
+  "T_record": 998.8296139056456,
+  "H_record": -232.7771995809832,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_1125K",
+  "form": "In",
+  "T_file": 1125,
+  "T_record": 1108.5565032644702,
+  "H_record": -229.7275922948511,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_1158K",
+  "form": "In",
+  "T_file": 1158,
+  "T_record": 1154.150364165857,
+  "H_record": -228.7572915452812,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sb/Sb_640K",
+  "form": "Sb",
+  "T_file": 640,
+  "T_record": 636.4871216862543,
+  "H_record": -364.3535726080179,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sb/Sb_783K",
+  "form": "Sb",
+  "T_file": 783,
+  "T_record": 784.0193757490717,
+  "H_record": -359.7384280150865,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sb/Sb_800K",
+  "form": "Sb",
+  "T_file": 800,
+  "T_record": 787.7496289229776,
+  "H_record": -359.3216692341692,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sb/Sb_923K",
+  "form": "Sb",
+  "T_file": 923,
+  "T_record": 911.0365826391534,
+  "H_record": -355.6573506708181,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sb/Sb_950K",
+  "form": "Sb",
+  "T_file": 950,
+  "T_record": 955.3149343914428,
+  "H_record": -354.9597131796028,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sb/Sb_971K",
+  "form": "Sb",
+  "T_file": 971,
+  "T_record": 973.2568761384543,
+  "H_record": -354.3608886002283,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sb/Sb_1100K",
+  "form": "Sb",
+  "T_file": 1100,
+  "T_record": 1101.700333833632,
+  "H_record": -350.8237215953652,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sb/Sb_1108K",
+  "form": "Sb",
+  "T_file": 1108,
+  "T_record": 1099.168092660468,
+  "H_record": -350.7041382887222,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sb/Sb_1158K",
+  "form": "Sb",
+  "T_file": 1158,
+  "T_record": 1152.5728848765093,
+  "H_record": -349.1696160543755,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Al/Al_879K",
+  "form": "Al",
+  "T_file": 879,
+  "T_record": 873.0397103706787,
+  "H_record": -328.2505905438383,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Al/Al_952K",
+  "form": "Al",
+  "T_file": 952,
+  "T_record": 946.0929062935652,
+  "H_record": -325.3428248659739,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Al/Al_1000K",
+  "form": "Al",
+  "T_file": 1000,
+  "T_record": 998.0930502073758,
+  "H_record": -323.4793057332364,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Al/Al_1923K",
+  "form": "Al",
+  "T_file": 1923,
+  "T_record": 1907.4966312215115,
+  "H_record": -297.923168422182,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Bi/Bi_550K",
+  "form": "Bi",
+  "T_file": 550,
+  "T_record": 547.5092988641159,
+  "H_record": -349.3648171946873,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Bi/Bi_650K",
+  "form": "Bi",
+  "T_file": 650,
+  "T_record": 648.566774632928,
+  "H_record": -346.7460456661237,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Bi/Bi_680K",
+  "form": "Bi",
+  "T_file": 680,
+  "T_record": 675.4959295763884,
+  "H_record": -345.8725655512495,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Bi/Bi_700K",
+  "form": "Bi",
+  "T_file": 700,
+  "T_record": 695.048154990704,
+  "H_record": -345.3214822309298,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Bi/Bi_1000K",
+  "form": "Bi",
+  "T_file": 1000,
+  "T_record": 992.6954627487652,
+  "H_record": -337.5805731394306,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Li/Li_800K",
+  "form": "Li",
+  "T_file": 800,
+  "T_record": 793.931210740166,
+  "H_record": -159.0381463839704,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Li/Li_879K",
+  "form": "Li",
+  "T_file": 879,
+  "T_record": 877.5624430928216,
+  "H_record": -156.5235355420259,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Li/Li_900K",
+  "form": "Li",
+  "T_file": 900,
+  "T_record": 892.7771070497594,
+  "H_record": -156.2761470835555,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Li/Li_1200K",
+  "form": "Li",
+  "T_file": 1200,
+  "T_record": 1188.7207781169432,
+  "H_record": -147.8001612037842,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ni/Ni_1261K",
+  "form": "Ni",
+  "T_file": 1261,
+  "T_record": 1261.6595213988442,
+  "H_record": -516.465563094537,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ni/Ni_1575K",
+  "form": "Ni",
+  "T_file": 1575,
+  "T_record": 1574.3352722792645,
+  "H_record": -500.097802752156,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ni/Ni_1923K",
+  "form": "Ni",
+  "T_file": 1923,
+  "T_record": 1900.2141565156253,
+  "H_record": -483.0593610852952,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Au/Au_630K",
+  "form": "Au",
+  "T_file": 630,
+  "T_record": 625.0412365417808,
+  "H_record": -291.8346715858654,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Au/Au_698K",
+  "form": "Au",
+  "T_file": 698,
+  "T_record": 691.2644018378737,
+  "H_record": -289.6076182834549,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Au/Au_750K",
+  "form": "Au",
+  "T_file": 750,
+  "T_record": 752.7142790166878,
+  "H_record": -287.4938843747987,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Au/Au_800K",
+  "form": "Au",
+  "T_file": 800,
+  "T_record": 795.7932896288172,
+  "H_record": -286.1604850183622,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Au/Au_823K",
+  "form": "Au",
+  "T_file": 823,
+  "T_record": 814.5428359273346,
+  "H_record": -285.4042694315921,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Au/Au_850K",
+  "form": "Au",
+  "T_file": 850,
+  "T_record": 853.2661514889617,
+  "H_record": -284.5107014682227,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Au/Au_875K",
+  "form": "Au",
+  "T_file": 875,
+  "T_record": 864.711802382647,
+  "H_record": -283.9537264210753,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Au/Au_990K",
+  "form": "Au",
+  "T_file": 990,
+  "T_record": 977.2995585124056,
+  "H_record": -280.4405817323955,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Au/Au_1000K",
+  "form": "Au",
+  "T_file": 1000,
+  "T_record": 993.2889028925782,
+  "H_record": -279.8797100480854,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Au/Au_1070K",
+  "form": "Au",
+  "T_file": 1070,
+  "T_record": 1075.56608317542,
+  "H_record": -277.3702072223539,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ge/Ge_630K",
+  "form": "Ge",
+  "T_file": 630,
+  "T_record": 623.534690045204,
+  "H_record": -400.8070537646204,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ge/Ge_990K",
+  "form": "Ge",
+  "T_file": 990,
+  "T_record": 983.603027719778,
+  "H_record": -391.8849674328373,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Pb/Pb_623K",
+  "form": "Pb",
+  "T_file": 623,
+  "T_record": 618.6598838306245,
+  "H_record": -334.9850352566723,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Pb/Pb_680K",
+  "form": "Pb",
+  "T_file": 680,
+  "T_record": 678.3562017513359,
+  "H_record": -333.2704808324137,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Pb/Pb_875K",
+  "form": "Pb",
+  "T_file": 875,
+  "T_record": 870.6591307010017,
+  "H_record": -327.3352267952534,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Pb/Pb_943K",
+  "form": "Pb",
+  "T_file": 943,
+  "T_record": 937.6304223670766,
+  "H_record": -325.6403966932821,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Pb/Pb_1033K",
+  "form": "Pb",
+  "T_file": 1033,
+  "T_record": 1023.6217391703584,
+  "H_record": -323.0645806430627,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Pb/Pb_1100K",
+  "form": "Pb",
+  "T_file": 1100,
+  "T_record": 1094.3717656789872,
+  "H_record": -321.2163803486631,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Si/Si_1000K",
+  "form": "Si",
+  "T_file": 1000,
+  "T_record": 999.8359323690452,
+  "H_record": -477.1627040079184,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Si/Si_1281K",
+  "form": "Si",
+  "T_file": 1281,
+  "T_record": 1271.17146120087,
+  "H_record": -449.8935770009825,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Si/Si_1575K",
+  "form": "Si",
+  "T_file": 1575,
+  "T_record": 1569.2720540861776,
+  "H_record": -442.3848534202264,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Si/Si_1600K",
+  "form": "Si",
+  "T_file": 1600,
+  "T_record": 1603.47127822779,
+  "H_record": -443.0832844333587,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_623K",
+  "form": "Sn",
+  "T_file": 623,
+  "T_record": 618.6640800037535,
+  "H_record": -361.8772792686012,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_675K",
+  "form": "Sn",
+  "T_file": 675,
+  "T_record": 667.641660401919,
+  "H_record": -360.5674164843462,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_698K",
+  "form": "Sn",
+  "T_file": 698,
+  "T_record": 687.1659394444627,
+  "H_record": -360.0968353466407,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_700K",
+  "form": "Sn",
+  "T_file": 700,
+  "T_record": 702.9834815083575,
+  "H_record": -359.751133956287,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_750K",
+  "form": "Sn",
+  "T_file": 750,
+  "T_record": 748.9797679292766,
+  "H_record": -358.5530272370149,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_810K",
+  "form": "Sn",
+  "T_file": 810,
+  "T_record": 815.5499306759644,
+  "H_record": -356.8693000194542,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_873K",
+  "form": "Sn",
+  "T_file": 873,
+  "T_record": 867.960447858134,
+  "H_record": -355.2423290580812,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_900K",
+  "form": "Sn",
+  "T_file": 900,
+  "T_record": 889.6295583081856,
+  "H_record": -354.674880123753,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_923K",
+  "form": "Sn",
+  "T_file": 923,
+  "T_record": 925.7484485337942,
+  "H_record": -353.9943896466499,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_950K",
+  "form": "Sn",
+  "T_file": 950,
+  "T_record": 935.9269556535652,
+  "H_record": -353.6087260849175,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_1070K",
+  "form": "Sn",
+  "T_file": 1070,
+  "T_record": 1066.7960524764098,
+  "H_record": -350.3511938388322,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_1073K",
+  "form": "Sn",
+  "T_file": 1073,
+  "T_record": 1070.9173245439974,
+  "H_record": -350.0420713680487,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_1133K",
+  "form": "Sn",
+  "T_file": 1133,
+  "T_record": 1125.3122106496755,
+  "H_record": -348.7821397473303,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_1150K",
+  "form": "Sn",
+  "T_file": 1150,
+  "T_record": 1136.405673760913,
+  "H_record": -348.2687710130714,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_1200K",
+  "form": "Sn",
+  "T_file": 1200,
+  "T_record": 1204.7677033480986,
+  "H_record": -346.8520467313203,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_1213K",
+  "form": "Sn",
+  "T_file": 1213,
+  "T_record": 1221.8504288134664,
+  "H_record": -346.2662965425071,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sn/Sn_1250K",
+  "form": "Sn",
+  "T_file": 1250,
+  "T_record": 1250.2878541413706,
+  "H_record": -345.6295753689735,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Te/Te_800K",
+  "form": "Te",
+  "T_file": 800,
+  "T_record": 790.639478963443,
+  "H_record": -266.2400631123122,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Te/Te_870K",
+  "form": "Te",
+  "T_file": 870,
+  "T_record": 859.1892814468148,
+  "H_record": -264.1949670620803,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Te/Te_990K",
+  "form": "Te",
+  "T_file": 990,
+  "T_record": 999.885504080884,
+  "H_record": -260.7083499705228,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Tl/Tl_673K",
+  "form": "Tl",
+  "T_file": 673,
+  "T_record": 670.4910132721852,
+  "H_record": -205.4667930044997,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Tl/Tl_700K",
+  "form": "Tl",
+  "T_file": 700,
+  "T_record": 697.1928310649266,
+  "H_record": -204.7328769413434,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Tl/Tl_823K",
+  "form": "Tl",
+  "T_file": 823,
+  "T_record": 818.2659130997775,
+  "H_record": -201.4304591088096,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ba/Ba_1000K",
+  "form": "Ba",
+  "T_file": 1000,
+  "T_record": 983.1661184309752,
+  "H_record": -150.1092193115008,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_800K",
+  "form": "Mg",
+  "T_file": 800,
+  "T_record": 794.9319379698403,
+  "H_record": -125.4457769985321,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_943K",
+  "form": "Mg",
+  "T_file": 943,
+  "T_record": 948.2207028952186,
+  "H_record": -120.327127578577,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_972K",
+  "form": "Mg",
+  "T_file": 972,
+  "T_record": 973.39392794373,
+  "H_record": -119.4069368742088,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_1000K",
+  "form": "Mg",
+  "T_file": 1000,
+  "T_record": 996.7096737071304,
+  "H_record": -118.4293153030142,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_1033K",
+  "form": "Mg",
+  "T_file": 1033,
+  "T_record": 1029.3674436947454,
+  "H_record": -117.4426321374496,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_1050K",
+  "form": "Mg",
+  "T_file": 1050,
+  "T_record": 1042.4051198690695,
+  "H_record": -116.5616926921701,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_1073K",
+  "form": "Mg",
+  "T_file": 1073,
+  "T_record": 1062.907184758334,
+  "H_record": -116.1245456737018,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_1080K",
+  "form": "Mg",
+  "T_file": 1080,
+  "T_record": 1066.7669172147553,
+  "H_record": -115.7716958490795,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_1100K",
+  "form": "Mg",
+  "T_file": 1100,
+  "T_record": 1104.17971089841,
+  "H_record": -115.1728601161309,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_1133K",
+  "form": "Mg",
+  "T_file": 1133,
+  "T_record": 1124.2361611766123,
+  "H_record": -113.8531118980915,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_1150K",
+  "form": "Mg",
+  "T_file": 1150,
+  "T_record": 1150.963269897553,
+  "H_record": -113.3959385675483,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Mg/Mg_1213K",
+  "form": "Mg",
+  "T_file": 1213,
+  "T_record": 1206.9246735522745,
+  "H_record": -111.4154417846717,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ca/Ca_1080K",
+  "form": "Ca",
+  "T_file": 1080,
+  "T_record": 1073.1069495801144,
+  "H_record": -155.5627178271894,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cd/Cd_610K",
+  "form": "Cd",
+  "T_file": 610,
+  "T_record": 605.4132734619399,
+  "H_record": -67.2586097422193,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cd/Cd_623K",
+  "form": "Cd",
+  "T_file": 623,
+  "T_record": 615.3705549162777,
+  "H_record": -66.9759969503072,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cd/Cd_640K",
+  "form": "Cd",
+  "T_file": 640,
+  "T_record": 635.5754887675164,
+  "H_record": -66.4402930391674,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cd/Cd_675K",
+  "form": "Cd",
+  "T_file": 675,
+  "T_record": 665.7686706950777,
+  "H_record": -65.41961867151,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cd/Cd_783K",
+  "form": "Cd",
+  "T_file": 783,
+  "T_record": 783.8241129026704,
+  "H_record": -62.4689937998519,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ce/Ce_1050K",
+  "form": "Ce",
+  "T_file": 1050,
+  "T_record": 1048.4119671939368,
+  "H_record": -532.2105458311855,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ce/Ce_1850K",
+  "form": "Ce",
+  "T_file": 1850,
+  "T_record": 1837.1766668358648,
+  "H_record": -512.906231069163,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_870K",
+  "form": "Cu",
+  "T_file": 870,
+  "T_record": 869.3806820636624,
+  "H_record": -366.006230294679,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_988K",
+  "form": "Cu",
+  "T_file": 988,
+  "T_record": 996.3590716411614,
+  "H_record": -362.7830918967452,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_1050K",
+  "form": "Cu",
+  "T_file": 1050,
+  "T_record": 1046.5904078874703,
+  "H_record": -355.9324728288497,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_1108K",
+  "form": "Cu",
+  "T_file": 1108,
+  "T_record": 1103.13984311087,
+  "H_record": -354.4015906078774,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_1125K",
+  "form": "Cu",
+  "T_file": 1125,
+  "T_record": 1127.0654165526437,
+  "H_record": -354.7341010630475,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_1250K",
+  "form": "Cu",
+  "T_file": 1250,
+  "T_record": 1235.784352180307,
+  "H_record": -349.6618013190292,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_1281K",
+  "form": "Cu",
+  "T_file": 1281,
+  "T_record": 1269.52850368166,
+  "H_record": -348.3502193127004,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_1500K",
+  "form": "Cu",
+  "T_file": 1500,
+  "T_record": 1479.849440238042,
+  "H_record": -342.1003136685247,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_1850K",
+  "form": "Cu",
+  "T_file": 1850,
+  "T_record": 1834.43860072714,
+  "H_record": -330.2427745904816,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ti/Ti_1500K",
+  "form": "Ti",
+  "T_file": 1500,
+  "T_record": 1486.0316979433674,
+  "H_record": -707.0520790035323,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Zr/Zr_1261K",
+  "form": "Zr",
+  "T_file": 1261,
+  "T_record": 1251.0874854161143,
+  "H_record": -786.8205856850456,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Zr/Zr_1500K",
+  "form": "Zr",
+  "T_file": 1500,
+  "T_record": 1489.8406299765163,
+  "H_record": -778.1907586919148,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Na/Na_305K",
+  "form": "Na",
+  "T_file": 305,
+  "T_record": 299.5242079802817,
+  "H_record": -116.1206027206622,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Na/Na_633K",
+  "form": "Na",
+  "T_file": 633,
+  "T_record": 627.8637937560396,
+  "H_record": -105.9364770878643,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Na/Na_673K",
+  "form": "Na",
+  "T_file": 673,
+  "T_record": 667.1682955789584,
+  "H_record": -104.6878567433331,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Na/Na_750K",
+  "form": "Na",
+  "T_file": 750,
+  "T_record": 759.8152000037596,
+  "H_record": -103.2287105410246,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Na/Na_810K",
+  "form": "Na",
+  "T_file": 810,
+  "T_record": 806.2304380918836,
+  "H_record": -100.8757354864859,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Na/Na_873K",
+  "form": "Na",
+  "T_file": 873,
+  "T_record": 874.1391456258434,
+  "H_record": -99.0955897847561,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "K/K_305K",
+  "form": "K",
+  "T_file": 305,
+  "T_record": 303.7368883859836,
+  "H_record": -94.2117333202159,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Pd/Pd_1600K",
+  "form": "Pd",
+  "T_file": 1600,
+  "T_record": 1586.4618316184449,
+  "H_record": -440.5634394199345,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Se/Se_700K",
+  "form": "Se",
+  "T_file": 700,
+  "T_record": 695.2511733978475,
+  "H_record": -314.2046532535856,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Zn/Zn_750K",
+  "form": "Zn",
+  "T_file": 750,
+  "T_record": 743.2926036999133,
+  "H_record": -96.1062329081521,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Zn/Zn_923K",
+  "form": "Zn",
+  "T_file": 923,
+  "T_record": 922.5915594950064,
+  "H_record": -90.8288471333749,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ga/Ga_1423K",
+  "form": "Ga",
+  "T_file": 1423,
+  "T_record": 1408.1383818381166,
+  "H_record": -253.0956389947954,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_900K",
+  "form": "In",
+  "T_file": 900,
+  "T_record": 895.5335892736983,
+  "H_record": -235.5612420518989,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "In/In_1229K",
+  "form": "In",
+  "T_file": 1229,
+  "T_record": 1223.2591439613132,
+  "H_record": -227.0124201925246,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Al/Al_1500K",
+  "form": "Al",
+  "T_file": 1500,
+  "T_record": 1498.5548323493522,
+  "H_record": -309.0661997925707,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Al/Al_1600K",
+  "form": "Al",
+  "T_file": 1600,
+  "T_record": 1599.301576911252,
+  "H_record": -306.5480289969331,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Al/Al_1770K",
+  "form": "Al",
+  "T_file": 1770,
+  "T_record": 1768.5223639341182,
+  "H_record": -301.7011850028335,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Al/Al_2000K",
+  "form": "Al",
+  "T_file": 2000,
+  "T_record": 1978.2881372271809,
+  "H_record": -295.94767883421,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Bi/Bi_900K",
+  "form": "Bi",
+  "T_file": 900,
+  "T_record": 896.2773236665203,
+  "H_record": -339.9131791980075,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ni/Ni_1873K",
+  "form": "Ni",
+  "T_file": 1873,
+  "T_record": 1872.754890392625,
+  "H_record": -488.2135951616658,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_1229K",
+  "form": "Cu",
+  "T_file": 1229,
+  "T_record": 1225.2905263149803,
+  "H_record": -352.3422803344983,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_1373K",
+  "form": "Cu",
+  "T_file": 1373,
+  "T_record": 1369.6226624665946,
+  "H_record": -345.8903798049407,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Cu/Cu_1423K",
+  "form": "Cu",
+  "T_file": 1423,
+  "T_record": 1407.3334027491658,
+  "H_record": -344.3783413537788,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Ti/Ti_2000K",
+  "form": "Ti",
+  "T_file": 2000,
+  "T_record": 1980.9640883579789,
+  "H_record": -693.7340610971407,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Zr/Zr_1373K",
+  "form": "Zr",
+  "T_file": 1373,
+  "T_record": 1363.1926939887144,
+  "H_record": -785.5882901947236,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Zr/Zr_1873K",
+  "form": "Zr",
+  "T_file": 1873,
+  "T_record": 1870.952492445504,
+  "H_record": -761.3428777930679,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Zr/Zr_1963K",
+  "form": "Zr",
+  "T_file": 1963,
+  "T_record": 1962.7011696474365,
+  "H_record": -758.0639863622611,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Nd/Nd_1500K",
+  "form": "Nd",
+  "T_file": 1500,
+  "T_record": 1492.544496968905,
+  "H_record": -407.0461232503115,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Gd/Gd_1770K",
+  "form": "Gd",
+  "T_file": 1770,
+  "T_record": 1781.895345784278,
+  "H_record": -1296.8067609382576,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sm/Sm_1500K",
+  "form": "Sm",
+  "T_file": 1500,
+  "T_record": 1500.291576468341,
+  "H_record": -400.9229230860651,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Co/Co_1963K",
+  "form": "Co",
+  "T_file": 1963,
+  "T_record": 1944.263617555055,
+  "H_record": -615.2873014123891,
+  "frames": 301
+ },
+ {
+  "block": "binary",
+  "key": "Sc/Sc_1600K",
+  "form": "Sc",
+  "T_file": 1600,
+  "T_record": 1594.0018961718442,
+  "H_record": -553.3936957153644,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Ni/Ni_1073K",
+  "form": "Ni",
+  "T_file": 1073,
+  "T_record": 1072.43033119398,
+  "H_record": -515.4392907655916,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Ni/Ni_1565K",
+  "form": "Ni",
+  "T_file": 1565,
+  "T_record": 1567.65409818033,
+  "H_record": -498.1769257304295,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Ni/Ni_1568K",
+  "form": "Ni",
+  "T_file": 1568,
+  "T_record": 1566.779031861589,
+  "H_record": -498.3718522698404,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Zr/Zr_1450K",
+  "form": "Zr",
+  "T_file": 1450,
+  "T_record": 1443.8516314262413,
+  "H_record": -773.643440682534,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Zr/Zr_1565K",
+  "form": "Zr",
+  "T_file": 1565,
+  "T_record": 1564.2833065665034,
+  "H_record": -770.0092489186387,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Zr/Zr_1568K",
+  "form": "Zr",
+  "T_file": 1568,
+  "T_record": 1562.4416856521375,
+  "H_record": -770.0618397697949,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Zr/Zr_2045K",
+  "form": "Zr",
+  "T_file": 2045,
+  "T_record": 2034.2313892797083,
+  "H_record": -755.5465140921987,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Al/Al_1450K",
+  "form": "Al",
+  "T_file": 1450,
+  "T_record": 1450.0448906464317,
+  "H_record": -310.5397533929966,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Al/Al_1565K",
+  "form": "Al",
+  "T_file": 1565,
+  "T_record": 1561.654182608661,
+  "H_record": -307.184380109483,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Al/Al_1740K",
+  "form": "Al",
+  "T_file": 1740,
+  "T_record": 1738.4947791880024,
+  "H_record": -302.6707048242546,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Al/Al_1750K",
+  "form": "Al",
+  "T_file": 1750,
+  "T_record": 1751.7444263127031,
+  "H_record": -302.0814672911571,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Al/Al_2045K",
+  "form": "Al",
+  "T_file": 2045,
+  "T_record": 2047.7364632190445,
+  "H_record": -294.2395459140266,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Cu/Cu_1128K",
+  "form": "Cu",
+  "T_file": 1128,
+  "T_record": 1124.4467252207246,
+  "H_record": -353.7149519535077,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Cu/Cu_1450K",
+  "form": "Cu",
+  "T_file": 1450,
+  "T_record": 1453.1954326923003,
+  "H_record": -343.4075471516522,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Cu/Cu_1568K",
+  "form": "Cu",
+  "T_file": 1568,
+  "T_record": 1565.92392438285,
+  "H_record": -339.3942269073025,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Cu/Cu_2045K",
+  "form": "Cu",
+  "T_file": 2045,
+  "T_record": 2040.556994451201,
+  "H_record": -324.7018449136929,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Y/Y_1750K",
+  "form": "Y",
+  "T_file": 1750,
+  "T_record": 1746.6051501250795,
+  "H_record": -561.2880107426494,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Y/Y_1760K",
+  "form": "Y",
+  "T_file": 1760,
+  "T_record": 1758.6972863279395,
+  "H_record": -560.927733080608,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Ga/Ga_1128K",
+  "form": "Ga",
+  "T_file": 1128,
+  "T_record": 1121.1456241336627,
+  "H_record": -260.2789087431532,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Ga/Ga_1223K",
+  "form": "Ga",
+  "T_file": 1223,
+  "T_record": 1222.1565484246344,
+  "H_record": -257.871039300469,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Ga/Ga_1750K",
+  "form": "Ga",
+  "T_file": 1750,
+  "T_record": 1754.161684008329,
+  "H_record": -244.9178397524205,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Ga/Ga_1760K",
+  "form": "Ga",
+  "T_file": 1760,
+  "T_record": 1748.4912354372375,
+  "H_record": -244.8997799730424,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Ge/Ge_1740K",
+  "form": "Ge",
+  "T_file": 1740,
+  "T_record": 1741.108515570281,
+  "H_record": -373.7714298268124,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Ge/Ge_1760K",
+  "form": "Ge",
+  "T_file": 1760,
+  "T_record": 1759.1512873303404,
+  "H_record": -373.4442042681055,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Fe/Fe_1740K",
+  "form": "Fe",
+  "T_file": 1740,
+  "T_record": 1739.164590466773,
+  "H_record": -746.4941761949435,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Ag/Ag_980K",
+  "form": "Ag",
+  "T_file": 980,
+  "T_record": 981.3504595570604,
+  "H_record": -236.5064971573934,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Ag/Ag_1128K",
+  "form": "Ag",
+  "T_file": 1128,
+  "T_record": 1129.6141020141804,
+  "H_record": -231.4993212784606,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Zn/Zn_1073K",
+  "form": "Zn",
+  "T_file": 1073,
+  "T_record": 1070.4246748940798,
+  "H_record": -86.8110987074358,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Sn/Sn_1073K",
+  "form": "Sn",
+  "T_file": 1073,
+  "T_record": 1065.72247299469,
+  "H_record": -350.1901821180583,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "In/In_1223K",
+  "form": "In",
+  "T_file": 1223,
+  "T_record": 1213.2257078967534,
+  "H_record": -227.0725256981714,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Au/Au_1223K",
+  "form": "Au",
+  "T_file": 1223,
+  "T_record": 1220.9961680129452,
+  "H_record": -273.0323298240558,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Li/Li_980K",
+  "form": "Li",
+  "T_file": 980,
+  "T_record": 977.9800216599104,
+  "H_record": -153.7823895385185,
+  "frames": 301
+ },
+ {
+  "block": "triple",
+  "key": "Sb/Sb_980K",
+  "form": "Sb",
+  "T_file": 980,
+  "T_record": 979.7057372608846,
+  "H_record": -353.9876160670671,
+  "frames": 301
+ }
+]

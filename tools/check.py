@@ -1,5 +1,6 @@
 """Read-only checks for the research handoff. Run with Python 3.11+."""
 import argparse
+from collections import Counter
 import csv
 import hashlib
 import itertools
@@ -140,6 +141,77 @@ def thermo():
     print(f'OK | CALPHAD 118 binary and 266 ternary points. C2 - ref, 11 points: {error:+.2f} kJ/mol. FM 229/288.')
 
 
+def revision(papers=None):
+    stage = T / 'CALPHAD/stage1'
+    app = T / 'appendix_A'
+    plan = T / 'FM/MD_210'
+    al = T / 'CALPHAD/AlNiZr_1565K'
+    for directory, count in ((stage, 72), (app, 47), (plan, 30), (al, 62)):
+        manifest = directory / ('SHA256.txt' if directory in (stage, app) else 'SHA256SUMS.txt')
+        lines = manifest.read_text('utf-8-sig').splitlines()
+        check(len(lines) == count, manifest)
+        for record in lines:
+            h, name = record.split(None, 1)
+            path = directory / name
+            check(path.resolve().is_relative_to(directory) and path.is_file() and sha(path) == h, path)
+
+    catalog = read(stage / 'input/articles.csv')
+    check(len(catalog) == len({v['sha256'] for v in catalog}) == 56, 'CALPHAD articles')
+    if papers:
+        expected = next(x for x in read(stage / 'input/manifest.csv') if x['file'] == 'CALPHAD-papers.zip')
+        check(sha(papers) == expected['sha256'], 'CALPHAD-papers.zip')
+        with ZipFile(papers) as archive:
+            hashes = [hashlib.sha256(archive.read(x)).hexdigest() for x in archive.namelist()
+                      if x.lower().endswith('.pdf')]
+        check(sorted(hashes) == sorted(x['sha256'] for x in catalog), 'CALPHAD PDFs')
+        print('OK | 56 local papers matched the published catalog.')
+
+    binary = read(stage / 'results/D1_binary.csv')
+    ternary = read(stage / 'results/D2_ternary.csv')
+    appendix = read(app / 'data/appendix.csv')
+    check((len(binary), len(ternary), len(appendix)) == (157, 427, 584), 'Appendix A')
+    check({int(x['idx']) for x in binary + ternary} == {int(x['id']) for x in appendix}
+          == set(range(279, 863)), 'Appendix A identifiers')
+    check(len({x['system'] for x in appendix}) == 55 and
+          sum(x['primary'] == 'True' for x in appendix) == 515, 'Appendix A coverage')
+    check(len(read(stage / 'results/MD_temperature_flags.csv')) == 213, 'Temperature audit')
+    print('OK | Appendix A: 584 rows, 55 systems, 515 linked to primary papers.')
+
+    tables = plan / 'tables'
+    series = {x['code']: x for x in read(tables / 'source_210.csv')}
+    test = read(tables / 'test_210.csv')
+    check(len(read(tables / 'steps_300.csv')) == 300 and len(test) == len(series) == 210
+          and {x['code'] for x in test} == set(series)
+          and all(float(x['mid_err_atpct']) < float(x['end_err_atpct']) for x in test), 'Addition steps')
+    states = read(tables / 'MD_106.csv')
+    check(len(states) == 106 and len(read(tables / 'MD_all_521.csv')) == 521, 'MD plans')
+    check(Counter(x['system'] for x in states) ==
+          {'Al-Ni-Zr': 74, 'Cu-Ni-Zr': 29, 'Cu': 1, 'Ni': 1, 'Zr': 1}, 'MD systems')
+    check(all(sum(int(x[f'N{i}_800'] or 0) for i in range(1, 4)) == 800 for x in states), 'MD cells')
+    codes = {x['code'] for x in states if x['code']}
+    check(len(codes) == 103 and codes <= series.keys(), 'MD codes')
+    results = al / 'results'
+    eligible = {x['code'] for x in read(results / 'first_75.csv')}
+    flagged = {x['code'] for x in read(results / 'review_16.csv')}
+    rows = read(results / 'AlNiZr_91.csv')
+    check((len(rows), len(eligible), len(flagged)) == (91, 75, 16) and
+          eligible | flagged == {k for k, x in series.items() if x['system'] == 'Al-Ni-Zr'}
+          == {x['code'] for x in rows}, 'Al-Ni-Zr codes')
+    for x in rows:
+        old = series[x['code']]
+        for field, source in [('xAl', 'x1'), ('xNi', 'x2'), ('xZr', 'x3'),
+                              ('Hexp_kJmol', 'H_kJ_mol'), ('T_K', 'T_K')]:
+            check(float(x[field]) == float(old[source]), (x['code'], field))
+    controls = read(results / 'WS_marked_33.csv')
+    check(len(controls) == 33 and sum(x['A_phase'] == 'L' for x in controls) == 31
+          and sum(x['A_phase'] == 'L' for x in rows) == 84, 'Al-Ni-Zr phase comparison')
+    cross = read(T / 'FM/MD_210_phase_review.csv')
+    check(len(cross) == 16 and {x['code'] for x in cross} == flagged and
+          {x['code'] for x in cross if x['in_MD_106'] == 'yes'} == flagged & codes and
+          len(flagged & codes) == 9, 'MD vs CALPHAD')
+    print('OK | 210 compositions, 106 planned MD states, 9 overlapping the 16 flagged Al-Ni-Zr points.')
+
+
 def md():
     qc = read(P / 'results/qc.csv')
     check(len(qc) == 8 and all(r['status'] == 'insufficient' and float(r['duration_ps']) == 13.75 for r in qc), 'QC')
@@ -163,6 +235,7 @@ def main():
     ap.add_argument('--hashes', action='store_true', help='Verify the original Git snapshot')
     ap.add_argument('--full', action='store_true', help='Run the standalone R9 analysis suite')
     ap.add_argument('--lit', action='store_true', help='Verify public LIT01-04 after tools/restore.py gfa')
+    ap.add_argument('--papers', type=Path, help='Verify the original local CALPHAD-papers.zip')
     args = ap.parse_args()
     if args.hashes:
         integrity()
@@ -170,14 +243,16 @@ def main():
         public_lit()
     gfa()
     thermo()
+    revision(args.papers)
     md()
-    docs = list((ROOT / 'manuscript').rglob('*.docx'))
+    docs = list((ROOT / 'manuscript').rglob('*.docx')) + list((T / 'reports').glob('*.docx'))
+    docs.append(ROOT / 'gfa_r9/GFA_R9_report_2.3.4.docx')
     check(len(docs) >= 7 and all((ROOT / 'manuscript' / name).is_file() for name in
           ('Maiorova_chapter_1.docx', 'Maiorova_chapter_2.docx', 'Maiorova_chapter_2.pdf')), 'manuscript')
     for p in docs:
         with ZipFile(p) as z:
             check('word/document.xml' in z.namelist() and z.testzip() is None, p)
-    print('OK | manuscript', len(docs), 'DOCX files')
+    print('OK | manuscripts and reports:', len(docs), 'DOCX files')
     if args.full:
         run([sys.executable, '-I', '-B', 'gfa_r9/check_all.py'], cwd=ROOT, check=True)
 

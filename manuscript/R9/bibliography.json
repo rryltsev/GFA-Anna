@@ -1,0 +1,1695 @@
+[
+  {
+    "message": {
+      "DOI": "10.1016/j.matdes.2019.108378",
+      "title": [
+        "A machine-learning approach to predicting and understanding the properties of amorphous metallic alloys"
+      ],
+      "container-title": [
+        "Materials &amp; Design"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            2
+          ]
+        ]
+      },
+      "volume": "187",
+      "page": "108378",
+      "article-number": "108378",
+      "author": [
+        {
+          "family": "Xiong",
+          "given": "Jie"
+        },
+        {
+          "family": "Shi",
+          "given": "San-Qiang"
+        },
+        {
+          "family": "Zhang",
+          "given": "Tong-Yi"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.commatsci.2021.110362",
+      "title": [
+        "Machine learning prediction of glass-forming ability in bulk metallic glasses"
+      ],
+      "container-title": [
+        "Computational Materials Science"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            5
+          ]
+        ]
+      },
+      "volume": "192",
+      "page": "110362",
+      "article-number": "110362",
+      "author": [
+        {
+          "family": "Xiong",
+          "given": "Jie"
+        },
+        {
+          "family": "Shi",
+          "given": "San-Qiang"
+        },
+        {
+          "family": "Zhang",
+          "given": "Tong-Yi"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.actamat.2018.08.002",
+      "title": [
+        "A machine learning approach for engineering bulk metallic glass alloys"
+      ],
+      "container-title": [
+        "Acta Materialia"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            10
+          ]
+        ]
+      },
+      "volume": "159",
+      "page": "102-111",
+      "author": [
+        {
+          "family": "Ward",
+          "given": "Logan"
+        },
+        {
+          "family": "O'Keeffe",
+          "given": "Stephanie C."
+        },
+        {
+          "family": "Stevick",
+          "given": "Joseph"
+        },
+        {
+          "family": "Jelbert",
+          "given": "Glenton R."
+        },
+        {
+          "family": "Aykol",
+          "given": "Muratahan"
+        },
+        {
+          "family": "Wolverton",
+          "given": "Chris"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.commatsci.2020.110025",
+      "title": [
+        "Discovery of novel quaternary bulk metallic glasses using a developed correlation-based neural network approach"
+      ],
+      "container-title": [
+        "Computational Materials Science"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            1
+          ]
+        ]
+      },
+      "volume": "186",
+      "page": "110025",
+      "article-number": "110025",
+      "author": [
+        {
+          "family": "Samavatian",
+          "given": "Majid"
+        },
+        {
+          "family": "Gholamipour",
+          "given": "Reza"
+        },
+        {
+          "family": "Samavatian",
+          "given": "Vahid"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1103/physrevmaterials.8.055602",
+      "title": [
+        "Efficient learning strategy for predicting glass forming ability in imbalanced datasets of bulk metallic glasses"
+      ],
+      "container-title": [
+        "Physical Review Materials"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            10
+          ]
+        ]
+      },
+      "volume": "8",
+      "issue": "5",
+      "article-number": "055602",
+      "author": [
+        {
+          "family": "Gong",
+          "given": "Xuhe"
+        },
+        {
+          "family": "Bi",
+          "given": "Jiazi"
+        },
+        {
+          "family": "Liu",
+          "given": "Xiaobin"
+        },
+        {
+          "family": "Li",
+          "given": "Ran"
+        },
+        {
+          "family": "Xiao",
+          "given": "Ruijuan"
+        },
+        {
+          "family": "Zhang",
+          "given": "Tao"
+        },
+        {
+          "family": "Li",
+          "given": "Hong"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1038/s41524-021-00607-4",
+      "title": [
+        "Rational design of chemically complex metallic glasses by hybrid modeling guided machine learning"
+      ],
+      "container-title": [
+        "npj Computational Materials"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            8,
+            23
+          ]
+        ]
+      },
+      "volume": "7",
+      "issue": "1",
+      "article-number": "138",
+      "author": [
+        {
+          "family": "Zhou",
+          "given": "Z. Q."
+        },
+        {
+          "family": "He",
+          "given": "Q. F."
+        },
+        {
+          "family": "Liu",
+          "given": "X. D."
+        },
+        {
+          "family": "Wang",
+          "given": "Q."
+        },
+        {
+          "family": "Luan",
+          "given": "J. H."
+        },
+        {
+          "family": "Liu",
+          "given": "C. T."
+        },
+        {
+          "family": "Yang",
+          "given": "Y."
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1039/d2dd00039c",
+      "title": [
+        "Random projections and kernelised leave one cluster out cross validation: universal baselines and evaluation tools for supervised machine learning of material properties"
+      ],
+      "container-title": [
+        "Digital Discovery"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "volume": "1",
+      "issue": "6",
+      "page": "763-778",
+      "author": [
+        {
+          "family": "Durdy",
+          "given": "Samantha"
+        },
+        {
+          "family": "Gaultois",
+          "given": "Michael W."
+        },
+        {
+          "family": "Gusev",
+          "given": "Vladimir V."
+        },
+        {
+          "family": "Bollegala",
+          "given": "Danushka"
+        },
+        {
+          "family": "Rosseinsky",
+          "given": "Matthew J."
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1039/d2dd00026a",
+      "title": [
+        "Machine-learning improves understanding of glass formation in metallic systems"
+      ],
+      "container-title": [
+        "Digital Discovery"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "volume": "1",
+      "issue": "4",
+      "page": "476-489",
+      "author": [
+        {
+          "family": "Forrest",
+          "given": "Robert M."
+        },
+        {
+          "family": "Greer",
+          "given": "A. Lindsay"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.jnoncrysol.2022.121846",
+      "title": [
+        "Prediction of glass forming ability of bulk metallic glasses based on convolutional neural network"
+      ],
+      "container-title": [
+        "Journal of Non-Crystalline Solids"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            11
+          ]
+        ]
+      },
+      "volume": "595",
+      "page": "121846",
+      "article-number": "121846",
+      "author": [
+        {
+          "family": "Zhang",
+          "given": "Ting"
+        },
+        {
+          "family": "Long",
+          "given": "Zhilin"
+        },
+        {
+          "family": "Peng",
+          "given": "Li"
+        },
+        {
+          "family": "Li",
+          "given": "Zhuang"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.jnoncrysol.2023.122693",
+      "title": [
+        "Prediction of glass-forming ability based on multi-model fusion"
+      ],
+      "container-title": [
+        "Journal of Non-Crystalline Solids"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            1
+          ]
+        ]
+      },
+      "volume": "623",
+      "page": "122693",
+      "article-number": "122693",
+      "author": [
+        {
+          "family": "Zeng",
+          "given": "Yangchuan"
+        },
+        {
+          "family": "Tian",
+          "given": "Zean"
+        },
+        {
+          "family": "Zheng",
+          "given": "Quan"
+        },
+        {
+          "family": "Jiang",
+          "given": "Mingxiang"
+        },
+        {
+          "family": "Peng",
+          "given": "Yikun"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1088/1402-4896/ae8ac8",
+      "title": [
+        "A method based on property primitives and transformer for predicting the critical casting diameter of bulk metallic glasses"
+      ],
+      "container-title": [
+        "Physica Scripta"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            22
+          ]
+        ]
+      },
+      "volume": "101",
+      "issue": "29",
+      "page": "296009",
+      "author": [
+        {
+          "family": "Zhao",
+          "given": "Jiamu"
+        },
+        {
+          "family": "Liang",
+          "given": "Yongchao"
+        },
+        {
+          "family": "Wei",
+          "given": "Gongmin"
+        },
+        {
+          "family": "He",
+          "given": "Jiyuan"
+        },
+        {
+          "family": "Zeng",
+          "given": "Junjie"
+        },
+        {
+          "family": "He",
+          "given": "Shengli"
+        },
+        {
+          "family": "Wu",
+          "given": "Can"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.jnoncrysol.2026.124254",
+      "title": [
+        "Predicting glass-forming ability by fusing local topology and global compositional dependencies"
+      ],
+      "container-title": [
+        "Journal of Non-Crystalline Solids"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10
+          ]
+        ]
+      },
+      "volume": "690",
+      "page": "124254",
+      "article-number": "124254",
+      "author": [
+        {
+          "family": "He",
+          "given": "Jiyuan"
+        },
+        {
+          "family": "Liang",
+          "given": "Yongchao"
+        },
+        {
+          "family": "Wei",
+          "given": "Gongmin"
+        },
+        {
+          "family": "Li",
+          "given": "Jie"
+        },
+        {
+          "family": "Zheng",
+          "given": "Li"
+        },
+        {
+          "family": "Zhao",
+          "given": "Jiamu"
+        },
+        {
+          "family": "He",
+          "given": "Shengli"
+        },
+        {
+          "family": "Zeng",
+          "given": "Junjie"
+        },
+        {
+          "family": "Wu",
+          "given": "Can"
+        }
+      ]
+    }
+  },
+  {
+    "data": {
+      "attributes": {
+        "titles": [
+          {
+            "title": "Trained network weights for the paper \"Compositionally restricted attention-based network for materials property predictions (CrabNet)\""
+          }
+        ],
+        "doi": "10.5281/zenodo.4633866",
+        "publicationYear": 2021
+      }
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.intermet.2006.10.018",
+      "title": [
+        "Optimization of bulk metallic glass forming compositions in Zr–Cu–Al system by thermodynamic modeling"
+      ],
+      "container-title": [
+        "Intermetallics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2007,
+            5
+          ]
+        ]
+      },
+      "volume": "15",
+      "issue": "5-6",
+      "page": "716-721",
+      "author": [
+        {
+          "family": "Bhatt",
+          "given": "Jatin"
+        },
+        {
+          "family": "Jiang",
+          "given": "Wu"
+        },
+        {
+          "family": "Junhai",
+          "given": "Xia"
+        },
+        {
+          "family": "Qing",
+          "given": "Wang"
+        },
+        {
+          "family": "Dong",
+          "given": "Chuang"
+        },
+        {
+          "family": "Murty",
+          "given": "B.S."
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1007/s12666-012-0215-9",
+      "title": [
+        "Prediction of Glass Forming Ability Using Thermodynamic Parameters"
+      ],
+      "container-title": [
+        "Transactions of the Indian Institute of Metals"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            10,
+            19
+          ]
+        ]
+      },
+      "volume": "65",
+      "issue": "6",
+      "page": "559-563",
+      "author": [
+        {
+          "family": "Ramakrishna Rao",
+          "given": "B."
+        },
+        {
+          "family": "Gandhi",
+          "given": "A. S."
+        },
+        {
+          "family": "Vincent",
+          "given": "S."
+        },
+        {
+          "family": "Bhatt",
+          "given": "J."
+        },
+        {
+          "family": "Murty",
+          "given": "B. S."
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1038/ncomms9123",
+      "title": [
+        "A predictive structural model for bulk metallic glasses"
+      ],
+      "container-title": [
+        "Nature Communications"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            9,
+            15
+          ]
+        ]
+      },
+      "volume": "6",
+      "issue": "1",
+      "article-number": "8123",
+      "author": [
+        {
+          "family": "Laws",
+          "given": "K. J."
+        },
+        {
+          "family": "Miracle",
+          "given": "D. B."
+        },
+        {
+          "family": "Ferry",
+          "given": "M."
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.3390/met4040519",
+      "title": [
+        "Predicting Composition Dependence of Glass Forming Ability in Ternary Al-Cu-Y System by Thermodynamic Calculation"
+      ],
+      "container-title": [
+        "Metals"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2014,
+            11,
+            21
+          ]
+        ]
+      },
+      "volume": "4",
+      "issue": "4",
+      "page": "519-529",
+      "author": [
+        {
+          "family": "Wang",
+          "given": "Qi"
+        },
+        {
+          "family": "Li",
+          "given": "Jiahao"
+        },
+        {
+          "family": "Liu",
+          "given": "Jianbo"
+        },
+        {
+          "family": "Liu",
+          "given": "Baixin"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.3390/e22030292",
+      "title": [
+        "Exploring the Phase Space of Multi-Principal-Element Alloys and Predicting the Formation of Bulk Metallic Glasses"
+      ],
+      "container-title": [
+        "Entropy"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            3,
+            2
+          ]
+        ]
+      },
+      "volume": "22",
+      "issue": "3",
+      "page": "292",
+      "author": [
+        {
+          "family": "Gabski",
+          "given": "Mirko"
+        },
+        {
+          "family": "Peterlechner",
+          "given": "Martin"
+        },
+        {
+          "family": "Wilde",
+          "given": "Gerhard"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.2320/matertrans.mj200745",
+      "title": [
+        "Topological Instability as a Criterion for Design and Selection of Easy Glass-Former Compositions in Cu-Zr Based Systems"
+      ],
+      "container-title": [
+        "MATERIALS TRANSACTIONS"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2007
+          ]
+        ]
+      },
+      "volume": "48",
+      "issue": "7",
+      "page": "1739-1742",
+      "author": [
+        {
+          "family": "Kiminami",
+          "given": "C. S."
+        },
+        {
+          "family": "Lisboa",
+          "given": "R. D. S&aacute;"
+        },
+        {
+          "family": "Oliveira",
+          "given": "M. F. de"
+        },
+        {
+          "family": "Bolfarini",
+          "given": "C."
+        },
+        {
+          "family": "Botta",
+          "given": "W. J."
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.actamat.2022.118497",
+      "title": [
+        "Machine learning versus human learning in predicting glass-forming ability of metallic glasses"
+      ],
+      "container-title": [
+        "Acta Materialia"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            1
+          ]
+        ]
+      },
+      "volume": "243",
+      "page": "118497",
+      "article-number": "118497",
+      "author": [
+        {
+          "family": "Liu",
+          "given": "Guannan"
+        },
+        {
+          "family": "Sohn",
+          "given": "Sungwoo"
+        },
+        {
+          "family": "Kube",
+          "given": "Sebastian A."
+        },
+        {
+          "family": "Raj",
+          "given": "Arindam"
+        },
+        {
+          "family": "Mertz",
+          "given": "Andrew"
+        },
+        {
+          "family": "Nawano",
+          "given": "Aya"
+        },
+        {
+          "family": "Gilbert",
+          "given": "Anna"
+        },
+        {
+          "family": "Shattuck",
+          "given": "Mark D."
+        },
+        {
+          "family": "O'Hern",
+          "given": "Corey S."
+        },
+        {
+          "family": "Schroers",
+          "given": "Jan"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1038/s41598-022-15981-2",
+      "title": [
+        "Thermodynamically-guided machine learning modelling for predicting the glass-forming ability of bulk metallic glasses"
+      ],
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            7,
+            11
+          ]
+        ]
+      },
+      "volume": "12",
+      "issue": "1",
+      "article-number": "11754",
+      "author": [
+        {
+          "family": "Ghorbani",
+          "given": "Alireza"
+        },
+        {
+          "family": "Askari",
+          "given": "Amirhossein"
+        },
+        {
+          "family": "Malekan",
+          "given": "Mehdi"
+        },
+        {
+          "family": "Nili-Ahmadabadi",
+          "given": "Mahmoud"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.matdes.2026.116466",
+      "title": [
+        "Data-driven trend assessment of glass-forming ability in metallic glasses using experimental characteristic temperatures"
+      ],
+      "container-title": [
+        "Materials &amp; Design"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            8
+          ]
+        ]
+      },
+      "volume": "268",
+      "page": "116466",
+      "article-number": "116466",
+      "author": [
+        {
+          "family": "Fan",
+          "given": "Lang-tao"
+        },
+        {
+          "family": "Shen",
+          "given": "Lin"
+        },
+        {
+          "family": "Liang",
+          "given": "Yong-chao"
+        },
+        {
+          "family": "Zhou",
+          "given": "Li-li"
+        },
+        {
+          "family": "Zheng",
+          "given": "Zhi-zhan"
+        },
+        {
+          "family": "Ji",
+          "given": "Wen-hao"
+        },
+        {
+          "family": "Wang",
+          "given": "Hui-jie"
+        },
+        {
+          "family": "Xie",
+          "given": "Xiao-lu"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.3390/met15070763",
+      "title": [
+        "Machine Learning-Driven Prediction of Glass-Forming Ability in Fe-Based Bulk Metallic Glasses Using Thermophysical Features and Data Augmentation"
+      ],
+      "container-title": [
+        "Metals"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            7
+          ]
+        ]
+      },
+      "volume": "15",
+      "issue": "7",
+      "page": "763",
+      "author": [
+        {
+          "family": "Bobadilla",
+          "given": "Renato Dario Bashualdo"
+        },
+        {
+          "family": "Baricco",
+          "given": "Marcello"
+        },
+        {
+          "family": "Palumbo",
+          "given": "Mauro"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1038/npjcompumats.2016.28",
+      "title": [
+        "A general-purpose machine learning framework for predicting properties of inorganic materials"
+      ],
+      "container-title": [
+        "npj Computational Materials"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            8,
+            26
+          ]
+        ]
+      },
+      "volume": "2",
+      "issue": "1",
+      "article-number": "16028",
+      "author": [
+        {
+          "family": "Ward",
+          "given": "Logan"
+        },
+        {
+          "family": "Agrawal",
+          "given": "Ankit"
+        },
+        {
+          "family": "Choudhary",
+          "given": "Alok"
+        },
+        {
+          "family": "Wolverton",
+          "given": "Christopher"
+        }
+      ]
+    }
+  },
+  {
+    "data": {
+      "attributes": {
+        "titles": [
+          {
+            "title": "ml-evs/modnet-matbench: v0.4.0"
+          }
+        ],
+        "doi": "10.5281/zenodo.5109941",
+        "publicationYear": 2022
+      }
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1038/s41524-020-00406-3",
+      "title": [
+        "Benchmarking materials property prediction methods: the Matbench test set and Automatminer reference algorithm"
+      ],
+      "container-title": [
+        "npj Computational Materials"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            9,
+            15
+          ]
+        ]
+      },
+      "volume": "6",
+      "issue": "1",
+      "article-number": "138",
+      "author": [
+        {
+          "family": "Dunn",
+          "given": "Alexander"
+        },
+        {
+          "family": "Wang",
+          "given": "Qi"
+        },
+        {
+          "family": "Ganose",
+          "given": "Alex"
+        },
+        {
+          "family": "Dopp",
+          "given": "Daniel"
+        },
+        {
+          "family": "Jain",
+          "given": "Anubhav"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.scriptamat.2021.114366",
+      "title": [
+        "Balancing data for generalizable machine learning to predict glass-forming ability of ternary alloys"
+      ],
+      "container-title": [
+        "Scripta Materialia"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            3
+          ]
+        ]
+      },
+      "volume": "209",
+      "page": "114366",
+      "article-number": "114366",
+      "author": [
+        {
+          "family": "Yao",
+          "given": "Yi"
+        },
+        {
+          "family": "Sullivan",
+          "given": "Timothy"
+        },
+        {
+          "family": "Yan",
+          "given": "Feng"
+        },
+        {
+          "family": "Gong",
+          "given": "Jiaqi"
+        },
+        {
+          "family": "Li",
+          "given": "Lin"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.mtla.2025.102375",
+      "title": [
+        "A catalogue of metallic glass-forming alloy systems"
+      ],
+      "container-title": [
+        "Materialia"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            3
+          ]
+        ]
+      },
+      "volume": "39",
+      "page": "102375",
+      "article-number": "102375",
+      "author": [
+        {
+          "family": "Xie",
+          "given": "Weijie"
+        },
+        {
+          "family": "Li",
+          "given": "Mingxing"
+        },
+        {
+          "family": "Sun",
+          "given": "Yitao"
+        },
+        {
+          "family": "Wang",
+          "given": "Chao"
+        },
+        {
+          "family": "Hu",
+          "given": "Liwei"
+        },
+        {
+          "family": "Liu",
+          "given": "Yanhui"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1088/1674-1056/ad8ec8",
+      "title": [
+        "Database of ternary amorphous alloys based on machine learning"
+      ],
+      "container-title": [
+        "Chinese Physics B"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            1
+          ]
+        ]
+      },
+      "volume": "34",
+      "issue": "1",
+      "page": "016101",
+      "author": [
+        {
+          "family": "Gong 巩",
+          "given": "Xuhe 旭菏"
+        },
+        {
+          "family": "Li 李",
+          "given": "Ran 然"
+        },
+        {
+          "family": "Xiao 肖",
+          "given": "Ruijuan 睿娟"
+        },
+        {
+          "family": "Zhang 张",
+          "given": "Tao 涛"
+        },
+        {
+          "family": "Li 李",
+          "given": "Hong 泓"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.jnoncrysol.2020.120194",
+      "title": [
+        "Ternary Co-W-B bulk metallic glasses with ultrahigh strength"
+      ],
+      "container-title": [
+        "Journal of Non-Crystalline Solids"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            9
+          ]
+        ]
+      },
+      "volume": "544",
+      "page": "120194",
+      "article-number": "120194",
+      "author": [
+        {
+          "family": "Lai",
+          "given": "Limin"
+        },
+        {
+          "family": "Ding",
+          "given": "Kailu"
+        },
+        {
+          "family": "Liu",
+          "given": "Tianhao"
+        },
+        {
+          "family": "Chen",
+          "given": "Yanxia"
+        },
+        {
+          "family": "Guo",
+          "given": "Shengfeng"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1038/s41598-017-03643-7",
+      "title": [
+        "Electron-band theory inspired design of magnesium–precious metal bulk metallic glasses with high thermal stability and extended ductility"
+      ],
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            6,
+            13
+          ]
+        ]
+      },
+      "volume": "7",
+      "issue": "1",
+      "article-number": "3400",
+      "author": [
+        {
+          "family": "Laws",
+          "given": "Kevin J."
+        },
+        {
+          "family": "Shamlaye",
+          "given": "Karl F."
+        },
+        {
+          "family": "Granata",
+          "given": "Davide"
+        },
+        {
+          "family": "Koloadin",
+          "given": "Leah S."
+        },
+        {
+          "family": "Löffler",
+          "given": "Jörg F."
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.actamat.2017.02.013",
+      "title": [
+        "Exceptionally broad bulk metallic glass formation in the Mg–Cu–Yb system"
+      ],
+      "container-title": [
+        "Acta Materialia"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            4
+          ]
+        ]
+      },
+      "volume": "128",
+      "page": "188-196",
+      "author": [
+        {
+          "family": "Shamlaye",
+          "given": "Karl F."
+        },
+        {
+          "family": "Laws",
+          "given": "Kevin J."
+        },
+        {
+          "family": "Löffler",
+          "given": "Jörg F."
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.intermet.2012.09.015",
+      "title": [
+        "Superior glass-forming ability and its correlation with density in Ce–Ga–Cu ternary bulk metallic glasses"
+      ],
+      "container-title": [
+        "Intermetallics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            1
+          ]
+        ]
+      },
+      "volume": "32",
+      "page": "1-5",
+      "author": [
+        {
+          "family": "Xu",
+          "given": "B.C."
+        },
+        {
+          "family": "Xue",
+          "given": "R.J."
+        },
+        {
+          "family": "Zhang",
+          "given": "B."
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.jmmm.2012.07.018",
+      "title": [
+        "Glass formation, magnetic properties and magnetocaloric effect of ternary Ho–Al–Co bulk metallic glass"
+      ],
+      "container-title": [
+        "Journal of Magnetism and Magnetic Materials"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            11
+          ]
+        ]
+      },
+      "volume": "324",
+      "issue": "23",
+      "page": "4064-4067",
+      "author": [
+        {
+          "family": "Zhang",
+          "given": "Huiyan"
+        },
+        {
+          "family": "Li",
+          "given": "Ran"
+        },
+        {
+          "family": "Ji",
+          "given": "Yunfei"
+        },
+        {
+          "family": "Liu",
+          "given": "Fanmao"
+        },
+        {
+          "family": "Luo",
+          "given": "Qiang"
+        },
+        {
+          "family": "Zhang",
+          "given": "Tao"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.intermet.2014.03.020",
+      "title": [
+        "Ternary La–Al–C bulk metallic glasses"
+      ],
+      "container-title": [
+        "Intermetallics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2014,
+            9
+          ]
+        ]
+      },
+      "volume": "52",
+      "page": "92-96",
+      "author": [
+        {
+          "family": "Zhang",
+          "given": "Leilei"
+        },
+        {
+          "family": "Li",
+          "given": "Ran"
+        },
+        {
+          "family": "Xu",
+          "given": "Tao"
+        },
+        {
+          "family": "Zhang",
+          "given": "Huiyan"
+        },
+        {
+          "family": "Zhang",
+          "given": "Tao"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/s1002-0071(12)60080-x",
+      "title": [
+        "Phase stability in high entropy alloys: Formation of solid-solution phase or amorphous phase"
+      ],
+      "container-title": [
+        "Progress in Natural Science: Materials International"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2011,
+            12
+          ]
+        ]
+      },
+      "volume": "21",
+      "issue": "6",
+      "page": "433-446",
+      "author": [
+        {
+          "family": "GUO",
+          "given": "Sheng"
+        },
+        {
+          "family": "LIU",
+          "given": "C.T."
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1038/s41524-021-00545-1",
+      "title": [
+        "Compositionally restricted attention-based network for materials property predictions"
+      ],
+      "container-title": [
+        "npj Computational Materials"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            5,
+            28
+          ]
+        ]
+      },
+      "volume": "7",
+      "issue": "1",
+      "article-number": "77",
+      "author": [
+        {
+          "family": "Wang",
+          "given": "Anthony Yu-Tung"
+        },
+        {
+          "family": "Kauwe",
+          "given": "Steven K."
+        },
+        {
+          "family": "Murdock",
+          "given": "Ryan J."
+        },
+        {
+          "family": "Sparks",
+          "given": "Taylor D."
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.commatsci.2021.110877",
+      "title": [
+        "Molecular dynamic characteristic temperatures for predicting metallic glass forming ability"
+      ],
+      "container-title": [
+        "Computational Materials Science"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            1
+          ]
+        ]
+      },
+      "volume": "201",
+      "page": "110877",
+      "article-number": "110877",
+      "author": [
+        {
+          "family": "Schultz",
+          "given": "Lane E."
+        },
+        {
+          "family": "Afflerbach",
+          "given": "Benjamin"
+        },
+        {
+          "family": "Szlufarska",
+          "given": "Izabela"
+        },
+        {
+          "family": "Morgan",
+          "given": "Dane"
+        }
+      ]
+    }
+  },
+  {
+    "message": {
+      "DOI": "10.1016/j.commatsci.2018.05.018",
+      "title": [
+        "Matminer: An open source toolkit for materials data mining"
+      ],
+      "container-title": [
+        "Computational Materials Science"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            9
+          ]
+        ]
+      },
+      "volume": "152",
+      "page": "60-69",
+      "author": [
+        {
+          "family": "Ward",
+          "given": "Logan"
+        },
+        {
+          "family": "Dunn",
+          "given": "Alexander"
+        },
+        {
+          "family": "Faghaninia",
+          "given": "Alireza"
+        },
+        {
+          "family": "Zimmermann",
+          "given": "Nils E.R."
+        },
+        {
+          "family": "Bajaj",
+          "given": "Saurabh"
+        },
+        {
+          "family": "Wang",
+          "given": "Qi"
+        },
+        {
+          "family": "Montoya",
+          "given": "Joseph"
+        },
+        {
+          "family": "Chen",
+          "given": "Jiming"
+        },
+        {
+          "family": "Bystrom",
+          "given": "Kyle"
+        },
+        {
+          "family": "Dylla",
+          "given": "Maxwell"
+        },
+        {
+          "family": "Chard",
+          "given": "Kyle"
+        },
+        {
+          "family": "Asta",
+          "given": "Mark"
+        },
+        {
+          "family": "Persson",
+          "given": "Kristin A."
+        },
+        {
+          "family": "Snyder",
+          "given": "G. Jeffrey"
+        },
+        {
+          "family": "Foster",
+          "given": "Ian"
+        },
+        {
+          "family": "Jain",
+          "given": "Anubhav"
+        }
+      ]
+    }
+  },
+  {
+    "data": {
+      "attributes": {
+        "titles": [
+          {
+            "title": "TRIADS: Tiny Recursive Information-Attention with Deep Supervision"
+          }
+        ],
+        "doi": "10.5281/zenodo.19200579",
+        "publicationYear": 2026
+      }
+    }
+  }
+]

@@ -1,0 +1,9 @@
+pair,role,file,url,file_sha256,lines,doi
+Al-Cu,base,COST507.tdb,https://www.opencalphad.com/databases/COST507.zip,80363e1de4aa1ee0750df28ef48e1524ef64b7988d6517649fff1c991e3ed641,G(LIQUID) 3077–3079,
+Al-Zr,base,COST507.tdb,https://www.opencalphad.com/databases/COST507.zip,80363e1de4aa1ee0750df28ef48e1524ef64b7988d6517649fff1c991e3ed641,G(LIQUID) 4529–4531,
+Cu-Ni,base,COST507.tdb,https://www.opencalphad.com/databases/COST507.zip,80363e1de4aa1ee0750df28ef48e1524ef64b7988d6517649fff1c991e3ed641,G(LIQUID) 5649–5650,
+Cu-Zr,base,COST507.tdb,https://www.opencalphad.com/databases/COST507.zip,80363e1de4aa1ee0750df28ef48e1524ef64b7988d6517649fff1c991e3ed641,G(LIQUID) 6089–6090,
+Al-Ni,base,AlNi-97Ans.tdb,https://orchid-project.org/data/databases/sgte-binary/AlNi-97Ans.tdb,476040576afa2e8201b123dccc8c9cff87c60278e953aa0a5b853ef7d71832f3,L(LIQUID) 183–187,10.1016/S0925-8388(96)02652-7
+Ni-Zr,base,NiZr-07Wan.tdb,https://orchid-project.org/data/databases/sgte-binary/NiZr-07Wan.tdb,6053b2b0640d1c27cff15fabe5b3e0e53c55e7364c9a7ddcc99049d1c05dc06c,"L(LIQUID), lines 160-164",10.1016/j.calphad.2007.07.001
+Cu-Zr,alt,CuZr-17Liu.tdb,https://orchid-project.org/data/databases/sgte-binary/CuZr-17Liu.tdb,a20ea8e5cf71f4585391417f83fd390890bdd9d9967f4c33645976e0b8571f8d,"L(LIQUID), lines 140-142",10.1007/s11669-017-0522-2
+Ni-Zr,alt,NiZr-94Gho-LB.tdb,https://orchid-project.org/data/databases/sgte-binary/NiZr-94Gho-LB.tdb,fd526703b674f014c9cb05a5861aaaeff8ef010f9100ceaa1878097908c91834,"L(LIQUID), lines 176-178",10.1557/JMR.1994.0598

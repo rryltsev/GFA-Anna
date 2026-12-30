@@ -1,0 +1,370 @@
+[
+ {
+  "run": 1,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 2.9341,
+  "xZr": 0.0842,
+  "H": -16.6
+ },
+ {
+  "run": 1,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 1.0688,
+  "xZr": 0.0827,
+  "H": -17.3
+ },
+ {
+  "run": 1,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 2.7552,
+  "xZr": 0.0869,
+  "H": -17.8
+ },
+ {
+  "run": 1,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 1.4974,
+  "xZr": 0.0912,
+  "H": -19.2
+ },
+ {
+  "run": 1,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 2.5728,
+  "xZr": 0.0974,
+  "H": -20.8
+ },
+ {
+  "run": 1,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 1.5829,
+  "xZr": 0.1035,
+  "H": -21.6
+ },
+ {
+  "run": 1,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 3.0567,
+  "xZr": 0.1096,
+  "H": -22.6
+ },
+ {
+  "run": 1,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 1.3209,
+  "xZr": 0.1154,
+  "H": -23.8
+ },
+ {
+  "run": 1,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 2.6325,
+  "xZr": 0.1195,
+  "H": -24.3
+ },
+ {
+  "run": 1,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 1.1718,
+  "xZr": 0.1238,
+  "H": -24.5
+ },
+ {
+  "run": 1,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 3.2169,
+  "xZr": 0.1272,
+  "H": -25.5
+ },
+ {
+  "run": 1,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 1.3242,
+  "xZr": 0.1302,
+  "H": -26.2
+ },
+ {
+  "run": 1,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 3.268,
+  "xZr": 0.1336,
+  "H": -26.6
+ },
+ {
+  "run": 1,
+  "element": "Zr",
+  "multiphase": true,
+  "mmol": 1.5193,
+  "xZr": 0.137,
+  "H": -28.3
+ },
+ {
+  "run": 1,
+  "element": "Ni",
+  "multiphase": true,
+  "mmol": 3.101,
+  "xZr": 0.1408,
+  "H": -32.8
+ },
+ {
+  "run": 2,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 2.222,
+  "xZr": 0.8102,
+  "H": -18.9
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 2.6819,
+  "xZr": 0.797,
+  "H": -20.7
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 2.9289,
+  "xZr": 0.7639,
+  "H": -23.7
+ },
+ {
+  "run": 2,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 1.9151,
+  "xZr": 0.7507,
+  "H": -23.7
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 2.9255,
+  "xZr": 0.7392,
+  "H": -25.2
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 3.3123,
+  "xZr": 0.7087,
+  "H": -26.9
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 3.3191,
+  "xZr": 0.6788,
+  "H": -29.0
+ },
+ {
+  "run": 2,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 2.0039,
+  "xZr": 0.6686,
+  "H": -27.8
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 3.7843,
+  "xZr": 0.6579,
+  "H": -29.2
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 3.7945,
+  "xZr": 0.6296,
+  "H": -32.4
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 3.7076,
+  "xZr": 0.6038,
+  "H": -36.2
+ },
+ {
+  "run": 2,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 1.4218,
+  "xZr": 0.5947,
+  "H": -36.9
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 3.803,
+  "xZr": 0.5863,
+  "H": -34.3
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 3.8797,
+  "xZr": 0.5639,
+  "H": -38.6
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 4.108,
+  "xZr": 0.5424,
+  "H": -37.7
+ },
+ {
+  "run": 2,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 1.9326,
+  "xZr": 0.536,
+  "H": -42.0
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 4.2546,
+  "xZr": 0.53,
+  "H": -40.5
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 4.4215,
+  "xZr": 0.51,
+  "H": -38.9
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 4.6362,
+  "xZr": 0.4908,
+  "H": -40.8
+ },
+ {
+  "run": 2,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 1.9951,
+  "xZr": 0.4854,
+  "H": -41.4
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 4.4624,
+  "xZr": 0.4811,
+  "H": -44.7
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 6.6212,
+  "xZr": 0.461,
+  "H": -40.9
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 6.3895,
+  "xZr": 0.4393,
+  "H": -47.9
+ },
+ {
+  "run": 2,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 1.8778,
+  "xZr": 0.4329,
+  "H": -41.4
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 6.1833,
+  "xZr": 0.4276,
+  "H": -43.3
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 5.5563,
+  "xZr": 0.4111,
+  "H": -43.9
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 5.8051,
+  "xZr": 0.3964,
+  "H": -42.4
+ },
+ {
+  "run": 2,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 2.2308,
+  "xZr": 0.3933,
+  "H": -43.2
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 6.5394,
+  "xZr": 0.3898,
+  "H": -47.4
+ },
+ {
+  "run": 2,
+  "element": "Ni",
+  "multiphase": false,
+  "mmol": 6.8973,
+  "xZr": 0.3747,
+  "H": -45.6
+ },
+ {
+  "run": 2,
+  "element": "Zr",
+  "multiphase": false,
+  "mmol": 2.3557,
+  "xZr": 0.3714,
+  "H": -47.6
+ }
+]

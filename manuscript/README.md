@@ -1,5 +1,7 @@
 # Рукопись и редакционные материалы
 
+**30 декабря добавлен [§ 2.3.4 о сравнении моделей на R9](R9/README.md)** с [файлом Word](../gfa_r9/GFA_R9_report_2.3.4.docx), [PDF](R9/GFA_R9_report_2.3.4.pdf) и кодом сборки. У раннего параграфа об области стеклования тот же номер. При включении в общую рукопись согласуйте нумерацию. [Новые материалы главы 1](../thermodynamics/UPDATE-2026-12-30.md) сохранены отдельно от текста главы.
+
 | Текст | Расчётная и редакционная основа |
 |---|---|
 | [Глава 1, DOCX](Maiorova_chapter_1.docx) | [Аудит](../thermodynamics/reports/Maiorova_ch1_audit.docx), [правки Миедемы и МИАР](../thermodynamics/reports/Maiorova_Miedema_MIAR_corrections.docx), [таблицы и код](../thermodynamics/README.md) |

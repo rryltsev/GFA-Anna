@@ -5,6 +5,9 @@ __pycache__/
 **/logs/
 **/results/*.lock
 *.npz
+!thermodynamics/CALPHAD/AlNiZr_1565K/results/grid240.npz
+manuscript/R9/report_rebuilt.docx
+manuscript/R9/*-test.png
 *.npy
 *.bin
 *.xyz

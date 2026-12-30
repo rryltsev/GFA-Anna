@@ -1,0 +1,586 @@
+[
+ {
+  "system": "Ag-Ga",
+  "x_second": 0.45,
+  "Hmix": -4.8,
+  "T_K": 900,
+  "review_ref": "[24]",
+  "article_row": 1
+ },
+ {
+  "system": "Ag-In",
+  "x_second": 0.3,
+  "Hmix": -4.8,
+  "T_K": 1000,
+  "review_ref": "[24]",
+  "article_row": 2
+ },
+ {
+  "system": "Ag-Sb",
+  "x_second": 0.2,
+  "Hmix": -8.0,
+  "T_K": 1100,
+  "review_ref": "[24]",
+  "article_row": 3
+ },
+ {
+  "system": "Al-Bi",
+  "x_second": 0.5,
+  "Hmix": 4.2,
+  "T_K": 1000,
+  "review_ref": "[24]",
+  "article_row": 4
+ },
+ {
+  "system": "Al-Ga",
+  "x_second": 0.5,
+  "Hmix": 0.7,
+  "T_K": 952,
+  "review_ref": "[24]",
+  "article_row": 5
+ },
+ {
+  "system": "Al-Li",
+  "x_second": 0.5,
+  "Hmix": -11.0,
+  "T_K": 879,
+  "review_ref": "[26]",
+  "article_row": 6
+ },
+ {
+  "system": "Al-Ni",
+  "x_second": 0.5,
+  "Hmix": -50.0,
+  "T_K": 1923,
+  "review_ref": "[27]",
+  "article_row": 7
+ },
+ {
+  "system": "Au-Ga",
+  "x_second": 0.67,
+  "Hmix": -18.2,
+  "T_K": 750,
+  "review_ref": "[24]",
+  "article_row": 8
+ },
+ {
+  "system": "Au-Ge",
+  "x_second": 0.28,
+  "Hmix": -6.0,
+  "T_K": 630,
+  "review_ref": "[28]",
+  "article_row": 9
+ },
+ {
+  "system": "Au-Ge",
+  "x_second": 0.25,
+  "Hmix": -5.8,
+  "T_K": 990,
+  "review_ref": "[24]",
+  "article_row": 10
+ },
+ {
+  "system": "Au-In",
+  "x_second": 0.67,
+  "Hmix": -17.9,
+  "T_K": 850,
+  "review_ref": "[24]",
+  "article_row": 11
+ },
+ {
+  "system": "Au-Pb",
+  "x_second": 0.45,
+  "Hmix": -2.0,
+  "T_K": 875,
+  "review_ref": "[24]",
+  "article_row": 12
+ },
+ {
+  "system": "Au-Sb",
+  "x_second": 0.67,
+  "Hmix": -3.3,
+  "T_K": 800,
+  "review_ref": "[24]",
+  "article_row": 13
+ },
+ {
+  "system": "Au-Si",
+  "x_second": 0.5,
+  "Hmix": -7.6,
+  "T_K": 1000,
+  "review_ref": "[24]",
+  "article_row": 14
+ },
+ {
+  "system": "Au-Sn",
+  "x_second": 0.5,
+  "Hmix": -12.3,
+  "T_K": 698,
+  "review_ref": "[29]",
+  "article_row": 15
+ },
+ {
+  "system": "Au-Sn",
+  "x_second": 0.65,
+  "Hmix": -9.1,
+  "T_K": 1070,
+  "review_ref": "[29]",
+  "article_row": 16
+ },
+ {
+  "system": "Au-Te",
+  "x_second": 0.67,
+  "Hmix": 4.0,
+  "T_K": 800,
+  "review_ref": "[24]",
+  "article_row": 17
+ },
+ {
+  "system": "Au-Tl",
+  "x_second": 0.45,
+  "Hmix": -1.1,
+  "T_K": 823,
+  "review_ref": "[24]",
+  "article_row": 18
+ },
+ {
+  "system": "Ba-Mg",
+  "x_second": 0.7,
+  "Hmix": -8.3,
+  "T_K": 1000,
+  "review_ref": "[24]",
+  "article_row": 19
+ },
+ {
+  "system": "Bi-Ga",
+  "x_second": 0.7,
+  "Hmix": 2.1,
+  "T_K": 550,
+  "review_ref": "[30]",
+  "article_row": 20
+ },
+ {
+  "system": "Bi-Ga",
+  "x_second": 0.5,
+  "Hmix": 2.5,
+  "T_K": 650,
+  "review_ref": "[30,31]",
+  "article_row": 21
+ },
+ {
+  "system": "Bi-Ga",
+  "x_second": 0.5,
+  "Hmix": 2.1,
+  "T_K": 700,
+  "review_ref": "[25,30]",
+  "article_row": 22
+ },
+ {
+  "system": "Bi-Pb",
+  "x_second": 0.5,
+  "Hmix": -1.1,
+  "T_K": 680,
+  "review_ref": "[24]",
+  "article_row": 23
+ },
+ {
+  "system": "Ca-Mg",
+  "x_second": 0.65,
+  "Hmix": -4.8,
+  "T_K": 1080,
+  "review_ref": "[23,32,33]",
+  "article_row": 24
+ },
+ {
+  "system": "Cd-Ga",
+  "x_second": 0.4,
+  "Hmix": 2.3,
+  "T_K": 610,
+  "review_ref": "[34,35]",
+  "article_row": 25
+ },
+ {
+  "system": "Cd-Pb",
+  "x_second": 0.5,
+  "Hmix": 2.6,
+  "T_K": 623,
+  "review_ref": "[24]",
+  "article_row": 26
+ },
+ {
+  "system": "Cd-Sb",
+  "x_second": 0.5,
+  "Hmix": -2.0,
+  "T_K": 640,
+  "review_ref": "[36]",
+  "article_row": 27
+ },
+ {
+  "system": "Cd-Sb",
+  "x_second": 0.5,
+  "Hmix": 0.2,
+  "T_K": 783,
+  "review_ref": "[24]",
+  "article_row": 28
+ },
+ {
+  "system": "Cd-Sn",
+  "x_second": 0.5,
+  "Hmix": 2.1,
+  "T_K": 675,
+  "review_ref": "[24]",
+  "article_row": 29
+ },
+ {
+  "system": "Ce-Cu",
+  "x_second": 0.67,
+  "Hmix": -17.5,
+  "T_K": 1850,
+  "review_ref": "[37,38]",
+  "article_row": 30
+ },
+ {
+  "system": "Ce-Mg",
+  "x_second": 0.8,
+  "Hmix": -11.1,
+  "T_K": 1050,
+  "review_ref": "[39]",
+  "article_row": 31
+ },
+ {
+  "system": "Cu-Ga",
+  "x_second": 0.45,
+  "Hmix": -12.6,
+  "T_K": 1050,
+  "review_ref": "[24]",
+  "article_row": 32
+ },
+ {
+  "system": "Cu-In",
+  "x_second": 0.25,
+  "Hmix": -6.9,
+  "T_K": 988,
+  "review_ref": "[40]",
+  "article_row": 33
+ },
+ {
+  "system": "Cu-In",
+  "x_second": 0.25,
+  "Hmix": -6.8,
+  "T_K": 1125,
+  "review_ref": "[24]",
+  "article_row": 34
+ },
+ {
+  "system": "Cu-Sb",
+  "x_second": 0.25,
+  "Hmix": -6.9,
+  "T_K": 1108,
+  "review_ref": "[17,31]",
+  "article_row": 35
+ },
+ {
+  "system": "Cu-Si",
+  "x_second": 0.25,
+  "Hmix": -15.0,
+  "T_K": 1281,
+  "review_ref": "[53]",
+  "article_row": 36
+ },
+ {
+  "system": "Cu-Sn",
+  "x_second": 0.2,
+  "Hmix": -5.6,
+  "T_K": 1250,
+  "review_ref": "[24]",
+  "article_row": 37
+ },
+ {
+  "system": "Cu-Te",
+  "x_second": 0.56,
+  "Hmix": -15.3,
+  "T_K": 870,
+  "review_ref": "[24]",
+  "article_row": 38
+ },
+ {
+  "system": "Cu-Ti",
+  "x_second": 0.4,
+  "Hmix": -3.5,
+  "T_K": 1500,
+  "review_ref": "[42]",
+  "article_row": 39
+ },
+ {
+  "system": "Cu-Zr",
+  "x_second": 0.5,
+  "Hmix": -16.0,
+  "T_K": 1500,
+  "review_ref": "[37]",
+  "article_row": 40
+ },
+ {
+  "system": "Ga-In",
+  "x_second": 0.5,
+  "Hmix": 1.1,
+  "T_K": 423,
+  "review_ref": "[24]",
+  "article_row": 41
+ },
+ {
+  "system": "Ga-Mg",
+  "x_second": 0.7,
+  "Hmix": -11.5,
+  "T_K": 972,
+  "review_ref": "[24]",
+  "article_row": 42
+ },
+ {
+  "system": "Ge-Te",
+  "x_second": 0.5,
+  "Hmix": -14.8,
+  "T_K": 990,
+  "review_ref": "[24]",
+  "article_row": 43
+ },
+ {
+  "system": "Hg-Na",
+  "x_second": 0.3,
+  "Hmix": -17.5,
+  "T_K": 633,
+  "review_ref": "[24]",
+  "article_row": 44
+ },
+ {
+  "system": "In-Na",
+  "x_second": 0.45,
+  "Hmix": -9.1,
+  "T_K": 750,
+  "review_ref": "[24]",
+  "article_row": 45
+ },
+ {
+  "system": "In-Sb",
+  "x_second": 0.33,
+  "Hmix": -3.2,
+  "T_K": 971,
+  "review_ref": "[41]",
+  "article_row": 46
+ },
+ {
+  "system": "In-Sb",
+  "x_second": 0.5,
+  "Hmix": -2.4,
+  "T_K": 1158,
+  "review_ref": "[41]",
+  "article_row": 47
+ },
+ {
+  "system": "In-Sb",
+  "x_second": 0.5,
+  "Hmix": -3.5,
+  "T_K": 923,
+  "review_ref": "[24]",
+  "article_row": 48
+ },
+ {
+  "system": "In-Sb",
+  "x_second": 0.5,
+  "Hmix": -9.1,
+  "T_K": 923,
+  "review_ref": "[24]",
+  "article_row": 49
+ },
+ {
+  "system": "In-Sn",
+  "x_second": 0.5,
+  "Hmix": -0.2,
+  "T_K": 700,
+  "review_ref": "[24]",
+  "article_row": 50
+ },
+ {
+  "system": "In-Sn",
+  "x_second": 0.5,
+  "Hmix": -0.2,
+  "T_K": 700,
+  "review_ref": "[24]",
+  "article_row": 51
+ },
+ {
+  "system": "K-Na",
+  "x_second": 0.67,
+  "Hmix": 0.7,
+  "T_K": 305,
+  "review_ref": "[24]",
+  "article_row": 52
+ },
+ {
+  "system": "Li-Mg",
+  "x_second": 0.5,
+  "Hmix": -3.3,
+  "T_K": 800,
+  "review_ref": "[24]",
+  "article_row": 53
+ },
+ {
+  "system": "Li-Sn",
+  "x_second": 0.25,
+  "Hmix": -37.0,
+  "T_K": 900,
+  "review_ref": "[43]",
+  "article_row": 54
+ },
+ {
+  "system": "Li-Sn",
+  "x_second": 0.25,
+  "Hmix": -34.0,
+  "T_K": 1200,
+  "review_ref": "[43]",
+  "article_row": 55
+ },
+ {
+  "system": "Mg-Pb",
+  "x_second": 0.35,
+  "Hmix": -9.5,
+  "T_K": 943,
+  "review_ref": "[45]",
+  "article_row": 56
+ },
+ {
+  "system": "Mg-Pb",
+  "x_second": 0.36,
+  "Hmix": -9.1,
+  "T_K": 1033,
+  "review_ref": "[45]",
+  "article_row": 57
+ },
+ {
+  "system": "Mg-Pb",
+  "x_second": 0.45,
+  "Hmix": -9.6,
+  "T_K": 1100,
+  "review_ref": "[24]",
+  "article_row": 58
+ },
+ {
+  "system": "Mg-Sn",
+  "x_second": 0.35,
+  "Hmix": -14.9,
+  "T_K": 1073,
+  "review_ref": "[44]",
+  "article_row": 59
+ },
+ {
+  "system": "Mg-Sn",
+  "x_second": 0.37,
+  "Hmix": -14.2,
+  "T_K": 1133,
+  "review_ref": "[44]",
+  "article_row": 60
+ },
+ {
+  "system": "Mg-Sn",
+  "x_second": 0.38,
+  "Hmix": -13.4,
+  "T_K": 1213,
+  "review_ref": "[44]",
+  "article_row": 61
+ },
+ {
+  "system": "Mg-Sn",
+  "x_second": 0.35,
+  "Hmix": -14.8,
+  "T_K": 1150,
+  "review_ref": "[24]",
+  "article_row": 62
+ },
+ {
+  "system": "Na-Sn",
+  "x_second": 0.75,
+  "Hmix": -14.7,
+  "T_K": 810,
+  "review_ref": "[24]",
+  "article_row": 63
+ },
+ {
+  "system": "Na-Sn",
+  "x_second": 0.5,
+  "Hmix": -20.7,
+  "T_K": 873,
+  "review_ref": "[24]",
+  "article_row": 64
+ },
+ {
+  "system": "Na-Tl",
+  "x_second": 0.5,
+  "Hmix": -11.7,
+  "T_K": 673,
+  "review_ref": "[24]",
+  "article_row": 65
+ },
+ {
+  "system": "Ni-Si",
+  "x_second": 0.38,
+  "Hmix": -67.0,
+  "T_K": 1575,
+  "review_ref": "[54]",
+  "article_row": 66
+ },
+ {
+  "system": "Ni-Zr",
+  "x_second": 0.74,
+  "Hmix": -24.0,
+  "T_K": 1261,
+  "review_ref": "[48]",
+  "article_row": 67
+ },
+ {
+  "system": "Pb-Sn",
+  "x_second": 0.5,
+  "Hmix": 1.4,
+  "T_K": 623,
+  "review_ref": "[24]",
+  "article_row": 68
+ },
+ {
+  "system": "Pd-Si",
+  "x_second": 0.3,
+  "Hmix": -70.0,
+  "T_K": 1600,
+  "review_ref": "[45]",
+  "article_row": 69
+ },
+ {
+  "system": "Sb-Sn",
+  "x_second": 0.5,
+  "Hmix": -1.3,
+  "T_K": 950,
+  "review_ref": "[46]",
+  "article_row": 70
+ },
+ {
+  "system": "Se-Tl",
+  "x_second": 0.6,
+  "Hmix": -32.6,
+  "T_K": 700,
+  "review_ref": "[24]",
+  "article_row": 71
+ },
+ {
+  "system": "Sn-Zn",
+  "x_second": 0.6,
+  "Hmix": 3.3,
+  "T_K": 923,
+  "review_ref": "[24]",
+  "article_row": 72
+ },
+ {
+  "system": "Sn-Zn",
+  "x_second": 0.5,
+  "Hmix": 3.4,
+  "T_K": 750,
+  "review_ref": "[24]",
+  "article_row": 73
+ }
+]
