@@ -1,0 +1,33 @@
+{
+  "version": "2026-12-30-CNZ-v3",
+  "queue": "MD_queue.csv",
+  "mode": "input_candidates_only",
+  "md_submitted": false,
+  "conditions": "Verify GRACE weights and liquid-state controls. Use actual species fractions. Reuse compatible results before submission.",
+  "reference_table": "MD_refs_v3.csv",
+  "source_tables": [
+    "FM/MD_210/tables/MD_106.csv",
+    "FM/MD_210/tables/MD_plus_2.csv",
+    "FM/MD_210/tables/MD_210.csv",
+    "FM/MD_210/tables/MD_all_521.csv",
+    "FM/MD_210/tables/pure_9.csv",
+    "CALPHAD/AlNiZr_1565K/results/AlNiZr_91.csv",
+    "CALPHAD/CuNiZr_1565K/results/CuNiZr_119.csv"
+  ],
+  "counts": {
+    "MD_queue.csv": 97,
+    "MD_210_phase_v3.csv": 210,
+    "MD_all_521_v3.csv": 521,
+    "MD_refs_v3.csv": 9,
+    "MD_deferred_9.csv": 9,
+    "MD_archive_first_22.csv": 22
+  },
+  "sha256": {
+    "MD_queue.csv": "8247af5281a502eaa18a118b342990466c8a1903596860ec776e2d230523a333",
+    "MD_210_phase_v3.csv": "e811897ba08bb272a6192dc1302b9de17a56a8a7280b690bc54bf98db3495e9a",
+    "MD_all_521_v3.csv": "e628fc012e4e2567ae673c94bfa8ad76bbf33da1362696c22811e643396bbfe0",
+    "MD_refs_v3.csv": "0bba56e1338bae66d24379b84e9180409c7323664f1df5be82b181f9c26293f9",
+    "MD_deferred_9.csv": "02e09e22f2b1dbdb5cecd0598fdd9bee8e76f7cd8927827a9d903f74fd8e17df",
+    "MD_archive_first_22.csv": "563a28c4924e363b89e3d6fc1174206b9ea00a9569b6f8c865d41f9fdf477b87"
+  }
+}
