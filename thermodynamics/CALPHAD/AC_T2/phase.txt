@@ -1,0 +1,30 @@
+group               status         
+archive             excluded_L_only    40
+                    unresolved         12
+cell800             excluded_L_only    62
+                    unresolved         25
+check1470           excluded_L_only    62
+                    unresolved         25
+check1490           excluded_L_only    55
+                    unresolved         32
+composition_review  excluded_L_only     6
+counterfactual      excluded_L_only    36
+                    unresolved         16
+pending_phase       excluded_L_only    62
+                    unresolved         25
+sensitivity         excluded_L_only    67
+                    unresolved         20
+dtype: int64 0.01582985511777224
+                            size          min          max
+test_phase status                                         
+Al2Zr      excluded_L_only    50 -2324.296150    -8.117309
+           unresolved          1   325.973948   325.973948
+tau2       unresolved          1  1659.917403  1659.917403
+tau3       excluded_L_only    12  -126.949806    -1.771759
+           unresolved          5   154.805503   918.994989
+tau6       unresolved         18   271.594979  6573.333994
+pending_phase    cell800          sensitivity    
+excluded_L_only  excluded_L_only  excluded_L_only    62
+unresolved       unresolved       unresolved         20
+                                  excluded_L_only     5
+Name: count, dtype: int64
