@@ -1,0 +1,33 @@
+{
+ "n_excluded": 762,
+ "n_screened": 772,
+ "systems": {
+  "Ag-Nb-Ni": {
+   "n": 4,
+   "n_exact": 1,
+   "n_bound": 3,
+   "n_sample": 0,
+   "strict_numeric_pairs": 0
+  },
+  "Cu-S-Zr": {
+   "n": 4,
+   "n_exact": 0,
+   "n_bound": 0,
+   "n_sample": 4,
+   "strict_numeric_pairs": 0
+  }
+ },
+ "sha256": {
+  "..\\..\\..\\round8\\mining\\excluded.txt": "4175d2950b5f05c6f00b3f0abd1c2ba37662d4f6528e0ced5cf1d69f904d6920",
+  "blocked.json": "ac5c992df68db5a4d136eb9f9eb4a78b4bbc7d21cc8c34440f2cf21d22625075",
+  "..\\..\\..\\round3\\transition\\Yuan11CN.pdf": "228c8c4a50b66f3a1e3335ad62f9eff97e8060cb138589d4dd96c9ae3da89a05",
+  "..\\..\\..\\round6\\transition\\NiSb_1.jpg": "36aa878946fcea65c763b695bc1e96d5491e4c4a89776336881c61412691635b",
+  "..\\..\\..\\round6\\transition\\NiSb_2.jpg": "c3bc6ca0257cfdecdfa813e561d8d7328d04a7d9d40f9c9f266cfcf7fffc6f7a",
+  "..\\..\\..\\round6\\transition\\thresholds.tsv": "37aa250ad80f5a1a733693f248db84d270f28f56eecf8e6b9931c5d887a4940f",
+  "Lu2009.pdf": "3aa4b9acc5430bbf11da6ebdd38623b73ee737d0f4ed43610c11c5b24f126c41",
+  "jiang1.jpg": "5024fd236d7450cf0e1530183d03df6f5f1d442b177e687055a7911f6328e202",
+  "jiang2.jpg": "20ee902769ba91687914142df0173cb73bc8c34629974f41e6bf1ded502c7061",
+  "jiang3.jpg": "f44c09bad483a5d1e0ae20d0e3ec5a04078be5c4503439564e34608740c36046",
+  "reserve.csv": "55ae2308ec4a7ed42a2840264dbcc0778650edcdcd8357e3c323c6bebe32520f"
+ }
+}

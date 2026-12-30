@@ -1,0 +1,12 @@
+{
+ "utc": "2026-12-29T00:25:54.061467+00:00",
+ "analysis": "All three previously known Al-Fe-Gd compositions (2/1/1 mm) of round8. No aggregate metric, no extension of strict cohort. Verify nearest-centre and rank invariance for all possible maps by balance only and evaluate the 773 K hypotheses separately for sensitivity. No adjustment for labels.",
+ "sha256": {
+  "round8/Резерв.csv": "85ba4600ea8c6d5259895dad60346679056807901d219d76d4dae9c496b96d50",
+  "round9/w11/gdplan.py": "b39bb7dee74f8c07b484164668ed34dcb68ba111f004d376fbfa6564d0b87260",
+  "round9/w11/lanthanides/gd.csv": "694619a134462233a09000cf435b1531d7627735d5887674800398f57156c2d8",
+  "round9/w11/mapplan.sha256": "cd7e4eefb6d8eeacbb346cb536408ed20cf8d4728ff8fd222f2ec09e83db96c5",
+  "round9/w11/phase/Gd773.csv": "23c220876352d325e31a8d3599867be284a101da0b92e093c82db6e40b5db563",
+  "round9/w11/phase/Gd773_options.csv": "901fc0bacd14a1589ef35fff2a75a1234415f977f6203d079f6c1f869fdab8d2"
+ }
+}

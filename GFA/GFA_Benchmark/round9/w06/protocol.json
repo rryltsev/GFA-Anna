@@ -1,0 +1,21 @@
+{
+ "utc": "2026-12-28T20:12:43.640854+00:00",
+ "design": "Retrospective, H fixed, f=0.15, Mg-Yb-Zn, R8 partial. Test Mg29Zn60Yb11 as alternative to Mg29Zn61Yb10 with and without Mg75Zn7Yb18. All single omissions from combined, pure vertices only and with YbZn only. Determine if the retained 1:1 binary phase alone suffices to certify a stable top prediction for the 16 patent examples regardless of other phases. Derive a conservative C envelope from the nearest phase inequality; partition Mg and Yb thresholds. Test attainability of bounds with all single hypothetical coordinates at 0.5 at.% intervals, with the R8 combined registry, labelled as theoretical only. No choices of physical phase coordinates based on accuracy. No claim of complete isotherm.",
+ "sha256": {
+  "round9/w06/geometry.py": "2ccaea16fbda80bba83853f550a8ddb69747997b4c8efa46c72302bda2311a2a",
+  "round9/w06/phase/amendments.csv": "a334644f05940db7c1b61966172debdf36cc75441f8610c9b950532749d940f6",
+  "round9/w06/phase/kur18s3si_p3.png": "2041f0a0e8bf7fb6b2802e1f399ccfada6aa3b4caf1924397c631c628c699d1a",
+  "round9/w06/phase/kur18s3si_p5.png": "0c25a1649c2c076d9bfed138a7d39b36ac139c0b89e8323f5c560d927f12f51a",
+  "round9/w06/phase/ybzn_source.png": "e05202f06bb623b4b70416c2acd36a7fa2558e309d6e7250d6d1df85bf5609d0",
+  "round7/partial/models.json": "ba0803f1cc46cb6b5ebbb6c92dd01cb3a2f06a94eed146d5ae0f6876b059d5dd",
+  "round9/w03/yb.py": "752a9e1a3960fbf2ff0fd492adc6788489fe066369b2ba05377e906113c3fde8",
+  "round9/w04/geometry.py": "016c1700ddd135874ab6c5cf02933f691248ceaabe3f5fd9294639fc5712410a",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "gfa_bench/metrics.py": "52720750ca2414bd7f61e7c1754220c6cd530e22a9b068f8d7acfc1710f3571a",
+  "round8/observations.csv": "301703effbae93ee1248f277876aef9df74481ccdbbb8bdb4cc9aca1f69bdcf1",
+  "round8/predictions.csv": "da76e20413fe21499a73e6704fdd8a48bacb209a0b77a7e54f8ec8f79c442d67",
+  "round8/phase_points.csv": "3ee0484e22071576726ba9c5e11a7e57a2b3c0c4d6f87d988ffb3356a92bc6ef",
+  "round8/phase_scores.csv": "1d6a50345b2ef5d1828d6672187fb580decfd9a448d9aff66a087167ae426921",
+  "round8/phase_centres.csv": "aac24070872b136bb2bc34e2f36050ee0d788df361fabf58cc88a85c55e88024"
+ }
+}

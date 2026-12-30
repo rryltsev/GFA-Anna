@@ -1,0 +1,21 @@
+{
+ "utc": "2026-12-28T20:24:25.412673+00:00",
+ "scope": "Sensitivity only. Cross the binary substitutions, K18 and all individual and mean Mg-rich spectra with the prior partial registry. Conditional deletion of Mg51Zn20, three vertices retained. Evaluate 5 GPa precipitates separately as hypothetical transfers, outside any isotherm. Compare the entirely separate stable points on the calculated 590 K diagram He et al. Fig 11a with and without binary YbZn and theoretical consequences of retaining only YbZn2 as an anchor. No experimental claim for calculated or constructed points.",
+ "sha256": {
+  "round9/w06/variants.py": "9d57c4d4a44ed14a6ed1f587ec4e87a460e54e31a3e658555c57e5ebd705370d",
+  "round9/w06/protocol.json": "ed9dee2a60c0a0beaf109a74a1d6e9b5bbb77825c528b3ba8e80e38c0d1815a0",
+  "round9/w06/centres.csv": "2f5bc51a7bb92faf81b3df64ed9354131c4fca3233c43609badefb2ed640ac21",
+  "round9/w06/scores.csv": "243d895fdb9faccb0b45652ff2da1af0d32d861dab5b3af4beb065c902e88086",
+  "round9/w06/phase/mat24.csv": "713388d51f040eed1d51029e4e239c6345dd81d2a0c04f9451b7923e11c38620",
+  "round9/w06/phase/mat24g2.jpg": "bf99de62273f18d61a1f8cd4161c33b471d0d1e65696300943c40ba5fd3f396e",
+  "round9/w06/phase/replacements.csv": "eaf9d84b9bc8ab6f8abc84fef8af76927f530d81104fcd5a1f5dbf6eb8a115b3",
+  "round9/w06/phase/high_pressure.csv": "e5dc864b8ecfd7b9ea434d3542a7e123e590d87fd9611c9047f4f7916030d99d",
+  "round9/w06/phase/he26g11.jpg": "990d1fff5225c6e8c92e16c0f964a09f00d22376c5c8a5ffd1df8eb991130fa5",
+  "round9/w06/phase/he26g12.jpg": "d652ae58595a0caedaa91677befb120d9a264f81a8dd3195030bcc9f35202085",
+  "round9/w06/phase/yb15a9.jpg": "73c97cb1b94188e358f14ceb18d0d10cbe856cb2514983126377c9971adeff94",
+  "round9/w06/phase/cod1523386.cif": "9b52fe522248ddf56d360d4f85d080186bd7cc03b06212a6320dfe02461bce53",
+  "round9/w06/phase/cod1523102.cif": "8181a513d0cc833344bab08228d0bf8f42d626526e840c89eab1424d6a7e4ae8",
+  "round9/w06/phase/cod1523827.cif": "5a96471108cfc4de2e6eb642663a37d0eaf23245e7b5f7a2bb847a8c7e3abe14",
+  "round9/w06/phase/cod2013036.cif": "7c73119f462e81c81c7942afbf49afc1a298739401b5272e5f515689697e1519"
+ }
+}

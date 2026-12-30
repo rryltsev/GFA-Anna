@@ -1,0 +1,13 @@
+﻿phase1,phase2,phase3,area_over_triangle
+La,AlLa3,La2Sb,1/12
+AlLa3,AlLa2,La2Sb,1/36
+AlLa2,Al4La5,La2Sb,1/27
+Al4La5,AlLa,La2Sb,1/54
+AlLa,Al2La,La5Sb3,1/16
+AlLa,La5Sb3,La2Sb,1/48
+Al2La,Al3La,LaSb,1/24
+Al2La,LaSb,La4Sb3,1/21
+Al2La,La4Sb3,La5Sb3,1/28
+Al3La,Al11La3,LaSb,1/56
+Al11La3,Al,LaSb,3/28
+Al,AlSb,LaSb,1/4

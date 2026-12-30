@@ -1,0 +1,44 @@
+{
+  "sources": {
+    "engine\\data\\inputs.json": "1bc4680cfc8f82febbade7d954b39555f461657aca7b7b06a6fc15b3a6c6ca89",
+    "engine\\data\\phases.csv": "0022504df0f7e3d6dd976c99fcd4b52bf17af9b154db318669f5c844e9526423",
+    "engine\\data\\included.csv": "a01eeb8a44b2a7c6b720b9315c15e1ead084524d478add2c47c459f545e2fb0f",
+    "reference\\shortlist.csv": "0d0d2f526aa0d30646768c1f43eab0f07575d3aec602e9bfb72275a46a53410d",
+    "reference\\comparison.csv": "60c6bf5e95f71ab83c7ba88361b3d3fbc68da3ef82feadc775cfc9b921dcf918"
+  },
+  "max_abs_fraction": {
+    "H": 4.977528389460417e-10,
+    "HE": 4.937494579859703e-10,
+    "HE15": 4.840768896841041e-10,
+    "W": 4.843574707980025e-10,
+    "W10": 4.91637536237377e-10
+  },
+  "max_balance_error": 9.43689570931383e-16,
+  "max_objective_error": 7.549516567451064e-15,
+  "max_abs_metric": {
+    "S": 0.0,
+    "C": 4.903855099769316e-13,
+    "d": 8.94067042622737e-11,
+    "J": 0.0,
+    "top": 4.761746552617296e-13,
+    "hit": 0.0,
+    "succ": 0.0,
+    "pairs": 0.0,
+    "N": 0.0,
+    "C_pool": 4.92605956026182e-13
+  },
+  "no_scores": [
+    "Hf-Cu-Ni",
+    "Sc-Co-Al"
+  ],
+  "max_order_TV": {
+    "C0peaks": 7.560618797697316e-12,
+    "H": 0.0,
+    "H15": 3.243899551752527e-07,
+    "HE": 0.0,
+    "HE15": 1.442622021841089e-07,
+    "W": 1.3877787807814457e-13,
+    "W10": 1.4016565685892601e-13
+  },
+  "passed": true
+}

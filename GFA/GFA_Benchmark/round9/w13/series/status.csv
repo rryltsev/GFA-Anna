@@ -1,0 +1,41 @@
+﻿target,url,locator,access,decision
+07 Nb-Ni-Sb,https://doi.org/10.1016/j.jallcom.2009.10.259,"pp. 513–516, Experimental, Results opening, Figs. 1–2","open sections, figures only","8 Sb loadings including 0. Only one imposed diameter for seven ternaries, no per-composition critical diameter in the visible text."
+07 Nb-Ni-Sb,https://www.sciencedirect.com/science/article/abs/pii/S0925838809022592,"Results, XRD on rod cross-sections",indexed text,"Copper mould suction, 3 mm. The opening list does not assign the two additional comparison ratios in Fig. 1."
+07 Nb-Ni-Sb,https://doi.org/10.1088/1742-6596/144/1/012052,"p. 2, §3, Figs. 1–2","PDF w03, new independent comparison","One Sb0.2 nominal at 3 mm, probable pattern reuse. No additional maximum."
+07 Nb-Ni-Sb,https://doi.org/10.1016/s1875-5372(13)60045-4,title and abstract,bibliographic,"Corrosion, Sb0.5. No new five-specimen sweep."
+07 Nb-Ni-Sb,https://doi.org/10.1109/INEC.2010.5425131,"INEC 2010, abstract",bibliographic,Sb0.5 crystallization only in visible record. Conference program endpoint returns HTML.
+07 Nb-Ni-Sb,https://www.mdpi.com/1996-1944/3/12/5320,ref. 46,publisher HTML search,"Reference to Zhang, not an independent experimental series."
+07 Nb-Ni-Sb,https://scholars.cityu.edu.hk/en/studentTheses/stability-of-ni-nb-based-and-zr-based-bulk-metallic-glasses-again/,"Junxia Lu, thesis, 2010","index only, HTTP 403 locally",Indexed abstract mentions Sb0.5. No full text for an upper bound.
+07 Nb-Ni-Sb,https://api.openaire.eu/search/publications?format=json&title=stability%20of%20Ni-Nb-based%20and%20Zr-based%20bulk%20metallic%20glasses,returned title,JSON,"False match Ni-Zr-Nb-Al, excluded."
+07 group,https://lbms03.cityu.edu.hk/theses/c_ftt/phd-ap-b46933086f.pdf,PDF pp. 6 and 72,PDF,Same group and apparatus context. Four Zr-based compositions with standard 3 mm rod diameter.
+07 group,https://lbms03.cityu.edu.hk/theses/abt/phd-mbe-b46909436a.pdf,PDF pp. 3–4,abstract PDF,"Zr-Cu-Al and binaries, no Ni-Nb-Sb."
+Ag-Nb-Ni,https://doi.org/10.3724/SP.J.1037.2011.00074,"Chinese paper, §3 and figures",prior full text w08,"Yuan with Y.M. Wang, basis 62.5 at.% Ni differs from Ni8Nb5. Existing 1 exact and 3 bounds."
+Ag-Nb-Ni,https://www.xueweilunwen.com/doc/1482634,Yuan Liang dissertation,index only,No accessible new diameter table.
+Ni-Ta-Ti,https://doi.org/10.2320/matertrans.47.2358,"pp. 2359–2360, §3, Figs. 3–6","PDF w06, new comparison",System-level dc below 1 mm. Fig. 3 is DSC on melt-spun material. Fig. 5 concerns quaternaries.
+Ni-Ta-Ti,https://doi.org/10.1016/j.msea.2007.11.003,"Fig. 1, Fig. 3, Fig. 4 and public abstract/sections",open figures only and indexed text,"Conditional reading. No symbol-to-composition assignment for Fig. 3 from image alone, Fig. 4 labels 4 and 6 elements."
+Ni-Ta-Ti,https://doi.org/10.2320/matertrans.44.2322,same hash as w06/ni/MT4403.pdf,PDF,Already read. Filename Arai03 is a working ID only. First author is Tao Zhang.
+Nb-Ni-V,https://fizmathim.com/issledovanie-struktury-svoystv-i-strukturno-fazovyh-prevrascheniy-pri-otzhige-amorfnyh-splavov-sistemy-ni-nb-v-ta,"A.V. Vagin, thesis summary, 1998, description of chapter 2",public transcription,18 cm is the Cu wheel diameter. Ribbons and flakes only.
+09 Ca-Mg-Ni,https://doi.org/10.1016/j.scriptamat.2014.06.002,"references, citations and coauthor search",bibliographic,No new table in linked works. Diverse secondary size annotations not assumed to be critical rod diameters.
+09 Ca-Mg-Ni,https://doi.org/10.1002/9781119274803.ch5,"TMS 2016, pp. 13–14",bibliographic,"Same authors, title, and pages. A single contribution for follow-up."
+09 Ca-Mg-Ni,https://doi.org/10.1007/978-3-319-48114-2_5,"TMS 2016, pp. 13–14",bibliographic,"Same authors, title, and pages. A single contribution for follow-up."
+09 Ca-Mg-Ni,https://www.pure.ed.ac.uk/ws/portalfiles/portal/477475594/NCM15_ESG15_SGT2024_programme_and_abstracts_-_esg_ncm_sgt2024-online-1.pdf,"NCM15 / ESG15, PDF p. 71, ref. 2",PDF,"Laws cited only. Different magnesium alloy families, ribbons."
+09 Ca-Mg-Ni,https://www.unsw.edu.au/science/our-schools/materials/engage-with-us/annual-reports,annual reports,university website,No additional ternary diameter data retrieved.
+Cu-Se-Zr,https://doi.org/10.1016/j.vacuum.2025.114373,references and citations,bibliographic,Two outgoing leads from cited-by. Gold melt or Nb microalloying. No new independent Se casting series.
+Cu-Zn-Zr,https://doi.org/10.1016/j.jallcom.2015.12.187,author profiles and citations,bibliographic,No new verified diameter limits. Related Zn rods already in round 8.
+Cu-Zn-Zr,https://doi.org/10.3390/met5042134,pp. 2136–2139,round8 control,Six sample diameters cannot fill the row of maxima.
+Indian theses,https://materials.iisc.ac.in/alumni-archive,"materials alumni, Biswas and Basu",institutional HTML,Targeted author and thesis search.
+Indian theses,https://iitbhu.ac.in/dept/met/people/mukhomet,"theses supervised, Singh and Kumar",institutional HTML,"Zr50Cu40Al10, excluded ternary, indentation."
+Indian theses,https://shodhganga.inflibnet.ac.in/simple-search?query=%22bulk+metallic+glasses%22,public catalogue search,challenge page,No thesis data used.
+Mg-Cu-RE,https://www.grafiati.com/en/literature-selections/bulk-zno/dissertation/,"Biswas, Tripti, entries 33–34",indexed abstract,"The same handle 2005/750 twice. Tg/Tl, Delta Tx, gamma, not a verified casting table."
+Mg-Cu-RE,https://etd.iisc.ac.in/handle/2005/750,IISc handle 2005/750,"HTTP 502, no full text",Thesis cannot be used as positive or negative evidence on missing measurements.
+Mg-Cu-RE,https://doi.org/10.1142/9789814261647_0012,"ch. 12, pp. 413–449","Crossref metadata, publisher page 403",Review and design context only. No candidate diameter series confirmed.
+Mg-Cu-Y,https://nopr.niscpr.res.in/bitstream/123456789/28984/1/IJEMS%2021%283%29%20259-264.pdf,"IJEMS 21 (2014) 259–264, PDF p. 5","indexed text only, HTTP 502 locally","One chemistry Mg65Cu25Y10, masked. No transfer from attempts at other diameters."
+Co-Fe-Ta-B-Cr-Si,https://nopr.niscpr.res.in/bitstream/123456789/27458/1/IJEMS%2021%281%29%20111-115.pdf,IJEMS 21 (2014) 111–115,"indexed text only, HTTP 502 locally",More than three elements.
+Cu-Pt-Zr,https://doi.org/10.2320/matertrans.MT-M2024007,"p. 723, §2",PDF,Numerical model. Ref. 6 checked separately.
+Cu-Pt-Zr,https://doi.org/10.2320/matertrans.43.1937,"p. 1944, §4.4, Figs. 15–16",PDF,"Ribbons for Pt, Pd and Au. Followed refs. 40–43."
+Zr-TM-Pd,https://doi.org/10.1557/JMR.2000.0186,abstract,publisher text,"TM Fe, Co or Cu. Melt-spun."
+Cu-Pd-Zr,https://doi.org/10.1016/S1359-6462(00)00375-4,title,bibliographic,Masked system.
+Cu-Ir-Zr,https://doi.org/10.2320/matertrans.42.1485,"p. 1485, §2","scanned PDF, visual reading",Ribbons. Diameter at introduction refers to other chemistry.
+Cu-Rh-Zr,https://doi.org/10.1088/0953-8984/13/35/102,abstract,publisher text,Single-roller melt spinning.
+Cu-Pt-Zr,https://doi.org/10.1088/0953-8984/23/17/175303,abstract,abstract,No explicit set of five critical diameters in the abstract.
+Nb-Ni-Ta,https://ars.els-cdn.com/content/image/1-s2.0-S0022309317303460-gr1.jpg,"Fig. 1a, pp. 452–455",publisher figure and text,Seven rods fixed diameter 2 mm. Correct DOI 10.1016/j.jnoncrysol.2017.07.004. Masked.

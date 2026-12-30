@@ -1,0 +1,35 @@
+{
+  "source": "vincent2012.pdf",
+  "sha256": "758b23b07be0741b4ad2695e89cba7a67b63df026fe11dd3724d238e8f3181be",
+  "method": "builtin_vlm",
+  "reason": "No working MinerU token. Rendered locally with pdftoppm and reviewed visually.",
+  "pages": 5,
+  "requested": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "processed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "missing_pages": [],
+  "scope": "Selected equations, parameters, contour figures, quantitative checks and references only. Not a full text transcription.",
+  "checks": "Signs, units, subscripts, source rows, figure labels, references and page order. Figures not digitized. Original compositions retained, variable notation expanded for Rao.",
+  "schema": "id, page (PDF, 1-based), printed, order, type, content. Optional key and csv, asset and caption_id. xywh1470 is crop in px at 1470 px long edge.",
+  "document": "document.md",
+  "blocks": "blocks.jsonl",
+  "figures": 6
+}

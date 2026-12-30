@@ -1,0 +1,21 @@
+﻿system,origin,reason,search_jsonl_and_1based_line,source_id,status
+Be-Cu-Zr,primary,"Не найден полный проверенный перечень равновесных соединений Be–Cu, Be–Zr и тройных фаз.",branch_H/phases/phase6/6,,unresolved
+Ag-P-Pt,primary,Не подтверждён полный набор фосфидов Pt–Ag–P. Патент на стекло не является фазовой оценкой.,branch_H/phases/phase6/4,,unresolved
+Cu-P-Pt,primary,Данных о фосфидах и кристаллизации отдельных сплавов недостаточно для всех трёх сторон и тройных фаз.,branch_H/phases/phase6/5,,unresolved
+Ni-P-Pt,primary,Сводные указатели Pt–Ni–P не дали проверяемого перечня кристаллических фаз во всей системе.,branch_H/phases/phase6/3,,unresolved
+Ag-Ca-Mg,primary,"На сечении 350 °C изучено 0–35 ат.% Ca. Найдены P1–P4, для P3 в доступном тексте нет состава.",branch_H/phases/phase3/7,10.1007/s11669-021-00926-5,structural_only
+Ag-Mg-Yb,primary,Только угол Mg-богатых сплавов по DSC и бинарным данным.,branch_H/phases/phase1/12,10.1038/s41598-017-03643-7,structural_only
+Ca-Mg-Pd,primary,Только угол Mg-богатых сплавов по DSC и бинарным данным.,branch_H/phases/phase1/14,10.1038/s41598-017-03643-7,unresolved
+Mg-Pd-Yb,primary,Только угол Mg-богатых сплавов по DSC и бинарным данным.,branch_H/phases/phase1/13,10.1038/s41598-017-03643-7,unresolved
+Cu-Mg-Yb,primary,"Публикация D описывает топологию предполагаемого ликвидуса на основе DSC, бинарных данных и аналогии с Ca. Независимой полной проверки тройных соединений нет.",branch_H/phases/phase3/9,10.1016/j.actamat.2017.02.013,structural_only
+Ce-Cu-Ga,primary,Изменение объёма при кристаллизации и свойства отдельных сплавов не задают все тройные фазы.,branch_H/phases/phase6/8,10.1016/j.intermet.2017.04.017,structural_only
+Cu-Ga-Zr,primary,Найденный указатель относится к неравновесным аморфным сплавам. Полной фазовой оценки металлидов не найдено.,branch_H/phases/phase6/7,https://www.researchgate.net/publication/315571664_Cu-Ga-Zr,structural_only
+Al-Co-Gd,thresholds,"Локальная таблица Zhou et al. 2007, T1 и выводы, p. 135, охватывает лишь ≤33,3 ат.% Gd при 1173 K. Пороговая серия имеет 51–56 ат.% Gd.",branch_H/phases/phase1/20,10.1016/j.jallcom.2006.04.061,unresolved
+C-Fe-P,thresholds,Проверенные указатели не дают полной самостоятельной сводки фосфидов и карбидов.,branch_H/phases/phase1/23,,unresolved
+Nb-Ni-Ta,thresholds,Не проверен полный перечень переменных тройных растворов.,branch_H/phases/phase1/24,,unresolved
+Ni-Sn-Ta,thresholds,Не найдена отдельная проверяемая сводка равновесных фаз.,branch_H/phases/phase6/2,,unresolved
+Ni-P-Pd,thresholds,Данные об аморфизации и кристаллизации отдельных образцов не задают полную диаграмму.,branch_H/phases/phase1/21,,unresolved
+Cu-P-Pd,thresholds,Проверяемого полного списка фосфидов не получено.,branch_H/phases/phase1/22,,unresolved
+Al-Co-Ho,round3,Фазы конкретного образца Ho36Co48Al16 не заменяют полной диаграммы. Справочник содержит пять позиций.,round3/phases/new1.jsonl + ho.jsonl,S0304885317338593,structural_only
+Ag-Mg-Y,round3,Сечения 400 °C и 500 °C опубликованы только для участка Y <50 ат.%. Справочник 2015 г. заведомо неполон.,round3/phases/new1.jsonl + ho.jsonl,10.1016/j.jallcom.2023.169312,structural_only
+B-Co-Er,round3,В справочнике 11 позиций. Полная совместная фазовая оценка при одной температуре не найдена.,round3/phases/new1.jsonl + ho.jsonl,ISBN 978-3-11-031113-6,structural_only

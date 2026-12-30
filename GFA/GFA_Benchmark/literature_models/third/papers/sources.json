@@ -1,0 +1,27 @@
+{
+  "1-s2.0-S0022309322004422-main.pdf": {
+    "sha256": "f0894955fd1601bd37eebb42a25d173577cfb53941f5463fad1d4266b80ffe9d",
+    "pages": 7,
+    "bytes": 2034945
+  },
+  "1-s2.0-S0022309326003133-main.pdf": {
+    "sha256": "fa20b0d8787f7521ab9dbcfd422a5387bdcb055a557976dc7d07da1c7ba08704",
+    "pages": 15,
+    "bytes": 9461145
+  },
+  "1-s2.0-S0966979506002937-main.pdf": {
+    "sha256": "2fc833a053301646699ba695a882154d1d198189aad03a3e074e88418f3f32d6",
+    "pages": 6,
+    "bytes": 690457
+  },
+  "ramakrishnarao2012.pdf": {
+    "sha256": "6853a56db4e3222f4ee53fe3fe489b369b3b4a91ac25be21cd0047af4f96450f",
+    "pages": 5,
+    "bytes": 278227
+  },
+  "vincent2012.pdf": {
+    "sha256": "758b23b07be0741b4ad2695e89cba7a67b63df026fe11dd3724d238e8f3181be",
+    "pages": 5,
+    "bytes": 894899
+  }
+}

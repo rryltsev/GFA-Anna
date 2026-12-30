@@ -1,0 +1,18 @@
+{
+ "utc": "2026-12-28T16:27:29.910974+00:00",
+ "purpose": "Structural sensitivity only. No inference of complete equilibrium section. Strict Al-Co-Ho rods, f=0.15. All 16 subsets, primary comparison all versus none. Also both structures with Ho powder XRD panels. Disclose any solver failures. No optimization.",
+ "sha256": {
+  "round9/ho.py": "8bb47453ccf1275f9025a4ba0a3a618e31a529a6f1a0038df4db54cdaf0b28c4",
+  "round9\\phase\\amendments.csv": "40cb77307df2794de1516561e39e57cf4358f460a0897bfbda20d6cc1d20f0f7",
+  "round6\\phases\\structural.csv": "c4738e2103965c31308709e394eee0701a005859696573cf11ae4273720c72f3",
+  "round8/manifest.json": "368efc9b5c9eee9f352696615d3591bb1760f3f33059de596e6e16bc448b73af",
+  "round8/observations.csv": "301703effbae93ee1248f277876aef9df74481ccdbbb8bdb4cc9aca1f69bdcf1",
+  "round8/predictions.csv": "da76e20413fe21499a73e6704fdd8a48bacb209a0b77a7e54f8ec8f79c442d67",
+  "round7/structural/models.json": "976d194ca9e4cb3ff959f859f04299c0af368ea8c5e496e3da9168147c12d92a",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "branch_H/method/hphase.py": "c6bc93d7a6d999ceacf7e637a2501dbc56ef9865b76c75fff98e049cb3199683",
+  "round9/phase/V1.jpg": "a82cafc9bfbae282a841169fc8a0fc7e503127525e982fdeb230ab0800096ddd",
+  "round9/phase/V2.jpg": "333e80bc5d034f56096dd9990bc172a18e83e55d3b3ed5f29ab25d67deab8433",
+  "round9/phase/V3.jpg": "71a835f3c6af8778f5e65ac1ee74b63a0757d406aa77e4be3731414f95a42339"
+ }
+}

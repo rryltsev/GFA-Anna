@@ -1,0 +1,14 @@
+formula,system,patent_row,patent_D_mm,patent_evidence,Li2019_F2d,Li2019_mm,Li2022_mm,decision
+Ir25Ni35Ta40,Ir-Ni-Ta,1,2,XRD Fig.1 §0039 up to 2,5,>=2,,patent upper phrasing ambiguous. Do not promote
+Ir30Ni30Ta40,Ir-Ni-Ta,2,2,XRD Fig.1,4,>=2,,shared composition
+Ir35Ni25Ta40,Ir-Ni-Ta,3,2,XRD Fig.1,2,2,,published critical diameter. Already R3
+Ir35Ni30Ta35,Ir-Ni-Ta,4,2,XRD Fig.1,,,,old patent
+Ir33Ni28Ta39,Ir-Ni-Ta,7,3,explicit critical size §0044 Fig.2 TEM SAED,3,3,,shared composition. Already R3
+Ir40Ni20Ta40,Ir-Ni-Ta,8,1,general protocol only,,,,old patent
+Ir35Ni30Nb35,Ir-Nb-Ni,10,1,general protocol only,,,,other chemistry and unspecified full glass fraction
+Ir20Ni40Ta40,Ir-Ni-Ta,25,2,general protocol only,7,>=2,,shared composition
+Ir25Ni40Ta35,Ir-Ni-Ta,,,,6,>=2,,already R3
+Ir10Ni55Ta35,Ir-Ni-Ta,,,,,,>4,new bound only
+Ir10Ni50Ta40,Ir-Ni-Ta,,,,,,>4,new bound only
+Ir20Co40Ta40,Co-Ir-Ta,,,,,,,main text cross-reference to SI Fig.10. No D read
+

@@ -1,0 +1,760 @@
+source,row,system,formula,original,label_mm,possible_proxy,retained_round8,present_registry
+ACS_Dmax,5406,Al-Co-Nd,Al25 Co20 Nd55,Nd55Al25Co20,2.0,False,False,True
+ACS_Dmax,5530,Al-Co-Lu,Al25 Co20 Lu55,Lu55Al25Co20,3.0,False,False,True
+ACS_Dmax,5534,Al-Co-Tb,Al25 Co20 Tb55,Tb55Al25Co20,3.0,False,False,True
+ACS_Dmax,5535,Al-Co-Tm,Al25 Co20 Tm55,Tm55Al25Co20,3.0,False,False,True
+ACS_Dmax,5537,Al-Co-Dy,Al25 Co20 Dy55,Dy55Al25Co20,3.0,False,False,True
+ACS_Dmax,5539,Al-Co-Ho,Al25 Co20 Ho55,Ho55Al25Co20,3.0,False,True,True
+ACS_Dmax,5622,Al-Co-Sm,Al25 Co20 Sm55,Sm55Al25Co20,4.0,False,False,True
+ACS_Dmax,5699,Al-Co-Pr,Al25 Co20 Pr55,Pr55Al25Co20,5.0,False,False,True
+ACS_CTTs,189,Al-Co-Pr,Al25 Co20 Pr55,Pr55Al25Co20,5.0,False,False,True
+ACS_CTTs,257,Al-Co-Sm,Al25 Co20 Sm55,Sm55Al25Co20,4.0,False,False,True
+ACS_CTTs,345,Al-Co-Lu,Al25 Co20 Lu55,Lu55Al25Co20,3.0,False,False,True
+ACS_CTTs,349,Al-Co-Tb,Al25 Co20 Tb55,Tb55Al25Co20,3.0,False,False,True
+ACS_CTTs,350,Al-Co-Tm,Al25 Co20 Tm55,Tm55Al25Co20,3.0,False,False,True
+ACS_CTTs,352,Al-Co-Dy,Al25 Co20 Dy55,Dy55Al25Co20,3.0,False,False,True
+ACS_CTTs,354,Al-Co-Ho,Al25 Co20 Ho55,Ho55Al25Co20,3.0,False,True,True
+ACS_CTTs,465,Al-Co-Nd,Al25 Co20 Nd55,Nd55Al25Co20,2.0,False,False,True
+R03,112,Al-Co-Nd,Al25 Co20 Nd55,Nd55Al25Co20,2.0,False,False,True
+R03,164,Al-Co-Tb,Al25 Co20 Tb55,Tb55Al25Co20,3.0,False,False,True
+R03,166,Al-Co-Dy,Al25 Co20 Dy55,Dy55Al25Co20,3.0,False,False,True
+R03,167,Al-Co-Ho,Al25 Co20 Ho55,Ho55Al25Co20,3.0,False,True,True
+R03,169,Al-Co-Tm,Al25 Co20 Tm55,Tm55Al25Co20,3.0,False,False,True
+R03,174,Al-Co-Lu,Al25 Co20 Lu55,Lu55Al25Co20,3.0,False,False,True
+R03,213,Al-Co-Sm,Al25 Co20 Sm55,Sm55Al25Co20,4.0,False,False,True
+R03,265,Al-Co-Pr,Al25 Co20 Pr55,Pr55Al25Co20,5.0,False,False,True
+R18,112,Al-Co-Nd,Al25 Co20 Nd55,Nd55Al25Co20,2.0,False,False,True
+R18,164,Al-Co-Tb,Al25 Co20 Tb55,Tb55Al25Co20,3.0,False,False,True
+R18,166,Al-Co-Dy,Al25 Co20 Dy55,Dy55Al25Co20,3.0,False,False,True
+R18,167,Al-Co-Ho,Al25 Co20 Ho55,Ho55Al25Co20,3.0,False,True,True
+R18,169,Al-Co-Tm,Al25 Co20 Tm55,Tm55Al25Co20,3.0,False,False,True
+R18,174,Al-Co-Lu,Al25 Co20 Lu55,Lu55Al25Co20,3.0,False,False,True
+R18,213,Al-Co-Sm,Al25 Co20 Sm55,Sm55Al25Co20,4.0,False,False,True
+R18,265,Al-Co-Pr,Al25 Co20 Pr55,Pr55Al25Co20,5.0,False,False,True
+R08_train,33,Al-Co-Dy,Al25 Co20 Dy55,"{""Al"": 0.25, ""Co"": 0.2, ""Dy"": 0.55}",3.0,False,False,True
+R08_train,313,Al-Co-Sm,Al25 Co20 Sm55,"{""Al"": 0.25, ""Co"": 0.2, ""Sm"": 0.55}",4.0,False,False,True
+R08_train,339,Al-Co-Nd,Al25 Co20 Nd55,"{""Al"": 0.25, ""Co"": 0.2, ""Nd"": 0.55}",2.0,False,False,True
+R08_train,652,Al-Co-Tm,Al25 Co20 Tm55,"{""Al"": 0.25, ""Co"": 0.2, ""Tm"": 0.55}",3.0,False,False,True
+R08_train,741,Al-Co-Pr,Al25 Co20 Pr55,"{""Al"": 0.25, ""Co"": 0.2, ""Pr"": 0.55}",5.0,False,False,True
+R08_test,22,Al-Co-Ho,Al25 Co20 Ho55,"{""Al"": 0.25, ""Co"": 0.2, ""Ho"": 0.55}",3.0,False,True,True
+R08_test,148,Al-Co-Lu,Al25 Co20 Lu55,"{""Al"": 0.25, ""Co"": 0.2, ""Lu"": 0.55}",3.0,False,False,True
+R08_test,197,Al-Co-Tb,Al25 Co20 Tb55,"{""Al"": 0.25, ""Co"": 0.2, ""Tb"": 0.55}",3.0,False,False,True
+R11,89,Al-Co-Nd,Al25 Co20 Nd55,"{""Al"": 0.25, ""Co"": 0.2, ""Nd"": 0.55}",2.0,False,False,True
+R11,129,Al-Co-Tb,Al25 Co20 Tb55,"{""Al"": 0.25, ""Co"": 0.2, ""Tb"": 0.55}",3.0,False,False,True
+R11,131,Al-Co-Dy,Al25 Co20 Dy55,"{""Al"": 0.25, ""Co"": 0.2, ""Dy"": 0.55}",3.0,False,False,True
+R11,132,Al-Co-Ho,Al25 Co20 Ho55,"{""Al"": 0.25, ""Co"": 0.2, ""Ho"": 0.55}",3.0,False,True,True
+R11,134,Al-Co-Tm,Al25 Co20 Tm55,"{""Al"": 0.25, ""Co"": 0.2, ""Tm"": 0.55}",3.0,False,False,True
+R11,139,Al-Co-Lu,Al25 Co20 Lu55,"{""Al"": 0.25, ""Co"": 0.2, ""Lu"": 0.55}",3.0,False,False,True
+R11,170,Al-Co-Sm,Al25 Co20 Sm55,"{""Al"": 0.25, ""Co"": 0.2, ""Sm"": 0.55}",4.0,False,False,True
+R11,209,Al-Co-Pr,Al25 Co20 Pr55,"{""Al"": 0.25, ""Co"": 0.2, ""Pr"": 0.55}",5.0,False,False,True
+R11,1747,Ce-Cu-Ga,Ce70 Cu26 Ga4,"{""Ce"": 0.7, ""Cu"": 0.26, ""Ga"": 0.04}",3.0,False,True,True
+R11,1748,Ce-Cu-Ga,Ce70 Cu24 Ga6,"{""Ce"": 0.7, ""Cu"": 0.24, ""Ga"": 0.06}",10.0,False,True,True
+R11,1749,Ce-Cu-Ga,Ce70 Cu20 Ga10,"{""Ce"": 0.7, ""Cu"": 0.2, ""Ga"": 0.1}",10.0,False,True,True
+R11,1750,Ce-Cu-Ga,Ce70 Cu18 Ga12,"{""Ce"": 0.7, ""Cu"": 0.18, ""Ga"": 0.12}",8.0,False,True,True
+R11,1751,Ce-Cu-Ga,Ce70 Cu15 Ga15,"{""Ce"": 0.7, ""Cu"": 0.15, ""Ga"": 0.15}",3.0,False,True,True
+R11,1845,Cu-Mg-Sm,Cu25 Mg65 Sm10,"{""Cu"": 0.25, ""Mg"": 0.65, ""Sm"": 0.1}",5.0,False,False,False
+R11,1946,Ni-P-Ta,Ni59.2 P2 Ta38.8,"{""Ni"": 0.592, ""P"": 0.02, ""Ta"": 0.388}",2.0,False,False,False
+R11,3839,Ag-Ce-Cu,Ag10 Ce10 Cu80,"{""Ag"": 0.1, ""Ce"": 0.1, ""Cu"": 0.8}",0.1,True,False,False
+R11,3840,Ag-Ce-Cu,Ag10 Ce6 Cu84,"{""Ag"": 0.1, ""Ce"": 0.06, ""Cu"": 0.84}",0.1,True,False,False
+R11,3849,Ag-Ce-Cu,Ag15 Ce6 Cu79,"{""Ag"": 0.15, ""Ce"": 0.06, ""Cu"": 0.79}",0.1,True,False,False
+R11,3853,Ag-Ce-Cu,Ag20 Ce10 Cu70,"{""Ag"": 0.2, ""Ce"": 0.1, ""Cu"": 0.7}",0.1,True,False,False
+R11,3854,Ag-Ce-Cu,Ag20 Ce6 Cu74,"{""Ag"": 0.2, ""Ce"": 0.06, ""Cu"": 0.74}",0.1,True,False,False
+R11,3862,Ag-Ce-Cu,Ag25 Ce6 Cu69,"{""Ag"": 0.25, ""Ce"": 0.06, ""Cu"": 0.69}",0.1,True,False,False
+R11,3868,Ag-Ce-Cu,Ag30 Ce10 Cu60,"{""Ag"": 0.3, ""Ce"": 0.1, ""Cu"": 0.6}",0.1,True,False,False
+R11,3869,Ag-Ce-Cu,Ag30 Ce6 Cu64,"{""Ag"": 0.3, ""Ce"": 0.06, ""Cu"": 0.64}",0.1,True,False,False
+R11,3878,Ag-Ce-Cu,Ag35 Ce4 Cu61,"{""Ag"": 0.35, ""Ce"": 0.04, ""Cu"": 0.61}",0.1,True,False,False
+R11,3879,Ag-Ce-Cu,Ag35 Ce5 Cu60,"{""Ag"": 0.35, ""Ce"": 0.05, ""Cu"": 0.6}",0.1,True,False,False
+R11,3880,Ag-Ce-Cu,Ag35 Ce6 Cu59,"{""Ag"": 0.35, ""Ce"": 0.06, ""Cu"": 0.59}",0.1,True,False,False
+R11,3882,Ag-Cu-Ge,Ag37.5 Cu37.5 Ge25,"{""Ag"": 0.375, ""Cu"": 0.375, ""Ge"": 0.25}",0.1,True,False,False
+R11,3883,Ag-Cu-Ge,Ag38.75 Cu38.75 Ge22.5,"{""Ag"": 0.3875, ""Cu"": 0.3875, ""Ge"": 0.225}",0.1,True,False,False
+R11,3888,Ag-Ce-Cu,Ag40 Ce10 Cu50,"{""Ag"": 0.4, ""Ce"": 0.1, ""Cu"": 0.5}",0.1,True,False,False
+R11,3889,Ag-Ce-Cu,Ag40 Ce3 Cu57,"{""Ag"": 0.4, ""Ce"": 0.03, ""Cu"": 0.57}",0.1,True,False,False
+R11,3890,Ag-Ce-Cu,Ag40 Ce4 Cu56,"{""Ag"": 0.4, ""Ce"": 0.04, ""Cu"": 0.56}",0.1,True,False,False
+R11,3891,Ag-Ce-Cu,Ag40 Ce5 Cu55,"{""Ag"": 0.4, ""Ce"": 0.05, ""Cu"": 0.55}",0.1,True,False,False
+R11,3892,Ag-Ce-Cu,Ag40 Ce8 Cu52,"{""Ag"": 0.4, ""Ce"": 0.08, ""Cu"": 0.52}",0.1,True,False,False
+R11,3893,Ag-Cu-Ge,Ag40 Cu40 Ge20,"{""Ag"": 0.4, ""Cu"": 0.4, ""Ge"": 0.2}",0.1,True,False,False
+R11,3899,Ag-Ce-Cu,Ag45 Ce3 Cu52,"{""Ag"": 0.45, ""Ce"": 0.03, ""Cu"": 0.52}",0.1,True,False,False
+R11,3900,Ag-Ce-Cu,Ag45 Ce4 Cu51,"{""Ag"": 0.45, ""Ce"": 0.04, ""Cu"": 0.51}",0.1,True,False,False
+R11,3901,Ag-Ce-Cu,Ag45 Ce5 Cu50,"{""Ag"": 0.45, ""Ce"": 0.05, ""Cu"": 0.5}",0.1,True,False,False
+R11,3905,Ag-Ce-Cu,Ag50 Ce10 Cu40,"{""Ag"": 0.5, ""Ce"": 0.1, ""Cu"": 0.4}",0.1,True,False,False
+R11,3906,Ag-Ce-Cu,Ag50 Ce3 Cu47,"{""Ag"": 0.5, ""Ce"": 0.03, ""Cu"": 0.47}",0.1,True,False,False
+R11,3907,Ag-Ce-Cu,Ag50 Ce4 Cu46,"{""Ag"": 0.5, ""Ce"": 0.04, ""Cu"": 0.46}",0.1,True,False,False
+R11,3908,Ag-Ce-Cu,Ag50 Ce5 Cu45,"{""Ag"": 0.5, ""Ce"": 0.05, ""Cu"": 0.45}",0.1,True,False,False
+R11,3910,Ag-Ce-Cu,Ag55 Ce5 Cu40,"{""Ag"": 0.55, ""Ce"": 0.05, ""Cu"": 0.4}",0.1,True,False,False
+R11,3911,Ag-Ce-Cu,Ag55 Ce6 Cu39,"{""Ag"": 0.55, ""Ce"": 0.06, ""Cu"": 0.39}",0.1,True,False,False
+R11,3912,Ag-Ce-Cu,Ag55 Ce8 Cu37,"{""Ag"": 0.55, ""Ce"": 0.08, ""Cu"": 0.37}",0.1,True,False,False
+R11,3928,Al-Ca-Ga,Al10 Ca60 Ga30,"{""Al"": 0.1, ""Ca"": 0.6, ""Ga"": 0.3}",0.1,True,False,False
+R11,3990,Al-Ga-Mg,Al12 Ga12 Mg76,"{""Al"": 0.12, ""Ga"": 0.12, ""Mg"": 0.76}",0.1,True,False,False
+R11,4016,Al-Mn-Zr,Al15 Mn15 Zr70,"{""Al"": 0.15, ""Mn"": 0.15, ""Zr"": 0.7}",0.1,True,False,False
+R11,4047,Al-Ga-Mg,Al18 Ga36 Mg46,"{""Al"": 0.18, ""Ga"": 0.36, ""Mg"": 0.46}",0.1,True,False,False
+R11,4054,Al-Fe-Tb,Al2.5 Fe65 Tb32.5,"{""Al"": 0.025, ""Fe"": 0.65, ""Tb"": 0.325}",0.1,True,False,False
+R11,4071,Al-Ca-Ga,Al20 Ca60 Ga20,"{""Al"": 0.2, ""Ca"": 0.6, ""Ga"": 0.2}",0.1,True,False,False
+R11,4111,Al-B-Tb,Al22.5 B10 Tb67.5,"{""Al"": 0.225, ""B"": 0.1, ""Tb"": 0.675}",0.1,True,False,False
+R11,4123,Al-Au-La,Al25 Au20 La55,"{""Al"": 0.25, ""Au"": 0.2, ""La"": 0.55}",0.1,True,False,False
+R11,4125,Al-Cr-La,Al25 Cr20 La55,"{""Al"": 0.25, ""Cr"": 0.2, ""La"": 0.55}",0.1,True,False,False
+R11,4139,Al-La-Mn,Al25 La55 Mn20,"{""Al"": 0.25, ""La"": 0.55, ""Mn"": 0.2}",0.1,True,False,False
+R11,4140,Al-La-Pt,Al25 La55 Pt20,"{""Al"": 0.25, ""La"": 0.55, ""Pt"": 0.2}",0.1,True,False,False
+R11,4141,Al-La-Zn,Al25 La55 Zn20,"{""Al"": 0.25, ""La"": 0.55, ""Zn"": 0.2}",0.1,True,False,False
+R11,4178,Al-Ca-Ga,Al30 Ca60 Ga10,"{""Al"": 0.3, ""Ca"": 0.6, ""Ga"": 0.1}",0.1,True,False,False
+R11,4210,Al-Fe-Gd,Al33.4 Fe33.3 Gd33.3,"{""Al"": 0.334, ""Fe"": 0.333, ""Gd"": 0.333}",0.1,True,False,False
+R11,4228,Al-Cr-Ge,Al38 Cr10 Ge52,"{""Al"": 0.38, ""Cr"": 0.1, ""Ge"": 0.52}",0.1,True,False,False
+R11,4242,Al-Co-Ge,Al42 Co10 Ge48,"{""Al"": 0.42, ""Co"": 0.1, ""Ge"": 0.48}",0.1,True,False,False
+R11,4243,Al-Fe-Ge,Al42 Fe10 Ge48,"{""Al"": 0.42, ""Fe"": 0.1, ""Ge"": 0.48}",0.1,True,False,False
+R11,4244,Al-Ge-Mn,Al42 Ge48 Mn10,"{""Al"": 0.42, ""Ge"": 0.48, ""Mn"": 0.1}",0.1,True,False,False
+R11,4270,Al-Ge-Mn,Al50 Ge40 Mn10,"{""Al"": 0.5, ""Ge"": 0.4, ""Mn"": 0.1}",0.1,True,False,False
+R11,4279,Al-Fe-Ge,Al52 Fe23 Ge25,"{""Al"": 0.52, ""Fe"": 0.23, ""Ge"": 0.25}",0.1,True,False,False
+R11,4308,Al-Co-Ge,Al57 Co18 Ge25,"{""Al"": 0.57, ""Co"": 0.18, ""Ge"": 0.25}",0.1,True,False,False
+R11,4309,Al-Ge-Mn,Al57 Ge25 Mn18,"{""Al"": 0.57, ""Ge"": 0.25, ""Mn"": 0.18}",0.1,True,False,False
+R11,4354,Al-Cr-Ge,Al60 Cr10 Ge30,"{""Al"": 0.6, ""Cr"": 0.1, ""Ge"": 0.3}",0.1,True,False,False
+R11,4359,Al-Ge-Mn,Al60 Ge30 Mn10,"{""Al"": 0.6, ""Ge"": 0.3, ""Mn"": 0.1}",0.1,True,False,False
+R11,4389,Al-Mo-Ni,Al65 Mo5 Ni30,"{""Al"": 0.65, ""Mo"": 0.05, ""Ni"": 0.3}",0.1,True,False,False
+R11,4408,Al-Co-Ge,Al69 Co6 Ge25,"{""Al"": 0.69, ""Co"": 0.06, ""Ge"": 0.25}",0.1,True,False,False
+R11,4409,Al-Fe-Ge,Al69 Fe6 Ge25,"{""Al"": 0.69, ""Fe"": 0.06, ""Ge"": 0.25}",0.1,True,False,False
+R11,4410,Al-Ge-Mn,Al69 Ge25 Mn6,"{""Al"": 0.69, ""Ge"": 0.25, ""Mn"": 0.06}",0.1,True,False,False
+R11,4422,Al-Fe-Tb,Al7.5 Fe61.7 Tb30.8,"{""Al"": 0.075, ""Fe"": 0.617, ""Tb"": 0.308}",0.1,True,False,False
+R11,4429,Al-Mo-Ni,Al70 Mo10 Ni20,"{""Al"": 0.7, ""Mo"": 0.1, ""Ni"": 0.2}",0.1,True,False,False
+R11,4430,Al-Mo-Ni,Al70 Mo5 Ni25,"{""Al"": 0.7, ""Mo"": 0.05, ""Ni"": 0.25}",0.1,True,False,False
+R11,4442,Al-Co-Si,Al71 Co4 Si25,"{""Al"": 0.71, ""Co"": 0.04, ""Si"": 0.25}",0.1,True,False,False
+R11,4448,Al-Ge-Mn,Al73 Ge17 Mn10,"{""Al"": 0.73, ""Ge"": 0.17, ""Mn"": 0.1}",0.1,True,False,False
+R11,4458,Al-Co-Si,Al75 Co10 Si15,"{""Al"": 0.75, ""Co"": 0.1, ""Si"": 0.15}",0.1,True,False,False
+R11,4461,Al-Fe-Ni,Al75 Fe14 Ni11,"{""Al"": 0.75, ""Fe"": 0.14, ""Ni"": 0.11}",0.1,True,False,False
+R11,4466,Al-Mo-Ni,Al75 Mo10 Ni15,"{""Al"": 0.75, ""Mo"": 0.1, ""Ni"": 0.15}",0.1,True,False,False
+R11,4467,Al-Mo-Ni,Al75 Mo5 Ni20,"{""Al"": 0.75, ""Mo"": 0.05, ""Ni"": 0.2}",0.1,True,False,False
+R11,4477,Al-Co-Ge,Al78 Co10 Ge12,"{""Al"": 0.78, ""Co"": 0.1, ""Ge"": 0.12}",0.1,True,False,False
+R11,4478,Al-Fe-Ge,Al78 Fe10 Ge12,"{""Al"": 0.78, ""Fe"": 0.1, ""Ge"": 0.12}",0.1,True,False,False
+R11,4503,Al-Mo-Ni,Al80 Mo5 Ni15,"{""Al"": 0.8, ""Mo"": 0.05, ""Ni"": 0.15}",0.1,True,False,False
+R11,4555,Al-Ca-Co,Al85 Ca10 Co5,"{""Al"": 0.85, ""Ca"": 0.1, ""Co"": 0.05}",0.1,True,False,False
+R11,4557,Al-Ca-Fe,Al85 Ca10 Fe5,"{""Al"": 0.85, ""Ca"": 0.1, ""Fe"": 0.05}",0.1,True,False,False
+R11,4562,Al-Ce-Cr,Al85 Ce10 Cr5,"{""Al"": 0.85, ""Ce"": 0.1, ""Cr"": 0.05}",0.1,True,False,False
+R11,4581,Al-La-Mo,Al85 La7.5 Mo7.5,"{""Al"": 0.85, ""La"": 0.075, ""Mo"": 0.075}",0.1,True,False,False
+R11,4582,Al-La-Nb,Al85 La7.5 Nb7.5,"{""Al"": 0.85, ""La"": 0.075, ""Nb"": 0.075}",0.1,True,False,False
+R11,4583,Al-La-Zr,Al85 La7.5 Zr7.5,"{""Al"": 0.85, ""La"": 0.075, ""Zr"": 0.075}",0.1,True,False,False
+R11,4584,Al-Mo-Ni,Al85 Mo3 Ni12,"{""Al"": 0.85, ""Mo"": 0.03, ""Ni"": 0.12}",0.1,True,False,False
+R11,4585,Al-Mo-Ni,Al85 Mo5 Ni10,"{""Al"": 0.85, ""Mo"": 0.05, ""Ni"": 0.1}",0.1,True,False,False
+R11,4598,Al-Mn-Ni,Al86.5 Mn1 Ni12.5,"{""Al"": 0.865, ""Mn"": 0.01, ""Ni"": 0.125}",0.1,True,False,False
+R11,4599,Al-Mn-Ni,Al86.5 Mn2 Ni11.5,"{""Al"": 0.865, ""Mn"": 0.02, ""Ni"": 0.115}",0.1,True,False,False
+R11,4600,Al-Fe-Ni,Al86.7 Fe1 Ni12.3,"{""Al"": 0.867, ""Fe"": 0.01, ""Ni"": 0.123}",0.1,True,False,False
+R11,4605,Al-Fe-Ni,Al86 Fe2 Ni12,"{""Al"": 0.86, ""Fe"": 0.02, ""Ni"": 0.12}",0.1,True,False,False
+R11,4606,Al-Fe-Ni,Al86 Fe3 Ni11,"{""Al"": 0.86, ""Fe"": 0.03, ""Ni"": 0.11}",0.1,True,False,False
+R11,4617,Al-Ca-Fe,Al87.5 Ca7.5 Fe5,"{""Al"": 0.875, ""Ca"": 0.075, ""Fe"": 0.05}",0.1,True,False,False
+R11,4619,Al-Fe-Ni,Al87.5 Fe0.5 Ni12,"{""Al"": 0.875, ""Fe"": 0.005, ""Ni"": 0.12}",0.1,True,False,False
+R11,4620,Al-Fe-Ni,Al87.5 Fe2 Ni10.5,"{""Al"": 0.875, ""Fe"": 0.02, ""Ni"": 0.105}",0.1,True,False,False
+R11,4621,Al-Fe-Ni,Al87.5 Fe3.5 Ni9,"{""Al"": 0.875, ""Fe"": 0.035, ""Ni"": 0.09}",0.1,True,False,False
+R11,4622,Al-Mn-Ni,Al87.5 Mn0.5 Ni12,"{""Al"": 0.875, ""Mn"": 0.005, ""Ni"": 0.12}",0.1,True,False,False
+R11,4623,Al-Ce-Cr,Al87 Ce10 Cr3,"{""Al"": 0.87, ""Ce"": 0.1, ""Cr"": 0.03}",0.1,True,False,False
+R11,4633,Al-Fe-Ni,Al87 Fe1 Ni12,"{""Al"": 0.87, ""Fe"": 0.01, ""Ni"": 0.12}",0.1,True,False,False
+R11,4634,Al-Fe-Ni,Al87 Fe3 Ni10,"{""Al"": 0.87, ""Fe"": 0.03, ""Ni"": 0.1}",0.1,True,False,False
+R11,4636,Al-Mn-Ni,Al87 Mn1 Ni12,"{""Al"": 0.87, ""Mn"": 0.01, ""Ni"": 0.12}",0.1,True,False,False
+R11,4637,Al-Mn-Ni,Al87 Mn2.5 Ni10.5,"{""Al"": 0.87, ""Mn"": 0.025, ""Ni"": 0.105}",0.1,True,False,False
+R11,4646,Al-Fe-Ni,Al88.5 Fe3 Ni8.5,"{""Al"": 0.885, ""Fe"": 0.03, ""Ni"": 0.085}",0.1,True,False,False
+R11,4652,Al-Ce-V,Al88 Ce10 V2,"{""Al"": 0.88, ""Ce"": 0.1, ""V"": 0.02}",0.1,True,False,False
+R11,4658,Al-Fe-Ni,Al88 Fe1 Ni11,"{""Al"": 0.88, ""Fe"": 0.01, ""Ni"": 0.11}",0.1,True,False,False
+R11,4659,Al-Fe-Ni,Al88 Fe3 Ni9,"{""Al"": 0.88, ""Fe"": 0.03, ""Ni"": 0.09}",0.1,True,False,False
+R11,4664,Al-Mn-Ni,Al88 Mn1 Ni11,"{""Al"": 0.88, ""Mn"": 0.01, ""Ni"": 0.11}",0.1,True,False,False
+R11,4665,Al-Mn-Ni,Al88 Mn2 Ni10,"{""Al"": 0.88, ""Mn"": 0.02, ""Ni"": 0.1}",0.1,True,False,False
+R11,4698,Al-Ga-Mg,Al8 Ga16 Mg76,"{""Al"": 0.08, ""Ga"": 0.16, ""Mg"": 0.76}",0.1,True,False,False
+R11,4702,Al-Ca-Fe,Al90 Ca7.5 Fe2.5,"{""Al"": 0.9, ""Ca"": 0.075, ""Fe"": 0.025}",0.1,True,False,False
+R11,4733,Au-B-Pr,Au18 B10 Pr72,"{""Au"": 0.18, ""B"": 0.1, ""Pr"": 0.72}",0.1,True,False,False
+R11,4734,Au-Cu-Mg,Au1 Cu29 Mg70,"{""Au"": 0.01, ""Cu"": 0.29, ""Mg"": 0.7}",0.1,True,False,False
+R11,4736,Au-B-Er,Au22.5 B10 Er67.5,"{""Au"": 0.225, ""B"": 0.1, ""Er"": 0.675}",0.1,True,False,False
+R11,4737,Au-B-Gd,Au22.5 B10 Gd67.5,"{""Au"": 0.225, ""B"": 0.1, ""Gd"": 0.675}",0.1,True,False,False
+R11,4738,Au-B-Pr,Au22.5 B10 Pr67.5,"{""Au"": 0.225, ""B"": 0.1, ""Pr"": 0.675}",0.1,True,False,False
+R11,4739,Au-Cu-La,Au22.75 Cu68.25 La9,"{""Au"": 0.2275, ""Cu"": 0.6825, ""La"": 0.09}",0.1,True,False,False
+R11,4744,Au-Cu-Mg,Au3 Cu27 Mg70,"{""Au"": 0.03, ""Cu"": 0.27, ""Mg"": 0.7}",0.1,True,False,False
+R11,4748,Au-Cu-La,Au44.5 Cu44.5 La11,"{""Au"": 0.445, ""Cu"": 0.445, ""La"": 0.11}",0.1,True,False,False
+R11,4749,Au-Cu-La,Au45.5 Cu45.5 La9,"{""Au"": 0.455, ""Cu"": 0.455, ""La"": 0.09}",0.1,True,False,False
+R11,4750,Au-Cu-La,Au45 Cu45 La10,"{""Au"": 0.45, ""Cu"": 0.45, ""La"": 0.1}",0.1,True,False,False
+R11,4757,Au-Pb-Sb,Au53.2 Pb27.5 Sb19.3,"{""Au"": 0.532, ""Pb"": 0.275, ""Sb"": 0.193}",0.1,True,False,False
+R11,4758,Au-Cu-La,Au54.6 Cu36.4 La9,"{""Au"": 0.546, ""Cu"": 0.364, ""La"": 0.09}",0.1,True,False,False
+R11,4759,Au-Pb-Sb,Au55 Pb22.5 Sb22.5,"{""Au"": 0.55, ""Pb"": 0.225, ""Sb"": 0.225}",0.1,True,False,False
+R11,4773,Au-Cu-Mg,Au9 Cu21 Mg70,"{""Au"": 0.09, ""Cu"": 0.21, ""Mg"": 0.7}",0.1,True,False,False
+R11,4777,B-Be-Fe,B10 Be20 Fe70,"{""B"": 0.1, ""Be"": 0.2, ""Fe"": 0.7}",0.1,True,False,False
+R11,4806,B-Fe-Ge,B10 Fe80 Ge10,"{""B"": 0.1, ""Fe"": 0.8, ""Ge"": 0.1}",0.1,True,False,False
+R11,4827,B-Ni-Zr,B10 Ni30 Zr60,"{""B"": 0.1, ""Ni"": 0.3, ""Zr"": 0.6}",0.1,True,False,False
+R11,4833,B-Si-W,B10 Si20 W70,"{""B"": 0.1, ""Si"": 0.2, ""W"": 0.7}",0.1,True,False,False
+R11,4835,B-Co-V,B11.25 Co63.75 V25,"{""B"": 0.1125, ""Co"": 0.6375, ""V"": 0.25}",0.1,True,False,False
+R11,4861,B-Co-V,B12.75 Co72.25 V15,"{""B"": 0.1275, ""Co"": 0.7225, ""V"": 0.15}",0.1,True,False,False
+R11,4883,B-Co-V,B12 Co68 V20,"{""B"": 0.12, ""Co"": 0.68, ""V"": 0.2}",0.1,True,False,False
+R11,4916,B-Fe-Ge,B12 Fe80 Ge8,"{""B"": 0.12, ""Fe"": 0.8, ""Ge"": 0.08}",0.1,True,False,False
+R11,4945,B-Co-V,B13.5 Co76.5 V10,"{""B"": 0.135, ""Co"": 0.765, ""V"": 0.1}",0.1,True,False,False
+R11,4960,B-Co-V,B14.25 Co80.75 V5,"{""B"": 0.1425, ""Co"": 0.8075, ""V"": 0.05}",0.1,True,False,False
+R11,5052,B-Fe-Ge,B15 Fe80 Ge5,"{""B"": 0.15, ""Fe"": 0.8, ""Ge"": 0.05}",0.1,True,False,False
+R11,5067,B-Fe-Sn,B16.5 Fe82 Sn1.5,"{""B"": 0.165, ""Fe"": 0.82, ""Sn"": 0.015}",0.1,True,False,False
+R11,5145,B-Fe-La,B16 Fe81 La3,"{""B"": 0.16, ""Fe"": 0.81, ""La"": 0.03}",0.1,True,False,False
+R11,5155,B-Ni-Zr,B16 Ni24 Zr60,"{""B"": 0.16, ""Ni"": 0.24, ""Zr"": 0.6}",0.1,True,False,False
+R11,5156,B-Ni-Zr,B16 Ni28 Zr56,"{""B"": 0.16, ""Ni"": 0.28, ""Zr"": 0.56}",0.1,True,False,False
+R11,5247,B-Ni-W,B17 Ni66.5 W16.5,"{""B"": 0.17, ""Ni"": 0.665, ""W"": 0.165}",0.1,True,False,False
+R11,5248,B-Ni-W,B17 Ni68.5 W14.5,"{""B"": 0.17, ""Ni"": 0.685, ""W"": 0.145}",0.1,True,False,False
+R11,5251,B-Ni-W,B17 Ni70.5 W12.5,"{""B"": 0.17, ""Ni"": 0.705, ""W"": 0.125}",0.1,True,False,False
+R11,5252,B-Ni-Ta,B17 Ni70 Ta13,"{""B"": 0.17, ""Ni"": 0.7, ""Ta"": 0.13}",0.1,True,False,False
+R11,5253,B-Ni-Ta,B17 Ni71 Ta12,"{""B"": 0.17, ""Ni"": 0.71, ""Ta"": 0.12}",0.1,True,False,False
+R11,5255,B-Ni-Ta,B17 Ni73 Ta10,"{""B"": 0.17, ""Ni"": 0.73, ""Ta"": 0.1}",0.1,True,False,False
+R11,5256,B-Ni-Zr,B17 Ni73 Zr10,"{""B"": 0.17, ""Ni"": 0.73, ""Zr"": 0.1}",0.1,True,False,False
+R11,5257,B-Ni-W,B17 Ni75 W8,"{""B"": 0.17, ""Ni"": 0.75, ""W"": 0.08}",0.1,True,False,False
+R11,5259,B-Ni-Zr,B17 Ni78 Zr5,"{""B"": 0.17, ""Ni"": 0.78, ""Zr"": 0.05}",0.1,True,False,False
+R11,5294,B-Fe-Ge,B18 Fe80 Ge2,"{""B"": 0.18, ""Fe"": 0.8, ""Ge"": 0.02}",0.1,True,False,False
+R11,5296,B-Fe-Pd,B18 Fe80 Pd2,"{""B"": 0.18, ""Fe"": 0.8, ""Pd"": 0.02}",0.1,True,False,False
+R11,5460,B-Mo-Rh,B20 Mo24 Rh56,"{""B"": 0.2, ""Mo"": 0.24, ""Rh"": 0.56}",0.1,True,False,False
+R11,5617,B-Ni-Zr,B2 Ni38 Zr60,"{""B"": 0.02, ""Ni"": 0.38, ""Zr"": 0.6}",0.1,True,False,False
+R11,5645,B-Co-Ni,B34 Co33 Ni33,"{""B"": 0.34, ""Co"": 0.33, ""Ni"": 0.33}",0.1,True,False,False
+R11,5678,B-Ni-Zr,B4 Ni36 Zr60,"{""B"": 0.04, ""Ni"": 0.36, ""Zr"": 0.6}",0.1,True,False,False
+R11,5679,B-Pd-Si,B4 Pd80 Si16,"{""B"": 0.04, ""Pd"": 0.8, ""Si"": 0.16}",0.1,True,False,False
+R11,5721,B-Ni-Zr,B6 Ni34 Zr60,"{""B"": 0.06, ""Ni"": 0.34, ""Zr"": 0.6}",0.1,True,False,False
+R11,5766,B-Ni-Zr,B8 Ni32 Zr60,"{""B"": 0.08, ""Ni"": 0.32, ""Zr"": 0.6}",0.1,True,False,False
+R11,5819,Be-Hf-Zr,Be43 Hf25 Zr32,"{""Be"": 0.43, ""Hf"": 0.25, ""Zr"": 0.32}",0.1,True,False,False
+R11,5820,Be-Hf-Zr,Be43 Hf54 Zr3,"{""Be"": 0.43, ""Hf"": 0.54, ""Zr"": 0.03}",0.1,True,False,False
+R11,5821,Be-Hf-Zr,Be43 Hf5 Zr52,"{""Be"": 0.43, ""Hf"": 0.05, ""Zr"": 0.52}",0.1,True,False,False
+R11,5832,C-Co-W,C12.5 Co72.5 W15,"{""C"": 0.125, ""Co"": 0.725, ""W"": 0.15}",0.1,True,False,False
+R11,5839,C-Ni-Si,C12.5 Ni65 Si22.5,"{""C"": 0.125, ""Ni"": 0.65, ""Si"": 0.225}",0.1,True,False,False
+R11,5840,C-Ni-Si,C12.5 Ni67.5 Si20,"{""C"": 0.125, ""Ni"": 0.675, ""Si"": 0.2}",0.1,True,False,False
+R11,5844,C-Co-W,C14 Co70 W16,"{""C"": 0.14, ""Co"": 0.7, ""W"": 0.16}",0.1,True,False,False
+R11,5845,C-Co-W,C14 Co72 W14,"{""C"": 0.14, ""Co"": 0.72, ""W"": 0.14}",0.1,True,False,False
+R11,5849,C-Co-W,C15 Co70 W15,"{""C"": 0.15, ""Co"": 0.7, ""W"": 0.15}",0.1,True,False,False
+R11,5855,C-Ni-Si,C15 Ni67.5 Si17.5,"{""C"": 0.15, ""Ni"": 0.675, ""Si"": 0.175}",0.1,True,False,False
+R11,5862,C-Co-W,C16 Co70 W14,"{""C"": 0.16, ""Co"": 0.7, ""W"": 0.14}",0.1,True,False,False
+R11,5864,C-Co-W,C16 Co72 W12,"{""C"": 0.16, ""Co"": 0.72, ""W"": 0.12}",0.1,True,False,False
+R11,5873,C-Ni-Si,C17.5 Ni67.5 Si15,"{""C"": 0.175, ""Ni"": 0.675, ""Si"": 0.15}",0.1,True,False,False
+R11,5888,C-Co-W,C18 Co70 W12,"{""C"": 0.18, ""Co"": 0.7, ""W"": 0.12}",0.1,True,False,False
+R11,5900,C-Nb-Si,C1 Nb80 Si19,"{""C"": 0.01, ""Nb"": 0.8, ""Si"": 0.19}",0.1,True,False,False
+R11,5936,C-Nb-Si,C2 Nb80 Si18,"{""C"": 0.02, ""Nb"": 0.8, ""Si"": 0.18}",0.1,True,False,False
+R11,5939,C-Nb-Si,C4 Nb80 Si16,"{""C"": 0.04, ""Nb"": 0.8, ""Si"": 0.16}",0.1,True,False,False
+R11,5948,C-Nb-Si,C6 Nb80 Si14,"{""C"": 0.06, ""Nb"": 0.8, ""Si"": 0.14}",0.1,True,False,False
+R11,5955,C-Nb-Si,C8 Nb80 Si12,"{""C"": 0.08, ""Nb"": 0.8, ""Si"": 0.12}",0.1,True,False,False
+R11,5972,Ca-Ga-Mg,Ca60 Ga10 Mg30,"{""Ca"": 0.6, ""Ga"": 0.1, ""Mg"": 0.3}",0.1,True,False,False
+R11,5973,Ca-Ga-Mg,Ca60 Ga20 Mg20,"{""Ca"": 0.6, ""Ga"": 0.2, ""Mg"": 0.2}",0.1,True,False,False
+R11,5974,Ca-Ga-Mg,Ca60 Ga30 Mg10,"{""Ca"": 0.6, ""Ga"": 0.3, ""Mg"": 0.1}",0.1,True,False,False
+R11,5975,Ca-Ga-Mg,Ca60 Ga5 Mg35,"{""Ca"": 0.6, ""Ga"": 0.05, ""Mg"": 0.35}",0.1,True,False,False
+R11,6001,Ce-Mg-Zn,Ce3 Mg85 Zn12,"{""Ce"": 0.03, ""Mg"": 0.85, ""Zn"": 0.12}",0.1,True,False,False
+R11,6009,Co-Pd-Si,Co1.7 Pd81.8 Si16.5,"{""Co"": 0.017, ""Pd"": 0.818, ""Si"": 0.165}",0.1,True,False,False
+R11,6011,Co-Mn-Zr,Co10 Mn80 Zr10,"{""Co"": 0.1, ""Mn"": 0.8, ""Zr"": 0.1}",0.1,True,False,False
+R11,6013,Co-Ni-Ta,Co10 Ni40 Ta50,"{""Co"": 0.1, ""Ni"": 0.4, ""Ta"": 0.5}",0.1,True,False,False
+R11,6014,Co-Pd-Si,Co10 Pd70 Si20,"{""Co"": 0.1, ""Pd"": 0.7, ""Si"": 0.2}",0.1,True,False,False
+R11,6015,Co-Pd-Si,Co10 Pd73.5 Si16.5,"{""Co"": 0.1, ""Pd"": 0.735, ""Si"": 0.165}",0.1,True,False,False
+R11,6016,Co-Pd-Si,Co12.5 Pd71 Si16.5,"{""Co"": 0.125, ""Pd"": 0.71, ""Si"": 0.165}",0.1,True,False,False
+R11,6018,Co-Pd-Si,Co15 Pd68.5 Si16.5,"{""Co"": 0.15, ""Pd"": 0.685, ""Si"": 0.165}",0.1,True,False,False
+R11,6023,Co-P-Zr,Co22 P11 Zr67,"{""Co"": 0.22, ""P"": 0.11, ""Zr"": 0.67}",0.1,True,False,False
+R11,6024,Co-Hf-Si,Co24 Hf67 Si9,"{""Co"": 0.24, ""Hf"": 0.67, ""Si"": 0.09}",0.1,True,False,False
+R11,6025,Co-Pd-Zr,Co25 Pd10 Zr65,"{""Co"": 0.25, ""Pd"": 0.1, ""Zr"": 0.65}",0.1,True,False,False
+R11,6027,Co-P-Zr,Co28 P5 Zr67,"{""Co"": 0.28, ""P"": 0.05, ""Zr"": 0.67}",0.1,True,False,False
+R11,6028,Co-Mn-Zr,Co2 Mn88 Zr10,"{""Co"": 0.02, ""Mn"": 0.88, ""Zr"": 0.1}",0.1,True,False,False
+R11,6036,Co-Hf-P,Co30 Hf67 P3,"{""Co"": 0.3, ""Hf"": 0.67, ""P"": 0.03}",0.1,True,False,False
+R11,6038,Co-Pd-Zr,Co30 Pd5 Zr65,"{""Co"": 0.3, ""Pd"": 0.05, ""Zr"": 0.65}",0.1,True,False,False
+R11,6043,Co-Pd-Zr,Co34 Pd1 Zr65,"{""Co"": 0.34, ""Pd"": 0.01, ""Zr"": 0.65}",0.1,True,False,False
+R11,6045,Co-Pd-Si,Co4.2 Pd79.3 Si16.5,"{""Co"": 0.042, ""Pd"": 0.793, ""Si"": 0.165}",0.1,True,False,False
+R11,6051,Co-Pd-Zr,Co54 Pd1 Zr45,"{""Co"": 0.54, ""Pd"": 0.01, ""Zr"": 0.45}",0.1,True,False,False
+R11,6052,Co-Mn-Zr,Co5 Mn85 Zr10,"{""Co"": 0.05, ""Mn"": 0.85, ""Zr"": 0.1}",0.1,True,False,False
+R11,6057,Co-Pd-Si,Co6.7 Pd76.8 Si16.5,"{""Co"": 0.067, ""Pd"": 0.768, ""Si"": 0.165}",0.1,True,False,False
+R11,6072,Co-Gd-Mo,Co70.6 Gd14 Mo15.4,"{""Co"": 0.706, ""Gd"": 0.14, ""Mo"": 0.154}",0.1,True,False,False
+R11,6073,Co-Cr-P,Co70 Cr10 P20,"{""Co"": 0.7, ""Cr"": 0.1, ""P"": 0.2}",0.1,True,False,False
+R11,6081,Co-Gd-Mo,Co72.8 Gd19.4 Mo7.8,"{""Co"": 0.728, ""Gd"": 0.194, ""Mo"": 0.078}",0.1,True,False,False
+R11,6086,Co-Gd-Mo,Co73 Gd12.9 Mo14.1,"{""Co"": 0.73, ""Gd"": 0.129, ""Mo"": 0.141}",0.1,True,False,False
+R11,6096,Co-Gd-Mo,Co75.6 Gd8.4 Mo16,"{""Co"": 0.756, ""Gd"": 0.084, ""Mo"": 0.16}",0.1,True,False,False
+R11,6188,Cr-Pd-Si,Cr0.5 Pd79.5 Si20,"{""Cr"": 0.005, ""Pd"": 0.795, ""Si"": 0.2}",0.1,True,False,False
+R11,6194,Cr-Si-Zr,Cr10 Si15 Zr75,"{""Cr"": 0.1, ""Si"": 0.15, ""Zr"": 0.75}",0.1,True,False,False
+R11,6206,Cr-Pd-Si,Cr1 Pd79 Si20,"{""Cr"": 0.01, ""Pd"": 0.79, ""Si"": 0.2}",0.1,True,False,False
+R11,6211,Cr-Si-Zr,Cr20 Si15 Zr65,"{""Cr"": 0.2, ""Si"": 0.15, ""Zr"": 0.65}",0.1,True,False,False
+R11,6221,Cr-Pd-Si,Cr2 Pd78 Si20,"{""Cr"": 0.02, ""Pd"": 0.78, ""Si"": 0.2}",0.1,True,False,False
+R11,6228,Cr-Pd-Si,Cr3 Pd77 Si20,"{""Cr"": 0.03, ""Pd"": 0.77, ""Si"": 0.2}",0.1,True,False,False
+R11,6233,Cr-Pd-Si,Cr4 Pd76 Si20,"{""Cr"": 0.04, ""Pd"": 0.76, ""Si"": 0.2}",0.1,True,False,False
+R11,6242,Cr-Pd-Si,Cr5 Pd75 Si20,"{""Cr"": 0.05, ""Pd"": 0.75, ""Si"": 0.2}",0.1,True,False,False
+R11,6246,Cr-Pd-Si,Cr6 Pd74 Si20,"{""Cr"": 0.06, ""Pd"": 0.74, ""Si"": 0.2}",0.1,True,False,False
+R11,6252,Cr-Pd-Si,Cr7 Pd73 Si20,"{""Cr"": 0.07, ""Pd"": 0.73, ""Si"": 0.2}",0.1,True,False,False
+R11,6545,Cu-P-Zr,Cu56 P2 Zr42,"{""Cu"": 0.56, ""P"": 0.02, ""Zr"": 0.42}",0.1,True,False,False
+R11,6586,Cu-Pb-Zn,Cu70 Pb1 Zn29,"{""Cu"": 0.7, ""Pb"": 0.01, ""Zn"": 0.29}",0.1,True,False,False
+R11,6598,Dy-Fe-Zr,Dy0.3 Fe89.7 Zr10,"{""Dy"": 0.003, ""Fe"": 0.897, ""Zr"": 0.1}",0.1,True,False,False
+R11,6599,Dy-Fe-Zr,Dy88 Fe2 Zr10,"{""Dy"": 0.88, ""Fe"": 0.02, ""Zr"": 0.1}",0.1,True,False,False
+R11,6600,Fe-Pd-Si,Fe1.7 Pd81.8 Si16.5,"{""Fe"": 0.017, ""Pd"": 0.818, ""Si"": 0.165}",0.1,True,False,False
+R11,6603,Fe-Pd-Si,Fe10 Pd73.5 Si16.5,"{""Fe"": 0.1, ""Pd"": 0.735, ""Si"": 0.165}",0.1,True,False,False
+R11,6605,Fe-Pd-Si,Fe12.5 Pd71 Si16.5,"{""Fe"": 0.125, ""Pd"": 0.71, ""Si"": 0.165}",0.1,True,False,False
+R11,6608,Fe-Pd-Si,Fe13 Pd67 Si20,"{""Fe"": 0.13, ""Pd"": 0.67, ""Si"": 0.2}",0.1,True,False,False
+R11,6621,Fe-Hf-Zr,Fe24 Hf15.2 Zr60.8,"{""Fe"": 0.24, ""Hf"": 0.152, ""Zr"": 0.608}",0.1,True,False,False
+R11,6622,Fe-Hf-Zr,Fe24 Hf22.8 Zr53.2,"{""Fe"": 0.24, ""Hf"": 0.228, ""Zr"": 0.532}",0.1,True,False,False
+R11,6623,Fe-Hf-Zr,Fe24 Hf34.2 Zr41.8,"{""Fe"": 0.24, ""Hf"": 0.342, ""Zr"": 0.418}",0.1,True,False,False
+R11,6624,Fe-Hf-Zr,Fe24 Hf7.6 Zr68.4,"{""Fe"": 0.24, ""Hf"": 0.076, ""Zr"": 0.684}",0.1,True,False,False
+R11,6627,Fe-Sc-Zr,Fe25 Sc37.5 Zr37.5,"{""Fe"": 0.25, ""Sc"": 0.375, ""Zr"": 0.375}",0.1,True,False,False
+R11,6628,Fe-Ir-Zr,Fe28 Ir2 Zr70,"{""Fe"": 0.28, ""Ir"": 0.02, ""Zr"": 0.7}",0.1,True,False,False
+R11,6629,Fe-Pd-Zr,Fe28 Pd2 Zr70,"{""Fe"": 0.28, ""Pd"": 0.02, ""Zr"": 0.7}",0.1,True,False,False
+R11,6630,Fe-Rh-Zr,Fe28 Rh2 Zr70,"{""Fe"": 0.28, ""Rh"": 0.02, ""Zr"": 0.7}",0.1,True,False,False
+R11,6631,Fe-Ru-Zr,Fe28 Ru2 Zr70,"{""Fe"": 0.28, ""Ru"": 0.02, ""Zr"": 0.7}",0.1,True,False,False
+R11,6643,Fe-Pd-Si,Fe4.2 Pd79.3 Si16.5,"{""Fe"": 0.042, ""Pd"": 0.793, ""Si"": 0.165}",0.1,True,False,False
+R11,6645,Fe-Pd-Si,Fe5.1 Pd78.1 Si16.8,"{""Fe"": 0.051, ""Pd"": 0.781, ""Si"": 0.168}",0.1,True,False,False
+R11,6651,Fe-Pd-Si,Fe6.7 Pd76.8 Si16.5,"{""Fe"": 0.067, ""Pd"": 0.768, ""Si"": 0.165}",0.1,True,False,False
+R11,6656,Fe-Mn-P,Fe68 Mn15 P17,"{""Fe"": 0.68, ""Mn"": 0.15, ""P"": 0.17}",0.1,True,False,False
+R11,6657,Fe-Mn-P,Fe71 Mn12 P17,"{""Fe"": 0.71, ""Mn"": 0.12, ""P"": 0.17}",0.1,True,False,False
+R11,6659,Fe-Mn-P,Fe74 Mn9 P17,"{""Fe"": 0.74, ""Mn"": 0.09, ""P"": 0.17}",0.1,True,False,False
+R11,6661,Fe-P-V,Fe74 P17 V9,"{""Fe"": 0.74, ""P"": 0.17, ""V"": 0.09}",0.1,True,False,False
+R11,6664,Fe-P-V,Fe76 P17 V7,"{""Fe"": 0.76, ""P"": 0.17, ""V"": 0.07}",0.1,True,False,False
+R11,6676,Fe-Mn-Zr,Fe82 Mn8 Zr10,"{""Fe"": 0.82, ""Mn"": 0.08, ""Zr"": 0.1}",0.1,True,False,False
+R11,6677,Fe-La-Zr,Fe84 La6 Zr10,"{""Fe"": 0.84, ""La"": 0.06, ""Zr"": 0.1}",0.1,True,False,False
+R11,6678,Fe-Pr-Zr,Fe84 Pr6 Zr10,"{""Fe"": 0.84, ""Pr"": 0.06, ""Zr"": 0.1}",0.1,True,False,False
+R11,6679,Fe-Mn-Zr,Fe86 Mn4 Zr10,"{""Fe"": 0.86, ""Mn"": 0.04, ""Zr"": 0.1}",0.1,True,False,False
+R11,6680,Fe-Gd-Zr,Fe88 Gd2 Zr10,"{""Fe"": 0.88, ""Gd"": 0.02, ""Zr"": 0.1}",0.1,True,False,False
+R11,6681,Fe-La-Zr,Fe88 La2 Zr10,"{""Fe"": 0.88, ""La"": 0.02, ""Zr"": 0.1}",0.1,True,False,False
+R11,6682,Fe-Mn-Zr,Fe88 Mn2 Zr10,"{""Fe"": 0.88, ""Mn"": 0.02, ""Zr"": 0.1}",0.1,True,False,False
+R11,6683,Fe-Gd-Zr,Fe89.7 Gd0.3 Zr10,"{""Fe"": 0.897, ""Gd"": 0.003, ""Zr"": 0.1}",0.1,True,False,False
+R11,6684,Fe-La-Zr,Fe89.7 La0.3 Zr10,"{""Fe"": 0.897, ""La"": 0.003, ""Zr"": 0.1}",0.1,True,False,False
+R11,6685,Fe-Pr-Zr,Fe89.7 Pr0.3 Zr10,"{""Fe"": 0.897, ""Pr"": 0.003, ""Zr"": 0.1}",0.1,True,False,False
+R11,6686,Fe-Ge-Zr,Fe89.91 Ge0.09 Zr10,"{""Fe"": 0.8991, ""Ge"": 0.0009, ""Zr"": 0.1}",0.1,True,False,False
+R11,6688,Fe-V-Zr,Fe89.91 V0.09 Zr10,"{""Fe"": 0.8991, ""V"": 0.0009, ""Zr"": 0.1}",0.1,True,False,False
+R11,6689,Fe-Ge-Zr,Fe89.946 Ge0.054 Zr10,"{""Fe"": 0.89946, ""Ge"": 0.00054, ""Zr"": 0.1}",0.1,True,False,False
+R11,6691,Fe-V-Zr,Fe89.946 V0.054 Zr10,"{""Fe"": 0.89946, ""V"": 0.00054, ""Zr"": 0.1}",0.1,True,False,False
+R11,6692,Fe-Ge-Zr,Fe89.964 Ge0.036 Zr10,"{""Fe"": 0.89964, ""Ge"": 0.00036, ""Zr"": 0.1}",0.1,True,False,False
+R11,6694,Fe-V-Zr,Fe89.964 V0.036 Zr10,"{""Fe"": 0.89964, ""V"": 0.00036, ""Zr"": 0.1}",0.1,True,False,False
+R11,6695,Fe-Ge-Zr,Fe89.982 Ge0.018 Zr10,"{""Fe"": 0.89982, ""Ge"": 0.00018, ""Zr"": 0.1}",0.1,True,False,False
+R11,6697,Fe-V-Zr,Fe89.982 V0.018 Zr10,"{""Fe"": 0.89982, ""V"": 0.00018, ""Zr"": 0.1}",0.1,True,False,False
+R11,6701,Ge-Mo-Zr,Ge15 Mo10 Zr75,"{""Ge"": 0.15, ""Mo"": 0.1, ""Zr"": 0.75}",0.1,True,False,False
+R11,6702,Ge-Mo-Zr,Ge15 Mo20 Zr65,"{""Ge"": 0.15, ""Mo"": 0.2, ""Zr"": 0.65}",0.1,True,False,False
+R11,6703,Ge-Nb-Zr,Ge15 Nb10 Zr75,"{""Ge"": 0.15, ""Nb"": 0.1, ""Zr"": 0.75}",0.1,True,False,False
+R11,6704,Ge-Nb-Zr,Ge15 Nb20 Zr65,"{""Ge"": 0.15, ""Nb"": 0.2, ""Zr"": 0.65}",0.1,True,False,False
+R11,6705,Ge-Nb-Zr,Ge15 Nb30 Zr55,"{""Ge"": 0.15, ""Nb"": 0.3, ""Zr"": 0.55}",0.1,True,False,False
+R11,6706,Ge-Nb-Zr,Ge15 Nb40 Zr45,"{""Ge"": 0.15, ""Nb"": 0.4, ""Zr"": 0.45}",0.1,True,False,False
+R11,6707,Ge-Nb-Zr,Ge15 Nb50 Zr35,"{""Ge"": 0.15, ""Nb"": 0.5, ""Zr"": 0.35}",0.1,True,False,False
+R11,6708,Ge-Nb-Zr,Ge15 Nb60 Zr25,"{""Ge"": 0.15, ""Nb"": 0.6, ""Zr"": 0.25}",0.1,True,False,False
+R11,6711,Ge-Ta-Zr,Ge15 Ta20 Zr65,"{""Ge"": 0.15, ""Ta"": 0.2, ""Zr"": 0.65}",0.1,True,False,False
+R11,6712,Ge-Ti-Zr,Ge15 Ti20 Zr65,"{""Ge"": 0.15, ""Ti"": 0.2, ""Zr"": 0.65}",0.1,True,False,False
+R11,6713,Ge-V-Zr,Ge15 V10 Zr75,"{""Ge"": 0.15, ""V"": 0.1, ""Zr"": 0.75}",0.1,True,False,False
+R11,6714,Ge-V-Zr,Ge15 V20 Zr65,"{""Ge"": 0.15, ""V"": 0.2, ""Zr"": 0.65}",0.1,True,False,False
+R11,6717,Ge-Pd-Si,Ge2 Pd84 Si14,"{""Ge"": 0.02, ""Pd"": 0.84, ""Si"": 0.14}",0.1,True,False,False
+R11,6719,Ge-Pd-Si,Ge3 Pd84 Si13,"{""Ge"": 0.03, ""Pd"": 0.84, ""Si"": 0.13}",0.1,True,False,False
+R11,6722,Ge-Pd-Si,Ge4 Pd84 Si12,"{""Ge"": 0.04, ""Pd"": 0.84, ""Si"": 0.12}",0.1,True,False,False
+R11,6723,Ge-Pd-Si,Ge7 Pd83 Si10,"{""Ge"": 0.07, ""Pd"": 0.83, ""Si"": 0.1}",0.1,True,False,False
+R11,6776,Hf-Ni-P,Hf67 Ni27 P6,"{""Hf"": 0.67, ""Ni"": 0.27, ""P"": 0.06}",0.1,True,False,False
+R11,6812,In-Mg-Zn,In6 Mg70 Zn24,"{""In"": 0.06, ""Mg"": 0.7, ""Zn"": 0.24}",0.1,True,False,False
+R11,6813,Ir-Nb-Ni,Ir1 Nb40 Ni59,"{""Ir"": 0.01, ""Nb"": 0.4, ""Ni"": 0.59}",0.1,True,False,False
+R11,6814,Ir-Ni-Ta,Ir1 Ni59 Ta40,"{""Ir"": 0.01, ""Ni"": 0.59, ""Ta"": 0.4}",0.1,True,False,False
+R11,6815,Ir-P-Pd,Ir40 P19 Pd41,"{""Ir"": 0.4, ""P"": 0.19, ""Pd"": 0.41}",0.1,True,False,False
+R11,6913,Mg-Sn-Zn,Mg70 Sn6 Zn24,"{""Mg"": 0.7, ""Sn"": 0.06, ""Zn"": 0.24}",0.1,True,False,False
+R11,6941,Mn-Pd-Si,Mn1 Pd79 Si20,"{""Mn"": 0.01, ""Pd"": 0.79, ""Si"": 0.2}",0.1,True,False,False
+R11,6944,Mn-Pd-Si,Mn2 Pd78 Si20,"{""Mn"": 0.02, ""Pd"": 0.78, ""Si"": 0.2}",0.1,True,False,False
+R11,6950,Mn-Pd-Si,Mn3 Pd77 Si20,"{""Mn"": 0.03, ""Pd"": 0.77, ""Si"": 0.2}",0.1,True,False,False
+R11,6951,Mn-Pd-Si,Mn4 Pd76 Si20,"{""Mn"": 0.04, ""Pd"": 0.76, ""Si"": 0.2}",0.1,True,False,False
+R11,6953,Mn-Pd-Si,Mn5 Pd75 Si20,"{""Mn"": 0.05, ""Pd"": 0.75, ""Si"": 0.2}",0.1,True,False,False
+R11,6954,Mn-Pd-Si,Mn6 Pd74 Si20,"{""Mn"": 0.06, ""Pd"": 0.74, ""Si"": 0.2}",0.1,True,False,False
+R11,6955,Mn-P-Si,Mn74 P13 Si13,"{""Mn"": 0.74, ""P"": 0.13, ""Si"": 0.13}",0.1,True,False,False
+R11,6956,Mn-P-Si,Mn74 P3 Si23,"{""Mn"": 0.74, ""P"": 0.03, ""Si"": 0.23}",0.1,True,False,False
+R11,6957,Mn-Pd-Si,Mn7 Pd73 Si20,"{""Mn"": 0.07, ""Pd"": 0.73, ""Si"": 0.2}",0.1,True,False,False
+R11,6964,Mo-P-Ru,Mo16 P20 Ru64,"{""Mo"": 0.16, ""P"": 0.2, ""Ru"": 0.64}",0.1,True,False,False
+R11,6969,Mo-P-Ru,Mo32 P20 Ru48,"{""Mo"": 0.32, ""P"": 0.2, ""Ru"": 0.48}",0.1,True,False,False
+R11,6970,Mo-P-Rh,Mo48 P20 Rh32,"{""Mo"": 0.48, ""P"": 0.2, ""Rh"": 0.32}",0.1,True,False,False
+R11,6971,Mo-P-Ru,Mo48 P20 Ru32,"{""Mo"": 0.48, ""P"": 0.2, ""Ru"": 0.32}",0.1,True,False,False
+R11,6975,Mo-P-Ru,Mo64 P20 Ru16,"{""Mo"": 0.64, ""P"": 0.2, ""Ru"": 0.16}",0.1,True,False,False
+R11,7000,Nb-Ni-Pt,Nb40 Ni57 Pt3,"{""Nb"": 0.4, ""Ni"": 0.57, ""Pt"": 0.03}",0.1,True,False,False
+R11,7002,Nb-Ni-Pt,Nb40 Ni59 Pt1,"{""Nb"": 0.4, ""Ni"": 0.59, ""Pt"": 0.01}",0.1,True,False,False
+R11,7019,Nb-Si-V,Nb60 Si20 V20,"{""Nb"": 0.6, ""Si"": 0.2, ""V"": 0.2}",0.1,True,False,False
+R11,7022,Nb-Si-V,Nb65 Si20 V15,"{""Nb"": 0.65, ""Si"": 0.2, ""V"": 0.15}",0.1,True,False,False
+R11,7027,Nb-Si-Ta,Nb70 Si20 Ta10,"{""Nb"": 0.7, ""Si"": 0.2, ""Ta"": 0.1}",0.1,True,False,False
+R11,7028,Nb-Si-V,Nb70 Si20 V10,"{""Nb"": 0.7, ""Si"": 0.2, ""V"": 0.1}",0.1,True,False,False
+R11,7029,Nb-Si-W,Nb70 Si20 W10,"{""Nb"": 0.7, ""Si"": 0.2, ""W"": 0.1}",0.1,True,False,False
+R11,7032,Nb-Si-Ta,Nb75 Si20 Ta5,"{""Nb"": 0.75, ""Si"": 0.2, ""Ta"": 0.05}",0.1,True,False,False
+R11,7033,Nb-Si-V,Nb75 Si20 V5,"{""Nb"": 0.75, ""Si"": 0.2, ""V"": 0.05}",0.1,True,False,False
+R11,7034,Nb-Si-W,Nb75 Si20 W5,"{""Nb"": 0.75, ""Si"": 0.2, ""W"": 0.05}",0.1,True,False,False
+R11,7054,Ni-P-Ti,Ni20 P20 Ti60,"{""Ni"": 0.2, ""P"": 0.2, ""Ti"": 0.6}",0.1,True,False,False
+R11,7064,Ni-P-Zr,Ni24 P1 Zr75,"{""Ni"": 0.24, ""P"": 0.01, ""Zr"": 0.75}",0.1,True,False,False
+R11,7067,Ni-P-Zr,Ni24 P2 Zr74,"{""Ni"": 0.24, ""P"": 0.02, ""Zr"": 0.74}",0.1,True,False,False
+R11,7068,Ni-P-Zr,Ni24 P4 Zr72,"{""Ni"": 0.24, ""P"": 0.04, ""Zr"": 0.72}",0.1,True,False,False
+R11,7069,Ni-P-Zr,Ni24 P6 Zr70,"{""Ni"": 0.24, ""P"": 0.06, ""Zr"": 0.7}",0.1,True,False,False
+R11,7070,Ni-P-Zr,Ni24 P8 Zr68,"{""Ni"": 0.24, ""P"": 0.08, ""Zr"": 0.68}",0.1,True,False,False
+R11,7147,Ni-P-Zr,Ni49 P2 Zr49,"{""Ni"": 0.49, ""P"": 0.02, ""Zr"": 0.49}",0.1,True,False,False
+R11,7161,Ni-Pd-Ta,Ni59 Pd1 Ta40,"{""Ni"": 0.59, ""Pd"": 0.01, ""Ta"": 0.4}",0.1,True,False,False
+R11,7163,Ni-Ru-Ta,Ni59 Ru1 Ta40,"{""Ni"": 0.59, ""Ru"": 0.01, ""Ta"": 0.4}",0.1,True,False,False
+R11,7169,Ni-P-Ta,Ni62 P18 Ta20,"{""Ni"": 0.62, ""P"": 0.18, ""Ta"": 0.2}",0.1,True,False,False
+R11,7173,Ni-P-Ti,Ni65 P20 Ti15,"{""Ni"": 0.65, ""P"": 0.2, ""Ti"": 0.15}",0.1,True,False,False
+R11,7174,Ni-P-Ta,Ni65 P5 Ta30,"{""Ni"": 0.65, ""P"": 0.05, ""Ta"": 0.3}",0.1,True,False,False
+R11,7175,Ni-P-Ti,Ni67 P20 Ti13,"{""Ni"": 0.67, ""P"": 0.2, ""Ti"": 0.13}",0.1,True,False,False
+R11,7176,Ni-P-Ti,Ni70 P20 Ti10,"{""Ni"": 0.7, ""P"": 0.2, ""Ti"": 0.1}",0.1,True,False,False
+R11,7177,Ni-P-Ta,Ni72 P18 Ta10,"{""Ni"": 0.72, ""P"": 0.18, ""Ta"": 0.1}",0.1,True,False,False
+R11,7179,Ni-P-W,Ni75 P18 W7,"{""Ni"": 0.75, ""P"": 0.18, ""W"": 0.07}",0.1,True,False,False
+R11,7180,Ni-P-Ti,Ni75 P20 Ti5,"{""Ni"": 0.75, ""P"": 0.2, ""Ti"": 0.05}",0.1,True,False,False
+R11,7181,Ni-P-Ta,Ni75 P5 Ta20,"{""Ni"": 0.75, ""P"": 0.05, ""Ta"": 0.2}",0.1,True,False,False
+R11,7182,Ni-P-Ti,Ni76 P20 Ti4,"{""Ni"": 0.76, ""P"": 0.2, ""Ti"": 0.04}",0.1,True,False,False
+R11,7183,Ni-P-W,Ni77 P18 W5,"{""Ni"": 0.77, ""P"": 0.18, ""W"": 0.05}",0.1,True,False,False
+R11,7184,Ni-P-Ti,Ni77 P20 Ti3,"{""Ni"": 0.77, ""P"": 0.2, ""Ti"": 0.03}",0.1,True,False,False
+R11,7186,Ni-P-W,Ni80 P18 W2,"{""Ni"": 0.8, ""P"": 0.18, ""W"": 0.02}",0.1,True,False,False
+R11,7187,Ni-P-Ta,Ni85 P5 Ta10,"{""Ni"": 0.85, ""P"": 0.05, ""Ta"": 0.1}",0.1,True,False,False
+R11,7189,P-Pd-Ti,P19 Pd61 Ti20,"{""P"": 0.19, ""Pd"": 0.61, ""Ti"": 0.2}",0.1,True,False,False
+R11,7190,P-Pd-Ti,P19 Pd65 Ti16,"{""P"": 0.19, ""Pd"": 0.65, ""Ti"": 0.16}",0.1,True,False,False
+R11,7191,P-Pd-Ti,P19 Pd73 Ti8,"{""P"": 0.19, ""Pd"": 0.73, ""Ti"": 0.08}",0.1,True,False,False
+R11,7192,P-Pd-Ti,P19 Pd79 Ti2,"{""P"": 0.19, ""Pd"": 0.79, ""Ti"": 0.02}",0.1,True,False,False
+R11,7193,Pd-Si-U,Pd58.8 Si20.6 U20.6,"{""Pd"": 0.588, ""Si"": 0.206, ""U"": 0.206}",0.1,True,False,False
+R11,7194,Pd-Rh-Si,Pd79.3 Rh4.2 Si16.5,"{""Pd"": 0.793, ""Rh"": 0.042, ""Si"": 0.165}",0.1,True,False,False
+R11,7195,Pd-Rh-Si,Pd81.8 Rh1.7 Si16.5,"{""Pd"": 0.818, ""Rh"": 0.017, ""Si"": 0.165}",0.1,True,False,False
+R11,7196,Ru-Si-Zr,Ru10 Si15 Zr75,"{""Ru"": 0.1, ""Si"": 0.15, ""Zr"": 0.75}",0.1,True,False,False
+R11,7201,Si-Ta-Ti,Si15 Ta10 Ti75,"{""Si"": 0.15, ""Ta"": 0.1, ""Ti"": 0.75}",0.1,True,False,False
+R11,7202,Si-Ta-Zr,Si15 Ta10 Zr75,"{""Si"": 0.15, ""Ta"": 0.1, ""Zr"": 0.75}",0.1,True,False,False
+R11,7203,Si-Ta-Ti,Si15 Ta20 Ti65,"{""Si"": 0.15, ""Ta"": 0.2, ""Ti"": 0.65}",0.1,True,False,False
+R11,7204,Si-Ta-Zr,Si15 Ta20 Zr65,"{""Si"": 0.15, ""Ta"": 0.2, ""Zr"": 0.65}",0.1,True,False,False
+R11,7205,Si-Ta-Ti,Si15 Ta30 Ti55,"{""Si"": 0.15, ""Ta"": 0.3, ""Ti"": 0.55}",0.1,True,False,False
+R11,7206,Si-Ta-Zr,Si15 Ta30 Zr55,"{""Si"": 0.15, ""Ta"": 0.3, ""Zr"": 0.55}",0.1,True,False,False
+R11,7207,Si-Ta-Ti,Si15 Ta40 Ti45,"{""Si"": 0.15, ""Ta"": 0.4, ""Ti"": 0.45}",0.1,True,False,False
+R11,7208,Si-Ta-Zr,Si15 Ta40 Zr45,"{""Si"": 0.15, ""Ta"": 0.4, ""Zr"": 0.45}",0.1,True,False,False
+R11,7233,Si-V-Zr,Si15 V10 Zr75,"{""Si"": 0.15, ""V"": 0.1, ""Zr"": 0.75}",0.1,True,False,False
+R11,7234,Si-V-Zr,Si15 V20 Zr65,"{""Si"": 0.15, ""V"": 0.2, ""Zr"": 0.65}",0.1,True,False,False
+R11,7235,Si-V-Zr,Si15 V30 Zr55,"{""Si"": 0.15, ""V"": 0.3, ""Zr"": 0.55}",0.1,True,False,False
+R11,7236,Si-V-Zr,Si15 V40 Zr45,"{""Si"": 0.15, ""V"": 0.4, ""Zr"": 0.45}",0.1,True,False,False
+R11,7237,Si-W-Zr,Si15 W10 Zr75,"{""Si"": 0.15, ""W"": 0.1, ""Zr"": 0.75}",0.1,True,False,False
+R17,619,Ce-Cu-Ga,Ce70 Cu26 Ga4,Ce70Ga4Cu26,3.0,False,True,True
+R17,620,Ce-Cu-Ga,Ce70 Cu24 Ga6,Ce70Ga6Cu24,10.0,False,True,True
+R17,621,Ce-Cu-Ga,Ce70 Cu20 Ga10,Ce70Ga10Cu20,10.0,False,True,True
+R17,622,Ce-Cu-Ga,Ce70 Cu18 Ga12,Ce70Ga12Cu18,8.0,False,True,True
+R17,623,Ce-Cu-Ga,Ce70 Cu15 Ga15,Ce70Ga15Cu15,3.0,False,True,True
+R21,251,Cu-Mg-Sm,Cu25 Mg65 Sm10,Mg65 Cu25 Sm10,5.0,False,False,False
+R21,253,Al-Co-Pr,Al25 Co20 Pr55,Pr55 Al25 Co20,5.0,False,False,True
+R21,348,Al-Co-Sm,Al25 Co20 Sm55,Sm55 Al25 Co20,4.0,False,False,True
+R21,462,Al-Co-Ho,Al25 Co20 Ho55,Ho55 Al25 Co20,3.0,False,True,True
+R21,476,Al-Co-Dy,Al25 Co20 Dy55,Dy55 Al25 Co20,3.0,False,False,True
+R21,496,Al-Co-Tb,Al25 Co20 Tb55,Tb55 Al25 Co20,3.0,False,False,True
+R21,499,Al-C-La,Al32.5 C10 La57.5,La57.5 Al32.5 C10,3.0,False,True,False
+R21,501,Al-C-La,Al30 C10 La60,La60 Al30 C10,3.0,False,True,False
+R21,502,Al-C-La,Al27.5 C10 La62.5,La62.5 Al27.5 C10,3.0,False,True,False
+R21,510,Mg-Sr-Zn,Mg18 Sr60 Zn22,Sr60 Mg18 Zn22,3.0,False,False,False
+R21,587,Co-Ni-Ta,Co18 Ni40 Ta42,Ta42 Ni40 Co18,2.0,False,False,False
+R21,650,Al-Co-Nd,Al25 Co20 Nd55,Nd55 Al25 Co20,2.0,False,False,True
+R21,662,Mg-Yb-Zn,Mg17.5 Yb62.5 Zn20,Yb62.5 Zn20 Mg17.5,2.0,False,True,False
+R21,674,Al-C-La,Al25 C10 La65,La65 Al25 C10,2.0,False,True,False
+R21,677,Al-C-La,Al22.5 C10 La67.5,La67.5 Al22.5 C10,2.0,False,True,False
+R21,815,Mg-Yb-Zn,Mg10 Yb70 Zn20,Yb70 Zn20 Mg10,1.0,False,True,False
+R21,875,Ir-P-Pd,Ir40 P19 Pd41,Ir40 P19 Pd41,0.2,True,False,False
+R21,876,Mo-P-Ru,Mo16 P20 Ru64,Mo16 P20 Ru64,0.2,True,False,False
+R21,877,Mo-P-Ru,Mo32 P20 Ru48,Mo32 P20 Ru48,0.2,True,False,False
+R21,878,Mo-P-Rh,Mo48 P20 Rh32,Mo48 P20 Rh32,0.2,True,False,False
+R21,879,Mo-P-Ru,Mo48 P20 Ru32,Mo48 P20 Ru32,0.2,True,False,False
+R21,880,Mo-P-Ru,Mo64 P20 Ru16,Mo64 P20 Ru16,0.2,True,False,False
+R21,881,Au-Pb-Sb,Au53.2 Pb27.5 Sb19.3,Au53.2 Pb27.5 Sb19.3,0.2,True,False,False
+R21,882,Au-Pb-Sb,Au55 Pb22.5 Sb22.5,Au55 Pb22.5 Sb22.5,0.2,True,False,False
+R21,884,B-Mo-Rh,B20 Mo24 Rh56,B20 Mo24 Rh56,0.2,True,False,False
+R21,965,B-Ni-W,B17 Ni66.5 W16.5,B17 Ni66.5 W16.5,0.2,True,False,False
+R21,974,B-Ni-W,B17 Ni68.5 W14.5,B17 Ni68.5 W14.5,0.2,True,False,False
+R21,980,B-Ni-W,B17 Ni70.5 W12.5,B17 Ni70.5 W12.5,0.2,True,False,False
+R21,988,Ni-P-W,Ni75 P18 W7,Ni75 P18 W7,0.2,True,False,False
+R21,990,B-Ni-W,B17 Ni75 W8,B17 Ni75 W8,0.2,True,False,False
+R21,993,Ni-P-W,Ni77 P18 W5,Ni77 P18 W5,0.2,True,False,False
+R21,996,Ni-P-W,Ni80 P18 W2,Ni80 P18 W2,0.2,True,False,False
+R21,1048,Ge-Pd-Si,Ge7 Pd83 Si10,Ge7 Pd83 Si10,0.2,True,False,False
+R21,1054,Ge-Pd-Si,Ge4 Pd84 Si12,Ge4 Pd84 Si12,0.2,True,False,False
+R21,1062,Ge-Pd-Si,Ge3 Pd84 Si13,Ge3 Pd84 Si13,0.2,True,False,False
+R21,1063,Ge-Pd-Si,Ge2 Pd84 Si14,Ge2 Pd84 Si14,0.2,True,False,False
+R21,1071,C-Ni-Si,C17.5 Ni67.5 Si15,C17.5 Ni67.5 Si15,0.2,True,False,False
+R21,1079,B-Pd-Si,B4 Pd80 Si16,B4 Pd80 Si16,0.2,True,False,False
+R21,1089,Pd-Rh-Si,Pd79.3 Rh4.2 Si16.5,Pd79.3 Rh4.2 Si16.5,0.2,True,False,False
+R21,1094,Pd-Rh-Si,Pd81.8 Rh1.7 Si16.5,Pd81.8 Rh1.7 Si16.5,0.2,True,False,False
+R21,1144,B-Si-W,B10 Si20 W70,B10 Si20 W70,0.2,True,False,False
+R21,1152,C-Ni-Si,C12.5 Ni65 Si22.5,C12.5 Ni65 Si22.5,0.2,True,False,False
+R21,1205,Ag-Cu-Ge,Ag37.5 Cu37.5 Ge25,Ag37.5 Cu37.5 Ge25,0.2,True,False,False
+R21,1206,Ag-Cu-Ge,Ag38.75 Cu38.75 Ge22.5,Ag38.75 Cu38.75 Ge22.5,0.2,True,False,False
+R21,1207,Ag-Cu-Ge,Ag40 Cu40 Ge20,Ag40 Cu40 Ge20,0.2,True,False,False
+R21,1223,Co-Pd-Si,Co1.7 Pd81.8 Si16.5,Co1.7 Pd81.8 Si16.5,0.2,True,False,False
+R21,1230,Co-Pd-Si,Co4.2 Pd79.3 Si16.5,Co4.2 Pd79.3 Si16.5,0.2,True,False,False
+R21,1234,Co-Pd-Si,Co6.7 Pd76.8 Si16.5,Co6.7 Pd76.8 Si16.5,0.2,True,False,False
+R21,1239,Co-Pd-Si,Co10 Pd73.5 Si16.5,Co10 Pd73.5 Si16.5,0.2,True,False,False
+R21,1240,Co-Pd-Si,Co10 Pd70 Si20,Co10 Pd70 Si20,0.2,True,False,False
+R21,1241,Co-Pd-Si,Co12.5 Pd71 Si16.5,Co12.5 Pd71 Si16.5,0.2,True,False,False
+R21,1242,Co-Pd-Si,Co15 Pd68.5 Si16.5,Co15 Pd68.5 Si16.5,0.2,True,False,False
+R21,1243,B-Co-Ni,B34 Co33 Ni33,B34 Co33 Ni33,0.2,True,False,False
+R21,1304,C-Co-W,C18 Co70 W12,C18 Co70 W12,0.2,True,False,False
+R21,1305,C-Co-W,C16 Co70 W14,C16 Co70 W14,0.2,True,False,False
+R21,1306,C-Co-W,C15 Co70 W15,C15 Co70 W15,0.2,True,False,False
+R21,1314,C-Co-W,C16 Co72 W12,C16 Co72 W12,0.2,True,False,False
+R21,1315,C-Co-W,C14 Co72 W14,C14 Co72 W14,0.2,True,False,False
+R21,1354,Fe-Pd-Si,Fe1.7 Pd81.8 Si16.5,Fe1.7 Pd81.8 Si16.5,0.2,True,False,False
+R21,1356,Fe-Pd-Si,Fe4.2 Pd79.3 Si16.5,Fe4.2 Pd79.3 Si16.5,0.2,True,False,False
+R21,1370,Fe-Pd-Si,Fe6.7 Pd76.8 Si16.5,Fe6.7 Pd76.8 Si16.5,0.2,True,False,False
+R21,1372,Fe-Pd-Si,Fe7 Pd73 Si20,Fe7 Pd73 Si20,0.2,True,False,False
+R21,1375,Fe-Pd-Si,Fe10 Pd73.5 Si16.5,Fe10 Pd73.5 Si16.5,0.2,True,False,False
+R21,1378,Fe-Pd-Si,Fe12.5 Pd71 Si16.5,Fe12.5 Pd71 Si16.5,0.2,True,False,False
+R21,1379,Fe-Pd-Si,Fe13 Pd67 Si20,Fe13 Pd67 Si20,0.2,True,False,False
+R21,1696,B-Fe-Pd,B18 Fe80 Pd2,B18 Fe80 Pd2,0.2,True,False,False
+R21,1698,B-Fe-Ge,B18 Fe80 Ge2,B18 Fe80 Ge2,0.2,True,False,False
+R21,1699,B-Fe-Ge,B15 Fe80 Ge5,B15 Fe80 Ge5,0.2,True,False,False
+R21,1700,B-Fe-Ge,B12 Fe80 Ge8,B12 Fe80 Ge8,0.2,True,False,False
+R21,1701,B-Fe-Ge,B10 Fe80 Ge10,B10 Fe80 Ge10,0.2,True,False,False
+R21,1762,B-Fe-Sn,B16.5 Fe82 Sn1.5,B16.5 Fe82 Sn1.5,0.2,True,False,False
+R21,1818,Cr-Pd-Si,Cr0.5 Pd79.5 Si20,Cr0.5 Pd79.5 Si20,0.2,True,False,False
+R21,1819,Cr-Pd-Si,Cr1 Pd79 Si20,Cr1 Pd79 Si20,0.2,True,False,False
+R21,1821,Cr-Pd-Si,Cr2 Pd78 Si20,Cr2 Pd78 Si20,0.2,True,False,False
+R21,1827,Cr-Pd-Si,Cr3 Pd77 Si20,Cr3 Pd77 Si20,0.2,True,False,False
+R21,1828,Cr-Pd-Si,Cr4 Pd76 Si20,Cr4 Pd76 Si20,0.2,True,False,False
+R21,1834,Cr-Pd-Si,Cr5 Pd75 Si20,Cr5 Pd75 Si20,0.2,True,False,False
+R21,1841,Cr-Pd-Si,Cr6 Pd74 Si20,Cr6 Pd74 Si20,0.2,True,False,False
+R21,1846,Cr-Pd-Si,Cr7 Pd73 Si20,Cr7 Pd73 Si20,0.2,True,False,False
+R21,1863,Co-Cr-P,Co70 Cr10 P20,Co70 Cr10 P20,0.2,True,False,False
+R21,1965,Cu-Pb-Zn,Cu70 Pb1 Zn29,Cu70 Pb1 Zn29,0.2,True,False,False
+R21,1968,B-Co-V,B14.25 Co80.75 V5,B14.25 Co80.75 V5,0.2,True,False,False
+R21,1973,Fe-P-V,Fe76 P17 V7,Fe76 P17 V7,0.2,True,False,False
+R21,1975,Fe-P-V,Fe74 P17 V9,Fe74 P17 V9,0.2,True,False,False
+R21,1976,B-Co-V,B13.5 Co76.5 V10,B13.5 Co76.5 V10,0.2,True,False,False
+R21,1980,B-Co-V,B12.75 Co72.25 V15,B12.75 Co72.25 V15,0.2,True,False,False
+R21,1983,B-Co-V,B12 Co68 V20,B12 Co68 V20,0.2,True,False,False
+R21,1984,B-Co-V,B11.25 Co63.75 V25,B11.25 Co63.75 V25,0.2,True,False,False
+R21,2067,Al-Cr-Ge,Al38 Cr10 Ge52,Al38 Cr10 Ge52,0.2,True,False,False
+R21,2068,Al-Co-Ge,Al42 Co10 Ge48,Al42 Co10 Ge48,0.2,True,False,False
+R21,2069,Al-Fe-Ge,Al42 Fe10 Ge48,Al42 Fe10 Ge48,0.2,True,False,False
+R21,2070,Al-Co-Si,Al49 Co10 Si41,Al49 Co10 Si41,0.2,True,False,False
+R21,2073,Al-Co-Si,Al52 Co23 Si25,Al52 Co23 Si25,0.2,True,False,False
+R21,2074,Al-Fe-Ge,Al52 Fe23 Ge25,Al52 Fe23 Ge25,0.2,True,False,False
+R21,2083,Al-Co-Ge,Al57 Co18 Ge25,Al57 Co18 Ge25,0.2,True,False,False
+R21,2088,Al-Cr-Ge,Al60 Cr10 Ge30,Al60 Cr10 Ge30,0.2,True,False,False
+R21,2094,Al-Cr-Ge,Al61 Cr10 Ge29,Al61 Cr10 Ge29,0.2,True,False,False
+R21,2098,Al-Mo-Ni,Al65 Mo5 Ni30,Al65 Mo5 Ni30,0.2,True,False,False
+R21,2113,Al-Co-Ge,Al69 Co6 Ge25,Al69 Co6 Ge25,0.2,True,False,False
+R21,2114,Al-Fe-Ge,Al69 Fe6 Ge25,Al69 Fe6 Ge25,0.2,True,False,False
+R21,2116,Al-Mo-Ni,Al70 Mo10 Ni20,Al70 Mo10 Ni20,0.2,True,False,False
+R21,2117,Al-Mo-Ni,Al70 Mo5 Ni25,Al70 Mo5 Ni25,0.2,True,False,False
+R21,2122,Al-Co-Si,Al71 Co4 Si25,Al71 Co4 Si25,0.2,True,False,False
+R21,2124,Al-Mo-Ni,Al75 Mo10 Ni15,Al75 Mo10 Ni15,0.2,True,False,False
+R21,2125,Al-Mo-Ni,Al75 Mo5 Ni20,Al75 Mo5 Ni20,0.2,True,False,False
+R21,2126,Al-Co-Si,Al75 Co10 Si15,Al75 Co10 Si15,0.2,True,False,False
+R21,2127,Al-Fe-Ni,Al75 Fe14 Ni11,Al75 Fe14 Ni11,0.2,True,False,False
+R21,2130,Al-Co-Ge,Al78 Co10 Ge12,Al78 Co10 Ge12,0.2,True,False,False
+R21,2131,Al-Fe-Ge,Al78 Fe10 Ge12,Al78 Fe10 Ge12,0.2,True,False,False
+R21,2133,Al-Mo-Ni,Al80 Mo5 Ni15,Al80 Mo5 Ni15,0.2,True,False,False
+R21,2136,Al-Mo-Ni,Al85 Mo5 Ni10,Al85 Mo5 Ni10,0.2,True,False,False
+R21,2137,Al-Mo-Ni,Al85 Mo3 Ni12,Al85 Mo3 Ni12,0.2,True,False,False
+R21,2139,Al-Fe-Ni,Al86.7 Fe1 Ni12.3,Al86.7 Fe1 Ni12.3,0.2,True,False,False
+R21,2142,Al-Fe-Ni,Al87 Fe2 Ni11,Al87 Fe2 Ni11,0.2,True,False,False
+R21,2144,Al-Fe-Ni,Al87 Fe3 Ni10,Al87 Fe3 Ni10,0.2,True,False,False
+R21,2145,Al-Fe-Ni,Al87.5 Fe0.5 Ni12,Al87.5 Fe0.5 Ni12,0.2,True,False,False
+R21,2146,Al-Fe-Ni,Al87.5 Fe2 Ni10.5,Al87.5 Fe2 Ni10.5,0.2,True,False,False
+R21,2147,Al-Fe-Ni,Al87.5 Fe3.5 Ni9,Al87.5 Fe3.5 Ni9,0.2,True,False,False
+R21,2150,Al-Fe-Ni,Al88 Fe3 Ni9,Al88 Fe3 Ni9,0.2,True,False,False
+R21,2151,Al-Fe-Ni,Al88.5 Fe3 Ni8.5,Al88.5 Fe3 Ni8.5,0.2,True,False,False
+R21,2175,Nb-Ni-Pt,Nb40 Ni57 Pt3,Nb40 Ni57 Pt3,0.2,True,False,False
+R21,2176,Nb-Ni-Pt,Nb40 Ni59 Pt1,Nb40 Ni59 Pt1,0.2,True,False,False
+R21,2178,Ir-Nb-Ni,Ir1 Nb40 Ni59,Ir1 Nb40 Ni59,0.2,True,False,False
+R21,2184,Nb-Si-V,Nb60 Si20 V20,Nb60 Si20 V20,0.2,True,False,False
+R21,2186,Nb-Si-V,Nb65 Si20 V15,Nb65 Si20 V15,0.2,True,False,False
+R21,2187,Nb-Si-W,Nb70 Si20 W10,Nb70 Si20 W10,0.2,True,False,False
+R21,2189,Nb-Si-V,Nb70 Si20 V10,Nb70 Si20 V10,0.2,True,False,False
+R21,2191,Nb-Si-W,Nb75 Si20 W5,Nb75 Si20 W5,0.2,True,False,False
+R21,2193,Nb-Si-V,Nb75 Si20 V5,Nb75 Si20 V5,0.2,True,False,False
+R21,2200,C-Nb-Si,C8 Nb80 Si12,C8 Nb80 Si12,0.2,True,False,False
+R21,2201,C-Nb-Si,C6 Nb80 Si14,C6 Nb80 Si14,0.2,True,False,False
+R21,2202,C-Nb-Si,C4 Nb80 Si16,C4 Nb80 Si16,0.2,True,False,False
+R21,2205,C-Nb-Si,C2 Nb80 Si18,C2 Nb80 Si18,0.2,True,False,False
+R21,2207,C-Nb-Si,C1 Nb80 Si19,C1 Nb80 Si19,0.2,True,False,False
+R21,2211,B-Be-Fe,B10 Be20 Fe70,B10 Be20 Fe70,0.2,True,False,False
+R21,2212,Al-Mn-Ni,Al87.5 Mn0.5 Ni12,Al87.5 Mn0.5 Ni12,0.2,True,False,False
+R21,2213,Mn-Pd-Si,Mn1 Pd79 Si20,Mn1 Pd79 Si20,0.2,True,False,False
+R21,2216,Al-Mn-Ni,Al86.5 Mn1 Ni12.5,Al86.5 Mn1 Ni12.5,0.2,True,False,False
+R21,2217,Al-Mn-Ni,Al87 Mn1 Ni12,Al87 Mn1 Ni12,0.2,True,False,False
+R21,2218,Al-Mn-Ni,Al88 Mn1 Ni11,Al88 Mn1 Ni11,0.2,True,False,False
+R21,2219,Mn-Pd-Si,Mn2 Pd78 Si20,Mn2 Pd78 Si20,0.2,True,False,False
+R21,2221,Al-Mn-Ni,Al86.5 Mn2 Ni11.5,Al86.5 Mn2 Ni11.5,0.2,True,False,False
+R21,2222,Al-Mn-Ni,Al87 Mn2 Ni11,Al87 Mn2 Ni11,0.2,True,False,False
+R21,2224,Al-Mn-Ni,Al87 Mn2.5 Ni10.5,Al87 Mn2.5 Ni10.5,0.2,True,False,False
+R21,2225,Mn-Pd-Si,Mn3 Pd77 Si20,Mn3 Pd77 Si20,0.2,True,False,False
+R21,2228,Mn-Pd-Si,Mn4 Pd76 Si20,Mn4 Pd76 Si20,0.2,True,False,False
+R21,2231,Mn-Pd-Si,Mn5 Pd75 Si20,Mn5 Pd75 Si20,0.2,True,False,False
+R21,2234,Mn-Pd-Si,Mn6 Pd74 Si20,Mn6 Pd74 Si20,0.2,True,False,False
+R21,2236,Al-Ge-Mn,Al69 Ge25 Mn6,Al69 Ge25 Mn6,0.2,True,False,False
+R21,2237,Mn-Pd-Si,Mn7 Pd73 Si20,Mn7 Pd73 Si20,0.2,True,False,False
+R21,2250,Fe-Mn-P,Fe74 Mn9 P17,Fe74 Mn9 P17,0.2,True,False,False
+R21,2254,Al-Ge-Mn,Al42 Ge48 Mn10,Al42 Ge48 Mn10,0.2,True,False,False
+R21,2255,Al-Ge-Mn,Al50 Ge40 Mn10,Al50 Ge40 Mn10,0.2,True,False,False
+R21,2257,Al-Ge-Mn,Al60 Ge30 Mn10,Al60 Ge30 Mn10,0.2,True,False,False
+R21,2260,Al-Ge-Mn,Al73 Ge17 Mn10,Al73 Ge17 Mn10,0.2,True,False,False
+R21,2261,Fe-Mn-P,Fe71 Mn12 P17,Fe71 Mn12 P17,0.2,True,False,False
+R21,2271,Fe-Mn-P,Fe68 Mn15 P17,Fe68 Mn15 P17,0.2,True,False,False
+R21,2287,Al-Ge-Mn,Al57 Ge25 Mn18,Al57 Ge25 Mn18,0.2,True,False,False
+R21,2385,Mn-P-Si,Mn74 P13 Si13,Mn74 P13 Si13,0.2,True,False,False
+R21,2386,Mn-P-Si,Mn74 P3 Si23,Mn74 P3 Si23,0.2,True,False,False
+R21,2389,P-Pd-Ti,P19 Pd79 Ti2,P19 Pd79 Ti2,0.2,True,False,False
+R21,2391,Ni-P-Ti,Ni77 P20 Ti3,Ni77 P20 Ti3,0.2,True,False,False
+R21,2394,Ni-P-Ti,Ni76 P20 Ti4,Ni76 P20 Ti4,0.2,True,False,False
+R21,2400,Ni-P-Ti,Ni75 P20 Ti5,Ni75 P20 Ti5,0.2,True,False,False
+R21,2407,P-Pd-Ti,P19 Pd73 Ti8,P19 Pd73 Ti8,0.2,True,False,False
+R21,2412,Ni-P-Ti,Ni70 P20 Ti10,Ni70 P20 Ti10,0.2,True,False,False
+R21,2421,Ni-P-Ti,Ni67 P20 Ti13,Ni67 P20 Ti13,0.2,True,False,False
+R21,2422,Ni-P-Ti,Ni65 P20 Ti15,Ni65 P20 Ti15,0.2,True,False,False
+R21,2428,P-Pd-Ti,P19 Pd65 Ti16,P19 Pd65 Ti16,0.2,True,False,False
+R21,2433,P-Pd-Ti,P19 Pd61 Ti20,P19 Pd61 Ti20,0.2,True,False,False
+R21,2533,Ni-P-Ti,Ni20 P20 Ti60,Ni20 P20 Ti60,0.2,True,False,False
+R21,2601,Nb-Si-Ta,Nb75 Si20 Ta5,Nb75 Si20 Ta5,0.2,True,False,False
+R21,2603,Ni-P-Ta,Ni72 P18 Ta10,Ni72 P18 Ta10,0.2,True,False,False
+R21,2604,B-Ni-Ta,B17 Ni73 Ta10,B17 Ni73 Ta10,0.2,True,False,False
+R21,2605,Ni-P-Ta,Ni85 P5 Ta10,Ni85 P5 Ta10,0.2,True,False,False
+R21,2607,Nb-Si-Ta,Nb70 Si20 Ta10,Nb70 Si20 Ta10,0.2,True,False,False
+R21,2608,Si-Ta-Ti,Si15 Ta10 Ti75,Si15 Ta10 Ti75,0.2,True,False,False
+R21,2609,B-Ni-Ta,B17 Ni71 Ta12,B17 Ni71 Ta12,0.2,True,False,False
+R21,2610,B-Ni-Ta,B17 Ni70 Ta13,B17 Ni70 Ta13,0.2,True,False,False
+R21,2612,Ni-P-Ta,Ni62 P18 Ta20,Ni62 P18 Ta20,0.2,True,False,False
+R21,2613,Ni-P-Ta,Ni75 P5 Ta20,Ni75 P5 Ta20,0.2,True,False,False
+R21,2616,Si-Ta-Ti,Si15 Ta20 Ti65,Si15 Ta20 Ti65,0.2,True,False,False
+R21,2618,Ni-P-Ta,Ni65 P5 Ta30,Ni65 P5 Ta30,0.2,True,False,False
+R21,2621,Si-Ta-Ti,Si15 Ta30 Ti55,Si15 Ta30 Ti55,0.2,True,False,False
+R21,2623,Ni-Ru-Ta,Ni59 Ru1 Ta40,Ni59 Ru1 Ta40,0.2,True,False,False
+R21,2624,Ni-Pd-Ta,Ni59 Pd1 Ta40,Ni59 Pd1 Ta40,0.2,True,False,False
+R21,2625,Ir-Ni-Ta,Ir1 Ni59 Ta40,Ir1 Ni59 Ta40,0.2,True,False,False
+R21,2627,Si-Ta-Ti,Si15 Ta40 Ti45,Si15 Ta40 Ti45,0.2,True,False,False
+R21,2629,Co-Ni-Ta,Co10 Ni40 Ta50,Co10 Ni40 Ta50,0.2,True,False,False
+R21,2648,B-Ni-Zr,B17 Ni78 Zr5,B17 Ni78 Zr5,0.2,True,False,False
+R21,2755,B-Ni-Zr,B17 Ni73 Zr10,B17 Ni73 Zr10,0.2,True,False,False
+R21,2811,Fe-Ge-Zr,Fe89.91 Ge0.09 Zr10,Fe89.91 Ge0.09 Zr10,0.2,True,False,False
+R21,2813,Fe-Ge-Zr,Fe89.946 Ge0.054 Zr10,Fe89.946 Ge0.054 Zr10,0.2,True,False,False
+R21,2815,Fe-Ge-Zr,Fe89.964 Ge0.036 Zr10,Fe89.964 Ge0.036 Zr10,0.2,True,False,False
+R21,2817,Fe-Ge-Zr,Fe89.982 Ge0.018 Zr10,Fe89.982 Ge0.018 Zr10,0.2,True,False,False
+R21,2837,Fe-V-Zr,Fe89.982 V0.018 Zr10,Fe89.982 V0.018 Zr10,0.2,True,False,False
+R21,2838,Fe-V-Zr,Fe89.964 V0.036 Zr10,Fe89.964 V0.036 Zr10,0.2,True,False,False
+R21,2839,Fe-V-Zr,Fe89.946 V0.054 Zr10,Fe89.946 V0.054 Zr10,0.2,True,False,False
+R21,2840,Fe-V-Zr,Fe89.91 V0.09 Zr10,Fe89.91 V0.09 Zr10,0.2,True,False,False
+R21,2856,Fe-Mn-Zr,Fe88 Mn2 Zr10,Fe88 Mn2 Zr10,0.2,True,False,False
+R21,2857,Fe-Mn-Zr,Fe86 Mn4 Zr10,Fe86 Mn4 Zr10,0.2,True,False,False
+R21,2858,Fe-Mn-Zr,Fe82 Mn8 Zr10,Fe82 Mn8 Zr10,0.2,True,False,False
+R21,2859,Co-Mn-Zr,Co10 Mn80 Zr10,Co10 Mn80 Zr10,0.2,True,False,False
+R21,2860,Co-Mn-Zr,Co5 Mn85 Zr10,Co5 Mn85 Zr10,0.2,True,False,False
+R21,2861,Co-Mn-Zr,Co2 Mn88 Zr10,Co2 Mn88 Zr10,0.2,True,False,False
+R21,2975,Ge-Nb-Zr,Ge15 Nb60 Zr25,Ge15 Nb60 Zr25,0.2,True,False,False
+R21,3053,Ge-Nb-Zr,Ge15 Nb50 Zr35,Ge15 Nb50 Zr35,0.2,True,False,False
+R21,3067,Fe-Sc-Zr,Fe25 Sc37.5 Zr37.5,Fe25 Sc37.5 Zr37.5,0.2,True,False,False
+R21,3105,Cu-P-Zr,Cu56 P2 Zr42,Cu56 P2 Zr42,0.2,True,False,False
+R21,3120,Co-Pd-Zr,Co54 Pd1 Zr45,Co54 Pd1 Zr45,0.2,True,False,False
+R21,3123,Si-V-Zr,Si15 V40 Zr45,Si15 V40 Zr45,0.2,True,False,False
+R21,3132,Ge-Nb-Zr,Ge15 Nb40 Zr45,Ge15 Nb40 Zr45,0.2,True,False,False
+R21,3137,Si-Ta-Zr,Si15 Ta40 Zr45,Si15 Ta40 Zr45,0.2,True,False,False
+R21,3147,Ni-P-Zr,Ni49 P2 Zr49,Ni49 P2 Zr49,0.2,True,False,False
+R21,3198,Si-V-Zr,Si15 V30 Zr55,Si15 V30 Zr55,0.2,True,False,False
+R21,3206,Ge-Nb-Zr,Ge15 Nb30 Zr55,Ge15 Nb30 Zr55,0.2,True,False,False
+R21,3214,Si-Ta-Zr,Si15 Ta30 Zr55,Si15 Ta30 Zr55,0.2,True,False,False
+R21,3215,B-Ni-Zr,B16 Ni28 Zr56,B16 Ni28 Zr56,0.2,True,False,False
+R21,3232,B-Ni-Zr,B16 Ni24 Zr60,B16 Ni24 Zr60,0.2,True,False,False
+R21,3233,B-Ni-Zr,B10 Ni30 Zr60,B10 Ni30 Zr60,0.2,True,False,False
+R21,3234,B-Ni-Zr,B8 Ni32 Zr60,B8 Ni32 Zr60,0.2,True,False,False
+R21,3235,B-Ni-Zr,B6 Ni34 Zr60,B6 Ni34 Zr60,0.2,True,False,False
+R21,3236,B-Ni-Zr,B4 Ni36 Zr60,B4 Ni36 Zr60,0.2,True,False,False
+R21,3237,B-Ni-Zr,B2 Ni38 Zr60,B2 Ni38 Zr60,0.2,True,False,False
+R21,3285,Ge-Mo-Zr,Ge15 Mo20 Zr65,Ge15 Mo20 Zr65,0.2,True,False,False
+R21,3289,Co-Pd-Zr,Co25 Pd10 Zr65,Co25 Pd10 Zr65,0.2,True,False,False
+R21,3290,Co-Pd-Zr,Co30 Pd5 Zr65,Co30 Pd5 Zr65,0.2,True,False,False
+R21,3291,Co-Pd-Zr,Co34 Pd1 Zr65,Co34 Pd1 Zr65,0.2,True,False,False
+R21,3292,Cr-Si-Zr,Cr20 Si15 Zr65,Cr20 Si15 Zr65,0.2,True,False,False
+R21,3294,Ge-V-Zr,Ge15 V20 Zr65,Ge15 V20 Zr65,0.2,True,False,False
+R21,3295,Si-V-Zr,Si15 V20 Zr65,Si15 V20 Zr65,0.2,True,False,False
+R21,3301,Ge-Nb-Zr,Ge15 Nb20 Zr65,Ge15 Nb20 Zr65,0.2,True,False,False
+R21,3307,Ge-Ti-Zr,Ge15 Ti20 Zr65,Ge15 Ti20 Zr65,0.2,True,False,False
+R21,3309,Ge-Ta-Zr,Ge15 Ta20 Zr65,Ge15 Ta20 Zr65,0.2,True,False,False
+R21,3310,Si-Ta-Zr,Si15 Ta20 Zr65,Si15 Ta20 Zr65,0.2,True,False,False
+R21,3342,Co-P-Zr,Co22 P11 Zr67,Co22 P11 Zr67,0.2,True,False,False
+R21,3343,Co-P-Zr,Co28 P5 Zr67,Co28 P5 Zr67,0.2,True,False,False
+R21,3360,Ni-P-Zr,Ni24 P8 Zr68,Ni24 P8 Zr68,0.2,True,False,False
+R21,3364,Ni-P-Zr,Ni24 P6 Zr70,Ni24 P6 Zr70,0.2,True,False,False
+R21,3374,Fe-Rh-Zr,Fe28 Rh2 Zr70,Fe28 Rh2 Zr70,0.2,True,False,False
+R21,3375,Fe-Ru-Zr,Fe28 Ru2 Zr70,Fe28 Ru2 Zr70,0.2,True,False,False
+R21,3376,Fe-Pd-Zr,Fe28 Pd2 Zr70,Fe28 Pd2 Zr70,0.2,True,False,False
+R21,3377,Fe-Ir-Zr,Fe28 Ir2 Zr70,Fe28 Ir2 Zr70,0.2,True,False,False
+R21,3391,Al-Mn-Zr,Al15 Mn15 Zr70,Al15 Mn15 Zr70,0.2,True,False,False
+R21,3396,Ni-P-Zr,Ni24 P4 Zr72,Ni24 P4 Zr72,0.2,True,False,False
+R21,3402,Ni-P-Zr,Ni24 P2 Zr74,Ni24 P2 Zr74,0.2,True,False,False
+R21,3405,Ge-Mo-Zr,Ge15 Mo10 Zr75,Ge15 Mo10 Zr75,0.2,True,False,False
+R21,3406,Ni-P-Zr,Ni24 P1 Zr75,Ni24 P1 Zr75,0.2,True,False,False
+R21,3408,Si-W-Zr,Si15 W10 Zr75,Si15 W10 Zr75,0.2,True,False,False
+R21,3409,Ru-Si-Zr,Ru10 Si15 Zr75,Ru10 Si15 Zr75,0.2,True,False,False
+R21,3413,Cr-Si-Zr,Cr10 Si15 Zr75,Cr10 Si15 Zr75,0.2,True,False,False
+R21,3414,Ge-V-Zr,Ge15 V10 Zr75,Ge15 V10 Zr75,0.2,True,False,False
+R21,3415,Si-V-Zr,Si15 V10 Zr75,Si15 V10 Zr75,0.2,True,False,False
+R21,3419,Ge-Nb-Zr,Ge15 Nb10 Zr75,Ge15 Nb10 Zr75,0.2,True,False,False
+R21,3424,Si-Ta-Zr,Si15 Ta10 Zr75,Si15 Ta10 Zr75,0.2,True,False,False
+R21,3461,Al-Ga-Mg,Al18 Ga36 Mg46,Al18 Ga36 Mg46,0.2,True,False,False
+R21,3472,Au-Cu-Mg,Au9 Cu21 Mg70,Au9 Cu21 Mg70,0.2,True,False,False
+R21,3473,Au-Cu-Mg,Au3 Cu27 Mg70,Au3 Cu27 Mg70,0.2,True,False,False
+R21,3474,Au-Cu-Mg,Au1 Cu29 Mg70,Au1 Cu29 Mg70,0.2,True,False,False
+R21,3476,Mg-Sn-Zn,Mg70 Sn6 Zn24,Mg70 Sn6 Zn24,0.2,True,False,False
+R21,3477,In-Mg-Zn,In6 Mg70 Zn24,In6 Mg70 Zn24,0.2,True,False,False
+R21,3485,Al-Ga-Mg,Al8 Ga16 Mg76,Al8 Ga16 Mg76,0.2,True,False,False
+R21,3486,Al-Ga-Mg,Al12 Ga12 Mg76,Al12 Ga12 Mg76,0.2,True,False,False
+R21,3490,Be-Hf-Zr,Be43 Hf5 Zr52,Be43 Hf5 Zr52,0.2,True,False,False
+R21,3497,Fe-Hf-Zr,Fe24 Hf7.6 Zr68.4,Fe24 Hf7.6 Zr68.4,0.2,True,False,False
+R21,3499,Fe-Hf-Zr,Fe24 Hf15.2 Zr60.8,Fe24 Hf15.2 Zr60.8,0.2,True,False,False
+R21,3508,Fe-Hf-Zr,Fe24 Hf22.8 Zr53.2,Fe24 Hf22.8 Zr53.2,0.2,True,False,False
+R21,3510,Be-Hf-Zr,Be43 Hf25 Zr32,Be43 Hf25 Zr32,0.2,True,False,False
+R21,3525,Fe-Hf-Zr,Fe24 Hf34.2 Zr41.8,Fe24 Hf34.2 Zr41.8,0.2,True,False,False
+R21,3571,Be-Hf-Zr,Be43 Hf54 Zr3,Be43 Hf54 Zr3,0.2,True,False,False
+R21,3609,Hf-Ni-P,Hf67 Ni27 P6,Hf67 Ni27 P6,0.2,True,False,False
+R21,3611,Co-Hf-Si,Co24 Hf67 Si9,Co24 Hf67 Si9,0.2,True,False,False
+R21,3612,Co-Hf-P,Co30 Hf67 P3,Co30 Hf67 P3,0.2,True,False,False
+R21,3656,Au-B-Er,Au22.5 B10 Er67.5,Au22.5 B10 Er67.5,0.2,True,False,False
+R21,3779,Dy-Fe-Zr,Dy0.3 Fe89.7 Zr10,Dy0.3 Fe89.7 Zr10,0.2,True,False,False
+R21,3780,Dy-Fe-Zr,Dy88 Fe2 Zr10,Dy88 Fe2 Zr10,0.2,True,False,False
+R21,3781,Fe-Gd-Zr,Fe89.7 Gd0.3 Zr10,Fe89.7 Gd0.3 Zr10,0.2,True,False,False
+R21,3782,Fe-Gd-Zr,Fe88 Gd2 Zr10,Fe88 Gd2 Zr10,0.2,True,False,False
+R21,3792,Co-Gd-Mo,Co75.6 Gd8.4 Mo16,Co75.6 Gd8.4 Mo16,0.2,True,False,False
+R21,3805,Co-Gd-Mo,Co73 Gd12.9 Mo14.1,Co73 Gd12.9 Mo14.1,0.2,True,False,False
+R21,3806,Co-Gd-Mo,Co70.6 Gd14 Mo15.4,Co70.6 Gd14 Mo15.4,0.2,True,False,False
+R21,3816,Au-B-Gd,Au22.5 B10 Gd67.5,Au22.5 B10 Gd67.5,0.2,True,False,False
+R21,4036,Fe-Pr-Zr,Fe89.7 Pr0.3 Zr10,Fe89.7 Pr0.3 Zr10,0.2,True,False,False
+R21,4037,Fe-Pr-Zr,Fe84 Pr6 Zr10,Fe84 Pr6 Zr10,0.2,True,False,False
+R21,4038,Au-B-Pr,Au22.5 B10 Pr67.5,Au22.5 B10 Pr67.5,0.2,True,False,False
+R21,4039,Au-B-Pr,Au18 B10 Pr72,Au18 B10 Pr72,0.2,True,False,False
+R21,4043,Ag-Ce-Cu,Ag50 Ce3 Cu47,Ag50 Ce3 Cu47,0.2,True,False,False
+R21,4044,Ag-Ce-Cu,Ag45 Ce3 Cu52,Ag45 Ce3 Cu52,0.2,True,False,False
+R21,4045,Ag-Ce-Cu,Ag40 Ce3 Cu57,Ag40 Ce3 Cu57,0.2,True,False,False
+R21,4048,Ce-Mg-Zn,Ce3 Mg85 Zn12,Ce3 Mg85 Zn12,0.2,True,False,False
+R21,4049,Ag-Ce-Cu,Ag50 Ce4 Cu46,Ag50 Ce4 Cu46,0.2,True,False,False
+R21,4050,Ag-Ce-Cu,Ag45 Ce4 Cu51,Ag45 Ce4 Cu51,0.2,True,False,False
+R21,4051,Ag-Ce-Cu,Ag40 Ce4 Cu56,Ag40 Ce4 Cu56,0.2,True,False,False
+R21,4052,Ag-Ce-Cu,Ag35 Ce4 Cu61,Ag35 Ce4 Cu61,0.2,True,False,False
+R21,4054,Ag-Ce-Cu,Ag55 Ce5 Cu40,Ag55 Ce5 Cu40,0.2,True,False,False
+R21,4055,Ag-Ce-Cu,Ag50 Ce5 Cu45,Ag50 Ce5 Cu45,0.2,True,False,False
+R21,4056,Ag-Ce-Cu,Ag45 Ce5 Cu50,Ag45 Ce5 Cu50,0.2,True,False,False
+R21,4057,Ag-Ce-Cu,Ag40 Ce5 Cu55,Ag40 Ce5 Cu55,0.2,True,False,False
+R21,4058,Ag-Ce-Cu,Ag35 Ce5 Cu60,Ag35 Ce5 Cu60,0.2,True,False,False
+R21,4080,Ag-Ce-Cu,Ag55 Ce6 Cu39,Ag55 Ce6 Cu39,0.2,True,False,False
+R21,4081,Ag-Ce-Cu,Ag35 Ce6 Cu59,Ag35 Ce6 Cu59,0.2,True,False,False
+R21,4082,Ag-Ce-Cu,Ag30 Ce6 Cu64,Ag30 Ce6 Cu64,0.2,True,False,False
+R21,4083,Ag-Ce-Cu,Ag25 Ce6 Cu69,Ag25 Ce6 Cu69,0.2,True,False,False
+R21,4084,Ag-Ce-Cu,Ag20 Ce6 Cu74,Ag20 Ce6 Cu74,0.2,True,False,False
+R21,4085,Ag-Ce-Cu,Ag15 Ce6 Cu79,Ag15 Ce6 Cu79,0.2,True,False,False
+R21,4095,Ag-Ce-Cu,Ag55 Ce8 Cu37,Ag55 Ce8 Cu37,0.2,True,False,False
+R21,4096,Ag-Ce-Cu,Ag40 Ce8 Cu52,Ag40 Ce8 Cu52,0.2,True,False,False
+R21,4108,Ag-Ce-Cu,Ag50 Ce10 Cu40,Ag50 Ce10 Cu40,0.2,True,False,False
+R21,4109,Ag-Ce-Cu,Ag40 Ce10 Cu50,Ag40 Ce10 Cu50,0.2,True,False,False
+R21,4110,Ag-Ce-Cu,Ag30 Ce10 Cu60,Ag30 Ce10 Cu60,0.2,True,False,False
+R21,4111,Ag-Ce-Cu,Ag20 Ce10 Cu70,Ag20 Ce10 Cu70,0.2,True,False,False
+R21,4112,Ag-Ce-Cu,Ag10 Ce10 Cu80,Ag10 Ce10 Cu80,0.2,True,False,False
+R21,4128,Al-Ce-Cr,Al85 Ce10 Cr5,Al85 Ce10 Cr5,0.2,True,False,False
+R21,4129,Al-Ce-Cr,Al87 Ce10 Cr3,Al87 Ce10 Cr3,0.2,True,False,False
+R21,4133,Al-Ce-V,Al88 Ce10 V2,Al88 Ce10 V2,0.2,True,False,False
+R21,4162,Al-Fe-Tb,Al7.5 Fe61.7 Tb30.8,Al7.5 Fe61.7 Tb30.8,0.2,True,False,False
+R21,4164,Al-Fe-Tb,Al2.5 Fe65 Tb32.5,Al2.5 Fe65 Tb32.5,0.2,True,False,False
+R21,4165,Al-B-Tb,Al22.5 B10 Tb67.5,Al22.5 B10 Tb67.5,0.2,True,False,False
+R21,4167,Fe-La-Zr,Fe89.7 La0.3 Zr10,Fe89.7 La0.3 Zr10,0.2,True,False,False
+R21,4177,Fe-La-Zr,Fe88 La2 Zr10,Fe88 La2 Zr10,0.2,True,False,False
+R21,4178,B-Fe-La,B16 Fe81 La3,B16 Fe81 La3,0.2,True,False,False
+R21,4202,Fe-La-Zr,Fe84 La6 Zr10,Fe84 La6 Zr10,0.2,True,False,False
+R21,4207,Al-La-Mo,Al85 La7.5 Mo7.5,Al85 La7.5 Mo7.5,0.2,True,False,False
+R21,4208,Al-La-Nb,Al85 La7.5 Nb7.5,Al85 La7.5 Nb7.5,0.2,True,False,False
+R21,4209,Al-La-Zr,Al85 La7.5 Zr7.5,Al85 La7.5 Zr7.5,0.2,True,False,False
+R21,4215,Au-Cu-La,Au54.6 Cu36.4 La9,Au54.6 Cu36.4 La9,0.2,True,False,False
+R21,4216,Au-Cu-La,Au45.5 Cu45.5 La9,Au45.5 Cu45.5 La9,0.2,True,False,False
+R21,4217,Au-Cu-La,Au22.75 Cu68.25 La9,Au22.75 Cu68.25 La9,0.2,True,False,False
+R21,4219,Au-Cu-La,Au45 Cu45 La10,Au45 Cu45 La10,0.2,True,False,False
+R21,4240,Au-Cu-La,Au44.5 Cu44.5 La11,Au44.5 Cu44.5 La11,0.2,True,False,False
+R21,4408,Al-Au-La,Al25 Au20 La55,Al25 Au20 La55,0.2,True,False,False
+R21,4409,Al-La-Pt,Al25 La55 Pt20,Al25 La55 Pt20,0.2,True,False,False
+R21,4412,Al-Cr-La,Al25 Cr20 La55,Al25 Cr20 La55,0.2,True,False,False
+R21,4413,Al-La-Zn,Al25 La55 Zn20,Al25 La55 Zn20,0.2,True,False,False
+R21,4419,Al-La-Mn,Al25 La55 Mn20,Al25 La55 Mn20,0.2,True,False,False
+R21,4481,Al-Ca-Fe,Al87.5 Ca7.5 Fe5,Al87.5 Ca7.5 Fe5,0.2,True,False,False
+R21,4483,Al-Ca-Fe,Al90 Ca7.5 Fe2.5,Al90 Ca7.5 Fe2.5,0.2,True,False,False
+R21,4494,Al-Ca-Co,Al85 Ca10 Co5,Al85 Ca10 Co5,0.2,True,False,False
+R21,4502,Al-Ca-Ga,Al10 Ca60 Ga30,Al10 Ca60 Ga30,0.2,True,False,False
+R21,4503,Al-Ca-Ga,Al20 Ca60 Ga20,Al20 Ca60 Ga20,0.2,True,False,False
+R21,4504,Al-Ca-Ga,Al30 Ca60 Ga10,Al30 Ca60 Ga10,0.2,True,False,False
+R21,4506,Ca-Ga-Mg,Ca60 Ga30 Mg10,Ca60 Ga30 Mg10,0.2,True,False,False
+R21,4507,Ca-Ga-Mg,Ca60 Ga20 Mg20,Ca60 Ga20 Mg20,0.2,True,False,False
+R21,4508,Ca-Ga-Mg,Ca60 Ga10 Mg30,Ca60 Ga10 Mg30,0.2,True,False,False
+R21,4509,Ca-Ga-Mg,Ca60 Ga5 Mg35,Ca60 Ga5 Mg35,0.2,True,False,False
+R21,4585,C-Ni-Si,C15 Ni67.5 Si17.5,C15 Ni67.5 Si17.5,0.1,False,False,False
+R21,4586,C-Ni-Si,C12.5 Ni67.5 Si20,C12.5 Ni67.5 Si20,0.1,False,False,False
+R21,4589,C-Co-W,C14 Co70 W16,C14 Co70 W16,0.1,False,False,False
+R21,4591,C-Co-W,C12.5 Co72.5 W15,C12.5 Co72.5 W15,0.1,False,False,False
+R21,4600,Al-Fe-Ni,Al86 Fe2 Ni12,Al86 Fe2 Ni12,0.1,False,False,False
+R21,4602,Al-Fe-Ni,Al86 Fe3 Ni11,Al86 Fe3 Ni11,0.1,False,False,False
+R21,4603,Al-Fe-Ni,Al87 Fe1 Ni12,Al87 Fe1 Ni12,0.1,False,False,False
+R21,4604,Al-Fe-Ni,Al88 Fe1 Ni11,Al88 Fe1 Ni11,0.1,False,False,False
+R21,4605,Al-Mn-Ni,Al88 Mn2 Ni10,Al88 Mn2 Ni10,0.1,False,False,False
+R21,4630,Ag-Ce-Cu,Ag10 Ce6 Cu84,Ag10 Ce6 Cu84,0.1,False,False,False
+R21,4636,Al-Ca-Fe,Al85 Ca10 Fe5,Al85 Ca10 Fe5,0.1,False,False,False
+R21,6249,B-Co-Hf,B35 Co55 Hf10,Co55 Hf10 B35,1.5,False,False,False
+R21,6323,B-Co-W,B35 Co55 W10,Co55 W10 B35,0.2,True,True,False
+R21,6329,B-Co-Re,B35 Co55 Re10,Co55 Re10 B35,0.2,True,False,False
+R21,6351,Al-Co-Pr,Al10 Co25 Pr65,Pr65 Co25 Al10,4.0,False,False,False
+R21,6352,Al-Co-Nd,Al10 Co25 Nd65,Nd65 Co25 Al10,3.0,False,False,False

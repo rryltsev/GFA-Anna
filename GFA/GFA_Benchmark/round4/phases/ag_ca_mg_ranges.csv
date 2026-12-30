@@ -1,0 +1,5 @@
+﻿system,temperature_C,phase,Mg_low,Mg_high,Ag_low,Ag_high,Ca_low,Ca_high,units,source,locator,status
+Ag-Ca-Mg,350,P1,52,72,13,28,15,17,at.%,10.1007/s11669-021-00926-5,abstract,independent_marginal_ranges
+Ag-Ca-Mg,350,P2,29,33,35,40,31,32,at.%,10.1007/s11669-021-00926-5,abstract,independent_marginal_ranges
+Ag-Ca-Mg,350,P3,,,,,,,at.%,10.1007/s11669-021-00926-5,abstract,not_identified_in_accessible_text
+Ag-Ca-Mg,350,P4,12,19,59,61,21,27,at.%,10.1007/s11669-021-00926-5,abstract,independent_marginal_ranges

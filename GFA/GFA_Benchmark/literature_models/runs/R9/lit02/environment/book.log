@@ -1,0 +1,21 @@
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: <project>\GFA_Benchmark\literature_models\runs\R9\lit02\GFA_LIT02_results.xlsx.inspect.ndjson
+Saved <project>\GFA_Benchmark\literature_models\runs\R9\lit02\GFA_LIT02_results.xlsx {
+  'Системы': [ 243, 22 ],
+  'Сводка': [ 27, 19 ],
+  'Прогнозы': [ 120, 32 ],
+  'Блокировка': [ 26, 16 ],
+  'Диагностика': [ 4, 16 ],
+  'Диагностика по ID': [ 120, 8 ],
+  'Отбор': [ 243, 14 ],
+  'Локализация': [ 241, 14 ],
+  'Воронка': [ 1827, 18 ],
+  'Сравнения': [ 404, 13 ],
+  'Панели': [ 162, 17 ],
+  'Измерения': [ 120, 13 ],
+  'Реестр': [ 34, 11 ],
+  'Загрузки': [ 27, 6 ]
+}
+Reopened, recalculated and verified against summary.csv
+{"kind":"table","sheet":"Сводка","address":"B6:F9","rows":4,"cols":5,"values":[["Метод","Роль","C","Hit@2","MAE, мм"],["H","Ориентир",0.5334553854106717,0.36666666666666664,1.23989252110959],["RF","Ориентир",0.5329577079067573,0.3333333333333333,1.2600271001078434],["M08_CrabNet","II очередь",0.5480006752361986,0.4444444444444444,1.353223418579067]]}
+{"kind":"notice","message":"Cell search matched 0 entries."}

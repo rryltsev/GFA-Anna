@@ -1,0 +1,13 @@
+source	file	doi	page	location	method	formula	Dmm	Tg	Tx	Tl	temperature_unit
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x5.2mm	as_cast_rod_protocol_unverified	Ni62Nb33Ta5	>=2				
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x5.3mm	as_cast_rod_protocol_unverified	Ni62Nb33Ta5	<3				
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x10.2mm	as_cast_rod_protocol_unverified	Ni62Nb28Ta10	>=2				
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x10.3mm	as_cast_rod_protocol_unverified	Ni62Nb28Ta10	<3				
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x15.2mm	as_cast_rod_protocol_unverified	Ni62Nb23Ta15	>=2				
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x15.3mm	as_cast_rod_protocol_unverified	Ni62Nb23Ta15	>=3				
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x20.2mm	as_cast_rod_protocol_unverified	Ni62Nb18Ta20	>=2				
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x20.3mm	as_cast_rod_protocol_unverified	Ni62Nb18Ta20	<3				
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x25.2mm	as_cast_rod_protocol_unverified	Ni62Nb13Ta25	>=2				
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x25.3mm	as_cast_rod_protocol_unverified	Ni62Nb13Ta25	<3				
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x30.2mm	as_cast_rod_protocol_unverified	Ni62Nb8Ta30	<2				
+Yu2017NiTa	niyu5_lrg.jpg	10.1016/j.intermet.2017.05.005		Fig5.x35.2mm	as_cast_rod_protocol_unverified	Ni62Nb3Ta35	<2				

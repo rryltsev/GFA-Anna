@@ -1,0 +1,1153 @@
+﻿key,n,ward_rows,sources,classes,cross_reference,conflict,labels,training_blocked,kept
+Ag-Ce-Cu|1/10|3/50|21/25,2,8 47,10.1007/b58222,None Ribbon,False,True,,,False
+Mg-Y|9/10|1/10,2,168 6128,10.1007/b58222,None,False,False,,,False
+Pd-Si|79/100|21/100,5,174 2339 5627 5889 5898,10.1007/b58222,Ribbon,False,False,,,False
+Pd-Si|4/5|1/5,11,175 2340 5116 5628 5665 5824 5828 5890 6271 7601 7699,10.1007/b58222 | 10.1016/j.pmatsci.2011.07.001,BMG Ribbon,True,True,,,False
+Pd-Si|41/50|9/50,10,176 2341 2366 2385 5629 5666 5681 5891 8075 8152,10.1007/b58222 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG Ribbon,True,True,,,False
+Pd-Si|21/25|4/25,4,177 2342 5630 5892,10.1007/b58222,Ribbon,False,False,,,False
+Pd-Si|17/20|3/20,4,178 2343 5631 5893,10.1007/b58222,Ribbon,False,False,,,False
+Ag-Pd-Si|9/200|151/200|1/5,2,179 192,10.1007/b58222,Ribbon,False,False,,,True
+B-Co|3/10|7/10,5,199 2436 2609 2826 2874,10.1007/b58222,None Ribbon,False,True,,,False
+B-Co|2/5|3/5,3,202 2611 2828,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe|13/100|87/100,2,245 3076,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe|9/50|41/50,6,246 3082 3380 3622 3656 3825,10.1007/b58222,None Ribbon,False,True,,,False
+B-Fe|11/50|39/50,4,247 3784 3937 4018,10.1007/b58222,Ribbon,False,False,,,False
+B-Ni|9/50|41/50,2,270 2563,10.1007/b58222,None Ribbon,False,True,,,False
+B-Ni|3/10|7/10,2,271 4175,10.1007/b58222,None Ribbon,False,True,,,False
+B-Ni|17/50|33/50,2,272 2508,10.1007/b58222,Ribbon,False,False,,,False
+B-Ni|19/50|31/50,2,273 2513,10.1007/b58222,Ribbon,False,False,,,False
+B-Ni|21/50|29/50,3,275 2520 2577,10.1007/b58222,None Ribbon,False,True,,,False
+B-Ni|11/50|39/50,2,313 2568,10.1007/b58222,None,False,False,,,False
+B-Ni|13/50|37/50,2,314 2573,10.1007/b58222,None,False,False,,,False
+Al-Ca|89/100|11/100,6,319 323 329 346 354 368,10.1007/b58222,Ribbon,False,False,,,False
+Al-Ca|9/10|1/10,8,320 324 330 334 347 355 358 369,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Ca|91/100|9/100,6,321 325 331 348 356 370,10.1007/b58222,Ribbon,False,False,,,False
+Al-Ca-Fe|17/20|1/10|1/20,2,328 332,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Ca|37/40|3/40,2,336 361,10.1007/b58222,None,False,False,,,False
+Al-Ca-Ni|17/20|1/10|1/20,2,350 353,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni|9/10|1/10,10,359 552 710 755 1138 1205 1807 1808 2072 2227,10.1007/b58222,None,False,False,,,False
+Al-Ce|9/10|1/10,10,381 399 422 471 491 513 542 543 568 582,10.1007/b58222,Ribbon,False,False,,,False
+Al-Ce|91/100|9/100,9,382 400 423 472 492 514 544 545 583,10.1007/b58222,Ribbon,False,False,,,False
+Al-Ce|23/25|2/25,8,383 401 424 473 493 516 546 584,10.1007/b58222,Ribbon,False,False,,,False
+Al-Ce|93/100|7/100,9,384 402 425 474 494 517 547 569 585,10.1007/b58222,Ribbon,False,False,,,False
+Al-Ce|22/25|3/25,10,385 403 432 477 497 519 540 548 574 587,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Ce|89/100|11/100,9,386 405 433 478 499 520 541 549 589,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Ce|87/100|13/100,9,392 410 450 482 502 524 538 551 593,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Co|9/10|1/10,5,393 611 648 716 761,10.1007/b58222,None,False,False,,,False
+Al-Ce|47/50|3/50,8,395 411 452 486 504 526 553 594,10.1007/b58222,None,False,False,,,False
+Al-Ce-Fe|47/50|1/50|1/25,2,484 487,10.1007/b58222,None,False,False,,,True
+Al-Ce-Ni|7/10|1/10|1/5,2,529 556,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ce-Ni|3/4|1/20|1/5,2,530 558,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ce-Ni|4/5|1/10|1/10,2,531 561,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ce-Ni|21/25|3/50|1/10,3,532 579 8107,10.1007/b58222 | 10.1016/j.matchemphys.2009.02.041,BMG Ribbon,True,True,,,False
+Al-Ce-Ni|17/20|1/20|1/10,3,533 563 576,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ce-Ni|17/20|1/10|1/20,2,535 564,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ce-Ni|43/50|3/50|2/25,2,536 577,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ce-Ni|4/5|3/20|1/20,2,550 573,10.1007/b58222,None,False,False,,,True
+Al-Ce-Ni|41/50|2/25|1/10,2,562 7892,10.1007/b58222 | 10.1016/j.pmatsci.2011.07.001,BMG Ribbon,True,True,,,False
+Al-Co-Fe|43/50|3/25|1/50,2,596 633,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Co|43/50|7/50,4,598 667 689 734,10.1007/b58222,None,False,False,,,False
+Al-Co-Fe|22/25|1/50|1/10,2,600 635,10.1007/b58222,None,False,False,,,False
+Al-Co-Fe|22/25|1/25|2/25,2,601 636,10.1007/b58222,None,False,False,,,False
+Al-Co-Fe|22/25|3/50|3/50,2,602 637,10.1007/b58222,None,False,False,,,False
+Al-Co|22/25|3/25,4,605 645 703 748,10.1007/b58222,None,False,False,,,False
+Al-Fe|9/10|1/10,4,606 1144 1213 1214,10.1007/b58222,None,False,False,,,False
+Al-Fe|23/25|2/25,4,612 1149 1224 1225,10.1007/b58222,None,False,False,,,False
+Al-Co|23/25|2/25,4,616 651 723 768,10.1007/b58222,None,False,False,,,False
+Al-Fe|47/50|3/50,4,617 1150 1226 1227,10.1007/b58222,None,False,False,,,False
+Al-Co|47/50|3/50,4,620 653 724 769,10.1007/b58222,None,False,False,,,False
+Al-Fe|24/25|1/25,4,621 1156 1238 1239,10.1007/b58222,None,False,False,,,False
+Al-Co|24/25|1/25,4,623 658 775 783,10.1007/b58222,None,False,False,,,False
+Al-Fe|49/50|1/50,4,624 1158 1242 1243,10.1007/b58222,None,False,False,,,False
+Al-Co|49/50|1/50,4,625 660 777 785,10.1007/b58222,None,False,False,,,False
+Al|1,4,626 661 1244 1840,10.1007/b58222,None,False,False,,,False
+Al-Fe|22/25|3/25,3,634 1133 1254,10.1007/b58222,None,False,False,,,False
+Al-Co-La|1/4|1/5|11/20,5,642 7486 7735 7774 7810,10.1007/b58222 | 10.1016/j.pmatsci.2011.07.001,BMG Ribbon,True,True,,,False
+Al-Mn|47/50|3/50,2,654 1829,10.1007/b58222,None,False,False,,,False
+Al-Mn|24/25|1/25,3,656 1834 1835,10.1007/b58222,None,False,False,,,False
+Al-Mn|49/50|1/50,3,659 1838 1839,10.1007/b58222,None,False,False,,,False
+Al-Mn|23/25|2/25,2,671 1851,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|87/100|1/100|3/25,2,673 676,10.1007/b58222,Ribbon,False,False,,,True
+Al-Co-Ni|22/25|1/25|2/25,2,674 678,10.1007/b58222,Ribbon,False,False,,,True
+Al-Co-Ni|22/25|1/20|7/100,2,675 679,10.1007/b58222,Ribbon,False,False,,,True
+Al-Co-Ni|21/25|2/25|2/25,2,680 725,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|17/20|1/100|7/50,2,681 726,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|17/20|1/20|1/10,2,682 727,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|17/20|1/10|1/20,2,683 728,10.1007/b58222,None,False,False,,,False
+Al-Ni|43/50|7/50,6,684 729 1117 1180 1791 1792,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|43/50|1/100|13/100,2,685 730,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|43/50|1/50|3/25,2,686 731,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|43/50|3/100|11/100,2,687 732,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|43/50|1/20|9/100,2,688 733,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|87/100|3/100|1/10,2,690 735,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|87/100|1/25|9/100,2,691 736,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|87/100|1/20|2/25,2,692 737,10.1007/b58222,None,False,False,,,False
+Al-Ni|22/25|3/25,6,693 738 1125 1188 1798 1799,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|22/25|1/100|11/100,2,694 739,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|22/25|1/50|1/10,2,695 740,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|22/25|3/100|9/100,2,696 741,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|22/25|3/50|3/50,2,697 742,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|22/25|7/100|1/20,2,698 743,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|22/25|2/25|1/25,2,699 744,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|22/25|9/100|3/100,2,700 745,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|22/25|1/10|1/50,2,701 746,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|22/25|11/100|1/100,2,702 747,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|89/100|1/100|1/10,2,704 749,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|89/100|1/50|9/100,2,705 750,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|89/100|3/100|2/25,2,706 751,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|89/100|1/25|7/100,2,707 752,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|89/100|1/20|3/50,2,708 753,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|89/100|3/50|1/20,2,709 754,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|9/10|1/50|2/25,2,711 756,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|9/10|1/25|3/50,2,712 757,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|9/10|1/20|1/20,2,713 758,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|9/10|3/50|1/25,2,714 759,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|9/10|2/25|1/50,2,715 760,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|91/100|1/100|2/25,2,717 762,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|91/100|1/50|7/100,2,718 763,10.1007/b58222,None,False,False,,,False
+Al-Ni|23/25|2/25,6,719 764 1145 1219 1815 1816,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|23/25|1/50|3/50,2,720 765,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|23/25|1/25|1/25,2,721 766,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|23/25|3/50|1/50,2,722 767,10.1007/b58222,None,False,False,,,False
+Al-Ni|47/50|3/50,7,770 778 1151 1228 1229 1827 1828,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|47/50|1/50|1/25,2,771 779,10.1007/b58222,None,False,False,,,True
+Al-Co-Ni|47/50|1/25|1/50,2,772 780,10.1007/b58222,None,False,False,,,True
+Al-Ni|24/25|1/25,7,773 781 1154 1234 1235 1830 1831,10.1007/b58222,None,False,False,,,False
+Al-Co-Ni|24/25|1/50|1/50,2,774 782,10.1007/b58222,None,False,False,,,True
+Al-Ni|49/50|1/50,7,776 784 1157 1240 1241 1836 1837,10.1007/b58222,None,False,False,,,False
+Co-Zr|9/10|1/10,15,790 2923 2926 4800 4809 4825 4837 4840 4846 4858 4910 4949 4978 5008 5034,10.1007/b58222,Ribbon,False,False,,,False
+Al-Co-Zr|1/4|1/5|11/20,2,793 8211,10.1007/b58222 | 10.2320/matertrans.44.1839,BMG Ribbon,True,True,,,False
+Al-Ce-Fe|13/20|1/5|3/20,2,860 871,10.1007/b58222,None,False,False,,,True
+Al-La|1/5|4/5,3,878 1393 1521,10.1007/b58222,Ribbon,False,False,,,False
+Al-Cu-La|1/4|1/5|11/20,7,885 929 930 7018 7038 8070 8189,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG Ribbon,True,True,,,False
+Al-La|3/10|7/10,2,888 1541,10.1007/b58222,Ribbon,False,False,,,False
+Al-La|2/5|3/5,3,896 1428 1558,10.1007/b58222,Ribbon,False,False,,,False
+Al-La|1/2|1/2,3,897 1439 1570,10.1007/b58222,Ribbon,False,False,,,False
+Al-La|9/10|1/10,3,899 1451 1584,10.1007/b58222,Ribbon,False,False,,,False
+Al-La|1/10|9/10,3,910 1466 1600,10.1007/b58222,None,False,False,,,False
+Al-La|3/5|2/5,3,924 1475 1609,10.1007/b58222,None,False,False,,,False
+Al-La|7/10|3/10,3,925 1481 1615,10.1007/b58222,None,False,False,,,False
+Al-La|4/5|1/5,3,927 1484 1618,10.1007/b58222,None,False,False,,,False
+Cu-Ti|7/20|13/20,3,961 5505 5715,10.1007/b58222,None Ribbon,False,True,,,False
+Cu-Ti|2/5|3/5,3,962 1052 5506,10.1007/b58222,Ribbon,False,False,,,False
+Cu-Ti|1/2|1/2,3,964 5510 5721,10.1007/b58222,Ribbon,False,False,,,False
+Cu-Ti|3/5|2/5,3,966 5513 5701,10.1007/b58222,Ribbon,False,False,,,False
+Cu-Ti|3/4|1/4,3,968 5516 5717,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Cu-Ti|1/10|3/10|3/5,2,972 973,10.1007/b58222,Ribbon,False,False,,,True
+Al-Cu-Ti|1/10|1/2|2/5,2,975 1057,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Ti|3/10|7/10,3,996 5525 5713,10.1007/b58222,None,False,False,,,False
+Cu-Ti|4/5|1/5,2,997 5530,10.1007/b58222,None,False,False,,,False
+Cu-Ti|1/10|9/10,2,1013 5540,10.1007/b58222,None,False,False,,,False
+Cu-Ti|1/5|4/5,2,1014 5711,10.1007/b58222,None,False,False,,,False
+Al-Cu-V|13/20|1/5|3/20,2,1060 1071,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Cu-V|3/4|3/20|1/10,3,1065 1083 1084,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Y|2/5|3/5,3,1085 5409 5422,10.1007/b58222,Ribbon,False,False,,,False
+Cu-Zr|2/5|3/5,2,1093 5605,10.1007/b58222,Ribbon,False,False,,,False
+Cu-Zr|14/25|11/25,2,1094 5699,10.1007/b58222,Ribbon,False,False,,,False
+Cu-Zr|3/5|2/5,3,1095 5138 5613,10.1007/b58222,Ribbon,False,False,,,False
+Al-Cu-Zr|1/10|1/4|13/20,2,1098 1103,10.1007/b58222,Ribbon,False,False,,,True
+Al-Cu-Zr|3/40|11/40|13/20,2,1099 1102,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Zr|33/100|67/100,2,1100 5714,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Fe-Ni|87/100|1/100|3/25,3,1113 1122 1162,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Fe-Ni|22/25|3/100|9/100,2,1114 1169,10.1007/b58222,Ribbon,False,False,,,True
+Al-Fe-Ni|41/50|1/25|7/50,3,1115 1171 1245,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|21/25|1/50|7/50,2,1116 1173,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|43/50|1/100|13/100,2,1118 1181,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|43/50|1/50|3/25,3,1119 1159 1182,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Fe-Ni|43/50|2/25|3/50,2,1121 1250,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|87/100|1/20|2/25,2,1124 1186,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|22/25|1/100|11/100,3,1126 1168 1189,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Fe-Ni|22/25|1/50|1/10,2,1127 1190,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|22/25|1/25|2/25,2,1128 1191,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|22/25|1/20|7/100,2,1129 1192,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|22/25|3/50|3/50,2,1130 1193,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|22/25|2/25|1/25,3,1131 1194 1195,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|22/25|1/10|1/50,3,1132 1196 1253,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|89/100|1/100|1/10,2,1134 1197,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|89/100|1/50|9/100,2,1135 1198,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|89/100|3/100|2/25,2,1136 1199,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|89/100|1/20|3/50,2,1137 1201,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|9/10|1/50|2/25,2,1139 1207,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|9/10|1/25|3/50,2,1140 1208,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|9/10|1/20|1/20,2,1141 1209,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|9/10|3/50|1/25,2,1142 1210,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|9/10|2/25|1/50,3,1143 1211 1212,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|23/25|1/50|3/50,2,1146 1220,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|23/25|1/25|1/25,2,1147 1221,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|23/25|3/50|1/50,2,1148 1223,10.1007/b58222,None,False,False,,,False
+Al-Fe-Ni|47/50|1/50|1/25,3,1152 1230 1231,10.1007/b58222,None,False,False,,,True
+Al-Fe-Ni|47/50|1/25|1/50,3,1153 1232 1233,10.1007/b58222,None,False,False,,,True
+Al-Fe-Ni|24/25|1/50|1/50,3,1155 1236 1237,10.1007/b58222,None,False,False,,,True
+Al-Fe-Ni|43/50|3/100|11/100,2,1160 1183,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Fe-Ni|21/25|1/25|3/25,2,1175 1246,10.1007/b58222,None,False,False,,,False
+Fe-P|4/5|1/5,5,1255 3561 5035 5769 5815,10.1007/b58222,Ribbon,False,False,,,False
+Fe-Tb|667/1000|333/1000,2,1267 5843,10.1007/b58222,None,False,False,,,False
+Fe-Zr|9/10|1/10,17,1269 3887 3946 3968 4811 4818 4826 4841 4853 4859 5049 5733 5748 5751 5779 5849 5858,10.1007/b58222,Ribbon,False,False,,,False
+Al-Hf-Ni|1/10|13/20|1/4,2,1352 1353,10.1007/b58222,Ribbon,False,False,,,True
+La-Ni|3/5|2/5,3,1357 1485 6088,10.1007/b58222,Ribbon,False,False,,,False
+La-Ni|7/10|3/10,3,1358 1486 1711,10.1007/b58222,Ribbon,False,False,,,False
+Al-La-Ni|1/20|2/5|11/20,2,1359 1487,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/20|11/20|2/5,2,1360 1488,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/20|13/20|3/10,2,1361 1489,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/20|3/4|1/5,2,1362 1490,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|3/10|3/5,2,1363 1491,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|7/20|11/20,2,1364 1492,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|2/5|1/2,2,1365 1493,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|9/20|9/20,2,1366 1494,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|1/2|2/5,2,1367 1495,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|11/20|7/20,2,1368 1496,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|3/5|3/10,3,1369 1497 1712,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|13/20|1/4,2,1370 1498,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|7/10|1/5,2,1371 1499,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|3/4|3/20,2,1372 1500,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|4/5|1/10,2,1373 1501,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/20|3/10|11/20,2,1374 1502,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/20|2/5|9/20,2,1375 1503,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/20|1/2|7/20,2,1376 1504,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/20|11/20|3/10,2,1377 1505,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/20|3/5|1/4,2,1378 1506,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/20|13/20|1/5,2,1379 1507,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/20|7/10|3/20,2,1380 1508,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/20|3/4|1/10,2,1381 1509,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/20|4/5|1/20,2,1382 1510,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/5|3/10|1/2,2,1383 1511,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/5|7/20|9/20,2,1384 1512,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/5|2/5|2/5,2,1385 1513,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/5|9/20|7/20,2,1386 1514,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/5|1/2|3/10,3,1387 1515 1713,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/5|11/20|1/4,2,1388 1516,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/5|3/5|1/5,2,1389 1517,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/5|13/20|3/20,2,1390 1518,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/5|7/10|1/10,2,1391 1519,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/5|3/4|1/20,2,1392 1520,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/4|3/10|9/20,2,1394 1523,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/4|2/5|7/20,2,1395 1524,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/4|9/20|3/10,2,1396 1525,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/4|1/2|1/4,2,1397 1526,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/4|11/20|1/5,10,1398 1527 1710 1716 7012 7875 8069 8185 8197 8233,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/j.scriptamat.2008.02.006 | 10.1016/s0025-5408(01)00715-2 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG Ribbon,True,True,,,False
+Al-La-Ni|1/4|3/5|3/20,2,1399 1528,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/4|13/20|1/10,2,1400 1529,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/4|7/10|1/20,2,1401 1530,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/10|1/5|1/2,2,1402 1531,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/10|1/4|9/20,2,1403 1532,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/10|3/10|2/5,2,1404 1533,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/10|7/20|7/20,2,1405 1534,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/10|2/5|3/10,3,1406 1535 1714,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/10|9/20|1/4,2,1407 1536,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/10|1/2|1/5,3,1408 1537 1719,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/10|11/20|3/20,2,1409 1538,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/10|3/5|1/10,2,1410 1539,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/10|13/20|1/20,2,1411 1540,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|7/20|1/4|2/5,2,1412 1542,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|7/20|3/10|7/20,2,1413 1543,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|7/20|7/20|3/10,2,1414 1544,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|7/20|2/5|1/4,2,1415 1545,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|7/20|9/20|1/5,2,1416 1546,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|7/20|1/2|3/20,2,1417 1547,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|7/20|11/20|1/10,2,1418 1548,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|7/20|3/5|1/20,2,1419 1549,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|2/5|1/5|2/5,2,1420 1550,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|2/5|1/4|7/20,2,1421 1551,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|2/5|3/10|3/10,3,1422 1552 1715,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|2/5|7/20|1/4,2,1423 1553,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|2/5|2/5|1/5,2,1424 1554,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|2/5|9/20|3/20,2,1425 1555,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|2/5|1/2|1/10,2,1426 1556,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|2/5|11/20|1/20,2,1427 1557,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|9/20|1/4|3/10,2,1429 1559,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|9/20|3/10|1/4,2,1430 1560,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|9/20|7/20|1/5,2,1431 1561,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|9/20|2/5|3/20,2,1432 1562,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|9/20|9/20|1/10,2,1433 1563,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/2|1/4|1/4,2,1434 1565,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/2|3/10|1/5,2,1435 1566,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/2|7/20|3/20,2,1436 1567,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/2|2/5|1/10,2,1437 1568,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/2|9/20|1/20,2,1438 1569,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|11/20|1/5|1/4,2,1440 1571,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|11/20|2/5|1/20,2,1441 1572,10.1007/b58222,Ribbon,False,False,,,True
+Al-La|11/20|9/20,2,1442 1573,10.1007/b58222,Ribbon,False,False,,,False
+Al-La-Ni|3/5|1/5|1/5,2,1443 1574,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|13/20|3/20|1/5,2,1444 1575,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|7/10|1/20|1/4,2,1445 1576,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/4|1/20|1/5,2,1446 1577,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|3/4|1/10|3/20,2,1447 1578,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|4/5|1/10|1/10,2,1448 1579,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|17/20|1/20|1/10,2,1449 1581,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|17/20|1/10|1/20,2,1450 1582,10.1007/b58222,Ribbon,False,False,,,True
+Al-La-Ni|1/10|1/4|13/20,2,1452 1586,10.1007/b58222,None,False,False,,,False
+Al-La-Ni|3/20|1/4|3/5,2,1453 1587,10.1007/b58222,None,False,False,,,False
+Al-La-Ni|1/5|1/5|3/5,2,1454 1588,10.1007/b58222,None,False,False,,,False
+Al-La-Ni|2/5|3/20|9/20,2,1455 1589,10.1007/b58222,None,False,False,,,False
+Al-La-Ni|1/2|3/20|7/20,2,1456 1590,10.1007/b58222,None,False,False,,,False
+Al-La-Ni|11/20|3/10|3/20,2,1457 1591,10.1007/b58222,None,False,False,,,False
+Al-La-Ni|9/10|1/20|1/20,2,1458 1592,10.1007/b58222,None,False,False,,,False
+La-Ni|3/10|7/10,2,1459 1593,10.1007/b58222,None,False,False,,,False
+La-Ni|2/5|3/5,2,1460 1594,10.1007/b58222,None,False,False,,,False
+La-Ni|1/2|1/2,3,1461 1595 6073,10.1007/b58222,None,False,False,,,False
+La-Ni|4/5|1/5,3,1462 1596 1622,10.1007/b58222,None Ribbon,False,True,,,False
+La-Ni|9/10|1/10,2,1463 1597,10.1007/b58222,None,False,False,,,False
+Al-La-Ni|1/10|1/10|4/5,2,1464 1598,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|1/10|1/5|7/10,2,1465 1599,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|1/5|1/10|7/10,2,1467 1601,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|3/10|1/10|3/5,2,1468 1602,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|3/10|3/20|11/20,2,1469 1603,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|2/5|1/10|1/2,2,1470 1604,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|1/2|1/10|2/5,2,1471 1605,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|11/20|7/20|1/10,2,1472 1606,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|3/5|1/10|3/10,2,1473 1607,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|3/5|3/10|1/10,2,1474 1608,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|13/20|1/4|1/10,2,1476 1610,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|13/20|3/10|1/20,2,1477 1611,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|7/10|3/20|3/20,2,1478 1612,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|7/10|1/5|1/10,2,1479 1613,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|7/10|1/4|1/20,2,1480 1614,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|3/4|3/20|1/10,2,1482 1616,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|4/5|3/20|1/20,2,1483 1617,10.1007/b58222,None,False,False,,,True
+Al-La-Ni|91/100|1/20|1/25,2,1717 1718,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Zn|3/5|2/5,2,1736 6089,10.1007/b58222,Ribbon,False,False,,,False
+Mg-Zn|13/20|7/20,2,1737 6090,10.1007/b58222,Ribbon,False,False,,,False
+Mg-Zn|7/10|3/10,2,1738 6091,10.1007/b58222,Ribbon,False,False,,,False
+Mg-Zn|3/4|1/4,2,1739 6092,10.1007/b58222,Ribbon,False,False,,,False
+Al-Mg-Zn|1/10|4/5|1/10,2,1752 1774,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|22/25|1/50|1/10,3,1782 1800 1801,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Mn-Ni|41/50|3/50|3/25,2,1783 1844,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|21/25|1/25|3/25,2,1785 1786,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|21/25|3/50|1/10,2,1787 1788,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|43/50|1/25|1/10,2,1793 1794,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|43/50|3/50|2/25,2,1795 1796,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|43/50|2/25|3/50,2,1797 1848,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|22/25|1/25|2/25,2,1802 1803,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|22/25|3/50|3/50,2,1804 1805,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|9/10|1/50|2/25,2,1809 1810,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|9/10|1/25|3/50,2,1811 1812,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|9/10|3/50|1/25,2,1813 1814,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|23/25|1/50|3/50,2,1817 1818,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|23/25|1/25|1/25,2,1819 1820,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|23/25|3/50|1/50,2,1821 1822,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|47/50|1/50|1/25,2,1823 1824,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|47/50|1/25|1/50,2,1825 1826,10.1007/b58222,None,False,False,,,False
+Al-Mn-Ni|24/25|1/50|1/50,2,1832 1833,10.1007/b58222,None,False,False,,,True
+Al-Mn-Si|3/5|1/10|3/10,2,1859 1870,10.1007/b58222,Ribbon,False,False,,,True
+Al-Mn-Si|3/5|1/5|1/5,2,1868 1872,10.1007/b58222,None,False,False,,,True
+Al-Nd-Ni|4/5|1/10|1/10,2,1898 1925,10.1007/b58222,Ribbon,False,False,,,True
+Al-Nd-Ni|21/25|1/10|3/50,2,1902 1937,10.1007/b58222,Ribbon,False,False,,,True
+Al-Nd|43/50|7/50,2,1907 1960,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Nd-Ni|22/25|1/10|1/50,2,1910 1951,10.1007/b58222,Ribbon,False,False,,,True
+Al-Nd|22/25|3/25,2,1911 1952,10.1007/b58222,Ribbon,False,False,,,False
+Al-Nd|9/10|1/10,2,1913 1958,10.1007/b58222,Ribbon,False,False,,,False
+Al-Nd|23/25|2/25,2,1914 1959,10.1007/b58222,Ribbon,False,False,,,False
+Al-Nd|47/50|3/50,2,1920 1966,10.1007/b58222,None,False,False,,,False
+Al-Ni-Sm|83/100|2/25|9/100,2,1993 1994,10.1007/b58222,Ribbon,False,False,,,True
+Ni-Ti|3/10|7/10,4,2014 5490 6575 6622,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Ti|33/100|67/100,4,2015 5491 6625 6632,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Ti|2/5|3/5,5,2016 2032 5492 6586 6626,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Ti|1/2|1/2,5,2024 5518 5557 5561 6617,10.1007/b58222,None,False,False,,,False
+Ni-Ti|11/20|9/20,2,2025 6620,10.1007/b58222,None,False,False,,,False
+Ni-Ti|3/4|1/4,2,2028 5535,10.1007/b58222,None,False,False,,,False
+Al-Ni-Ti|1/10|1/4|13/20,2,2036 2037,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Y|3/5|1/5|1/5,2,2045 2074,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Y|13/20|1/5|3/20,2,2047 2075,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Y|7/10|1/5|1/10,2,2048 2092,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Ni-Y|3/4|1/10|3/20,2,2049 2077,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Y|4/5|1/10|1/10,2,2050 2080,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Y|4/5|3/20|1/20,2,2051 2081,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Y|17/20|1/20|1/10,3,2055 2082 2100,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Y|17/20|1/10|1/20,3,2056 2083 2101,10.1007/b58222,Ribbon,False,False,,,True
+Al-Y|43/50|7/50,3,2057 2071 2095,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Ni-Y|87/100|1/20|2/25,3,2060 2084 2097,10.1007/b58222,Ribbon,False,False,,,True
+Al-Y|22/25|3/25,2,2062 2085,10.1007/b58222,Ribbon,False,False,,,False
+Al-Y|9/10|1/10,2,2064 2087,10.1007/b58222,Ribbon,False,False,,,False
+Al-Ni-Y|9/10|1/20|1/20,3,2065 2069 2088,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Y|23/25|2/25,3,2067 2073 2096,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Ni-Y|4/5|1/20|3/20,2,2068 2090,10.1007/b58222,None,False,False,,,False
+Al-Ni-Y|7/10|1/10|1/5,2,2070 2091,10.1007/b58222,None,False,False,,,True
+Al-Ni-Zr|13/20|1/5|3/20,2,2103 2193,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Zr|7/10|1/5|1/10,2,2104 2194,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Zr|7/10|3/20|3/20,2,2113 2196,10.1007/b58222,None,False,False,,,False
+Al-Ni-Zr|7/10|1/4|1/20,2,2114 2197,10.1007/b58222,None,False,False,,,False
+Al-Ni-Zr|22/25|1/10|1/50,2,2118 2303,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Ni-Zr|3/5|1/5|1/5,3,2120 2192 2221,10.1007/b58222,None Ribbon,False,True,,,False
+Ni-Zr|9/25|16/25,2,2121 2228,10.1007/b58222,Ribbon,False,False,,,False
+Al-Ni-Zr|1/20|171/500|76/125,2,2122 2229,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Zr|1/10|81/250|72/125,2,2123 2230,10.1007/b58222,Ribbon,False,False,,,True
+Ni-Zr|1/5|4/5,2,2127 2232,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Zr|3/10|7/10,3,2128 5577 6648,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Zr|2/5|3/5,3,2129 4231 5578,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Zr|1/2|1/2,7,2130 5579 6633 6650 6661 7999 8032,10.1007/b58222 | pii:S100200711260080X,BMG Ribbon,True,True,,,False
+Ni-Zr|3/5|2/5,3,2131 5109 5580,10.1007/b58222,Ribbon,False,False,,,False
+Al-Ni-Zr|1/10|1/4|13/20,2,2147 2306,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Zr|3/20|1/4|3/5,3,2158 2314 8238,10.1007/b58222 | 10.1016/s0025-5408(01)00715-2,BMG Ribbon,True,True,,,False
+Al-Ni-Zr|1/5|1/4|11/20,2,2168 2305,10.1007/b58222,Ribbon,False,False,,,True
+Al-Ni-Zr|1/20|17/20|1/10,3,2195 2309 2311,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Ni-Zr|1/20|1/10|17/20,2,2198 2238,10.1007/b58222,None Ribbon,False,True,,,False
+Al-Ni-Zr|1/10|4/5|1/10,2,2201 2312,10.1007/b58222,None,False,False,,,True
+Ni-Zr|9/10|1/10,2,2307 2310,10.1007/b58222,None Ribbon,False,True,,,False
+Si-Zr|13/100|87/100,5,2315 4661 6425 6703 6768,10.1007/b58222,None Ribbon,False,True,,,False
+Si-Zr|3/20|17/20,14,2316 4662 5125 5850 5996 6298 6426 6448 6700 6704 6711 6739 6830 6835,10.1007/b58222,None Ribbon,False,True,,,False
+Si-Zr|17/100|83/100,4,2317 4663 6427 6705,10.1007/b58222,None Ribbon,False,True,,,False
+Cu-Mg|3/10|7/10,5,2331 4713 5219 5314 5364,10.1007/b58222,Ribbon,False,False,,,False
+Au-Pd-Si|1/25|39/50|9/50,4,2348 2373 2382 2389,10.1007/b58222,Ribbon,False,False,,,True
+Au-Pd-Si|1/25|159/200|33/200,2,2358 2374,10.1007/b58222,Ribbon,False,False,,,True
+Au-Pd-Si|1/10|147/200|33/200,2,2362 2380,10.1007/b58222,Ribbon,False,False,,,True
+Pd-Si|167/200|33/200,4,2367 5667 5677 5683,10.1007/b58222,Ribbon,False,False,,,False
+Au-Pd-Si|1/100|81/100|9/50,2,2368 2386,10.1007/b58222,Ribbon,False,False,,,True
+Au-Pd-Si|1/50|4/5|9/50,3,2369 2381 2387,10.1007/b58222,Ribbon,False,False,,,True
+Au-Pd-Si|3/100|79/100|9/50,2,2371 2388,10.1007/b58222,Ribbon,False,False,,,True
+Au-Pd-Si|3/50|19/25|9/50,4,2376 2383 2391 8204,10.1007/b58222 | 10.1016/j.scriptamat.2008.02.006,BMG Ribbon,True,True,,,False
+Au-Pd-Si|2/25|37/50|9/50,2,2384 2393,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe|1/5|4/5,21,2395 2478 2612 2614 2949 2957 3084 3208 3266 3400 3407 3420 3425 3610 3636 3640 3702 3743 3782 3932 4013,10.1007/b58222,Ribbon,False,False,,,False
+B-C-Co|3/25|3/25|19/25,2,2396 2442,10.1007/b58222,Ribbon,False,False,,,True
+B-C-Co|4/25|3/25|18/25,2,2399 2443,10.1007/b58222,Ribbon,False,False,,,True
+B-C-Co|6/25|1/25|18/25,2,2406 2444,10.1007/b58222,Ribbon,False,False,,,True
+B-C-Co|6/25|3/25|16/25,2,2408 2445,10.1007/b58222,Ribbon,False,False,,,True
+B-C-Co|6/25|4/25|3/5,2,2409 2446,10.1007/b58222,Ribbon,False,False,,,True
+B-C-Co|6/25|1/5|14/25,2,2410 2447,10.1007/b58222,Ribbon,False,False,,,True
+B-C-Co|7/25|3/25|3/5,2,2413 2448,10.1007/b58222,Ribbon,False,False,,,True
+B-Co|7/20|13/20,3,2421 2610 2827,10.1007/b58222,Ribbon,False,False,,,False
+B-Co|3/20|17/20,2,2435 2883,10.1007/b58222,None,False,False,,,False
+B-Co|17/50|33/50,2,2438 2848,10.1007/b58222,None Ribbon,False,True,,,False
+B-C-Fe|11/100|9/100|4/5,2,2458 2471,10.1007/b58222,Ribbon,False,False,,,True
+B-C-Fe|3/20|1/20|4/5,2,2466 2473,10.1007/b58222,Ribbon,False,False,,,True
+B-C-Fe|13/100|7/100|4/5,2,2472 2477,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe|19/100|81/100,19,2480 2658 2660 3042 3055 3131 3184 3249 3252 3524 3553 3625 3638 3759 3830 3839 3841 3866 3868,10.1007/b58222,None Ribbon,False,True,,,False
+B-Ni|7/25|18/25,2,2500 4173,10.1007/b58222,None Ribbon,False,True,,,False
+C-Ni|1/20|19/20,2,2546 4644,10.1007/b58222,None,False,False,,,False
+C-Ni|1/10|9/10,2,2547 4651,10.1007/b58222,None,False,False,,,False
+C-Ni|3/20|17/20,2,2548 4657,10.1007/b58222,None,False,False,,,False
+C-Ni|1/5|4/5,2,2549 4660,10.1007/b58222,None,False,False,,,False
+B-Ni|4/25|21/25,2,2562 4163,10.1007/b58222,None,False,False,,,False
+B-Ni|1/5|4/5,2,2565 4167,10.1007/b58222,None,False,False,,,False
+B-Ni|6/25|19/25,2,2571 4170,10.1007/b58222,None,False,False,,,False
+B-Co-Cr|1/5|3/10|1/2,2,2587 2595,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Cr|1/5|7/20|9/20,2,2588 2596,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Cr|1/5|2/5|2/5,2,2589 2597,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Cr|1/5|1/2|3/10,2,2590 2598,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Cr|1/5|11/20|1/4,2,2591 2599,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Cr|1/5|3/5|1/5,2,2592 2600,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Cr|1/5|18/25|2/25,2,2593 2603,10.1007/b58222,Ribbon,False,False,,,True
+B-Co|1/5|4/5,10,2594 2604 2606 2622 2631 2691 2737 2823 2872 2906,10.1007/b58222,None Ribbon,False,True,,,False
+B-Co|37/200|163/200,2,2605 2822,10.1007/b58222,Ribbon,False,False,,,False
+B-Co|1/4|3/4,3,2608 2825 2873,10.1007/b58222,None Ribbon,False,True,,,False
+B-Co-Fe|1/5|1/10|7/10,2,2615 2626,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Fe|1/5|1/5|3/5,2,2616 2627,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Fe|1/5|3/10|1/2,2,2617 2628,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Fe|1/5|2/5|2/5,2,2618 2629,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Fe|1/5|3/5|1/5,2,2620 2630,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe|4/25|21/25,6,2623 3080 3197 3397 3426 3836,10.1007/b58222,Ribbon,False,False,,,False
+B-Co-Fe|1/5|1/20|3/4,2,2625 2659,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Fe|1/5|3/4|1/20,2,2632 2648,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Fe|17/100|83/200|83/200,2,2645 2652,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe|9/100|91/100,6,2649 2963 3210 3268 3455 3873,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe|17/100|83/100,7,2651 3342 3423 3435 3558 3778 3824,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe|1/4|3/4,7,2656 2966 3213 3271 3459 3786 3876,10.1007/b58222,Ribbon,False,False,,,False
+B-Co-Mn|3/25|53/100|7/20,3,2664 2721 2762,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|3/25|31/50|13/50,2,2667 2763,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|4/25|109/200|59/200,2,2674 2726,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|4/25|59/100|1/4,4,2676 2727 2782 2783,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|4/25|67/100|17/100,4,2677 2728 2786 2787,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|4/25|3/4|9/100,2,2679 2788,10.1007/b58222,Ribbon,False,False,,,True
+B-Co|4/25|21/25,2,2681 2729,10.1007/b58222,Ribbon,False,False,,,False
+B-Co-Mn|1/5|12/25|8/25,3,2682 2683 2731,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|1/5|13/25|7/25,3,2684 2732 2799,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|1/5|14/25|6/25,3,2685 2686 2733,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|1/5|16/25|4/25,4,2687 2688 2735 2831,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|1/5|18/25|2/25,3,2689 2690 2736,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|6/25|133/250|57/250,3,2696 2752 2834,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|6/25|76/125|19/125,3,2697 2753 2835,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|6/25|61/100|3/20,2,2698 2739,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|6/25|171/250|19/250,3,2700 2754 2836,10.1007/b58222,Ribbon,False,False,,,True
+B-Co|6/25|19/25,3,2701 2740 2837,10.1007/b58222,Ribbon,False,False,,,False
+B-Co-Mn|7/25|29/50|7/50,2,2708 2744,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|7/25|13/20|7/100,2,2710 2745,10.1007/b58222,Ribbon,False,False,,,True
+B-Co|7/25|18/25,2,2711 2746,10.1007/b58222,Ribbon,False,False,,,False
+B-Co|8/25|17/25,2,2719 2749,10.1007/b58222,Ribbon,False,False,,,False
+B-Co-Mn|3/25|7/10|9/50,2,2724 2764,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|4/25|1/2|17/50,3,2725 2780 2781,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|1/5|2/5|2/5,2,2730 2795,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|6/25|19/50|19/50,3,2750 2806 2832,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|6/25|57/125|38/125,2,2751 2833,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|4/25|17/100|67/100,2,2765 2766,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|4/25|27/100|57/100,2,2771 2772,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|4/25|33/100|51/100,2,2773 2774,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|4/25|21/50|21/50,2,2776 2777,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Mn|7/25|1/4|47/100,2,2812 2813,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Nb|3/50|4/5|7/50,2,2843 2845,10.1007/b58222,Ribbon,False,False,,,False
+B-Co-Si|1/10|3/4|3/20,2,2851 2888,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Si|3/20|29/40|1/8,2,2856 2887,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Si|1/5|3/4|1/20,2,2864 2891,10.1007/b58222,Ribbon,False,False,,,True
+B-Co-Zr|1/50|41/50|4/25,2,2927 2937,10.1007/b58222,None Ribbon,False,True,,,False
+Co-Zr|91/100|9/100,5,2938 4793 4900 5000 5026,10.1007/b58222,Ribbon,False,False,,,False
+B-Cr-Fe|1/5|1/20|3/4,5,2940 2958 2961 3000 3043,10.1007/b58222,Ribbon,False,False,,,True
+B-Cr-Fe|1/5|1/10|7/10,5,2941 2951 2962 3001 3066,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe|3/20|17/20,2,2942 3775,10.1007/b58222,Ribbon,False,False,,,False
+B-Cr-Fe|3/20|7/100|39/50,2,2945 3070,10.1007/b58222,Ribbon,False,False,,,True
+B-Cr-Fe|3/20|1/10|3/4,2,2947 3045,10.1007/b58222,Ribbon,False,False,,,True
+B-Cr-Fe|1/5|2/25|18/25,3,2950 3053 3065,10.1007/b58222,Ribbon,False,False,,,True
+B-Cr-Fe|1/5|1/5|3/5,2,2952 3002,10.1007/b58222,Ribbon,False,False,,,True
+B-Cr-Fe|3/20|1/4|3/5,2,2960 3048,10.1007/b58222,Ribbon,False,False,,,True
+B-Cr-Fe|9/50|1/20|77/100,2,2996 3054,10.1007/b58222,Ribbon,False,False,,,True
+B-Cr-Fe|1/5|1/25|19/25,2,3052 3063,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe|7/50|43/50,10,3068 3078 3191 3326 3348 3832 3845 3871 3884 4038,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe-Ge|9/50|4/5|1/50,2,3182 3183,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Hf|1/25|89/100|7/100,3,3185 3187 3193,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Mo|1/5|39/50|1/50,4,3253 3254 3255 3264,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Mo|1/5|73/100|7/100,2,3257 3260,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Nb|9/100|21/25|7/100,2,3343 3344,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Nd|2/25|77/100|3/20,3,3356 3370 3384,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Ni|1/5|2/5|2/5,9,3399 3403 3409 3412 3416 3424 3457 3462 3556,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe-Ni|1/5|1/5|3/5,2,3401 3555,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Ni|1/5|3/10|1/2,3,3402 3415 3461,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Ni|1/5|1/2|3/10,3,3404 3417 3427,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Ni|1/5|3/5|1/5,2,3405 3418,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Ni|1/5|7/10|1/10,2,3406 3419,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Ni|4/25|21/50|21/50,5,3410 3438 3460 3465 3532,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Ni|13/50|37/100|37/100,2,3413 3547,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Ni|11/50|39/100|39/100,3,3463 3466 3543,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-P|7/100|4/5|13/100,3,3560 3571 3629,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-P|3/50|4/5|7/50,2,3566 3628,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-P|2/25|4/5|3/25,2,3576 3630,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-P|1/10|4/5|1/10,2,3586 3631,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-P|3/25|4/5|2/25,2,3592 3632,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-P|9/50|4/5|1/50,2,3621 3635,10.1007/b58222,None Ribbon,False,True,,,False
+B-Fe-Si|17/100|4/5|3/100,2,3639 3777,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/25|39/50|1/10,4,3641 3671 3711 3789,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/25|3/4|13/100,2,3644 3767,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/25|4/5|2/25,4,3646 3756 3768 3790,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/20|29/40|1/8,4,3647 3687 3727 3796,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/20|3/4|1/10,4,3648 3688 3728 3771,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/20|31/40|3/40,5,3649 3689 3729 3799 3826,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/20|83/100|1/50,2,3651 3819,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|4/25|41/50|1/50,2,3652 3821,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/25|21/25|1/25,2,3664 3811,10.1007/b58222,None Ribbon,False,True,,,False
+B-Fe-Si|1/20|4/5|3/20,3,3672 3712 3760,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/40|31/40|3/20,2,3673 3713,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/40|4/5|1/8,3,3674 3714 3762,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/10|29/40|7/40,2,3675 3715,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/10|3/4|3/20,6,3676 3716 3752 3764 3787 3828,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/10|31/40|1/8,2,3677 3717,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/10|4/5|1/10,4,3678 3718 3765 3788,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/8|7/10|7/40,2,3679 3719,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/8|29/40|3/20,2,3680 3720,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/8|3/4|1/8,3,3681 3721 3792,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/8|31/40|1/10,3,3682 3722 3793,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/8|4/5|3/40,2,3683 3723,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/8|33/40|1/20,2,3684 3724,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/20|27/40|7/40,2,3685 3725,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/20|7/10|3/20,3,3686 3726 3769,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/20|4/5|1/20,4,3690 3730 3773 3800,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|7/40|27/40|3/20,2,3691 3731,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|7/40|7/10|1/8,2,3692 3732,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|7/40|29/40|1/10,3,3693 3733 3802,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|7/40|3/4|3/40,3,3694 3734 3804,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|7/40|31/40|1/20,2,3695 3735,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/5|13/20|3/20,2,3696 3736,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/5|27/40|1/8,2,3697 3737,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/5|7/10|1/10,5,3698 3738 3739 3780 3807,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/5|29/40|3/40,2,3699 3740,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/5|3/4|1/20,3,3700 3741 3781,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|1/5|31/40|1/40,2,3701 3742,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|9/40|27/40|1/10,2,3703 3744,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|9/40|7/10|3/40,3,3704 3745 3785,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|9/40|29/40|1/20,2,3705 3746,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe|9/40|31/40,2,3706 3747,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe-Si|3/40|33/40|1/10,2,3709 3750,10.1007/b58222,None,False,False,,,True
+B-Fe-Si|3/40|3/4|7/40,2,3749 3761,10.1007/b58222,None Ribbon,False,True,,,False
+B-Fe-Si|7/50|83/100|3/100,2,3755 3816,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Si|3/20|41/50|3/100,2,3774 3818,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Ti|1/5|3/4|1/20,2,3837 3840,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Ti|1/5|19/25|1/25,2,3838 3842,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-V|1/5|3/4|1/20,2,3846 3867,10.1007/b58222,Ribbon,False,False,,,True
+Fe-Zr|22/25|3/25,2,3885 3966,10.1007/b58222,Ribbon,False,False,,,False
+Fe-Zr|89/100|11/100,2,3886 3967,10.1007/b58222,Ribbon,False,False,,,False
+Fe-Zr|91/100|9/100,3,3888 3969 4849,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe-Zr|1/50|17/20|13/100,2,3889 3970,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/50|22/25|1/10,2,3890 3971,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|3/100|17/20|3/25,2,3891 3972,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/25|43/50|1/10,2,3892 3973,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/25|22/25|2/25,2,3893 3974,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/20|83/100|3/25,2,3895 3975,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/20|17/20|1/10,2,3896 3976,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|7/100|17/20|2/25,2,3897 3978,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|2/25|4/5|3/25,2,3898 3979,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|2/25|41/50|1/10,2,3899 3980,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|2/25|17/20|7/100,3,3900 3981 4030,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|9/100|43/50|1/20,2,3901 3982,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/10|39/50|3/25,2,3903 3983,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/10|4/5|1/10,2,3904 3984,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe-Zr|1/10|41/50|2/25,2,3905 3985,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/10|17/20|1/20,2,3906 3986,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/10|87/100|3/100,2,3907 3987,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|3/25|39/50|1/10,2,3908 3989,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|3/25|4/5|2/25,2,3909 3990,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe|3/25|22/25,2,3910 3991,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe-Zr|13/100|18/25|3/20,2,3911 3992,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|13/100|3/4|3/25,2,3912 3993,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|13/100|41/50|1/20,2,3913 3994,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|7/50|39/50|2/25,2,3914 3995,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|7/50|4/5|3/50,2,3915 3996,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|3/20|3/4|1/10,2,3916 3997,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe-Zr|3/20|39/50|7/100,2,3917 3998,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|3/20|4/5|1/20,2,3918 4000,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|3/20|41/50|3/100,2,3919 4001,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|3/20|83/100|1/50,2,3920 4002,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe-Zr|4/25|39/50|3/50,2,3921 4003,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|4/25|4/5|1/25,2,3922 4004,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|17/100|3/4|2/25,2,3923 4005,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|17/100|39/50|1/20,2,3924 4006,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|17/100|4/5|3/100,2,3925 4007,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe-Zr|9/50|4/5|1/50,2,3926 4008,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|19/100|39/50|3/100,2,3927 4009,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/5|7/10|1/10,2,3928 4010,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/5|18/25|2/25,2,3929 4011,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/5|3/4|1/20,3,3930 3931 4012,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe-Zr|11/50|17/25|1/10,2,3933 4014,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|11/50|7/10|2/25,2,3934 4015,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|11/50|73/100|1/20,2,3935 4016,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|11/50|3/4|3/100,2,3936 4017,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/4|7/10|1/20,2,3938 4019,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|7/100|22/25|1/20,2,3940 4020,10.1007/b58222,None,False,False,,,False
+B-Fe-Zr|1/10|22/25|1/50,2,3941 4021,10.1007/b58222,None,False,False,,,False
+Fe-Zr|87/100|13/100,2,3942 4022,10.1007/b58222,None,False,False,,,False
+Fe-Zr|23/25|2/25,4,3943 3947 4023 4032,10.1007/b58222,None Ribbon,False,True,,,False
+B-Fe-Zr|1/20|9/10|1/20,2,3944 4024,10.1007/b58222,None,False,False,,,False
+B-Fe-Zr|2/25|9/10|1/50,2,3945 4025,10.1007/b58222,None,False,False,,,True
+B-Fe-Zr|3/100|9/10|7/100,3,3953 4026 4031,10.1007/b58222,Ribbon,False,False,,,True
+Fe-Zr|6/25|19/25,2,3956 5734,10.1007/b58222,Ribbon,False,False,,,False
+Fe-Zr|3/10|7/10,2,3957 4848,10.1007/b58222,Ribbon,False,False,,,False
+B-Fe-Zr|1/50|91/100|7/100,3,4027 4033 4034,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|1/25|89/100|7/100,2,4028 4035,10.1007/b58222,Ribbon,False,False,,,True
+B-Fe-Zr|3/50|87/100|7/100,2,4029 4036,10.1007/b58222,Ribbon,False,False,,,True
+B-Mo-Si|1/10|7/10|1/5,2,4045 4047,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-P|11/200|163/200|13/100,2,4093 4103,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-P|3/50|4/5|7/50,2,4098 4104,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-P|1/10|19/25|7/50,2,4099 4105,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-P|3/20|71/100|7/50,2,4101 4107,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|1/10|19/25|7/50,2,4111 4131,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|3/25|18/25|4/25,2,4112 4148,10.1007/b58222,None Ribbon,False,True,,,False
+B-Ni-Si|13/100|18/25|3/20,2,4113 4133,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|7/50|7/10|4/25,2,4114 4149,10.1007/b58222,None Ribbon,False,True,,,False
+B-Ni-Si|7/50|19/25|1/10,2,4115 4134,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|4/25|18/25|3/25,2,4116 4135,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|17/100|69/100|7/50,2,4117 4136,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|17/100|3/4|2/25,4,4118 4137 4176 4178,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|1/5|18/25|2/25,2,4119 4140,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|6/25|33/50|1/10,2,4120 4143,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|6/25|17/25|2/25,3,4121 4144 4194,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|6/25|18/25|1/25,2,4122 4145,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|7/25|33/50|3/50,2,4123 4146,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|7/25|17/25|1/25,2,4124 4147,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|7/25|69/100|3/100,2,4125 4153,10.1007/b58222,None Ribbon,False,True,,,False
+B-Ni-Si|3/25|39/50|1/10,6,4126 4130 4132 4177 4179 4214,10.1007/b58222,None Ribbon,False,True,,,False
+B-Ni-Si|7/50|4/5|3/50,2,4127 4150,10.1007/b58222,None,False,False,,,False
+B-Ni-Si|4/25|4/5|1/25,2,4128 4151,10.1007/b58222,None,False,False,,,False
+B-Ni-Si|1/5|19/25|1/25,2,4129 4141,10.1007/b58222,None Ribbon,False,True,,,False
+B-Ni-Si|1/10|4/5|1/10,4,4158 4180 4203 4205,10.1007/b58222,None Ribbon,False,True,,,False
+B-Ni-Si|1/5|13/20|3/20,2,4165 4208,10.1007/b58222,None Ribbon,False,True,,,False
+B-Ni-Si|7/50|39/50|2/25,3,4182 4191 4198,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|1/10|3/4|3/20,3,4183 4196 4204,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|1/8|3/4|1/8,2,4185 4197,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|3/20|3/4|1/10,3,4187 4199 4206,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|7/40|3/4|3/40,2,4189 4200,10.1007/b58222,Ribbon,False,False,,,True
+B-Ni-Si|1/5|3/4|1/20,3,4190 4201 4209,10.1007/b58222,Ribbon,False,False,,,True
+Ni-Zr|67/100|33/100,3,4228 6664 6669,10.1007/b58222,Ribbon,False,False,,,False
+B-Ni-Zr|1/10|3/10|3/5,2,4229 4236,10.1007/b58222,Ribbon,False,False,,,True
+Cu-La|27/100|73/100,3,4240 4665 5250,10.1007/b58222,Ribbon,False,False,,,False
+Be-Zr|3/10|7/10,2,4267 4317,10.1007/b58222,Ribbon,False,False,,,False
+Be-Nb-Zr|13/40|1/40|13/20,2,4269 4284,10.1007/b58222,Ribbon,False,False,,,True
+Be-Nb-Zr|13/40|1/20|5/8,2,4270 4286,10.1007/b58222,Ribbon,False,False,,,True
+Be-Zr|7/20|13/20,2,4271 4318,10.1007/b58222,Ribbon,False,False,,,False
+Be-Zr|2/5|3/5,2,4275 4320,10.1007/b58222,Ribbon,False,False,,,False
+Be-Zr|9/20|11/20,2,4276 4323,10.1007/b58222,Ribbon,False,False,,,False
+Be-Zr|1/2|1/2,2,4277 4324,10.1007/b58222,Ribbon,False,False,,,False
+Si-Ti|1/5|4/5,4,4287 6332 6562 6725,10.1007/b58222,Ribbon,False,False,,,False
+Be-Ti|2/5|3/5,2,4295 4321,10.1007/b58222,Ribbon,False,False,,,False
+Si-Ti|3/20|17/20,9,4296 6331 6393 6399 6602 6706 6722 6738 6756,10.1007/b58222,None Ribbon,False,True,,,False
+Si-Ti|1/4|3/4,5,4297 6345 6383 6603 6732,10.1007/b58222,None,False,False,,,False
+Be-Ti|3/10|7/10,2,4303 4327,10.1007/b58222,None,False,False,,,False
+Be-Ti-Zr|2/5|1/2|1/10,2,4316 4334,10.1007/b58222,Ribbon,False,False,,,True
+C-Co-Si|1/10|27/40|9/40,2,4399 4404,10.1007/b58222,None Ribbon,False,True,,,False
+C-Co-W|7/50|18/25|7/50,2,4424 4445,10.1007/b58222,Ribbon,False,False,,,True
+C-Co-W|7/50|7/10|4/25,2,4429 4444,10.1007/b58222,None Ribbon,False,True,,,False
+C-Co-W|9/50|18/25|1/10,2,4440 4473,10.1007/b58222,None,False,False,,,True
+C-Co-W|1/5|7/10|1/10,2,4442 4477,10.1007/b58222,None,False,False,,,True
+C-Co-W|1/8|29/40|3/20,2,4443 4449,10.1007/b58222,None Ribbon,False,True,,,False
+C-Cr-Fe|9/50|2/5|21/50,2,4483 4485,10.1007/b58222,Ribbon,False,False,,,True
+C-Fe-Mo|9/50|33/50|4/25,2,4495 4498,10.1007/b58222,Ribbon,False,False,,,True
+C-Fe-Mo|9/50|7/10|3/25,2,4496 4499,10.1007/b58222,Ribbon,False,False,,,True
+C-Fe-Mo|3/50|19/25|9/50,2,4501 4502,10.1007/b58222,Ribbon,False,False,,,True
+C-Fe-Mo|2/25|3/4|17/100,2,4503 4504,10.1007/b58222,Ribbon,False,False,,,True
+C-Fe-Mo|3/25|71/100|17/100,2,4505 4506,10.1007/b58222,Ribbon,False,False,,,True
+C-Fe-Mo|4/25|67/100|17/100,2,4507 4508,10.1007/b58222,Ribbon,False,False,,,True
+C-Fe-Mo|1/5|63/100|17/100,2,4509 4510,10.1007/b58222,Ribbon,False,False,,,True
+C-Fe-Mo|6/25|59/100|17/100,2,4511 4512,10.1007/b58222,Ribbon,False,False,,,True
+C-Fe-P|13/200|157/200|3/20,2,4517 4518,10.1007/b58222,Ribbon,False,False,,,True
+C-Fe-P|1/10|3/4|3/20,2,4522 4534,10.1007/b58222,Ribbon,False,False,,,True
+C-Fe-P|1/10|31/40|1/8,2,4535 4554,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si|4/5|1/5,8,4622 5867 6279 6329 6378 6407 6411 6423,10.1007/b58222,Ribbon,False,False,,,False
+C-Nb-Si|1/25|4/5|4/25,2,4625 4626,10.1007/b58222,Ribbon,False,False,,,True
+C-Nb-Si|2/25|4/5|3/25,2,4628 4629,10.1007/b58222,Ribbon,False,False,,,True
+C-Ni-Si|1/8|27/40|1/5,2,4631 4652,10.1007/b58222,None Ribbon,False,True,,,False
+C-Ni-Si|3/20|27/40|7/40,2,4632 4653,10.1007/b58222,None Ribbon,False,True,,,False
+Cu-La|37/100|63/100,2,4666 5284,10.1007/b58222,Ribbon,False,False,,,False
+Ca-Cu-Mg|1/2|1/5|3/10,2,4687 6944,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087,BMG Ribbon,True,True,,,False
+Ca-Cu-Mg|7/10|1/10|1/5,2,4689 6963,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087,BMG Ribbon,True,True,,,False
+Ca-Cu-Mg|7/10|1/5|1/10,2,4690 6964,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087,BMG Ribbon,True,True,,,False
+Ca-Mg|3/40|37/40,2,4698 4711,10.1007/b58222,None,False,False,,,False
+Cu-Mg|1/5|4/5,4,4712 5211 5301 5357,10.1007/b58222,Ribbon,False,False,,,False
+Cu-Mg|2/5|3/5,4,4714 5225 5323 5368,10.1007/b58222,Ribbon,False,False,,,False
+Cu-Mg|3/20|17/20,2,4726 5233,10.1007/b58222,None,False,False,,,False
+Cu-Mg|1/10|9/10,3,4729 5243 5331,10.1007/b58222,None,False,False,,,False
+Ce-Mg-Ni|1/20|3/4|1/5,2,4739 4753,10.1007/b58222,Ribbon,False,False,,,True
+Ce-Mg-Ni|1/20|17/20|1/10,2,4740 4754,10.1007/b58222,Ribbon,False,False,,,True
+Ce-Mg-Ni|1/10|3/5|3/10,2,4741 4755,10.1007/b58222,Ribbon,False,False,,,True
+Ce-Mg-Ni|1/10|7/10|1/5,2,4742 4756,10.1007/b58222,Ribbon,False,False,,,True
+Ce-Mg-Ni|1/10|18/25|9/50,2,4743 4757,10.1007/b58222,Ribbon,False,False,,,True
+Ce-Mg-Ni|1/10|3/4|3/20,2,4744 4758,10.1007/b58222,Ribbon,False,False,,,True
+Ce-Mg-Ni|1/10|4/5|1/10,3,4745 4759 4770,10.1007/b58222,Ribbon,False,False,,,True
+Ce-Mg-Ni|1/10|17/20|1/20,2,4746 4760,10.1007/b58222,Ribbon,False,False,,,True
+Ce-Mg-Ni|3/20|3/4|1/10,2,4747 4761,10.1007/b58222,Ribbon,False,False,,,True
+Ce-Mg-Ni|1/5|1/2|3/10,2,4748 4762,10.1007/b58222,Ribbon,False,False,,,True
+Ce-Mg-Ni|1/5|3/5|1/5,2,4749 4763,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni|4/5|1/5,5,4750 6006 6033 6182 6228,10.1007/b58222,Ribbon,False,False,,,False
+Mg-Ni|17/20|3/20,3,4751 6007 6034,10.1007/b58222,Ribbon,False,False,,,False
+Mg-Ni|9/10|1/10,4,4752 6008 6035 6194,10.1007/b58222,None Ribbon,False,True,,,False
+Mg-Ni|7/10|3/10,3,4768 6069 6205,10.1007/b58222,None,False,False,,,False
+Co-Zr|21/25|4/25,4,4787 4894 4995 5020,10.1007/b58222,Ribbon,False,False,,,False
+Co-Cr-Zr|4/5|1/10|1/10,2,4798 4805,10.1007/b58222,Ribbon,False,False,,,True
+Co-Cr-Zr|17/20|1/20|1/10,2,4799 4808,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|1/10|4/5|1/10,5,4812 4828 4843 4861 4865,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|9/50|18/25|1/10,2,4813 4820,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|3/10|3/5|1/10,4,4814 4830 4844 4863,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|9/20|9/20|1/10,2,4815 4856,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|3/5|3/10|1/10,3,4816 4833 4845,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|18/25|9/50|1/10,3,4817 4824 4847,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|9/100|81/100|1/10,2,4819 4854,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|1/25|43/50|1/10,3,4827 4842 4860,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|1/5|7/10|1/10,2,4829 4862,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|2/5|1/2|1/10,3,4831 4864 4866,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|4/5|1/10|1/10,2,4835 4838,10.1007/b58222,Ribbon,False,False,,,True
+Co-Fe-Zr|17/20|1/20|1/10,2,4836 4839,10.1007/b58222,Ribbon,False,False,,,True
+Co-Hf|33/100|67/100,2,4872 4874,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Ta|1/2|1/2,2,4944 6321,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Zr|33/100|67/100,8,4951 5099 5566 5780 5793 6257 6637 6670,10.1007/b58222,Ribbon,False,False,,,False
+Co-Ni-Zr|3/20|561/2000|1139/2000,2,4956 4959,10.1007/b58222,Ribbon,False,False,,,True
+Co-V-Zr|4/5|1/10|1/10,2,5003 5004,10.1007/b58222,Ribbon,False,False,,,True
+Cr-Fe-P|2/25|18/25|1/5,2,5039 5048,10.1007/b58222,Ribbon,False,False,,,True
+Cr-Fe-Zr|1/25|43/50|1/10,2,5050 5059,10.1007/b58222,Ribbon,False,False,,,True
+Cr-Fe-Zr|1/10|4/5|1/10,2,5053 5061,10.1007/b58222,Ribbon,False,False,,,True
+Ni-P|4/5|1/5,9,5062 5067 5453 5754 5760 6459 6525 7397 7979,10.1007/b58222 | 10.1016/j.pmatsci.2011.07.001,BMG Ribbon,True,True,,,False
+Cr-Ni-P|3/100|77/100|1/5,2,5063 5068,10.1007/b58222,Ribbon,False,False,,,True
+Cr-Ni-P|1/20|3/4|1/5,3,5064 5069 5074,10.1007/b58222,Ribbon,False,False,,,True
+Cr-Ni-P|1/10|7/10|1/5,3,5065 5070 5076,10.1007/b58222,Ribbon,False,False,,,True
+Cr-Ni-P|1/5|3/5|1/5,2,5066 5072,10.1007/b58222,Ribbon,False,False,,,True
+Ni-P|81/100|19/100,2,5078 5086,10.1007/b58222,Ribbon,False,False,,,False
+Cr-Ni-Zr|3/20|561/2000|1139/2000,2,5104 5107,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg|1/2|1/2,4,5246 5342 7998 8031,10.1007/b58222 | pii:S100200711260080X,BMG None,True,True,,,False
+Cu-Mg-Nd|1/4|13/20|1/10,2,5306 6982,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087,BMG Ribbon,True,True,,,False
+Mg-Nd|37/40|3/40,2,5329 6196,10.1007/b58222,None,False,False,,,False
+Mg-Nd|17/20|3/20,2,5336 6206,10.1007/b58222,None,False,False,,,False
+Mg-Nd|9/10|1/10,2,5337 6207,10.1007/b58222,None,False,False,,,False
+Mg-Nd|19/20|1/20,2,5338 6208,10.1007/b58222,None,False,False,,,False
+Mg-Nd|39/40|1/40,2,5339 6209,10.1007/b58222,None,False,False,,,False
+Cu-Mg-Y|1/20|17/20|1/10,4,5347 5369 5371 5410,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|1/10|13/20|1/4,2,5348 5372,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|1/10|7/10|1/5,3,5349 5373 5411,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|1/10|4/5|1/10,4,5350 5374 5413 5414,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|1/10|17/20|1/20,3,5351 5375 5415,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|3/20|7/10|3/20,2,5352 5376,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|3/20|4/5|1/20,2,5353 5377,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|1/5|1/2|3/10,2,5354 5378,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|1/5|3/5|1/5,2,5355 5379,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|1/5|7/10|1/10,3,5356 5380 5417,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|1/4|3/5|3/20,2,5358 5382,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|1/4|13/20|1/10,15,5359 5383 5404 5418 6978 7534 7662 7781 7845 7920 8093 8168 8196 8224 8252,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2009.06.040 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/j.scriptamat.2008.02.006 | 10.1016/s0025-5408(01)00715-2 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG Ribbon,True,True,,,False
+Cu-Mg-Y|1/4|7/10|1/20,2,5360 5384,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|3/10|2/5|3/10,2,5361 5385,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|3/10|1/2|1/5,2,5362 5386,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|3/10|3/5|1/10,2,5363 5387,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|2/5|3/10|3/10,2,5365 5390,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|2/5|2/5|1/5,2,5366 5391,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|2/5|11/20|1/20,2,5367 5392,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|2/25|4/5|3/25,2,5405 5419,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|6/25|2/5|9/25,2,5407 5420,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Mg-Y|8/25|1/5|12/25,2,5408 5421,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Ni-P|67/100|17/100|4/25,2,5451 5457,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Ni-P|69/100|13/100|9/50,2,5452 5458,10.1007/b58222,Ribbon,False,False,,,True
+Ni-Ti|9/20|11/20,2,5493 6616,10.1007/b58222,None Ribbon,False,True,,,False
+Cu-Ni-Ti|1/20|1/5|3/4,2,5494 5495,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Ni-Ti|1/4|1/4|1/2,2,5501 5565,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Ni-Ti|1/2|1/10|2/5,2,5511 5564,10.1007/b58222,Ribbon,False,False,,,True
+Ni-Ti|1/4|3/4,2,5517 6597,10.1007/b58222,None,False,False,,,False
+Ni-Ti|3/5|2/5,4,5519 6601 6635 6651,10.1007/b58222,None Ribbon,False,True,,,False
+Cu-Ni-Ti|1/10|2/5|1/2,2,5521 5558,10.1007/b58222,None,False,False,,,False
+Ni-Ti|1/5|4/5,3,5532 5533 6610,10.1007/b58222,None,False,False,,,False
+Cu-Ni-Ti|13/100|37/100|1/2,2,5559 5563,10.1007/b58222,None,False,False,,,True
+Cu-Ni-Zr|3/20|561/2000|1139/2000,2,5571 5574,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Ni-Zr|1/4|1/4|1/2,2,5576 5595,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Zr|1/2|1/2,14,5610 5693 6899 6907 7368 7586 7635 7653 7690 7751 7906 7988 8021 8102,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001 | JAP112-063503 | pii:S100200711260080X,BMG Ribbon,True,True,,,False
+Cu-Zr|7/10|3/10,2,5615 5705,10.1007/b58222,Ribbon,False,False,,,False
+Cu-Pd-Si|3/50|31/40|33/200,19,5634 5648 5649 5663 5668 5682 7064 7362 7554 7600 7629 7696 7759 7862 7925 7981 8077 8154 8253,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2009.06.040 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG Ribbon,True,True,,,False
+Cu-Pd-Si|1/10|147/200|33/200,3,5637 5658 7067,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087,BMG Ribbon,True,True,,,False
+Cu-Pd-Si|1/8|71/100|33/200,2,5659 5679,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Pd-Si|1/25|159/200|33/200,4,5678 7063 8076 8153,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG Ribbon,True,True,,,False
+Cu-Ti-Zr|3/5|1/4|3/20,2,5700 5722,10.1007/b58222,Ribbon,False,False,,,True
+Cu-Zr|23/50|27/50,5,5708 6842 7126 7548 7902,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG None,True,True,,,False
+Fe-Mn-Zr|43/50|1/25|1/10,2,5746 5750,10.1007/b58222,Ribbon,False,False,,,True
+Fe-Ni-P|1/10|7/10|1/5,2,5758 5761,10.1007/b58222,Ribbon,False,False,,,True
+Fe-Ni-P|1/5|3/5|1/5,2,5759 5763,10.1007/b58222,Ribbon,False,False,,,True
+Fe-Ni-P|2/5|2/5|1/5,2,5767 5770,10.1007/b58222,Ribbon,False,False,,,True
+Fe-Ni-Zr|18/25|9/50|1/10,2,5777 5803,10.1007/b58222,Ribbon,False,False,,,True
+Fe-Ni-Zr|3/20|561/2000|1139/2000,2,5785 5788,10.1007/b58222,Ribbon,False,False,,,True
+Fe-P-Si|4/5|1/10|1/10,2,5804 5808,10.1007/b58222,Ribbon,False,False,,,True
+Fe-Pd-Si|7/100|73/100|1/5,3,5825 5829 8230,10.1007/b58222 | 10.1016/s0025-5408(01)00715-2,BMG Ribbon,True,True,,,False
+Fe-Si-Tb|567/1000|3/20|283/1000,2,5839 5840,10.1007/b58222,Ribbon,False,False,,,True
+Ge-Zr|3/20|17/20,6,5859 5875 5883 5900 5902 5904,10.1007/b58222,Ribbon,False,False,,,False
+Ge-Nb-Zr|3/20|1/10|3/4,2,5876 5884,10.1007/b58222,Ribbon,False,False,,,True
+Ge-Nb-Zr|3/20|1/5|13/20,2,5877 5885,10.1007/b58222,Ribbon,False,False,,,True
+Ge-Nb-Zr|3/20|3/10|11/20,2,5878 5886,10.1007/b58222,Ribbon,False,False,,,True
+Ge-Nb-Zr|3/20|2/5|9/20,2,5879 5887,10.1007/b58222,Ribbon,False,False,,,True
+Ge-Nb-Zr|3/20|3/5|1/4,2,5881 5888,10.1007/b58222,Ribbon,False,False,,,True
+Hf-Nb-Si|9/20|2/5|3/20,2,5912 5953,10.1007/b58222,Ribbon,False,False,,,True
+Hf-Nb-Si|3/4|1/10|3/20,2,5942 5954,10.1007/b58222,Ribbon,False,False,,,True
+Hf-Si|17/20|3/20,4,5952 5955 5993 5995,10.1007/b58222,Ribbon,False,False,,,False
+Hf-Si-V|11/20|3/20|3/10,2,5963 5994,10.1007/b58222,Ribbon,False,False,,,True
+La-Mg-Ni|1/20|3/4|1/5,2,6009 6036,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/20|4/5|3/20,2,6010 6037,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/20|17/20|1/10,2,6011 6038,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/10|1/2|2/5,3,6012 6039 6075,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/10|3/5|3/10,2,6013 6040,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/10|13/20|1/4,2,6014 6041,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/10|7/10|1/5,3,6015 6042 8282,10.1007/b58222 | 10.1016/j.intermet.2009.04.012,BMG Ribbon,True,True,,,False
+La-Mg-Ni|1/10|3/4|3/20,2,6016 6043,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/10|4/5|1/10,2,6017 6044,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|3/20|1/2|7/20,3,6018 6045 6077,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|3/20|11/20|3/10,2,6019 6046,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|3/20|3/5|1/4,2,6020 6047,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|3/20|13/20|1/5,3,6021 6048 8281,10.1007/b58222 | 10.1016/j.intermet.2009.04.012,BMG Ribbon,True,True,,624d0fc236009693e5,False
+La-Mg-Ni|3/20|7/10|3/20,2,6022 6049,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|3/20|3/4|1/10,2,6023 6050,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/5|2/5|2/5,2,6024 6052,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/5|9/20|7/20,2,6025 6053,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/5|1/2|3/10,4,6026 6054 6079 8287,10.1007/b58222 | 10.1016/j.intermet.2009.04.012,BMG Ribbon,True,True,,ed4176950881d0b8c4,False
+La-Mg-Ni|1/5|11/20|1/4,2,6027 6055,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/5|3/5|1/5,2,6028 6056,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/5|13/20|3/20,2,6029 6057,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/5|7/10|1/10,2,6030 6072,10.1007/b58222,None Ribbon,False,True,,,False
+La-Mg-Ni|1/4|9/20|3/10,2,6031 6058,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|3/10|2/5|3/10,2,6032 6061,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|1/4|1/2|1/4,2,6059 6081,10.1007/b58222,Ribbon,False,False,,,False
+La-Mg-Ni|3/10|1/2|1/5,3,6063 6082 6083,10.1007/b58222,Ribbon,False,False,,,False
+Mg-Nd-Ni|13/20|3/20|1/5,4,6172 6975 8090 8167,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG Ribbon,True,True,,,False
+Mg-Nd-Ni|7/10|3/20|3/20,4,6176 6972 8089 8169,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG Ribbon,True,True,,,False
+Mg-Nd-Ni|3/4|1/10|3/20,5,6179 6973 8091 8166 8247,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2009.06.040 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG Ribbon,True,True,,,False
+Mg-Nd-Ni|4/5|1/10|1/10,4,6183 6971 8092 8165,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG Ribbon,True,True,,,False
+Nd-Ni|2/5|3/5,2,6197 8194,10.1007/b58222 | JAP106-094902,BMG None,True,True,,,False
+Mg-Ni-Y|3/10|2/5|3/10,2,6210 6231,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|2/5|3/10|3/10,2,6211 6232,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|1/2|1/5|3/10,2,6212 6233,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|1/2|3/10|1/5,2,6213 6234,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|3/5|1/5|1/5,2,6214 6235,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|3/5|1/4|3/20,2,6215 6236,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|3/5|3/10|1/10,2,6216 6237,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|13/20|3/20|1/5,2,6217 6238,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|13/20|1/5|3/20,2,6218 6239,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|13/20|1/4|1/10,2,6219 6240,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|13/20|3/10|1/20,2,6220 6241,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|7/10|3/20|3/20,2,6221 6242,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|7/10|1/5|1/10,3,6222 6243 8223,10.1007/b58222 | 10.1016/s0025-5408(01)00715-2,BMG Ribbon,True,True,,,False
+Mg-Ni-Y|3/4|1/10|3/20,2,6223 6244,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|3/4|3/20|1/10,3,6224 6245 7607,10.1007/b58222 | 10.1016/j.pmatsci.2011.07.001,BMG Ribbon,True,True,,,False
+Mg-Ni-Y|3/4|1/5|1/20,2,6225 6246,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|4/5|1/10|1/10,2,6226 6247,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|4/5|3/20|1/20,2,6227 6248,10.1007/b58222,Ribbon,False,False,,,True
+Mg-Ni-Y|17/20|1/10|1/20,2,6229 6250,10.1007/b58222,Ribbon,False,False,,,True
+Mn-Ni-Zr|3/20|561/2000|1139/2000,2,6262 6265,10.1007/b58222,Ribbon,False,False,,,True
+Mo-Ni-P|9/100|18/25|19/100,2,6287 6291,10.1007/b58222,Ribbon,False,False,,,True
+Ni-Ta|3/5|2/5,3,6306 6322 6508,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Ta|13/20|7/20,2,6307 6510,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Ta|7/10|3/10,3,6308 6323 6512,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Ta|4/5|1/5,2,6309 6515,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Ta|9/10|1/10,2,6310 6517,10.1007/b58222,Ribbon,False,False,,,False
+Nb-Ni-Ta|3/10|3/5|1/10,2,6315 7224,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087,BMG Ribbon,True,True,,,False
+Nb-Ni|2/5|3/5,5,6317 6318 6324 7235 8073,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/s1002-0071(12)60051-3,BMG Ribbon,True,True,,,False
+Nb-Ni|1/2|1/2,6,6319 6325 7640 7706 7989 8022,10.1007/b58222 | 10.1016/j.pmatsci.2011.07.001 | pii:S100200711260080X,BMG Ribbon,True,True,,,False
+Nb-Ni|3/5|2/5,2,6320 6326,10.1007/b58222,Ribbon,False,False,,,False
+Nb-Si-Ti|1/20|3/20|4/5,3,6333 6353 6400,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Ti|1/10|3/20|3/4,3,6334 6354 6401,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Ti|3/20|3/20|7/10,3,6335 6355 6395,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Ti|1/4|3/20|3/5,2,6337 6357,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Ti|3/10|3/20|11/20,5,6339 6360 6361 6396 6402,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Ti|7/20|3/20|1/2,3,6341 6364 6397,10.1007/b58222,Ribbon,False,False,,,True
+Si-Ti|1/20|19/20,3,6343 6381 6726,10.1007/b58222,None,False,False,,,False
+Si-Ti|1/10|9/10,3,6344 6382 6729,10.1007/b58222,None,False,False,,,False
+Nb-Si-Ti|1/10|1/10|4/5,2,6346 6384,10.1007/b58222,None,False,False,,,True
+Nb-Si-Ti|1/5|1/10|7/10,2,6347 6385,10.1007/b58222,None,False,False,,,True
+Nb-Si-Ti|3/10|1/10|3/5,2,6348 6386,10.1007/b58222,None,False,False,,,True
+Nb-Si-Ti|3/10|1/5|1/2,2,6349 6387,10.1007/b58222,None,False,False,,,True
+Nb-Si-Ti|9/20|3/20|2/5,2,6350 6366,10.1007/b58222,None Ribbon,False,True,,,False
+Nb-Si-Ti|1/2|3/20|7/20,2,6351 6367,10.1007/b58222,None Ribbon,False,True,,,False
+Si-Ti|13/100|87/100,2,6352 6392,10.1007/b58222,Ribbon,False,False,,,False
+Nb-Si-Ti|3/10|7/50|14/25,2,6358 6359,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Ti|2/5|3/20|9/20,2,6365 6398,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Zr|11/20|1/5|1/4,2,6413 6414,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Zr|13/20|1/5|3/20,2,6416 6417,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Zr|7/10|1/5|1/10,2,6418 6419,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Zr|3/4|1/5|1/20,2,6420 6421,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Zr|1/10|3/20|3/4,2,6428 6449,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Zr|1/5|3/20|13/20,2,6429 6450,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Zr|3/10|3/20|11/20,2,6431 6451,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Zr|2/5|3/20|9/20,3,6436 6437 6452,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Zr|1/2|3/20|7/20,2,6439 6453,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Zr|3/5|3/20|1/4,2,6440 6454,10.1007/b58222,Ribbon,False,False,,,True
+Nb-Si-Zr|7/10|3/20|3/20,2,6441 6455,10.1007/b58222,Ribbon,False,False,,,True
+Ni-P-Pd|2/5|1/5|2/5,18,6458 6460 6467 6475 6481 6484 6487 6490 6492 7069 7357 7602 7659 7697 7760 7977 8087 8156,10.1007/b58222 | 10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG Ribbon,True,True,,,False
+Ni-P-Pd|41/100|9/50|41/100,3,6461 6462 6463,10.1007/b58222,Ribbon,False,False,,,True
+Ni-P-Pd|8/25|1/5|12/25,3,6464 7891 8229,10.1007/b58222 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/s0025-5408(01)00715-2,BMG Ribbon,True,True,,,False
+Ni-P-Pd|16/25|1/5|4/25,2,6468 7358,10.1007/b58222 | 10.1016/j.pmatsci.2011.07.001,BMG Ribbon,True,True,,,False
+P-Pd|19/100|81/100,2,6469 6695,10.1007/b58222,Ribbon,False,False,,,False
+Ni-P-Pt|3/20|1/4|3/5,8,6493 7364 7558 7603 7744 7761 7928 8198,10.1007/b58222 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/j.scriptamat.2008.02.006,BMG Ribbon,True,True,,,False
+Ni-Pd-Si|41/250|82/125|9/50,2,6553 6556,10.1007/b58222,Ribbon,False,False,,,True
+Ni-Pd-Si|41/125|123/250|9/50,2,6554 6557,10.1007/b58222,Ribbon,False,False,,,True
+Ni-Pd-Si|123/250|41/125|9/50,2,6555 6558,10.1007/b58222,Ribbon,False,False,,,True
+Ni-Si-Ti|3/10|1/10|3/5,2,6577 6623,10.1007/b58222,Ribbon,False,False,,,True
+Ni-Ti|7/20|13/20,2,6581 6649,10.1007/b58222,Ribbon,False,False,,,False
+Ni-Ti-Zr|561/2000|3/20|1139/2000,2,6642 6645,10.1007/b58222,Ribbon,False,False,,,True
+Ni-V-Zr|27/50|1/5|13/50,2,6662 6667,10.1007/b58222,Ribbon,False,False,,,True
+Ni-V-Zr|3/5|1/10|3/10,3,6663 6668 6690,10.1007/b58222,Ribbon,False,False,,,True
+Ni-V-Zr|561/2000|3/20|1139/2000,2,6675 6678,10.1007/b58222,Ribbon,False,False,,,True
+Si-Ti-V|3/20|11/20|3/10,2,6716 6734,10.1007/b58222,Ribbon,False,False,,,True
+Si-Ti-V|3/20|3/5|1/4,2,6717 6735,10.1007/b58222,Ribbon,False,False,,,True
+Si-Ti-V|3/20|3/4|1/10,2,6720 6736,10.1007/b58222,Ribbon,False,False,,,True
+Si-Ti-V|3/20|4/5|1/20,2,6721 6737,10.1007/b58222,Ribbon,False,False,,,True
+Si-Ti-Zr|3/20|3/20|7/10,2,6742 6770,10.1007/b58222,Ribbon,False,False,,,True
+Si-Ti-Zr|3/20|1/5|13/20,2,6743 6771,10.1007/b58222,Ribbon,False,False,,,True
+Si-Ti-Zr|3/20|1/4|3/5,2,6744 6772,10.1007/b58222,Ribbon,False,False,,,True
+Al-Cu-Zr|7/100|23/50|47/100,2,6843 7127,10.1016/j.jallcom.2008.07.087,BMG,False,False,,,False
+Al-Cu-Y-Zr|7/100|23/50|1/20|21/50,6,6846 7377 7756 7900 8013 8046,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001 | pii:S100200711260080X,BMG,True,False,,,False
+Cu-Hf-Ti|3/5|1/4|3/20,3,6847 6869 8206,10.1016/j.jallcom.2008.07.087 | 10.1016/j.scriptamat.2008.02.006,BMG,True,False,,,False
+Cu-Ti-Zr|3/5|1/10|3/10,5,6849 6865 6877 8115 8205,10.1016/j.jallcom.2008.07.087 | 10.1016/j.matchemphys.2009.02.041 | 10.1016/j.scriptamat.2008.02.006,BMG,True,False,,,False
+Al-Cu-Zr|7/100|1/2|43/100,2,6851 8363,10.1016/j.jallcom.2008.07.087 | 10.1016/j.msea.2010.07.067,BMG,True,False,,,False
+Al-Cu-Zr|7/100|9/20|12/25,2,6857 7140,10.1016/j.jallcom.2008.07.087,BMG,False,False,,,False
+Cu-Ni-Si-Ti-Zr|47/100|2/25|1/100|33/100|11/100,2,6858 8116,10.1016/j.jallcom.2008.07.087 | 10.1016/j.matchemphys.2009.02.041,BMG,True,False,,,False
+Cu-Ni-Ti-Zr|47/100|2/25|17/50|11/100,6,6864 7088 8072 8192 8222 8250,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2009.06.040 | 10.1016/s0025-5408(01)00715-2 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Ag-Cu-Zr|1/10|9/20|9/20,2,6888 8105,10.1016/j.jallcom.2008.07.087 | JAP112-063503,BMG,True,False,,,False
+Ag-Al-Cu-Zr|2/25|2/25|9/25|12/25,3,6897 7145 8400,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jallcom.2010.02.052,BMG,True,False,,,False
+Ca-Mg-Zn|13/20|3/20|1/5,6,6934 7757 8018 8051 8095 8195,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902 | pii:S100200711260080X,BMG,True,False,,,False
+Ca-Cu-Mg|2/5|7/20|1/4,2,6939 8319,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2011.10.033,BMG,True,False,,,False
+Ca-Cu-Mg|9/20|3/10|1/4,2,6941 8318,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2011.10.033,BMG,True,False,,,False
+Ca-Cu-Mg|1/2|1/4|1/4,2,6945 8317,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2011.10.033,BMG,True,False,,,False
+Ca-Cu-Mg|1/2|3/10|1/5,2,6947 7423,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Ca-Cu-Mg|11/20|1/5|1/4,3,6949 7427 8316,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2011.10.033 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Ca-Cu-Mg|3/5|3/20|1/4,2,6954 8315,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2011.10.033,BMG,True,False,,,False
+Ag-Cu-Mg-Ni-Y-Zn|1/20|3/40|13/20|3/40|1/10|1/20,3,6977 6994 8171,10.1016/j.jallcom.2008.07.087 | JAP106-094902,BMG,True,False,,,False
+Cu-Gd-Mg|1/4|1/10|13/20,10,6979 7002 7410 7532 7605 7780 7843 7919 8094 8170,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Cu-Gd-Mg-Y|1/4|1/20|13/20|1/20,3,6985 7536 7847,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Cu-Mg-Y|61/200|117/200|11/100,2,6995 7419,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Cu-Mg-Nd-Y|31/100|57/100|27/500|33/500,2,6998 7420,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Al-Cu-La|7/50|1/5|33/50,3,7011 8071 8191,10.1016/j.jallcom.2008.07.087 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Al-Cu-La-Ni|7/60|1/6|11/20|1/6,2,7015 7052,10.1016/j.jallcom.2008.07.087,BMG,False,False,,,False
+Al-Cu-La-Ni|1/4|1/10|11/20|1/10,5,7017 8066 8187 8234 8249,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2009.06.040 | 10.1016/s0025-5408(01)00715-2 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Al-Co-Cu-La-Ni|1/4|1/20|1/10|11/20|1/20,12,7019 7489 7520 7630 7667 7734 7768 7788 7916 7969 8068 8190,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Al-Cu-La-Ni|7/50|3/25|31/50|3/25,2,7020 7037,10.1016/j.jallcom.2008.07.087,BMG,False,False,,,False
+Al-Cu-La-Ni|175/1249|249/1249|576/1249|249/1249,2,7060 7490,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Cu-Pd-Si|3/50|77/100|17/100,4,7066 7071 8078 8155,10.1016/j.jallcom.2008.07.087 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Cu-Ni-P-Pd|3/10|1/10|1/5|2/5,13,7070 7354 7604 7657 7695 7876 7921 7976 8010 8043 8082 8158 8232,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/s0025-5408(01)00715-2 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902 | pii:S100200711260080X,BMG,True,False,,,False
+Cu-Hf-Ni-Si-Ti-Zr|17/40|1/20|3/40|1/100|83/200|1/40,3,7084 7089 8203,10.1016/j.jallcom.2008.07.087 | 10.1016/j.scriptamat.2008.02.006,BMG,True,False,,,False
+Al-Co-Sc-Y|6/25|1/5|1/5|9/25,5,7104 8014 8015 8047 8048,10.1016/j.jallcom.2008.07.087 | pii:S100200711260080X,BMG,True,False,,,False
+B-Co-Fe-Ta|63/200|43/100|1/5|11/200,4,7108 7618 7709 8208,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/j.scriptamat.2008.02.006,BMG,True,False,,,False
+Au-Cu-Si|11/20|1/4|1/5,3,7113 7547 7895,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Ag-Au-Cu-Pd-Si|11/200|49/100|269/1000|23/1000|163/1000,7,7116 7367 7544 7622 7742 7764 7894,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Al-Cu-Hf-Ni|13/100|117/400|12/25|39/400,2,7118 7404,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Al-Cu-Ni-Zr|3/40|7/40|1/10|13/20,5,7122 8056 8176 8241 8255,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2009.06.040 | 10.1016/s0025-5408(01)00715-2 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Al-Cu-Ni-Ti-Zr|1/10|1/5|2/25|1/20|57/100,9,7123 7543 7573 7682 7854 8057 8177 8220 8251,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2009.06.040 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/s1002-0071(12)60051-3 | 10.2320/matertrans.44.1839 | JAP106-094902,BMG,True,False,,,False
+Be-Cu-Ni-Ti-Zr|9/40|1/8|1/10|69/500|103/250,8,7125 7794 7932 8009 8042 8060 8180 8248,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jnoncrysol.2009.06.040 | 10.1016/j.pmatsci.2011.07.001 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902 | pii:S100200711260080X,BMG,True,False,,,False
+Be-Cu-Mg-Ni-Ti-Y-Zr|43/200|11/100|1/200|11/100|3/20|1/100|2/5,3,7131 7311 7943,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Be-Cu-Nb-Ni-Zr|9/50|7/50|2/25|3/25|12/25,4,7132 7312 7934 7944,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Be-Cu-Fe-Nb-Zr|6/25|3/25|2/25|2/25|12/25,8,7133 7315 7550 7571 7625 7645 7858 7941,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Ag-Al-Cu-Pd-Zr|2/25|2/25|17/50|1/50|12/25,2,7146 8410,10.1016/j.jallcom.2008.07.087 | 10.1016/j.jallcom.2010.02.052,BMG,True,False,,,False
+Ag-Cu-Zr|7/100|43/100|1/2,2,7149 7351,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+B-Fe-Nb-Si|24/125|18/25|1/25|6/125,3,7152 7610 7702,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+B-Co-Fe-Nb-Si|24/125|18/125|72/125|1/25|6/125,2,7154 7703,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+B-Co-Fe-Nb-Si|24/125|36/125|54/125|1/25|6/125,2,7156 7177,10.1016/j.jallcom.2008.07.087,BMG,False,False,,,False
+B-Co-Fe-Nb-Si|24/125|9/25|9/25|1/25|6/125,2,7157 8322,10.1016/j.jallcom.2008.07.087 | pii:S0925838810027532,BMG,True,False,,,False
+B-C-Co-Cr-Fe-Mo-Y|3/50|3/20|7/100|3/20|41/100|7/50|1/50,4,7162 7393 8011 8044,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001 | pii:S100200711260080X,BMG,True,False,,,False
+Al-B-Co-Fe-Mo-Y-Zr|1/100|3/20|3/50|61/100|7/100|1/50|2/25,3,7164 7609 7704,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+B-Co-Cr-Fe-Mo-Y-Zr|3/20|1/20|1/50|61/100|7/100|1/50|2/25,2,7165 8099,10.1016/j.jallcom.2008.07.087 | 10.1016/s1002-0071(12)60051-3,BMG,True,False,,,False
+B-C-Cr-Er-Fe-Mo|3/50|3/20|3/20|1/50|12/25|7/50,4,7169 7384 7616 7985,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+B-C-Cr-Fe-Ga-Mo-P|11/200|1/20|1/25|131/200|1/25|1/25|3/25,3,7186 7383 7613,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+B-Fe-Y|11/50|18/25|3/50,3,7191 7270 8305,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087 | 10.1016/j.msea.2009.11.042,BMG,True,False,,,False
+B-Fe-Ni-Y|11/50|71/100|1/100|3/50,2,7192 7271,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Fe-Ni-Y|11/50|7/10|1/50|3/50,2,7193 7272,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Fe-Ni-Y|11/50|69/100|3/100|3/50,2,7194 7273,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Fe-Ni-Y|11/50|17/25|1/25|3/50,2,7195 7274,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Fe-Ni-Y|11/50|67/100|1/20|3/50,2,7196 7275,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Co-Fe-Y|11/50|1/50|7/10|3/50,2,7197 7276,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Co-Fe-Y|11/50|1/25|17/25|3/50,2,7198 7277,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Co-Fe-Y|11/50|3/50|33/50|3/50,2,7199 7278,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Co-Fe-Y|11/50|2/25|16/25|3/50,2,7200 7279,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Co-Fe-Y|11/50|1/10|31/50|3/50,2,7201 7280,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Co-Fe-Y|11/50|3/25|3/5|3/50,2,7202 7281,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Co-Fe-Y|11/50|7/50|29/50|3/50,2,7203 7282,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Co-Fe-Y|11/50|4/25|14/25|3/50,2,7204 7283,10.1016/j.jallcom.2007.09.063 | 10.1016/j.jallcom.2008.07.087,BMG,True,False,,,False
+B-Fe-Nb-Si|18/125|18/25|1/25|12/125,2,7223 7614,10.1016/j.jallcom.2008.07.087 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Be-Cu-Ni-Ti-Zr|9/40|1/8|1/10|7/50|41/100,7,7284 7551 7643 7677 7747 7859 7939,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Be-Cu-Ni-Ti-Zr|11/40|3/40|1/10|33/400|187/400,10,7285 7569 7623 7644 7678 7748 7871 7877 7933 8064,10.1016/j.pmatsci.2011.07.001 | 10.1016/s1002-0071(12)60051-3,BMG,True,False,,,False
+Be-Cu-Ni-Ti-Zr|21/80|203/2000|43/500|12/125|227/500,3,7286 7570 7647,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Be-C-Cu-Ni-Ti-Zr|9/40|1/100|1/8|9/100|7/50|41/100,2,7297 7975,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Be-Cu-Fe-Ni-Ti-Zr|9/40|1/8|2/25|1/50|7/50|41/100,2,7302 7948,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Ni-Ti-Zr|1/10|1/5|3/25|1/20|53/100,2,7305 7624,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Ni-Ti-Zr|1/10|179/1000|73/500|1/20|21/40,3,7310 8097 8244,10.1016/j.pmatsci.2011.07.001 | 10.1016/s0025-5408(01)00715-2 | 10.1016/s1002-0071(12)60051-3,BMG,True,False,,,False
+Al-Cu-Nb-Ni-Zr|1/10|77/500|1/20|63/500|57/100,10,7316 7542 7574 7626 7683 7791 7853 7873 7951 8245,10.1016/j.pmatsci.2011.07.001 | 10.1016/s0025-5408(01)00715-2,BMG,True,False,,,False
+Zr|1,2,7320 7646,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Ni-Y-Zr|735/4901|980/4901|490/4901|1/4901|2695/4901,2,7329 7947,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Ni-Y-Zr|360/2401|480/2401|240/2401|1/2401|1320/2401,2,7330 7953,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Ni-Zr|1/10|3/20|1/10|13/20,8,7331 7539 7572 7679 7749 7850 7878 7954,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Ni-Zr|1/10|9/50|253/2500|1547/2500,4,7332 7336 7540 7851,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Ni-Zr|1/10|63/400|253/2500|6413/10000,4,7333 7538 7849 7872,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Ni-Sn-Zr|79/1000|173/1000|16/125|1/100|61/100,2,7340 7681,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Be-Cu-Ti-Zr|1/50|11/40|3/40|3/10|33/100,2,7347 7650,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Be-Cu-Zr|1/4|1/4|1/2,2,7350 7685,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Be-Cu-Ti-Zr|107/400|33/400|3/10|7/20,4,7352 7649 7684 7750,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Ni-P-Pd|3/10|1/10|21/100|39/100,4,7353 7562 7865 7980,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+P-Pd|1/5|4/5,2,7355 7700,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Ni-P-Pd|4/25|1/5|16/25,4,7356 7560 7863 7924,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Fe-P-Pd|4/25|1/5|16/25,3,7359 7698 7978,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Ni-P-Pt|147/1000|53/1000|9/40|23/40,4,7365 7660 7746 7762,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Ag-B-Cu-P-Pt-Si|3/1000|1/25|3/200|9/50|747/1000|3/200,2,7366 7701,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Zr|1/2401|1200/2401|1200/2401,3,7369 7587 7636,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Zr|3/4703|2350/4703|2350/4703,2,7371 7946,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Zr|1/1151|575/1151|575/1151,5,7372 7588 7654 7752 7879,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Gd-Zr|7/9208|575/1151|1/9208|575/1151,3,7374 7655 7753,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Gd-Zr|7/100|9/20|3/100|9/20,3,7375 7546 7856,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Zr|1/20|1/2|9/20,2,7376 7691,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Hf-Ti-Zr|3/5|1/10|1/10|1/5,8,7381 7553 7591 7632 7656 7793 7861 7938,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+B-C-Cr-Er-Fe-Mo|3/50|13/100|1/10|1/50|3/5|9/100,3,7385 7665 7983,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+C-Cr-Er-Fe-Mo|3/20|1/10|1/50|16/25|9/100,2,7386 7666,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+B-C-Cr-Fe-Mo-P|3/100|1/10|3/100|17/25|1/10|3/50,2,7394 7705,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+B-C-Fe-Mo-Ni-P|1/40|1/20|7/10|1/20|1/20|1/8,3,7396 7565 7913,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+B-Co-Ta|7/20|14/25|9/100,2,7399 7710,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Co-Ni-Ta|11/50|9/25|21/50,2,7400 7713,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Be-Ti-Zr|7/20|9/20|1/5,3,7402 7651 7688,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Be-Cr-Ti-Zr|3/10|1/20|9/20|1/5,3,7403 7652 7689,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Mg-Tb|1/4|13/20|1/10,7,7408 7537 7634 7661 7717 7787 7848,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Gd-Mg|1/4|3/20|3/5,2,7409 7966,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Gd-Mg-Ti|2475/9901|990/9901|6435/9901|1/9901,2,7411 7965,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Ca-Li-Mg-Zn|13/20|249/2500|427/5000|33/200,7,7425 7510 7664 7726 7782 7822 7896,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Ca-Li-Mg-Zn|13/20|969/10000|831/10000|17/100,3,7426 7511 7823,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Li-Mg-Sr-Zn|1/20|3/20|3/5|1/5,2,7431 7720,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Ca-Mg-Sr-Yb-Zn|1/5|1/5|1/5|1/5|1/5,3,7435 7991 8024,10.1016/j.pmatsci.2011.07.001 | pii:S100200711260080X,BMG,True,False,,,False
+Ca-Mg-Yb-Zn|31/100|11/100|9/50|2/5,2,7436 7722,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Ca-Li-Mg-Sr-Yb-Zn|1/5|11/100|9/100|1/5|1/5|1/5,4,7437 7721 7993 8026,10.1016/j.pmatsci.2011.07.001 | pii:S100200711260080X,BMG,True,False,,,False
+Al-Co-Sc-Y|6/25|1/5|9/25|1/5,4,7438 7579 7669 7795,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Ce-Cu-Nb|1/10|17/25|1/5|1/50,3,7441 7515 7827,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Ce-Co-Cu|1/10|17/25|1/50|1/5,7,7442 7517 7519 7829 7831 7897 7972,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Ce-Cu-Ni|1/10|17/25|1/5|1/50,3,7443 7518 7830,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Ce-Cu-Fe|1/10|17/25|1/5|1/50,4,7444 7641 7670 7808,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Ce-Cu-Ni|1/10|7/10|1/10|1/10,9,7445 7513 7585 7727 7765 7790 7825 7899 7973,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Ce-Cu|1/10|7/10|1/5,3,7446 7898 8385,10.1016/j.jallcom.2010.03.102 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Al-Co-Pr|1/4|1/5|11/20,7,7455 7522 7736 7775 7812 7833 7968,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Fe-Nd|1/10|1/10|1/5|3/5,7,7456 7628 7671 7728 7769 7804 7967,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Nd-Ni|1/10|1/5|3/5|1/10,2,7457 7521,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Fe-Pr|3/25|3/100|3/10|11/20,2,7458 7633,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Pr|1/4|3/4,2,7459 7668,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Gd-Y|6/25|1/5|9/25|1/5,4,7471 7581 7729 7802,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Gd-Y|6/25|1/5|2/5|4/25,4,7472 7638 7767 7962,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Tb|1/4|1/5|11/20,7,7474 7524 7737 7776 7816 7835 7964,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Tb-Y|6/25|1/5|9/25|1/5,4,7475 7674 7801 7961,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Sm-Y|1/4|1/5|2/5|3/20,2,7476 7803,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Er-Y|6/25|1/5|1/2|3/50,5,7479 7642 7672 7798 7957,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Ho-Y|1/4|1/5|39/100|4/25,3,7480 7730 7770,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Ho|1/4|1/5|11/20,8,7483 7525 7739 7778 7818 7836 7915 7959,10.1016/j.pmatsci.2011.07.001,BMG,False,False,3000d8d117419cbbd4,,False
+Al-Co-Dy|1/4|1/5|11/20,8,7484 7523 7738 7777 7817 7834 7908 7963,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Dy-Fe-Y|6/25|9/50|23/50|1/50|1/10,5,7485 7580 7639 7673 7800,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-La|1/5|1/5|3/5,2,7487 7832,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-La-Ni|7/50|1/10|33/50|1/10,3,7488 7631 7806,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Tm-Y|1/4|1/5|39/100|4/25,9,7493 7527 7675 7731 7771 7797 7838 7874 7929,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Tm|1/4|1/5|11/20,6,7494 7528 7820 7839 7930 7956,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Tm-Zr|1/4|1/5|2/5|3/20,2,7497 7772,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Lu-Y|1/4|1/5|39/100|4/25,5,7499 7529 7796 7840 7917,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Lu|1/4|1/5|11/20,5,7500 7531 7821 7842 7918,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Lu-Y|1/4|1/5|9/20|1/10,4,7501 7530 7732 7841,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Mg-Yb-Zn|1/20|7/40|5/8|3/20,9,7502 7512 7676 7733 7773 7807 7824 7931 7974,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Ce-Co-Cu-La|5/3416|85/427|1/3416|5/1708|340/427,3,7504 7514 7826,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Ce-Co-Cu-La|5/3416|340/427|1/3416|5/1708|85/427,3,7509 7516 7828,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Er|1/4|1/5|11/20,7,7526 7740 7779 7819 7837 7909 7958,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Gd-Mg-Y|1/4|1/100|13/20|9/100,2,7533 7844,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Gd-Mg-Y|1/4|1/50|13/20|2/25,2,7535 7846,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Cu-Zr|19/100|19/100|7/100|11/20,2,7541 7852,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Ni-Ti-Zr|143/1000|9427/50000|11141/100000|2571/50000|50563/100000,2,7545 7945,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Be-Cu-Ni-Ti-Zr|545/2048|203/2048|25/256|165/2048|935/2048,2,7549 7857,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Ni-Ti-Zr|1/10|9/20|1/5|1/4,4,7552 7592 7707 7860,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Nb-Ni-Sn-Ta|34/125|3/5|3/50|17/250,2,7555 7598,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Ni-P-Pt|147/1000|1/20|57/250|23/40,2,7556 7927,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Nb-Ni-Sn|7/20|3/5|1/20,3,7557 7597 7785,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-P-Pd|1/5|1/5|3/5,2,7559 7923,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-P-Pd|2/5|1/5|2/5,3,7561 7864 7922,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+B-C-Cr-Er-Fe-Mo|3/52|15/104|15/104|1/104|53/104|7/52,3,7563 7866 7910,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+B-C-Fe-Mo-P|1/40|1/20|149/200|11/200|1/8,2,7564 7914,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+B-C-Cr-Er-Fe-Mn-Mo|6/103|15/103|4/103|1/103|61/103|10/103|6/103,3,7566 7867 7911,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Ni-Ta-Zr|19/200|57/200|19/400|1/20|209/400,2,7575 7680,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Ni-Sn-Ti|23/100|1/5|7/100|1/2,2,7576 7686,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+B-Cu-Ni-Si-Sn-Ti|1/99|20/99|8/33|2/99|2/99|50/99,2,7577 7687,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Be-Cu-Ni-Ti-Zr|1/5|3/25|3/100|2/5|1/4,5,7578 7792 7940 8016 8049,10.1016/j.pmatsci.2011.07.001 | pii:S100200711260080X,BMG,True,False,,,False
+Al-Cu-Ni-Pr|1/10|1/5|1/10|3/5,7,7583 7766 7789 7805 7926 7970 7971,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Co-Cu-Ti-Zr|1/20|11/20|1/10|3/10,2,7589 7692,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Hf-Ti|3/5|3/10|1/10,2,7590 7693,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Ni-Ti-Zr|1/10|1/20|2/5|17/100|7/25,2,7595 7708,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Ag-Cu-Mg-Pd-Y|1/20|3/20|13/20|1/20|1/10,2,7606 7718,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Mg-Y|1/5|13/20|3/20,2,7608 7719,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+B-Ru-W|17/100|37/100|23/50,2,7619 7714,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Ag-Ca|7/20|13/20,2,7620 7724,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Ca-Cu-Mg|57/100|6/25|19/100,2,7621 7725,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Cu-Gd-Zr|7/9010|450/901|3/9010|450/901,2,7637 7950,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Gd|1/4|1/5|11/20,2,7815 8114,10.1016/j.matchemphys.2009.02.041 | 10.1016/j.pmatsci.2011.07.001,BMG,True,False,,,False
+Al-Cu-Zr|3/50|47/100|47/100,2,7869 7903,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Cu-Ni-P-Pd|27/100|1/10|1/5|43/100,2,7893 8101,10.1016/j.pmatsci.2011.07.001 | 10.1016/s1002-0071(12)60051-3,BMG,True,False,,,False
+Al-Cu-Ni-Ti-Zr|1/10|99/500|117/1000|27/500|531/1000,2,7935 7952,10.1016/j.pmatsci.2011.07.001,BMG,False,False,,,False
+Al-Co-Cr-Cu-Fe-Ni-Si|2/13|2/13|2/13|1/13|2/13|2/13|2/13,2,7986 8019,pii:S100200711260080X,BMG,False,False,,,False
+Nb-Si-Ta-Ti-Zr|11/50|13/50|4/25|19/100|17/100,2,7987 8020,pii:S100200711260080X,BMG,False,False,,,False
+Cu-Ni-P-Pd-Pt|1/5|1/5|1/5|1/5|1/5,2,7990 8023,pii:S100200711260080X,BMG,False,False,,,False
+Ca-Cu-Mg-Sr-Yb-Zn|1/6|1/6|1/6|1/6|1/6|1/6,2,7992 8025,pii:S100200711260080X,BMG,False,False,,,False
+Al-Dy-Er-Ni-Tb|1/5|1/5|1/5|1/5|1/5,2,7994 8027,pii:S100200711260080X,BMG,False,False,,,False
+Al-Cr-Ta-Ti-Zr|1/5|1/5|1/5|1/5|1/5,2,7995 8028,pii:S100200711260080X,BMG,False,False,,,False
+Cu-Nb-Ni-Ti-Zr|1/5|1/5|1/5|1/5|1/5,2,7996 8029,pii:S100200711260080X,BMG,False,False,,,False
+Ti-Zr|1/2|1/2,2,7997 8030,pii:S100200711260080X,BMG,False,False,,,False
+Mg-Ni|1/2|1/2,2,8000 8033,pii:S100200711260080X,BMG,False,False,,,False
+Cu-Hf-Ni-Ti-Zr|1/5|1/5|1/5|1/5|1/5,2,8001 8034,pii:S100200711260080X,BMG,False,False,,,False
+Cu-Fe-Hf-Ti-Zr|1/5|1/5|1/5|1/5|1/5,2,8002 8035,pii:S100200711260080X,BMG,False,False,,,False
+Co-Cu-Hf-Ti-Zr|1/5|1/5|1/5|1/5|1/5,2,8003 8036,pii:S100200711260080X,BMG,False,False,,,False
+Al-Co-Cr-Cu-Fe-Ni-Ti|2/13|2/13|2/13|1/13|2/13|2/13|2/13,2,8004 8037,pii:S100200711260080X,BMG,False,False,,,False
+Al-Co-Cr-Cu-Fe-Ni|2/11|2/11|2/11|1/11|2/11|2/11,2,8005 8038,pii:S100200711260080X,BMG,False,False,,,False
+Al-Cr-Mo-Si-Ti|1/5|1/5|1/5|1/5|1/5,2,8006 8039,pii:S100200711260080X,BMG,False,False,,,False
+Al-Cr-Mo-Ta-Ti-Zr|1/6|1/6|1/6|1/6|1/6|1/6,2,8007 8040,pii:S100200711260080X,BMG,False,False,,,False
+Al-Mo-Nb-Si-Ta-Ti-V-Zr|1/8|1/8|1/8|1/8|1/8|1/8|1/8|1/8,2,8008 8041,pii:S100200711260080X,BMG,False,False,,,False
+Ag-Cu-Gd-Mg|17/200|53/200|11/100|27/50,2,8012 8045,pii:S100200711260080X,BMG,False,False,,,False
+Cu-Ni-P-Pt|27/100|19/200|21/100|17/40,2,8017 8050,pii:S100200711260080X,BMG,False,False,,,False
+Al-Ni-Zr|2/25|13/50|33/50,2,8052 8172,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Al-Cu-Ni-Zr|2/25|7/100|19/100|33/50,2,8053 8173,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Al-Cu-Ni-Zr|2/25|3/25|7/50|33/50,2,8054 8174,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Al-Cu-Ni-Zr|9/100|4/25|9/100|33/50,2,8055 8175,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Be-Cu-Ni-Ti-Zr|1/5|61/400|39/400|33/200|77/200,2,8058 8178,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Be-Cu-Ni-Ti-Zr|17/80|1377/10000|499/5000|189/1250|997/2500,2,8059 8179,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Be-Cu-Ni-Ti-Zr|19/80|9/80|1/10|1237/10000|4263/10000,2,8061 8181,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Be-Cu-Ni-Ti-Zr|1/4|1/10|1/10|11/100|11/25,2,8062 8182,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Be-Cu-Ni-Ti-Zr|21/80|7/80|1/10|481/5000|2269/5000,2,8063 8183,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Al-Cu-La-Ni|1/4|1/20|11/20|3/20,2,8065 8186,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Al-Cu-La-Ni|1/4|3/20|11/20|1/20,2,8067 8188,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Nb-Ni-Si-Sn-Ti-Zr|7/100|59/100|3/100|1/50|13/100|4/25,2,8074 8193,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Cu-Ni-P-Pd|3/10|3/40|1/5|17/40,3,8079 8157 8199,10.1016/j.scriptamat.2008.02.006 | 10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Cu-Ni-P-Pd|11/40|1/10|1/5|17/40,2,8080 8159,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Cu-Ni-P-Pd|13/40|3/40|1/5|2/5,2,8081 8160,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Cu-Ni-P-Pd|1/4|3/20|1/5|2/5,2,8083 8161,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Cu-Ni-P-Pd|1/4|1/10|1/5|9/20,2,8084 8162,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Cu-Ni-P-Pd|3/10|1/20|1/5|9/20,2,8085 8163,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Cu-Ni-P-Pd|3/10|1/8|1/5|3/8,2,8086 8164,10.1016/s1002-0071(12)60051-3 | JAP106-094902,BMG,True,False,,,False
+Cu-Pd-Si|3/50|39/50|4/25,2,8201 8228,10.1016/j.scriptamat.2008.02.006 | 10.1016/s0025-5408(01)00715-2,BMG,True,False,,,False
+Al-Cu-Ni-Zr|1/10|3/10|1/20|11/20,3,8202 8217 8239,10.1016/j.scriptamat.2008.02.006 | 10.1016/s0025-5408(01)00715-2 | 10.2320/matertrans.44.1839,BMG,True,False,,,False
+Al-Co-Cu-Zr|1/5|1/5|1/20|11/20,2,8209 8300,10.1016/j.jallcom.2011.01.078 | 10.2320/matertrans.44.1839,BMG,True,False,,,False
+Al-Co-Cu-Zr|3/20|3/40|9/40|11/20,2,8210 8216,10.2320/matertrans.44.1839,BMG,False,False,,,False
+Al-Cu-Ni-Zr|121/1000|159/2000|349/2000|5/8,2,8246 8276,10.1016/j.jallcom.2008.01.016 | 10.1016/j.jnoncrysol.2009.06.040,BMG,True,False,,,False
+Al-Cu-Ni-Zr|107/1000|107/1000|151/1000|127/200,2,8256 8278,10.1016/j.jallcom.2008.01.016 | 10.1016/j.jallcom.2009.06.134,BMG,True,False,,,False
+La-Mg-Ni|41/250|3/5|59/250,2,8261 8285,10.1016/j.intermet.2009.04.012 | 10.1016/j.jallcom.2009.05.002,BMG,True,False,,328163935d09845368,False
+B-Dy-Fe-Mo|1128/4703|3/4703|3384/4703|188/4703,2,8377 8379,10.1016/j.msea.2010.08.092 | scopus:79551686687,BMG,True,False,,,False

@@ -1,0 +1,18 @@
+{
+  "D20": {
+    "source": "2022 Machine-learning improves understanding of GF.pdf",
+    "sha256": "4951087ec768c65c9d5643eee50e0530aebf14083cb93bc7b72818c6f43e89d7",
+    "pages": 14,
+    "selected": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "method": "builtin_vlm",
+    "reason": "MINERU_API_TOKEN absent",
+    "scope": "selected model, data and feature checks",
+    "doi": "10.1039/D2DD00026A"
+  }
+}

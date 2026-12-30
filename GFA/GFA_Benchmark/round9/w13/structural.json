@@ -1,0 +1,14 @@
+{
+ "status": "Exploratory after observing previous scores. Separate from H15. No change of experimental data.",
+ "plan": "Ce-Cu-Ga R8 combined structural 28: original Ce3Ga2, omission, or replacement by disputed Ce5Ga3. Never both. Cu-Mg-Yb: repeat w03 masks containing YbCu6.5 (24) against the same masks replacing the nominal with refined Cu5.38Yb0.82. Check all pairs and centres, two solvers. No selection on C.",
+ "sha256": {
+  "round8/phase_points.csv": "3ee0484e22071576726ba9c5e11a7e57a2b3c0c4d6f87d988ffb3356a92bc6ef",
+  "round8/phase_scores.csv": "1d6a50345b2ef5d1828d6672187fb580decfd9a448d9aff66a087167ae426921",
+  "round9/w13/crystal.py": "6f1e5ada4e95755d66436bbcfcc4e49e36fd4431685b0c2c424436704cde5f2e",
+  "round9/w13/maps/1524292.cif": "47be4068e455a807185050e63842e3d33af336fe9805ee32c4239caf16c7f116",
+  "round9/w13/maps/1524559.cif": "f6c772b7f31159f3616e6874cde552996bd38b441d0bcdccd6c75b6e3c2f99ea",
+  "round9/w13/phase_models.json": "17325cf827dfe0668a89d60499cf2688563d0812aee90192b680be0373e0c963",
+  "round9/w12/Dmax_fixed.csv": "d53ea361a7d272e5148b4eb56e45a865c30d864e7b45a2cc16f7c225b69385d4",
+  "round9/w03/yb.py": "752a9e1a3960fbf2ff0fd492adc6788489fe066369b2ba05377e906113c3fde8"
+ }
+}

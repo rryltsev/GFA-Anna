@@ -1,0 +1,22 @@
+﻿specimen,formula,x_px,y_px,formula_x_px,formula_y_px,offset_px,status,source,sha256
+anchor,Ta,52,1073,54.6,1074.2,2.8,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+anchor,Ni,1738,1076,1736.2,1074.1,2.6,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+anchor,TaP,471,357,474.8,355.3,4.2,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+anchor,NiP2,1177,117,1175.4,115.6,2.1,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+anchor,Ta5P3,369,539,369.7,535.0,4.1,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+anchor,Ta2P,344,589,334.7,594.9,11.0,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+anchor,Ta3P,263,717,264.7,714.7,2.8,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+anchor,Ni3P,1526,717,1525.9,714.7,2.3,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+anchor,Ni2P,1455,590,1455.8,594.9,4.9,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+anchor,Ni5P4,1360,433,1362.4,435.1,3.2,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+anchor,Ni5P2,1499,667,1495.9,663.3,4.8,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+anchor,Ni12P5,1485,648,1488.8,651.2,5.0,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+1,Ta4NiP,459,837,474.9,834.5,16.1,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+2,TaNi2P,1143,713,1105.5,714.7,37.5,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+2a,Ta0.95Ni2.05P,1143,713,1126.5,714.7,16.6,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+3L,Ta5Ni4P4,828,633,830.6,631.7,2.9,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+3R,Ta4.81Ni4.19P4,857,633,855.2,631.7,2.2,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+4L,Ta1.10Ni0.90P,887,588,839.2,594.9,48.3,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+4R,Ta0.82Ni1.18P,984,589,996.2,594.9,13.5,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+5,TaNiP2,898,358,895.2,355.3,3.9,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc
+6,Ta0.92Ni0.08P2,674,118,659.7,115.6,14.5,registration check only,TaP_large1.jpg,c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc

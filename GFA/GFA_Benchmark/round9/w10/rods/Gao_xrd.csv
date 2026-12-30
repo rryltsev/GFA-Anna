@@ -1,0 +1,7 @@
+﻿fig,row,sample_id,diameter_mm,length_mm,features,structure,inferred_formula_not_joined,inferred_undercooling_C,formula_verified,critical_size_verified,locator,url
+1a,upper,Nd-1-1,6,30,"broad halo, no assigned sharp reflections",fully amorphous,Ni4NdB,79.13,0,0,"pp. 229–231 §1.1, §2.1–2.3, Fig. 1–3, p. 233 abstract",https://www.hplpb.com.cn/cn/article/pdf/preview/5865.pdf#page=2
+1a,middle,Nd-1-2,6,30,"NiB, NdNi4B",partial,,,0,0,"pp. 229–231 §1.1, §2.1–2.3, Fig. 1–3, p. 233 abstract",https://www.hplpb.com.cn/cn/article/pdf/preview/5865.pdf#page=2
+1a,lower,Nd-1-3,6,30,"NiB, NdNi4B, Ni, Nd",partial,,,0,0,"pp. 229–231 §1.1, §2.1–2.3, Fig. 1–3, p. 233 abstract",https://www.hplpb.com.cn/cn/article/pdf/preview/5865.pdf#page=2
+1b,upper,Nd-2-2,6,30,"Nd2Ni17, Ni4B3, Nd3Ni13B2",partial,,,0,0,"pp. 229–231 §1.1, §2.1–2.3, Fig. 1–3, p. 233 abstract",https://www.hplpb.com.cn/cn/article/pdf/preview/5865.pdf#page=2
+1b,middle,Nd-2-1,6,30,"Nd2Ni17, Ni4B3 (Fig. 1), Ni3B (§2.1)",partial,Ni13Nd3B2,69.37,0,0,"pp. 229–231 §1.1, §2.1–2.3, Fig. 1–3, p. 233 abstract",https://www.hplpb.com.cn/cn/article/pdf/preview/5865.pdf#page=2
+1b,lower,Nd-2-3,6,30,"Nd2Ni17, Ni4B3, Nd3Ni13B2",partial,,,0,0,"pp. 229–231 §1.1, §2.1–2.3, Fig. 1–3, p. 233 abstract",https://www.hplpb.com.cn/cn/article/pdf/preview/5865.pdf#page=2

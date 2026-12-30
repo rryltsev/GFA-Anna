@@ -1,0 +1,5 @@
+﻿index,sheet,row,formula,diameter,ref,system,suma,key,state,positive,matched_formula,matched_D
+2310,T3,805,Sm55Al25Co20,4,,Al-Co-Sm,100.0,Al=0.25000000|Co=0.20000000|Sm=0.55000000,candidate,1,D08|D12W|D20,D08|D20
+4436,T1,876,Sm55Al25Co20,1,[121],Al-Co-Sm,100.0,Al=0.25000000|Co=0.20000000|Sm=0.55000000,candidate,1,D08|D12W|D20,D12W
+3579,Supplementary material,348,Sm55 Al25 Co20,4,,Al-Co-Sm,100.0,Al=0.25000000|Co=0.20000000|Sm=0.55000000,candidate,1,D08|D12W|D20,D08|D20
+3878,Training Dataset,292,Sm55Al25Co20,4,,Al-Co-Sm,100.0,Al=0.25000000|Co=0.20000000|Sm=0.55000000,candidate,1,D08|D12W|D20,D08|D20

@@ -1,0 +1,9 @@
+fe,formula,Dmm,A,M,C,low,high,upper_excluded,primary
+10,Nd80Fe10Al10,"[4,5)",1 2 4,5,,4,5,True,True
+20,Nd70Fe20Al10,7,1 2 3 5 6 7,10,,7,7,False,True
+25,Nd65Fe25Al10,"[6,7)",5 6,,7,6,7,True,True
+30,Nd60Fe30Al10,"[3,4)",1 2 3,4 5,,3,4,True,False
+35,Nd55Fe35Al10,"[2,3)",1 2,3 4 5,,2,3,True,True
+40,Nd50Fe40Al10,"[1,2)",1,2,3,1,2,True,True
+45,Nd45Fe45Al10,>=1,1,,,1,inf,True,True
+50,Nd40Fe50Al10,"[1,2)",1,,2,1,2,True,True

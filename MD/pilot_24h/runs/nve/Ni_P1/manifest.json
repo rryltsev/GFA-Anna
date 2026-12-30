@@ -1,0 +1,50 @@
+{
+  "run_id": "pilot_20261225_nve_Ni_P1",
+  "started": "2026-12-25T17:19:09+05:00",
+  "origin": "real_md",
+  "status": "technical",
+  "system": "Ni_P1",
+  "N": 400,
+  "seeds": {
+    "xyz": 920001,
+    "labels": 920002,
+    "velocity": 920003,
+    "reserved": 920004
+  },
+  "RNG": "numpy.default_rng PCG64",
+  "ase": "3.29.0",
+  "hyff": "1.5.0",
+  "torch": "2.7.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "numpy": "1.26.4",
+  "model": "mat-pro-omat",
+  "engine": "fast",
+  "precision": "fp16",
+  "weights": "~/.cache/hyff/checkpoints/mat-pro-omat/weights.safetensors",
+  "weights_sha256": "58e3945bf223e5943722dcd57ff06c8ae7e9ea4e575a7aeb3917c84a945df730",
+  "masses_u": {
+    "28": 58.6934,
+    "40": 91.224,
+    "13": 26.9815385
+  },
+  "initial_v_A3": 19.6,
+  "initial_rmin_A": 2.3997700915868045,
+  "pbc": [
+    true,
+    true,
+    true
+  ],
+  "origin_A": [
+    0,
+    0,
+    0
+  ],
+  "atom_id": "one-based stable, row i -> i+1",
+  "variables": "ASE float64, unwrapped A, eV, fs, GPa, K, v A/fs, F eV/A",
+  "source": {
+    "src/common.py": "107aaff78e485071e5dd5d33794c87174deed9782a193ae980e819e7bc2af7e3",
+    "src/nve_qc.py": "5df3283dde41215c42b877893183d4595b869bf65d97cc90edc392e3314bb2ec",
+    "src/tech.py": "4106ec96a05e62cb657171044bbeb9c62e870b0812e8498178207aaf1863ccde",
+    "configs/pilot.json": "5b5dc19fd651e6715dbed72b1db92090ed061ea386f0c7ec3d901b8e5dd4b888"
+  }
+}

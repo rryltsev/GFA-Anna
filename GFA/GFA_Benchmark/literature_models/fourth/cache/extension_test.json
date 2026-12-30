@@ -1,0 +1,13 @@
+{
+  "test": "additional series from existing blocked set, not fresh evidence",
+  "system": "B-Co-Mo",
+  "n_test": 135,
+  "n_blocked": 26,
+  "models": 4,
+  "variants": 2,
+  "folds": 11,
+  "systems": 10,
+  "complete_rows": 1080,
+  "seed_rows": 2700,
+  "passed": true
+}

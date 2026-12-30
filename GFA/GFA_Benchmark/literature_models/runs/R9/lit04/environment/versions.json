@@ -1,0 +1,13 @@
+{
+  "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:49:16) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-2022Server-10.0.20348-SP0",
+  "java": "Amazon Corretto 8.514.01.1",
+  "weka": "3.7.13",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  }
+}

@@ -1,0 +1,6 @@
+﻿example,cast_nominal,cast_page,XRD_page,XRD_conflict,table_1_page,table_formula,rod_test_mm,Tg_K,Tx_K,Tm_K,Tl_K,MSF_1269_row,MSF_formula,matched_temperature_count,comment
+1,Sm50Al25Co25,13,13,,20,Sm50Al25Co25,3,579,640,867,893,3,Sm50Al25Co25,4,"Nominal Sm50, text estimates actual Sm about 50.5%."
+2,Sm58Al21Co21,15,15,Sm52Al24Co24,20,Sm58Al21Co21,3,554,585,868,895,,,0,XRD conclusion switches to 52/24/24. No separate cast inferred.
+3,Sm54Al19.8Co26.2,16,16,,20,Sm54Al19.8Co26.2,3,535,555,855,882,,,0,No discrepancy between example and Table 1.
+4,Sm54Al27.6Co18.4,17,17,,20,Sm54.5Al27.3Co18.2,3,571,610,868,924,1,Sm54.5Al27.3Co18.2,4,Table 1 label differs from casting and XRD.
+5,Sm52Al26.2Co21.8,18,19,Sm52Al26.1Co21.8,20,Sm52Al26.2Co21.8,3,574,636,868,896,2,Sm52.2Al26.1Co21.7,4,XRD first label sums to 99.9. XRD conclusion agrees with casting.

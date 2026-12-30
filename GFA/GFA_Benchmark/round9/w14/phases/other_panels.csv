@@ -1,0 +1,20 @@
+﻿page,panel,row,formula,variable,Dmm,status
+4,Table 1,1,Co69W17B14,dc,1.0,ok
+4,Table 1,2,Co66W19B15,dc,1.5,ok
+4,Table 1,3,Co62W24B14,dc,1.5,ok
+4,Table 1,4,Co63W21B16,dc,2.0,ok
+4,Table 1,5,Co59W26B15,dc,2.0,ok
+4,Table 1,6,Co56W28B16,dc,2.0,ok
+4,Table 1,7,Co54W27B19,dc,1.0,ok
+2,Fig.1b,1,Co56W28B16,rod diameter,2.0,ok
+2,Fig.1b,2,Co59W26B15,rod diameter,2.0,ok
+2,Fig.1b,3,Co65W22B13,rod diameter,2.0,ok
+2,Fig.1b,4,Co63W21B16,rod diameter,2.0,ok
+2,Fig.1b,5,Co62W24B14,rod diameter,1.5,ok
+2,Fig.1b,6,Co67W16B17,rod diameter,1.5,ok
+2,Fig.1b,7,Co66W16B15,rod diameter,1.5,sum 97; not a separate observation
+6,Table 2,1,Co63W21B16,no diameter column,,ok
+6,Table 2,2,Co60W23B17,no diameter column,,ok
+6,Table 2,3,Co69W17B14,no diameter column,,ok
+6,Table 2,4,Co65W22B13,no diameter column,,ok
+6,Table 2,5,Co56W28B16,no diameter column,,ok

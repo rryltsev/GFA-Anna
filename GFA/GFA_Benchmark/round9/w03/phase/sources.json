@@ -1,0 +1,23 @@
+{
+ "denCR.json": "https://api.crossref.org/works/10.1016%2Fj.intermet.2008.08.004",
+ "kappaCR.json": "https://api.crossref.org/works/10.1021%2Facs.inorgchem.6b01315",
+ "clusterCR.json": "https://api.crossref.org/works/10.1016%2Fj.jssc.2023.124353",
+ "crystCR.json": "https://api.crossref.org/works/10.3390%2Fcryst14020156",
+ "kapsiCR.json": "https://api.crossref.org/works/10.1021%2Facs.inorgchem.6b01315.s001",
+ "kapssCR.json": "https://api.crossref.org/works/10.1021%2Facs.inorgchem.6b01315.s002",
+ "repo842063.html": "https://hdl.handle.net/11567/842063",
+ "unige842063.html": "https://unige.iris.cineca.it/handle/11567/842063",
+ "repo247963.html": "https://hdl.handle.net/11567/247963",
+ "unige247963.html": "https://unige.iris.cineca.it/handle/11567/247963",
+ "repo1147055.html": "https://hdl.handle.net/11567/1147055",
+ "unige1147055.html": "https://unige.iris.cineca.it/handle/11567/1147055",
+ "figS.json": "https://api.figshare.com/v2/articles?resource_doi=10.1021%2Facs.inorgchem.6b01315",
+ "figSfull.json": "https://api.figshare.com/v2/articles?doi=10.1021%2Facs.inorgchem.6b01315.s001",
+ "kapsi.pdf": "https://pubs.acs.org/doi/suppl/10.1021/acs.inorgchem.6b01315/suppl_file/ic6b01315_si_001.pdf",
+ "kappaPub.html": "https://pubmed.ncbi.nlm.nih.gov/27463217/",
+ "kappaEu.json": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27463217&format=json&resultType=core",
+ "cryst.pdf": "https://www.mdpi.com/2073-4352/14/2/156/pdf?version=1706714120",
+ "cryst2.pdf": "https://mdpi-res.com/d_attachment/crystals/crystals-14-00156/article_deploy/crystals-14-00156.pdf",
+ "cryst3.html": "https://www.mdpi.com/2073-4352/14/2/156",
+ "cluster.pdf": "https://www.sciencedirect.com/science/article/pii/S0022459623005212/pdf"
+}

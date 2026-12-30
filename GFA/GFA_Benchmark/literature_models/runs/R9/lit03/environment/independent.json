@@ -1,0 +1,217 @@
+{
+  "base": "literature_models\\runs\\R9\\lit01",
+  "prior": "literature_models\\runs\\R9\\lit02",
+  "out": "literature_models\\runs\\R9\\lit03",
+  "passed": true,
+  "statuses": {
+    "ok": 7865,
+    "missing": 295
+  },
+  "missing": {
+    "H15": 103,
+    "M11_archive_cutmix": 64,
+    "M11_archive_full": 64,
+    "M11_archive_mixup": 64
+  },
+  "physical_exact": 1200,
+  "archived_sources": {
+    "base": {
+      "rows": 3720,
+      "models": [
+        "B_delta_Hmix",
+        "H",
+        "H15",
+        "HE",
+        "M05_RQGPR",
+        "Median",
+        "PHS",
+        "RF",
+        "Random",
+        "W",
+        "X20_RF",
+        "Z23_stack",
+        "entropy",
+        "gamma1",
+        "gamma2",
+        "gamma3",
+        "negP"
+      ]
+    },
+    "prior": {
+      "rows": 5160,
+      "models": [
+        "B_delta_Hmix",
+        "CTRL_CNN100",
+        "CTRL_S4_RF",
+        "D20_multi",
+        "H",
+        "H15",
+        "HE",
+        "M05_RQGPR",
+        "M08_CrabNet",
+        "M10_DPN",
+        "M10_RF",
+        "Median",
+        "RF",
+        "Random",
+        "W",
+        "X20_RF",
+        "Z23_DNN",
+        "Z23_stack",
+        "entropy",
+        "gamma1",
+        "gamma2",
+        "gamma3",
+        "negP"
+      ]
+    }
+  },
+  "archived_rows_exact": 5400,
+  "archived_controls": {
+    "H": 240,
+    "H15": 120,
+    "RF": 240
+  },
+  "training_lists": 40,
+  "seeds": {
+    "rows": 1200,
+    "max_abs_error": {
+      "raw_score": 1.7763568394002505e-15,
+      "score": 1.7763568394002505e-15,
+      "pred_mm": 1.7763568394002505e-15,
+      "seed_sd": 3.552713678800501e-15
+    },
+    "seed_rows": 2880,
+    "models": 4,
+    "seeds": [
+      20261228,
+      20261229,
+      20261230
+    ]
+  },
+  "archive_models": {
+    "rows": 360,
+    "max_abs_error": {
+      "raw_score": 0.0,
+      "score": 0.0,
+      "pred_mm": 0.0,
+      "seed_sd": 1.1102230246251565e-16
+    },
+    "seed_rows": 2520,
+    "covered": 168
+  },
+  "series": {
+    "rows": 612,
+    "max_abs_error": {
+      "C": 0.0,
+      "hit2": 0.0,
+      "best2": 0.0,
+      "regret2": 0.0,
+      "mae": 3.552713678800501e-15,
+      "rmse": 3.552713678800501e-15,
+      "medae": 0.0,
+      "bias": 3.552713678800501e-15,
+      "mae5": 1.7763568394002505e-15,
+      "C_exact": 0.0,
+      "C_tol": 0.0,
+      "hit2_exact": 0.0,
+      "hit2_tol": 0.0,
+      "observed": 0.0,
+      "covered": 0.0,
+      "full": 0.0,
+      "n": 0.0,
+      "pairs": 0.0,
+      "leaders": 0.0,
+      "right": 0.0,
+      "tied": 0.0,
+      "wrong": 0.0,
+      "slots": 0.0
+    }
+  },
+  "by_system": {
+    "rows": 592,
+    "max_abs_error": {
+      "C": 0.0,
+      "hit2": 0.0,
+      "best2": 0.0,
+      "regret2": 0.0,
+      "mae": 3.552713678800501e-15,
+      "rmse": 3.552713678800501e-15,
+      "medae": 0.0,
+      "bias": 3.552713678800501e-15,
+      "mae5": 1.7763568394002505e-15,
+      "C_exact": 0.0,
+      "C_tol": 0.0,
+      "hit2_exact": 0.0,
+      "hit2_tol": 0.0,
+      "n": 0.0,
+      "pairs": 0.0,
+      "right": 0.0,
+      "wrong": 0.0,
+      "tied": 0.0,
+      "series": 0.0
+    }
+  },
+  "macro": {
+    "rows": 68,
+    "max_abs_error": {
+      "C": 1.1102230246251565e-16,
+      "hit2": 0.0,
+      "best2": 4.440892098500626e-16,
+      "regret2": 2.220446049250313e-16,
+      "mae": 8.881784197001252e-16,
+      "rmse": 4.440892098500626e-16,
+      "medae": 8.881784197001252e-16,
+      "bias": 8.881784197001252e-16,
+      "mae5": 1.7763568394002505e-15,
+      "C_exact": 1.1102230246251565e-16,
+      "C_tol": 1.1102230246251565e-16,
+      "hit2_exact": 0.0,
+      "hit2_tol": 0.0,
+      "points": 0.0,
+      "complete_points": 0.0,
+      "systems": 0.0,
+      "series": 0.0,
+      "sources": 0.0,
+      "pairs": 0.0,
+      "full": 0.0,
+      "micro_C": 0.0
+    }
+  },
+  "areas": {
+    "rows": 21456,
+    "max_abs_error": {
+      "R": 3.3306690738754696e-16,
+      "F": 6.661338147750939e-16,
+      "U": 2.220446049250313e-16,
+      "R_minus_U": 3.3306690738754696e-16,
+      "R_minus_F": 6.661338147750939e-16,
+      "n": 0.0,
+      "good": 0.0,
+      "cut": 0.0,
+      "boundary_weight": 1.7763568394002505e-15
+    },
+    "grids": 27,
+    "complete_maps": 894,
+    "max_budget_error": 0.0,
+    "primary_rows": 298
+  },
+  "partial_maps": {
+    "rows": 24,
+    "max_abs_error": {
+      "valid_area": 0.0
+    }
+  },
+  "area_macro": {
+    "rows": 2448,
+    "max_abs_error": {
+      "R": 1.942890293094024e-16,
+      "F": 1.1102230246251565e-16,
+      "U": 1.1102230246251565e-16,
+      "R_minus_U": 1.1102230246251565e-16,
+      "R_minus_F": 1.6653345369377348e-16,
+      "systems": 0.0,
+      "positive": 0.0
+    }
+  }
+}

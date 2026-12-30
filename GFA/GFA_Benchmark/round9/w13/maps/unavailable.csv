@@ -1,0 +1,92 @@
+﻿attempt,URL,utc,status,diagnostic,recovered_as
+has_m_q.json,https://api.openalex.org/works?filter=publication_year:1966&search=Dreistoffen%20Mo%20Co%20Ni&per-page=5,2026-12-29T01:23:09.560207+00:00,HTTP Error 429: Too Many Requests,,
+COD_WCoB.csv,https://www.crystallography.net/cod/result.php?el1=B&el2=W&el3=Co&strictmin=3&strictmax=3&format=csv,2026-12-29T01:23:11.211517+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,COD_CoWB.csv
+COD_WB.csv,https://www.crystallography.net/cod/result.php?el1=B&el2=W&strictmin=2&strictmax=2&format=csv,2026-12-29T01:23:11.986971+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,WB_COD.csv
+Has_springer.html,https://link.springer.com/article/10.1007/BF00902597,2026-12-29T01:23:46.271080+00:00,HTTP Error 503: Backend is unhealthy,,
+1510898.cif,https://crystallography.net/cod/1510898.cif,2026-12-29T01:24:39.527535+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1510898.cif
+1510989.cif,https://crystallography.net/cod/1510989.cif,2026-12-29T01:24:39.527535+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1510989.cif
+1511056.cif,https://crystallography.net/cod/1511056.cif,2026-12-29T01:24:39.528536+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1511056.cif
+1510851.cif,https://crystallography.net/cod/1510851.cif,2026-12-29T01:24:39.529536+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1510851.cif
+1511333.cif,https://crystallography.net/cod/1511333.cif,2026-12-29T01:24:51.621867+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,1511333.cif
+1511558.cif,https://crystallography.net/cod/1511558.cif,2026-12-29T01:24:51.697645+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1511558.cif
+2310108.cif,https://crystallography.net/cod/2310108.cif,2026-12-29T01:24:51.700907+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,2310108.cif
+9008954.cif,https://crystallography.net/cod/9008954.cif,2026-12-29T01:24:56.803286+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,9008954.cif
+Rie_q.json,"https://api.crossref.org/works?query.bibliographic=Rieger%20Benesovsky%20W2CoB2%20Monatshefte%20Chemie%201966%20378&select=title,DOI,page,author,published,volume,container-title&rows=5",2026-12-29T01:25:01.745082+00:00,HTTP Error 429: Too Many Requests,,
+Rog_q.json,"https://api.crossref.org/works?query.bibliographic=Boron%20Cobalt%20Tungsten%20B-Co-W%20Ternary%20Alloys%20phase%20diagram%20evaluation&select=title,DOI,page,author,published,volume,container-title&rows=5",2026-12-29T01:25:03.233496+00:00,HTTP Error 429: Too Many Requests,,
+kuz68_c.json,https://api.crossref.org/works/10.1007/BF00743515,2026-12-29T01:25:04.099442+00:00,HTTP Error 429: Too Many Requests,,
+WCo_COD.csv,https://crystallography.net/cod/result.php?el1=W&el2=Co&strictmin=2&strictmax=2&format=csv,2026-12-29T01:25:06.990425+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,WCo_COD.csv
+CoB_COD.csv,https://crystallography.net/cod/result.php?el1=Co&el2=B&strictmin=2&strictmax=2&format=csv,2026-12-29T01:25:06.993660+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,CoB_COD.csv
+1510989.cif,https://www.crystallography.net/cod/1510989.cif,2026-12-29T01:25:33.548416+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,1510989.cif
+1511056.cif,https://www.crystallography.net/cod/1511056.cif,2026-12-29T01:25:33.670193+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1511056.cif
+1510851.cif,https://www.crystallography.net/cod/1510851.cif,2026-12-29T01:25:34.263856+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,1510851.cif
+2310108.cif,https://www.crystallography.net/cod/2310108.cif,2026-12-29T01:25:41.505148+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,2310108.cif
+9008954.cif,https://www.crystallography.net/cod/9008954.cif,2026-12-29T01:25:43.226490+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,9008954.cif
+1511737.cif,https://www.crystallography.net/cod/1511737.cif,2026-12-29T01:25:45.896447+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1511737.cif
+1511056.cif,https://www.crystallography.net/cod/cif/1/51/09/1511056.cif,2026-12-29T01:26:27.480643+00:00,HTTP Error 404: Not Found,directory_mismatch,1511056.cif
+1511591.cif,https://www.crystallography.net/cod/cif/1/51/09/1511591.cif,2026-12-29T01:26:28.289307+00:00,HTTP Error 404: Not Found,directory_mismatch,1511591.cif
+1511063.cif,https://www.crystallography.net/cod/cif/1/51/09/1511063.cif,2026-12-29T01:26:28.469178+00:00,HTTP Error 404: Not Found,directory_mismatch,1511063.cif
+1511066.cif,https://www.crystallography.net/cod/cif/1/51/09/1511066.cif,2026-12-29T01:26:28.478269+00:00,HTTP Error 404: Not Found,directory_mismatch,1511066.cif
+1010478.cif,https://www.crystallography.net/cod/cif/1/51/09/1010478.cif,2026-12-29T01:26:33.897588+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,directory_mismatch,1010478.cif
+1524836.cif,https://www.crystallography.net/cod/cif/1/51/09/1524836.cif,2026-12-29T01:26:34.591127+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,directory_mismatch,1524836.cif
+1524837.cif,https://www.crystallography.net/cod/cif/1/51/09/1524837.cif,2026-12-29T01:26:34.750298+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,directory_mismatch,1524837.cif
+9008954.cif,https://www.crystallography.net/cod/cif/1/51/09/9008954.cif,2026-12-29T01:26:35.045834+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,directory_mismatch,9008954.cif
+2310108.cif,https://www.crystallography.net/cod/cif/1/51/09/2310108.cif,2026-12-29T01:26:35.333910+00:00,HTTP Error 404: Not Found,directory_mismatch,2310108.cif
+Sinter1_q.json,"https://api.crossref.org/works?query.bibliographic=Mechanical%20properties%20microstructure%20grain%20orientation%20hot%20pressed%20WB2%20ceramics%20Co%20sintering%20additive&select=title,DOI,page,author,published,volume,container-title&rows=5",2026-12-29T01:26:40.596921+00:00,HTTP Error 429: Too Many Requests,,Sinter1_q.json
+1524836.cif,https://www.crystallography.net/cod/cif/1/52/48/1524836.cif,2026-12-29T01:27:23.281678+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,1524836.cif
+1524837.cif,https://www.crystallography.net/cod/cif/1/52/48/1524837.cif,2026-12-29T01:27:23.305657+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1524837.cif
+9008954.cif,https://www.crystallography.net/cod/cif/9/00/89/9008954.cif,2026-12-29T01:27:23.441188+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,9008954.cif
+2310108.cif,https://www.crystallography.net/cod/cif/2/31/01/2310108.cif,2026-12-29T01:27:23.449979+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,2310108.cif
+1510851.cif,https://www.crystallography.net/cod/cif/1/51/08/1510851.cif,2026-12-29T01:27:23.469903+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,1510851.cif
+1511737.cif,https://www.crystallography.net/cod/cif/1/51/17/1511737.cif,2026-12-29T01:27:30.431042+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1511737.cif
+CoB_DT.pdf,https://pubs.rsc.org/en/content/articlepdf/2019/dt/c9dt03249e,2026-12-29T01:27:48.163926+00:00,HTTP Error 403: Forbidden,,
+1524836.cif,https://crystallography.net/cod/1524836.cif,2026-12-29T01:28:10.016012+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1524836.cif
+1524837.cif,https://crystallography.net/cod/1524837.cif,2026-12-29T01:28:10.218381+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1524837.cif
+9008954.cif,https://crystallography.net/cod/9008954.cif,2026-12-29T01:28:10.990624+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,9008954.cif
+1510851.cif,https://crystallography.net/cod/1510851.cif,2026-12-29T01:28:17.753287+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1510851.cif
+ep2_s.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.2139/ssrn.5096706?fields=title,year,abstract,openAccessPdf,references.title,citations.title",2026-12-29T01:28:38.660226+00:00,HTTP Error 404: Not Found,,
+1524837.cif,https://crystallography.net/cod/cif/1/52/48/1524837.cif,2026-12-29T01:28:39.527374+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1524837.cif
+Co25_s.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.calphad.2025.102856?fields=title,year,abstract,openAccessPdf,references.title,citations.title",2026-12-29T01:29:32.358614+00:00,HTTP Error 404: Not Found,,
+ep25_g8.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S092583882502033X-gr8.jpg,2026-12-29T01:30:47.250001+00:00,HTTP Error 404: Not Found,,
+ep25_g9.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S092583882502033X-gr9.jpg,2026-12-29T01:30:47.481632+00:00,HTTP Error 404: Not Found,,
+ep25_g10.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S092583882502033X-gr10.jpg,2026-12-29T01:30:47.501607+00:00,HTTP Error 404: Not Found,,
+ep25_g11.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S092583882502033X-gr11.jpg,2026-12-29T01:30:47.655091+00:00,HTTP Error 404: Not Found,,
+ep25_g12.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S092583882502033X-gr12.jpg,2026-12-29T01:30:47.840838+00:00,HTTP Error 404: Not Found,,
+WB25_ssrn.html,https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5096706,2026-12-29T01:31:52.770204+00:00,HTTP Error 403: Forbidden,,
+WB25_ssrn.pdf,https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5096706,2026-12-29T01:31:53.530950+00:00,HTTP Error 403: Forbidden,,
+WB25_GA.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S092583882502033X-ga1.jpg,2026-12-29T01:31:53.854950+00:00,HTTP Error 404: Not Found,,
+Ceg3_q.json,"https://api.crossref.org/works?query.bibliographic=Ce3Ga2%20crystal%20structure%20Ce5Ga3%20gallium%20site%20occupancy&select=title,DOI,page,author,published,volume,container-title&rows=5",2026-12-29T01:32:45.821264+00:00,HTTP Error 429: Too Many Requests,,
+CeD13gr4.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0966979512003688-gr4.jpg,2026-12-29T01:32:46.558462+00:00,HTTP Error 404: Not Found,,
+CeD13gr5.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0966979512003688-gr5.jpg,2026-12-29T01:32:47.051423+00:00,HTTP Error 404: Not Found,,
+CeD13gr6.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0966979512003688-gr6.jpg,2026-12-29T01:32:47.085725+00:00,HTTP Error 404: Not Found,,
+CeD13gr7.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0966979512003688-gr7.jpg,2026-12-29T01:32:47.580873+00:00,HTTP Error 404: Not Found,,
+CeGaD_q.json,"https://api.crossref.org/works?query.bibliographic=The%20cerium-gallium%20system%20rare%20earth%20gallium%20cerium%201979&select=title,DOI,page,author,published,volume,container-title&rows=5",2026-12-29T01:33:51.552266+00:00,HTTP Error 429: Too Many Requests,,
+CeCuD_q.json,"https://api.crossref.org/works?query.bibliographic=Larson%20Cromer%20The%20crystal%20structure%20of%20Ce%20Cu%201961%20545&select=title,DOI,page,author,published,volume,container-title&rows=5",2026-12-29T01:33:51.553266+00:00,HTTP Error 429: Too Many Requests,,
+1524559.cif,https://www.crystallography.net/cod/cif/1/52/45/1524559.cif,2026-12-29T01:33:55.009588+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1524559.cif
+1527637.cif,https://www.crystallography.net/cod/cif/1/52/76/1527637.cif,2026-12-29T01:34:00.563094+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,
+1540251.cif,https://www.crystallography.net/cod/cif/1/54/02/1540251.cif,2026-12-29T01:34:00.943517+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1540251.cif
+Ce_GaC_c.json,https://api.crossref.org/works/10.1016/S0925-8388(00)01494-8,2026-12-29T01:35:09.628497+00:00,HTTP Error 429: Too Many Requests,,
+Ce_GaC_s.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/S0925-8388(00)01494-8?fields=title,year,abstract,openAccessPdf,references.title,citations.title",2026-12-29T01:35:10.747116+00:00,HTTP Error 404: Not Found,,
+Ce_GaS_s.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/10086082_817?fields=title,year,abstract,openAccessPdf,references.title,citations.title",2026-12-29T01:35:11.094523+00:00,HTTP Error 404: Not Found,,
+1524559.cif,https://www.crystallography.net/cod/1524559.cif,2026-12-29T01:35:11.676539+00:00,Remote end closed connection without response,,1524559.cif
+1527637.cif,https://www.crystallography.net/cod/1527637.cif,2026-12-29T01:35:12.025506+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,
+1540251.cif,https://www.crystallography.net/cod/1540251.cif,2026-12-29T01:35:12.050894+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1540251.cif
+CeGa_M.html,https://www.sciencedirect.com/science/article/pii/0022508879900572,2026-12-29T01:35:16.365077+00:00,HTTP Error 403: Forbidden,,
+Ce_cu_c.json,https://api.crossref.org/works/10.1107/S0365110X61001728,2026-12-29T01:36:59.473132+00:00,HTTP Error 429: Too Many Requests,,
+Ce_kim80_c.json,https://api.crossref.org/works/10.1016/0022-5088(80)90378-1,2026-12-29T01:37:01.083093+00:00,HTTP Error 429: Too Many Requests,,
+1524559.cif,https://crystallography.net/cod/cif/1/52/45/1524559.cif,2026-12-29T01:37:48.797523+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1524559.cif
+1527637.cif,https://crystallography.net/cod/cif/1/52/76/1527637.cif,2026-12-29T01:37:49.180914+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,
+4001264.cif,https://crystallography.net/cod/cif/4/00/12/4001264.cif,2026-12-29T01:37:49.878696+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,
+4001265.cif,https://crystallography.net/cod/cif/4/00/12/4001265.cif,2026-12-29T01:37:50.296561+00:00,Remote end closed connection without response,,
+Ce_2019_springer.html,https://link.springer.com/article/10.1007/s00706-019-02420-8,2026-12-29T01:37:59.490509+00:00,HTTP Error 503: Backend is unhealthy,,
+Ce_2019_fig1.png,https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00706-019-02420-8/MediaObjects/706_2019_2420_Fig1_HTML.png,2026-12-29T01:37:59.611292+00:00,HTTP Error 503: Backend is unhealthy,,
+CoW25fig8.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0364591625000598-gr8.jpg,2026-12-29T01:40:06.976792+00:00,HTTP Error 404: Not Found,,
+CoW25fig9.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0364591625000598-gr9.jpg,2026-12-29T01:40:07.761854+00:00,HTTP Error 404: Not Found,,
+YbCup_q.json,"https://api.crossref.org/works?query.bibliographic=YbCu6.5%20refinement%20ytterbium%20copper%206.5%201980%20crystal%20structure%20ytterbium%20copper%20intermetallics&select=title,DOI,page,author,published,volume,container-title&rows=5",2026-12-29T01:40:31.175527+00:00,HTTP Error 429: Too Many Requests,,
+1524559.cif,https://crystallography.net/cod/1524559.cif,2026-12-29T01:40:31.176054+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,1524559.cif
+1527637.cif,https://crystallography.net/cod/1527637.cif,2026-12-29T01:40:31.176570+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,
+4001264.cif,https://crystallography.net/cod/4001264.cif,2026-12-29T01:40:31.176570+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,
+4001265.cif,https://crystallography.net/cod/4001265.cif,2026-12-29T01:40:32.777888+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,
+1524559.html,https://www.crystallography.net/cod/1524559.html,2026-12-29T01:40:35.201829+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,
+1527637.cif,https://www.crystallography.net/cod/cif/1/52/76/1527637.cif,2026-12-29T01:41:26.758619+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,
+4001264.cif,https://www.crystallography.net/cod/cif/4/00/12/4001264.cif,2026-12-29T01:41:26.842829+00:00,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,
+4001265.cif,https://www.crystallography.net/cod/cif/4/00/12/4001265.cif,2026-12-29T01:41:27.184844+00:00,<urlopen error _ssl.c:993: The handshake operation timed out>,,

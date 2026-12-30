@@ -1,0 +1,22 @@
+{
+ "utc": "2026-12-28T19:32:46.779111+00:00",
+ "purpose": "No fitting. Check all 16 registered Al-Co-Ho subsets and all 55 single Ho6 x values plus a continuous x interval [-0.10,0.44]. Compare old to the new Ho3Co4.11Al11.89 point. Test invariance over t in [0,1] for Co on 2b, and omission vs replacement by the whole binary interval Co fraction [0.836,0.855]. Structural only, not a full isotherm. Evaluate first-order conditions with normalized radii, f=0.15. Check two centres and all 108 pairs, C and Hit2.",
+ "sha256": {
+  "round9/w05/ho.py": "b2f668ff5df9de4489179cd63ef5b94d2a71828d0564635df5a5bcc6f66f5248",
+  "round9/w03/yb.py": "752a9e1a3960fbf2ff0fd492adc6788489fe066369b2ba05377e906113c3fde8",
+  "round9/w05/phase/amendments.csv": "1120c62bffdf20df5162b6c3dc2f671a2cfa52571089371e01b2f0e6a14c1586",
+  "round9/w05/phase/Ho3Co4Al12_archive.cif": "6bd6e76b3cea0590b2b9c36be3b14d54a9f63b3d8bac327fe064ff97c87eedbb",
+  "round9/w05/phase/replacements.csv": "05d6cf23a41211b23d0f9ef5ed48fd192a0bd1ace36e62ecccbbab8569469ef2",
+  "round9/w05/phase/CoHo22_p3.png": "6b1d04eea5b9d7264e6946af61fefa10ca004ce70bd47345b0065ce65c1fdda1",
+  "round9/w05/phase/CoHo22_p5.png": "ac390e552a5ccf5a53ec031957e98562d4ce5ab5660b05de00006778330f57e3",
+  "round9/ho/positions.csv": "d6fcc43b608b237585b08572b025bd550a37b3e8c8184279fb7f3b05f883eae7",
+  "round9/ho/registration.json": "14681ef42a136f2ce7e41b819f26dfe15691c0159bdcba3431febeb8758cd275",
+  "round9/ho/range_protocol.json": "9d8f476dbe5184cbe0f27f758c268001ef2ed06db61654d3a24a1b0918ac072d",
+  "round9/ho/centres.csv": "570f93640ba6e91bf5840290a6035664eaff2b5905a322df442cb97d9e2cd900",
+  "round9/ho/summary.csv": "4aa421dbf7837b9598cd6c2ceb72aaefabc6f9298273107cc828ef85e31f9ffb",
+  "round9/ho/range.csv": "1a60fa28e8401ca56726a60fc9f447c751094237e95b5164b4b6bcee41a76a76",
+  "round8/observations.csv": "301703effbae93ee1248f277876aef9df74481ccdbbb8bdb4cc9aca1f69bdcf1",
+  "round7/structural/models.json": "976d194ca9e4cb3ff959f859f04299c0af368ea8c5e496e3da9168147c12d92a",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b"
+ }
+}

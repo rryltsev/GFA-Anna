@@ -1,0 +1,22 @@
+{
+ "mask": 762,
+ "strict9": 9,
+ "combined": 772,
+ "old_reserve_rows": 95,
+ "old_reserve_formula_keys": 95,
+ "added_bounds": 9,
+ "added_exact": 0,
+ "added_series": 0,
+ "masked_controls": 8,
+ "patent_files": 582,
+ "patent_publications": 527,
+ "hits_1_or_100_scale": 691,
+ "naive_hits_1_scale": 53,
+ "search_batches": 58,
+ "web_search_strings": 174,
+ "dc_records": 255,
+ "s2_records": 1112,
+ "dc_keys": 206,
+ "s2_keys": 1032,
+ "doi_not_in_five_snapshots": 479
+}

@@ -1,0 +1,325 @@
+﻿mode,system,method,fixed,choose,tied_pool,hit2
+core,Ag-Ca-Mg,H,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+core,Ag-Ca-Mg,HE,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+core,Ag-Ca-Mg,HE15,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+core,Ag-Ca-Mg,H15,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+core,Ag-Ca-Mg,W,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+core,Ag-Ca-Mg,W10,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+core,Ag-Ca-Mg,C0peaks,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+core,Ag-Ca-Mg,negP,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+core,Ag-Ca-Mg,entropy,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+core,Ag-Mg-Y,H,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+core,Ag-Mg-Y,HE,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+core,Ag-Mg-Y,HE15,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+core,Ag-Mg-Y,H15,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+core,Ag-Mg-Y,W,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+core,Ag-Mg-Y,W10,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+core,Ag-Mg-Y,C0peaks,Mg63.6Ag27.3Y9.1,1,Mg67.3Ag23.6Y9.1,0.0
+core,Ag-Mg-Y,negP,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+core,Ag-Mg-Y,entropy,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+core,Ag-Mg-Yb,H,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+core,Ag-Mg-Yb,HE,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+core,Ag-Mg-Yb,HE15,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+core,Ag-Mg-Yb,H15,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+core,Ag-Mg-Yb,W,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+core,Ag-Mg-Yb,W10,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+core,Ag-Mg-Yb,C0peaks,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+core,Ag-Mg-Yb,negP,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10,1.0
+core,Ag-Mg-Yb,entropy,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10,1.0
+core,Ag-P-Pt,H,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+core,Ag-P-Pt,HE,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+core,Ag-P-Pt,HE15,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+core,Ag-P-Pt,H15,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+core,Ag-P-Pt,W,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+core,Ag-P-Pt,W10,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+core,Ag-P-Pt,C0peaks,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+core,Ag-P-Pt,negP,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+core,Ag-P-Pt,entropy,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+core,Al-Co-Ho,H,Ho52.5Al25Co22.5,1,Ho55Al22.5Co22.5,0.0
+core,Al-Co-Ho,HE,Ho55Al22.5Co22.5,1,Ho57.5Al22.5Co20,0.0
+core,Al-Co-Ho,HE15,Ho57.5Al22.5Co20,1,Ho55Al22.5Co22.5,0.0
+core,Al-Co-Ho,H15,Ho55Al25Co20,1,Ho55Al22.5Co22.5,0.0
+core,Al-Co-Ho,W,Ho55Al22.5Co22.5,1,Ho52.5Al25Co22.5,0.0
+core,Al-Co-Ho,W10,Ho55Al22.5Co22.5,1,Ho52.5Al25Co22.5,0.0
+core,Al-Co-Ho,C0peaks,Ho57.5Al22.5Co20,1,Ho60Al20Co20,0.0
+core,Al-Co-Ho,negP,Ho50Al30Co20,1,Ho52.5Al25Co22.5,0.0
+core,Al-Co-Ho,entropy,Ho50Al30Co20,1,Ho52.5Al25Co22.5,0.0
+core,B-Co-Er,H,Co65Er5B30,1,Co66Er4B30,0.0
+core,B-Co-Er,HE,Co65Er5B30,1,Co66Er4B30,0.0
+core,B-Co-Er,HE15,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+core,B-Co-Er,H15,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+core,B-Co-Er,W,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+core,B-Co-Er,W10,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+core,B-Co-Er,C0peaks,,2,Co65Er5B30 | Co70Er5B25,0.0
+core,B-Co-Er,negP,Co65Er5B30,1,Co66Er4B30,0.0
+core,B-Co-Er,entropy,Co65Er5B30,1,Co66Er4B30,0.0
+core,Be-Cu-Zr,H,Cu17.5Zr52.5Be30,1,Cu17.5Zr55Be27.5,
+core,Be-Cu-Zr,HE,Cu17.5Zr55Be27.5,1,Cu15Zr57.5Be27.5,
+core,Be-Cu-Zr,HE15,Cu15Zr55Be30,1,Cu17.5Zr52.5Be30,
+core,Be-Cu-Zr,H15,Cu17.5Zr52.5Be30,1,Cu15Zr55Be30,
+core,Be-Cu-Zr,W,Cu12.5Zr57.5Be30,1,Cu15Zr55Be30,
+core,Be-Cu-Zr,W10,Cu12.5Zr57.5Be30,1,Cu15Zr55Be30,
+core,Be-Cu-Zr,C0peaks,,2,Cu25Zr50Be25 | Cu27.5Zr50Be22.5 | Cu30Zr50Be20,
+core,Be-Cu-Zr,negP,Cu20Zr50Be30,1,Cu17.5Zr52.5Be30,
+core,Be-Cu-Zr,entropy,Cu25Zr50Be25,1,Cu22.5Zr50Be27.5 | Cu27.5Zr50Be22.5,
+core,Ca-Mg-Pd,H,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+core,Ca-Mg-Pd,HE,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+core,Ca-Mg-Pd,HE15,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+core,Ca-Mg-Pd,H15,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+core,Ca-Mg-Pd,W,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+core,Ca-Mg-Pd,W10,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+core,Ca-Mg-Pd,C0peaks,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+core,Ca-Mg-Pd,negP,Mg67.5Pd22.5Ca10,1,Mg67.5Pd25Ca7.5,0.0
+core,Ca-Mg-Pd,entropy,Mg67.5Pd22.5Ca10,1,Mg70Pd17.5Ca12.5,0.0
+core,Ce-Cu-Ga,H,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15,0.4
+core,Ce-Cu-Ga,HE,,2,Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15,0.0
+core,Ce-Cu-Ga,HE15,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga8Cu22,0.6
+core,Ce-Cu-Ga,H15,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga8Cu22,0.6
+core,Ce-Cu-Ga,W,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga8Cu22,0.6
+core,Ce-Cu-Ga,W10,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga6Cu24 | Ce70Ga8Cu22,0.7142857142857143
+core,Ce-Cu-Ga,C0peaks,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga6Cu24 | Ce70Ga8Cu22,0.7142857142857143
+core,Ce-Cu-Ga,negP,Ce70Ga15Cu15,1,Ce70Ga13Cu17,0.0
+core,Ce-Cu-Ga,entropy,Ce70Ga15Cu15,1,Ce70Ga13Cu17,0.0
+core,Cu-Ga-Zr,H,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+core,Cu-Ga-Zr,HE,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+core,Cu-Ga-Zr,HE15,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+core,Cu-Ga-Zr,H15,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+core,Cu-Ga-Zr,W,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+core,Cu-Ga-Zr,W10,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+core,Cu-Ga-Zr,C0peaks,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+core,Cu-Ga-Zr,negP,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5,1.0
+core,Cu-Ga-Zr,entropy,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5,1.0
+core,Cu-Mg-Yb,H,Cu45.5Mg22.7Yb31.8,1,Yb60Mg13Cu27,0.0
+core,Cu-Mg-Yb,HE,Yb60Mg13Cu27,1,Cu45.5Mg22.7Yb31.8,0.0
+core,Cu-Mg-Yb,HE15,Cu45.5Mg22.7Yb31.8,1,Yb60Mg13Cu27,0.0
+core,Cu-Mg-Yb,H15,Cu45.5Mg22.7Yb31.8,1,Yb60Mg13Cu27,0.0
+core,Cu-Mg-Yb,W,Yb60Mg13Cu27,1,Yb60Mg15Cu25,0.0
+core,Cu-Mg-Yb,W10,Yb60Mg13Cu27,1,Yb60Mg15Cu25,0.0
+core,Cu-Mg-Yb,C0peaks,Mg33.4Cu33.3Yb33.3,1,Mg36.4Cu27.3Yb36.4,0.0
+core,Cu-Mg-Yb,negP,Cu45.5Mg22.7Yb31.8,1,Cu45.5Mg27.25Yb27.25,0.0
+core,Cu-Mg-Yb,entropy,Mg33.4Cu33.3Yb33.3,1,Cu36.4Mg31.8Yb31.8,0.0
+core,Mg-Pd-Yb,H,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+core,Mg-Pd-Yb,HE,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+core,Mg-Pd-Yb,HE15,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+core,Mg-Pd-Yb,H15,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+core,Mg-Pd-Yb,W,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+core,Mg-Pd-Yb,W10,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+core,Mg-Pd-Yb,C0peaks,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+core,Mg-Pd-Yb,negP,Mg67.5Pd22.5Yb10,1,Mg67.5Pd20Yb12.5,0.0
+core,Mg-Pd-Yb,entropy,Mg67.5Pd17.5Yb15,1,Mg67.5Pd20Yb12.5,0.0
+binary,Ag-Ca-Mg,H,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+binary,Ag-Ca-Mg,HE,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+binary,Ag-Ca-Mg,HE15,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+binary,Ag-Ca-Mg,H15,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+binary,Ag-Ca-Mg,W,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+binary,Ag-Ca-Mg,W10,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+binary,Ag-Ca-Mg,C0peaks,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+binary,Ag-Ca-Mg,negP,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+binary,Ag-Ca-Mg,entropy,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+binary,Ag-Mg-Y,H,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+binary,Ag-Mg-Y,HE,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+binary,Ag-Mg-Y,HE15,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+binary,Ag-Mg-Y,H15,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+binary,Ag-Mg-Y,W,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+binary,Ag-Mg-Y,W10,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+binary,Ag-Mg-Y,C0peaks,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+binary,Ag-Mg-Y,negP,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+binary,Ag-Mg-Y,entropy,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+binary,Ag-Mg-Yb,H,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+binary,Ag-Mg-Yb,HE,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+binary,Ag-Mg-Yb,HE15,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+binary,Ag-Mg-Yb,H15,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+binary,Ag-Mg-Yb,W,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+binary,Ag-Mg-Yb,W10,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+binary,Ag-Mg-Yb,C0peaks,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+binary,Ag-Mg-Yb,negP,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10,1.0
+binary,Ag-Mg-Yb,entropy,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10,1.0
+binary,Ag-P-Pt,H,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+binary,Ag-P-Pt,HE,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+binary,Ag-P-Pt,HE15,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+binary,Ag-P-Pt,H15,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+binary,Ag-P-Pt,W,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+binary,Ag-P-Pt,W10,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+binary,Ag-P-Pt,C0peaks,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+binary,Ag-P-Pt,negP,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+binary,Ag-P-Pt,entropy,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+binary,Al-Co-Ho,H,Ho52.5Al25Co22.5,1,Ho55Al22.5Co22.5,0.0
+binary,Al-Co-Ho,HE,Ho55Al22.5Co22.5,1,Ho57.5Al22.5Co20,0.0
+binary,Al-Co-Ho,HE15,Ho55Al22.5Co22.5,1,Ho52.5Al25Co22.5,0.0
+binary,Al-Co-Ho,H15,Ho52.5Al25Co22.5,1,Ho55Al22.5Co22.5,0.0
+binary,Al-Co-Ho,W,Ho55Al22.5Co22.5,1,Ho52.5Al25Co22.5,0.0
+binary,Al-Co-Ho,W10,Ho52.5Al25Co22.5,1,Ho55Al22.5Co22.5,0.0
+binary,Al-Co-Ho,C0peaks,Ho50Al30Co20,1,Ho52.5Al25Co22.5 | Ho52.5Al27.5Co20 | Ho52.5Al30Co17.5,0.0
+binary,Al-Co-Ho,negP,Ho50Al30Co20,1,Ho52.5Al25Co22.5,0.0
+binary,Al-Co-Ho,entropy,Ho50Al30Co20,1,Ho52.5Al25Co22.5,0.0
+binary,B-Co-Er,H,Co65Er5B30,1,Co66Er4B30,0.0
+binary,B-Co-Er,HE,Co65Er5B30,1,Co66Er4B30,0.0
+binary,B-Co-Er,HE15,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+binary,B-Co-Er,H15,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+binary,B-Co-Er,W,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+binary,B-Co-Er,W10,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+binary,B-Co-Er,C0peaks,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+binary,B-Co-Er,negP,Co65Er5B30,1,Co66Er4B30,0.0
+binary,B-Co-Er,entropy,Co65Er5B30,1,Co66Er4B30,0.0
+binary,Be-Cu-Zr,H,Cu17.5Zr52.5Be30,1,Cu17.5Zr55Be27.5,
+binary,Be-Cu-Zr,HE,Cu17.5Zr55Be27.5,1,Cu15Zr57.5Be27.5,
+binary,Be-Cu-Zr,HE15,Cu15Zr55Be30,1,Cu17.5Zr52.5Be30,
+binary,Be-Cu-Zr,H15,Cu17.5Zr52.5Be30,1,Cu15Zr55Be30,
+binary,Be-Cu-Zr,W,Cu12.5Zr57.5Be30,1,Cu15Zr55Be30,
+binary,Be-Cu-Zr,W10,Cu12.5Zr57.5Be30,1,Cu15Zr55Be30,
+binary,Be-Cu-Zr,C0peaks,,2,Cu20Zr50Be30 | Cu22.5Zr50Be27.5,
+binary,Be-Cu-Zr,negP,Cu20Zr50Be30,1,Cu17.5Zr52.5Be30,
+binary,Be-Cu-Zr,entropy,Cu25Zr50Be25,1,Cu22.5Zr50Be27.5 | Cu27.5Zr50Be22.5,
+binary,Ca-Mg-Pd,H,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+binary,Ca-Mg-Pd,HE,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+binary,Ca-Mg-Pd,HE15,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+binary,Ca-Mg-Pd,H15,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+binary,Ca-Mg-Pd,W,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+binary,Ca-Mg-Pd,W10,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+binary,Ca-Mg-Pd,C0peaks,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+binary,Ca-Mg-Pd,negP,Mg67.5Pd22.5Ca10,1,Mg67.5Pd25Ca7.5,0.0
+binary,Ca-Mg-Pd,entropy,Mg67.5Pd22.5Ca10,1,Mg70Pd17.5Ca12.5,0.0
+binary,Ce-Cu-Ga,H,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15,0.4
+binary,Ce-Cu-Ga,HE,,2,Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15,0.0
+binary,Ce-Cu-Ga,HE15,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga8Cu22,0.6
+binary,Ce-Cu-Ga,H15,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga6Cu24 | Ce70Ga8Cu22,0.7142857142857143
+binary,Ce-Cu-Ga,W,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga8Cu22,0.6
+binary,Ce-Cu-Ga,W10,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga6Cu24 | Ce70Ga8Cu22,0.7142857142857143
+binary,Ce-Cu-Ga,C0peaks,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga6Cu24 | Ce70Ga8Cu22,0.7142857142857143
+binary,Ce-Cu-Ga,negP,Ce70Ga15Cu15,1,Ce70Ga13Cu17,0.0
+binary,Ce-Cu-Ga,entropy,Ce70Ga15Cu15,1,Ce70Ga13Cu17,0.0
+binary,Cu-Ga-Zr,H,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+binary,Cu-Ga-Zr,HE,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+binary,Cu-Ga-Zr,HE15,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+binary,Cu-Ga-Zr,H15,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+binary,Cu-Ga-Zr,W,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+binary,Cu-Ga-Zr,W10,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+binary,Cu-Ga-Zr,C0peaks,,2,Cu52.5Zr42.5Ga5 | Cu55Zr40Ga5 | Cu57.5Zr37.5Ga5,1.0
+binary,Cu-Ga-Zr,negP,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5,1.0
+binary,Cu-Ga-Zr,entropy,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5,1.0
+binary,Cu-Mg-Yb,H,Cu45.5Mg22.7Yb31.8,1,Yb60Mg13Cu27,0.0
+binary,Cu-Mg-Yb,HE,Yb60Mg13Cu27,1,Cu45.5Mg22.7Yb31.8,0.0
+binary,Cu-Mg-Yb,HE15,Yb60Mg13Cu27,1,Yb60Mg15Cu25,0.0
+binary,Cu-Mg-Yb,H15,Cu45.5Mg22.7Yb31.8,1,Yb60Mg13Cu27,0.0
+binary,Cu-Mg-Yb,W,Yb60Mg13Cu27,1,Yb60Mg15Cu25,0.0
+binary,Cu-Mg-Yb,W10,Yb60Mg13Cu27,1,Yb60Mg15Cu25,0.0
+binary,Cu-Mg-Yb,C0peaks,Mg33.4Cu33.3Yb33.3,1,Cu36.4Mg36.4Yb27.2,0.0
+binary,Cu-Mg-Yb,negP,Cu45.5Mg22.7Yb31.8,1,Cu45.5Mg27.25Yb27.25,0.0
+binary,Cu-Mg-Yb,entropy,Mg33.4Cu33.3Yb33.3,1,Cu36.4Mg31.8Yb31.8,0.0
+binary,Mg-Pd-Yb,H,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+binary,Mg-Pd-Yb,HE,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+binary,Mg-Pd-Yb,HE15,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+binary,Mg-Pd-Yb,H15,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+binary,Mg-Pd-Yb,W,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+binary,Mg-Pd-Yb,W10,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+binary,Mg-Pd-Yb,C0peaks,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+binary,Mg-Pd-Yb,negP,Mg67.5Pd22.5Yb10,1,Mg67.5Pd20Yb12.5,0.0
+binary,Mg-Pd-Yb,entropy,Mg67.5Pd17.5Yb15,1,Mg67.5Pd20Yb12.5,0.0
+extended,Ag-Ca-Mg,H,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+extended,Ag-Ca-Mg,HE,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+extended,Ag-Ca-Mg,HE15,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+extended,Ag-Ca-Mg,H15,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+extended,Ag-Ca-Mg,W,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+extended,Ag-Ca-Mg,W10,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+extended,Ag-Ca-Mg,C0peaks,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+extended,Ag-Ca-Mg,negP,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+extended,Ag-Ca-Mg,entropy,Mg67.5Ag22.5Ca10,1,Mg70Ag20Ca10,1.0
+extended,Ag-Mg-Y,H,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+extended,Ag-Mg-Y,HE,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+extended,Ag-Mg-Y,HE15,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+extended,Ag-Mg-Y,H15,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+extended,Ag-Mg-Y,W,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+extended,Ag-Mg-Y,W10,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+extended,Ag-Mg-Y,C0peaks,Mg63.6Ag27.3Y9.1,1,Mg67.3Ag23.6Y9.1,0.0
+extended,Ag-Mg-Y,negP,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+extended,Ag-Mg-Y,entropy,Mg63.6Ag27.3Y9.1,1,Mg65.0Ag26.6Y8.4,0.0
+extended,Ag-Mg-Yb,H,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+extended,Ag-Mg-Yb,HE,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+extended,Ag-Mg-Yb,HE15,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+extended,Ag-Mg-Yb,H15,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+extended,Ag-Mg-Yb,W,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+extended,Ag-Mg-Yb,W10,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+extended,Ag-Mg-Yb,C0peaks,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10 | Mg70Ag22.5Yb7.5,1.0
+extended,Ag-Mg-Yb,negP,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10,1.0
+extended,Ag-Mg-Yb,entropy,Mg67.5Ag25Yb7.5,1,Mg70Ag20Yb10,1.0
+extended,Ag-P-Pt,H,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+extended,Ag-P-Pt,HE,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+extended,Ag-P-Pt,HE15,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+extended,Ag-P-Pt,H15,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+extended,Ag-P-Pt,W,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+extended,Ag-P-Pt,W10,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+extended,Ag-P-Pt,C0peaks,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+extended,Ag-P-Pt,negP,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+extended,Ag-P-Pt,entropy,Pt60.7Ag11.3P28,1,Pt61.3Ag11.7P27,0.0
+extended,Al-Co-Ho,H,Ho52.5Al25Co22.5,1,Ho55Al22.5Co22.5,0.0
+extended,Al-Co-Ho,HE,Ho55Al22.5Co22.5,1,Ho57.5Al22.5Co20,0.0
+extended,Al-Co-Ho,HE15,Ho57.5Al22.5Co20,1,Ho55Al22.5Co22.5,0.0
+extended,Al-Co-Ho,H15,Ho55Al25Co20,1,Ho55Al22.5Co22.5,0.0
+extended,Al-Co-Ho,W,Ho55Al22.5Co22.5,1,Ho52.5Al25Co22.5,0.0
+extended,Al-Co-Ho,W10,Ho55Al22.5Co22.5,1,Ho52.5Al25Co22.5,0.0
+extended,Al-Co-Ho,C0peaks,Ho57.5Al22.5Co20,1,Ho60Al20Co20,0.0
+extended,Al-Co-Ho,negP,Ho50Al30Co20,1,Ho52.5Al25Co22.5,0.0
+extended,Al-Co-Ho,entropy,Ho50Al30Co20,1,Ho52.5Al25Co22.5,0.0
+extended,B-Co-Er,H,Co65Er5B30,1,Co66Er4B30,0.0
+extended,B-Co-Er,HE,Co65Er5B30,1,Co66Er4B30,0.0
+extended,B-Co-Er,HE15,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+extended,B-Co-Er,H15,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+extended,B-Co-Er,W,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+extended,B-Co-Er,W10,Co65Er5B30,1,Co65.5Er2B32.5,0.0
+extended,B-Co-Er,C0peaks,,2,Co65Er5B30 | Co70Er5B25,0.0
+extended,B-Co-Er,negP,Co65Er5B30,1,Co66Er4B30,0.0
+extended,B-Co-Er,entropy,Co65Er5B30,1,Co66Er4B30,0.0
+extended,Be-Cu-Zr,H,Cu17.5Zr52.5Be30,1,Cu17.5Zr55Be27.5,
+extended,Be-Cu-Zr,HE,Cu17.5Zr55Be27.5,1,Cu15Zr57.5Be27.5,
+extended,Be-Cu-Zr,HE15,Cu15Zr55Be30,1,Cu17.5Zr52.5Be30,
+extended,Be-Cu-Zr,H15,Cu17.5Zr52.5Be30,1,Cu15Zr55Be30,
+extended,Be-Cu-Zr,W,Cu12.5Zr57.5Be30,1,Cu15Zr55Be30,
+extended,Be-Cu-Zr,W10,Cu12.5Zr57.5Be30,1,Cu15Zr55Be30,
+extended,Be-Cu-Zr,C0peaks,,2,Cu25Zr50Be25 | Cu27.5Zr50Be22.5 | Cu30Zr50Be20,
+extended,Be-Cu-Zr,negP,Cu20Zr50Be30,1,Cu17.5Zr52.5Be30,
+extended,Be-Cu-Zr,entropy,Cu25Zr50Be25,1,Cu22.5Zr50Be27.5 | Cu27.5Zr50Be22.5,
+extended,Ca-Mg-Pd,H,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+extended,Ca-Mg-Pd,HE,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+extended,Ca-Mg-Pd,HE15,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+extended,Ca-Mg-Pd,H15,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+extended,Ca-Mg-Pd,W,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+extended,Ca-Mg-Pd,W10,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+extended,Ca-Mg-Pd,C0peaks,,2,Mg67.5Pd22.5Ca10 | Mg67.5Pd25Ca7.5,0.0
+extended,Ca-Mg-Pd,negP,Mg67.5Pd22.5Ca10,1,Mg67.5Pd25Ca7.5,0.0
+extended,Ca-Mg-Pd,entropy,Mg67.5Pd22.5Ca10,1,Mg70Pd17.5Ca12.5,0.0
+extended,Ce-Cu-Ga,H,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15,0.4
+extended,Ce-Cu-Ga,HE,,2,Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15,0.0
+extended,Ce-Cu-Ga,HE15,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga8Cu22,0.6
+extended,Ce-Cu-Ga,H15,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga8Cu22,0.6
+extended,Ce-Cu-Ga,W,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga8Cu22,0.6
+extended,Ce-Cu-Ga,W10,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga6Cu24 | Ce70Ga8Cu22,0.7142857142857143
+extended,Ce-Cu-Ga,C0peaks,,2,Ce70Ga10Cu20 | Ce70Ga11Cu19 | Ce70Ga12Cu18 | Ce70Ga13Cu17 | Ce70Ga15Cu15 | Ce70Ga6Cu24 | Ce70Ga8Cu22,0.7142857142857143
+extended,Ce-Cu-Ga,negP,Ce70Ga15Cu15,1,Ce70Ga13Cu17,0.0
+extended,Ce-Cu-Ga,entropy,Ce70Ga15Cu15,1,Ce70Ga13Cu17,0.0
+extended,Cu-Ga-Zr,H,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+extended,Cu-Ga-Zr,HE,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+extended,Cu-Ga-Zr,HE15,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+extended,Cu-Ga-Zr,H15,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+extended,Cu-Ga-Zr,W,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+extended,Cu-Ga-Zr,W10,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+extended,Cu-Ga-Zr,C0peaks,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5 | Cu55Zr42.5Ga2.5,1.0
+extended,Cu-Ga-Zr,negP,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5,1.0
+extended,Cu-Ga-Zr,entropy,Cu52.5Zr42.5Ga5,1,Cu55Zr40Ga5,1.0
+extended,Cu-Mg-Yb,H,Cu45.5Mg22.7Yb31.8,1,Yb60Mg13Cu27,0.0
+extended,Cu-Mg-Yb,HE,Yb60Mg13Cu27,1,Cu45.5Mg22.7Yb31.8,0.0
+extended,Cu-Mg-Yb,HE15,Cu45.5Mg22.7Yb31.8,1,Yb60Mg13Cu27,0.0
+extended,Cu-Mg-Yb,H15,Cu45.5Mg22.7Yb31.8,1,Yb60Mg13Cu27,0.0
+extended,Cu-Mg-Yb,W,Yb60Mg13Cu27,1,Yb60Mg15Cu25,0.0
+extended,Cu-Mg-Yb,W10,Yb60Mg13Cu27,1,Yb60Mg15Cu25,0.0
+extended,Cu-Mg-Yb,C0peaks,Mg33.4Cu33.3Yb33.3,1,Mg36.4Cu27.3Yb36.4,0.0
+extended,Cu-Mg-Yb,negP,Cu45.5Mg22.7Yb31.8,1,Cu45.5Mg27.25Yb27.25,0.0
+extended,Cu-Mg-Yb,entropy,Mg33.4Cu33.3Yb33.3,1,Cu36.4Mg31.8Yb31.8,0.0
+extended,Mg-Pd-Yb,H,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+extended,Mg-Pd-Yb,HE,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+extended,Mg-Pd-Yb,HE15,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+extended,Mg-Pd-Yb,H15,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+extended,Mg-Pd-Yb,W,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+extended,Mg-Pd-Yb,W10,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+extended,Mg-Pd-Yb,C0peaks,,2,Mg67.5Pd17.5Yb15 | Mg67.5Pd20Yb12.5 | Mg67.5Pd22.5Yb10,0.0
+extended,Mg-Pd-Yb,negP,Mg67.5Pd22.5Yb10,1,Mg67.5Pd20Yb12.5,0.0
+extended,Mg-Pd-Yb,entropy,Mg67.5Pd17.5Yb15,1,Mg67.5Pd20Yb12.5,0.0

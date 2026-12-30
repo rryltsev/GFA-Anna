@@ -1,0 +1,46 @@
+﻿origin,kind,source,url,systems,n_core,n_extra
+archive_metadata,inherited_as_recorded,"A. Durga & K.C.H. Kumar 2010, introduction",https://doi.org/10.1016/j.calphad.2010.02.006,Zr-Co,6,0
+archive_metadata,inherited_as_recorded,"Bo et al. 2014, разд. The Al–Gd binary system",https://doi.org/10.1016/j.tca.2014.07.014,Gd-Al,5,0
+archive_metadata,inherited_as_recorded,"Bukhanko et al. 2001, Russian Metallurgy 4, 425–431",https://www.researchgate.net/publication/261025786_Interaction_of_Aluminum_with_Cobalt_and_Scandium,Sc-Co-Al,3,0
+archive_metadata,inherited_as_recorded,"C.P. Wang et al. 2012, introduction",https://doi.org/10.1016/j.intermet.2012.04.014,Cu-Al|Zr-Cu,10,1
+new_source,diagram_or_phase_assessment,"Davydov & Kattner 1999, JPE 20, p. 5 §2.1",https://www.ctcms.nist.gov/~davydov/99Davy_Co-Mo_JPE_20_5.pdf,Co-Mo,3,1
+archive_metadata,inherited_as_recorded,Delsante & Borzone 2014,https://doi.org/10.1016/j.intermet.2013.10.009,Gd-Ni-Al,8,0
+archive_metadata,inherited_as_recorded,Du & Lü 2004,https://doi.org/10.1016/j.jallcom.2003.10.050,Y-Co,11,0
+archive_metadata,reported_individual_phase,"Huang & Lee, 2011",https://doi.org/10.1016/j.intermet.2011.07.021,Hf-Cu-Al,0,3
+new_source,diagram_or_phase_assessment,"J. Wang et al. 2021, Abstract + Fig. 2",https://doi.org/10.1016/j.calphad.2021.102325,Ca-Cu-Mg,2,2
+new_source,diagram_or_phase_assessment,"J. Wang et al. 2021, Figs. 2, 9, 13, 16",https://doi.org/10.1016/j.calphad.2021.102325,Ca-Cu|Ca-Mg|Cu-Mg,6,0
+archive_metadata,eutectic_products,"Jia & Xu, 2009. Huang & Lee, 2011",https://doi.org/10.1557/JMR.2009.0014,Hf-Cu-Al,1,0
+archive_metadata,inherited_as_recorded,Jiang et al. 2017,https://doi.org/10.1016/j.calphad.2016.11.004,Y-Co-Al,2,0
+new_source,diagram_or_phase_assessment,"Jin et al. 2022, Abstract + Figs. 2, 6",https://doi.org/10.1016/j.calphad.2022.102487,Ag-Cu-Zr,1,0
+new_source,diagram_or_phase_assessment,"Jin et al. 2022, Fig. 1c",https://doi.org/10.1016/j.calphad.2022.102487,Ag-Zr,2,0
+archive_metadata,inherited_as_recorded,"K. Zeng & M. Hämäläinen, COST 507, Vol. 2, Cu–Zr",https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=208,Zr-Cu,1,0
+new_source,diagram_or_phase_assessment,"Liu et al. 2021, Figs. 12, 14, 16",https://doi.org/10.1016/j.calphad.2021.102354,B-Co|B-Co-Mo|B-Mo,11,0
+archive_metadata,inherited_as_recorded,"P. Villars et al., Handbook of Inorganic Substances 2015, ISBN 978-3-11-031113-6, Al–Co–Zr",https://books.google.com/books?id=DSp1BgAAQBAJ,Zr-Co-Al,2,4
+archive_metadata,inherited_as_recorded,"P. Villars et al., Handbook of Inorganic Substances 2015, ISBN 978-3-11-031113-6, Al–Cu–Zr",https://books.google.com/books?id=DSp1BgAAQBAJ,Zr-Cu-Al,0,6
+archive_metadata,inherited_as_recorded,Pan et al. 1986,https://doi.org/10.7498/aps.35.677,Gd-Ni,0,2
+archive_metadata,inherited_as_recorded,"Pukas & Gladyshevskii 2015, приложение S1",https://doi.org/10.1107/S2053229615018082,Gd-Ni-Al,5,2
+archive_metadata,inherited_as_recorded,"Q. Chen et al. 2013, Table 1",https://doi.org/10.1007/s11669-013-0248-8,Ni-Al|Zr-Al|Zr-Ni|Zr-Ni-Al,29,0
+archive_metadata,inherited_as_recorded,"Q. Chen et al. 2013, Table 2, #28–29",https://doi.org/10.1007/s11669-013-0248-8,Zr-Ni-Al,0,2
+archive_metadata,inherited_as_recorded,Rahou & Mahdouk 2015,https://doi.org/10.1016/j.jallcom.2015.06.201,Gd-Ni,7,0
+archive_metadata,SEM_EDAX_local_region,"Rontó et al., 2010, Table 1",https://doi.org/10.4028/www.scientific.net/MSF.649.81,Hf-Cu-Ti,0,6
+archive_metadata,inherited_as_recorded,"Ross et al., 2018",https://doi.org/10.1016/j.tca.2018.08.011,Hf-Ni,9,0
+archive_metadata,inherited_as_recorded,"Røyset & Ryum 2005, табл. 1",https://doi.org/10.1179/174328005X14311,Sc-Al,4,0
+archive_metadata,inherited_as_recorded,S. Liu et al. 2006,https://doi.org/10.1016/j.jallcom.2005.06.078,Y-Al,5,0
+archive_metadata,inherited_as_recorded,"T. Kozieł 2019, §5.3, p. 48, ISBN 978-83-66016-50-7",https://winntbg.bg.agh.edu.pl/skrypty4/0627/Szkla_metaliczne.pdf#page=48,Zr-Cu-Al,6,1
+new_source,diagram_or_phase_assessment,"T. Tokunaga et al. 2007, p. 2266 §§5.1.1–5.2",https://doi.org/10.2320/matertrans.MB200713,Nb-Ni,2,0
+archive_metadata,annealed_ribbon_XRD,"T. Wada et al. 2002, Fig. 3",https://doi.org/10.2320/matertrans.43.2843,Zr-Co-Al,2,0
+new_source,diagram_or_phase_assessment,"V. Raghavan 2010, p. 275 Table 1 + p. 277",https://doi.org/10.1007/s11669-010-9677-9,Al-Ce-Cu,0,1
+new_source,diagram_or_phase_assessment,"V. Raghavan 2010, p. 275, Binary Systems",https://doi.org/10.1007/s11669-010-9677-9,Al-Ce|Ce-Cu,11,0
+new_source,diagram_or_phase_assessment,"V. Raghavan 2010, p. 275, Table 1, τ1–τ4",https://doi.org/10.1007/s11669-010-9677-9,Al-Ce-Cu,4,4
+new_source,diagram_or_phase_assessment,"V. Raghavan 2010, p. 275, Table 1, τ5",https://doi.org/10.1007/s11669-010-9677-9,Al-Ce-Cu,1,0
+new_source,diagram_or_phase_assessment,"W.-R. Chiang et al. 2007, pp. 1631–1633, Figs. 1–2",https://doi.org/10.2320/matertrans.MJ200742,Cu-Ti-Zr,1,0
+archive_metadata,inherited_as_recorded,"Wang, Jin & Zhao, 2002",https://doi.org/10.1361/105497102770331361,Hf-Al,7,0
+archive_metadata,inherited_as_recorded,"X.J. Liu et al. 2008, разд. The Co–Sc system",https://doi.org/10.1016/j.jallcom.2007.11.069,Sc-Co,4,0
+archive_metadata,inherited_as_recorded,"Yang et al., 2023",https://doi.org/10.1016/j.calphad.2023.102594,Ti-Cu,6,0
+archive_metadata,inherited_as_recorded,"Yao Wang, диссертация, гл. 5.2.4.1, с. 74–75, обзор Jiang et al.",https://iris.unige.it/retrieve/e268c4c9-70ae-a6b7-e053-3a05fe0adea1/phdunige_4074852.pdf#page=83,Y-Co-Al,3,0
+archive_metadata,inherited_as_recorded,"Yao Wang, диссертация, гл. 5.2.4.1, с. 75, обзор Jiang et al.",https://iris.unige.it/retrieve/e268c4c9-70ae-a6b7-e053-3a05fe0adea1/phdunige_4074852.pdf#page=83,Y-Co-Al,0,1
+archive_metadata,inherited_as_recorded,"Zhong et al., 2013",https://doi.org/10.1016/j.actamat.2012.10.014,Hf-Cu,5,0
+archive_metadata,inherited_as_recorded,"Š. Michna et al. 2022, p. 2",https://doi.org/10.3390/ma15020658,Co-Al,5,0
+archive_metadata,inherited_as_recorded,"К.Б. Калмыков и соавт. 2012, табл. 2–3",https://www.chem.msu.ru/rus/vmgu/124/246.pdf,Zr-Cu-Al,0,4
+new_source,diagram_or_phase_assessment,"С. В. Уткин 2021, с. 68–69, рис. 1.8, табл. 1.10, строка 2",https://www.materials.kiev.ua/abstract/80/Diser_Utkina.pdf,B-Co-Mo,1,0
+new_source,diagram_or_phase_assessment,"С. В. Уткин 2021, табл. 1.6, 1.7, 1.10",https://www.materials.kiev.ua/abstract/80/Diser_Utkina.pdf,B-Co|B-Co-Mo|B-Mo,0,5

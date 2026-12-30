@@ -1,0 +1,3 @@
+2026-12-29T15:32:16.648566+05:00 ['<project>\\.venv\\Scripts\\python.exe', '-B', '<project>\\GFA_Benchmark\\literature_models\\third\\src\\check_tables.py', '--base', 'literature_models\\runs\\R9\\lit01', '--prior', 'literature_models\\runs\\R9\\lit02', '--out', 'literature_models\\runs\\R9\\lit03', '--json', 'literature_models\\runs\\R9\\lit03\\environment\\independent.json']
+PASS 8160 predictions 21456 area rows literature_models\runs\R9\lit03\environment\independent.json
+seconds 6.942438600002788 exit 0

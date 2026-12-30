@@ -1,0 +1,91 @@
+{
+  "reference": "literature_models\\runs\\R9\\lit04_repeat",
+  "maps": 27,
+  "forests": 74,
+  "tables": {
+    "pool/pool.csv": {
+      "rows": 4341,
+      "same_bytes": true
+    },
+    "features.csv": {
+      "rows": 161,
+      "same_bytes": true
+    },
+    "gfa_seeds.csv": {
+      "rows": 644,
+      "same_bytes": true
+    },
+    "ward_seeds.csv": {
+      "rows": 2400,
+      "same_bytes": true
+    },
+    "classifier.csv": {
+      "rows": 120,
+      "same_bytes": true
+    },
+    "training.csv": {
+      "rows": 40,
+      "same_bytes": true
+    },
+    "predictions.csv": {
+      "rows": 9120,
+      "same_bytes": true
+    },
+    "by_system.csv": {
+      "rows": 664,
+      "same_bytes": true
+    },
+    "by_series.csv": {
+      "rows": 684,
+      "same_bytes": true
+    },
+    "coverage.csv": {
+      "rows": 76,
+      "same_bytes": true
+    },
+    "summary.csv": {
+      "rows": 76,
+      "same_bytes": true
+    },
+    "paired.csv": {
+      "rows": 1120,
+      "same_bytes": true
+    },
+    "ward_paired.csv": {
+      "rows": 560,
+      "same_bytes": true
+    },
+    "panels.csv": {
+      "rows": 228,
+      "same_bytes": true
+    },
+    "sensitivity.csv": {
+      "rows": 379,
+      "same_bytes": true
+    },
+    "area.csv": {
+      "rows": 24048,
+      "same_bytes": true
+    },
+    "funnel.csv": {
+      "rows": 9234,
+      "same_bytes": true
+    },
+    "convergence.csv": {
+      "rows": 334,
+      "same_bytes": true
+    },
+    "balanced/ward_seeds.csv": {
+      "rows": 1440,
+      "same_bytes": true
+    },
+    "balanced/selected.csv": {
+      "rows": 747,
+      "same_bytes": true
+    },
+    "balanced/summary.csv": {
+      "rows": 8,
+      "same_bytes": true
+    }
+  }
+}

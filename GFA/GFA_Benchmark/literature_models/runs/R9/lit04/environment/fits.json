@@ -1,0 +1,14 @@
+{
+  "classifier_rows": 4341,
+  "class_counts": {
+    "Ribbon": 3422,
+    "None": 836,
+    "BMG": 83
+  },
+  "classifier_train_hash": "9e9663b0428b7772603f8d1d38497ba2709f0fc64a8c1fd6ab6f89427de0e178",
+  "feature_count": 201,
+  "seen_train_or_test_rows": 0,
+  "archive_weights_used": false,
+  "regression_fits": 70,
+  "classifier_fits": 4
+}

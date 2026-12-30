@@ -1,0 +1,4 @@
+source	file	doi	page	location	method	formula	Dmm	Tg	Tx	Tl	temperature_unit
+Gonzalez09	10.1016@j.intermet.2009.04.012.pdf	10.1016/j.intermet.2009.04.012	969	T1.2.La	ribbon_derived	Mg70Ni20La10	0.4	447	475	791	K
+Gonzalez09	10.1016@j.intermet.2009.04.012.pdf	10.1016/j.intermet.2009.04.012	969	T1.3.La	ribbon_derived	Mg70Ni13La17	<0.35	474	474	803	K
+Gonzalez09	10.1016@j.intermet.2009.04.012.pdf	10.1016/j.intermet.2009.04.012	969	T1.7.La	ribbon_derived	Mg60Ni20La20	<0.2	458	485	851	K

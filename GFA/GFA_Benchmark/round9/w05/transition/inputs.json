@@ -1,0 +1,26 @@
+{
+ "R21": [
+  "../../catalog/r21_features_trainset_all.csv",
+  "a95970ab7f9cca4fccc79c3a62f7827b20a492bb826b640a92e8f6df1b969543"
+ ],
+ "Zhang14": [
+  "../../../round7/zhang/primary.tsv",
+  "dbdc38820d2b9fe31b4e82861099b8ad64896d9a4f242aae3b55eaa731453a61"
+ ],
+ "Wang11": [
+  "../../../round4/transition/wang_first.csv",
+  "169f7ad15a96735d9ebbc6f39a6b1d398c7f5e00aad2f10e65eb289219d2f877"
+ ],
+ "Bi23": [
+  "CoOsTaB1_lrg.jpg",
+  "057403dc341f72b22317131935033520e08490ea4a1e282272416a743027c3cf"
+ ],
+ "Wang_table": [
+  "../../../round4/transition/Wang_tab1.jpg",
+  "08da6d5613f5fc86dffa847088dbcbc5ec62872e37aec85f4d405422c8740717"
+ ],
+ "GongPS": [
+  "../../w02/transition/GongPS.pdf",
+  "d238883adc228beafb080062f9fef790f3aa14a6896e28a3d995f15c77897aaf"
+ ]
+}

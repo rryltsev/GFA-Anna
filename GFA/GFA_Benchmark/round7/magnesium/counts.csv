@@ -1,0 +1,5 @@
+scenario,records,comparable_pairs
+round6,5,7
+direct,6,12
+direct_plus_upper_bound,7,15
+including_indirect_for_audit_only,10,35

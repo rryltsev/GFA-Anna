@@ -1,0 +1,16 @@
+{
+  "max_centre_abs_error": 4.977528389460417e-10,
+  "max_permutation_abs_error": 7.560618797697316e-14,
+  "n_systems": 9,
+  "n_permutations": 54,
+  "n_pilot_roots": 20,
+  "panel": {
+    "n": 120,
+    "W": 106,
+    "H": 104,
+    "Wcompat": 106,
+    "common": 92
+  }
+} 
+Elapsed, seconds 33.21286590001546
+{'status': 'passed', 'folds': 180, 'primary_series': 3, 'pairs': 56, 'official_IDs': 5680, 'checks': ['composition units and unknown components', 'intervals and ties', 'unilateral classes', 'no repeated composition per series', 'RF blind labels', 'no test chemistry or origin in training', 'pilot SHA256', 'stage 0 replay', 'official OOF', 'centres and permutations', 'closed inputs']}

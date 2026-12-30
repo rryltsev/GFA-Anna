@@ -1,0 +1,22 @@
+﻿system,formula,Dmm,locator,asset,source,comment,reason
+Ag-Ca-Mg,Mg76.9Ag15.4Ca7.7,1.7,"p. 4, Table 1, row 1, D_c (mm), local PDF p. 5",L17_5.png,https://doi.org/10.1038/s41598-017-03643-7,"Fig. 2b #1 (p. 4) Ø1.5 mm, smaller",other system
+Ag-Ca-Mg,Mg75Ag15Ca10,1.0,"p. 4, Table 1, row 2, D_c (mm), local PDF p. 5",L17_5.png,https://doi.org/10.1038/s41598-017-03643-7,,other system
+Ag-Ca-Mg,Mg75Ag20Ca5,1.0,"p. 4, Table 1, row 3, D_c (mm), local PDF p. 5",L17_5.png,https://doi.org/10.1038/s41598-017-03643-7,"Fig. 2b #2 (p. 4) Ø1.0 mm, equal",other system
+Ag-Ca-Mg,Mg72.5Ag17.5Ca10,1.5,"p. 4, Table 1, row 4, D_c (mm), local PDF p. 5",L17_5.png,https://doi.org/10.1038/s41598-017-03643-7,,other system
+Ag-Ca-Mg,Mg72.5Ag20Ca7.5,-,"p. 4, Table 1, row 5, D_c (mm), local PDF p. 5",L17_5.png,https://doi.org/10.1038/s41598-017-03643-7,,other system
+Ag-Ca-Mg,Mg69.2Ag15.4Ca15.4,-,"p. 4, Table 1, row 6, D_c (mm), local PDF p. 5",L17_5.png,https://doi.org/10.1038/s41598-017-03643-7,,other system
+Ag-Ca-Mg,Mg70Ag20Ca10,1.5,"p. 4, Table 1, row 7, D_c (mm), local PDF p. 5",L17_5.png,https://doi.org/10.1038/s41598-017-03643-7,"Fig. 2b #3 (p. 4) Ø1.0 mm, smaller",other system
+Ag-Ca-Mg,Mg69.2Ag23.1Ca7.7,1.5,"p. 4, Table 1, row 8, D_c (mm), local PDF p. 5",L17_5.png,https://doi.org/10.1038/s41598-017-03643-7,"Fig. 2b #4 (p. 4) Ø1.5 mm, equal",other system
+Ag-Ca-Mg,Mg70Ag25Ca5,-,"p. 4, Table 1, row 9, D_c (mm), local PDF p. 5",L17_5.png,https://doi.org/10.1038/s41598-017-03643-7,,other system
+Ag-Ca-Mg,Mg67.5Ag22.5Ca10,1.0,"p. 4, Table 1, row 10, D_c (mm), local PDF p. 5",L17_5.png,https://doi.org/10.1038/s41598-017-03643-7,"Fig. 2b #5 (p. 4) Ø1.0 mm, equal",other system
+Ag-Ca-Mg,Mg61.5Ag23.1Ca15.4,1.0,"p. 4, Table 1, row 11, D_c (mm), local PDF p. 5",L17_5.png,https://doi.org/10.1038/s41598-017-03643-7,,other system
+Ag-Mg-Yb,Mg76.7Ag15.4Yb7.7,1.7,"p. 5, Table 2, row 1, D_c (mm), local PDF p. 6",L17_6.png,https://doi.org/10.1038/s41598-017-03643-7,"Printed sum 99.8. Not explained by rounding. Fig. 3b top trace Mg76.9Ag15.4Yb7.7 Ø1.5 mm, no amendment to formula or Dc.",unresolved sum
+Ag-Mg-Yb,Mg72.5Ag15Yb12.5,-,"p. 5, Table 2, row 4, D_c (mm), local PDF p. 6",L17_6.png,https://doi.org/10.1038/s41598-017-03643-7,,no Dc
+Ag-Mg-Yb,Mg70Ag17.5Yb12.5,-,"p. 5, Table 2, row 7, D_c (mm), local PDF p. 6",L17_6.png,https://doi.org/10.1038/s41598-017-03643-7,,no Dc
+Ag-Mg-Yb,Mg70Ag25Yb5,-,"p. 5, Table 2, row 10, D_c (mm), local PDF p. 6",L17_6.png,https://doi.org/10.1038/s41598-017-03643-7,,no Dc
+Ag-Mg-Yb,Mg67.5Ag22.5Yb10,-,"p. 5, Table 2, row 11, D_c (mm), local PDF p. 6",L17_6.png,https://doi.org/10.1038/s41598-017-03643-7,"Fig. 3b #5 (p. 5) Ø1.5 mm, no_D",no Dc
+Ca-Mg-Pd,Mg75Pd15Ca10,-,"p. 6, Table 3, row 1, D_c (mm), local PDF p. 7",L17_7.png,https://doi.org/10.1038/s41598-017-03643-7,,no Dc
+Cu-Mg-Yb,Cu40.4Mg27.3Yb31.8,1.0,"p. 192, Table 2, row 6, D_c (mm), local PDF p. 5",S17_5.png,https://doi.org/10.1016/j.actamat.2017.02.013,Printed sum 99.5. Not explained by rounding. Same Cu40.4 in §4.3. No repair inferred.,unresolved sum
+Cu-Mg-Yb,Yb70Mg10Cu20,-,"p. 193, Table 3, row 1, D_c (mm), local PDF p. 6",S17_6.png,https://doi.org/10.1016/j.actamat.2017.02.013,,no Dc
+Cu-Mg-Yb,Yb55Mg15Cu30,-,"p. 193, Table 3, row 9, D_c (mm), local PDF p. 6",S17_6.png,https://doi.org/10.1016/j.actamat.2017.02.013,,no Dc
+Cu-Mg-Yb,Yb45Mg25Cu30,-,"p. 193, Table 3, row 12, D_c (mm), local PDF p. 6",S17_6.png,https://doi.org/10.1016/j.actamat.2017.02.013,"Fig. 4b #5 (p. 194) Ø1.5 mm, no_D",no Dc

@@ -1,0 +1,5 @@
+﻿system,subset,n_core,formulas,extra,sources,urls
+Al-C-La,Al-C,1,Al4C3,,"Multicomponent Phase Diagrams, ch. 10, pp. 342–343. CompuTherm Al-C",https://computherm.com/al-c
+Al-C-La,Al-La,7,Al11La3|Al3La|Al2La|AlLa|Al4La5|AlLa2|AlLa3,Al7La3,"Peng et al. 2010, Fig. 10, Al–La edge, 773 K (local al773f10.jpg)|Al–La–Zr assessment, binary systems, 2011",https://doi.org/10.1016/j.jallcom.2010.07.133|https://doi.org/10.1007/s11669-011-9862-5
+Al-C-La,C-La,2,La2C3|LaC2,,"Adachi, Imanaka, Zhang 1991, §2.1.1, Fig. 1, pp. 64–65",https://doi.org/10.1016/S0168-1273(05)80005-4
+Al-C-La,Al-C-La,1,La3AlC,,"Villars, Cenzual & Gladyshevskii 2015, ISBN 978-3-11-031113-6, Al-C-La #33965",https://books.google.com/books?id=DSp1BgAAQBAJ

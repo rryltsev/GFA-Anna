@@ -1,0 +1,161 @@
+{
+  "design": "Задано GFA_Codex_plan.md. Ретроспективно. Контрольные примеры и наборы известны, настройки фиксированы. Без оптимизации по ответам.",
+  "elements_abc": {
+    "Co": [
+      "Zr",
+      "Co",
+      "Al"
+    ],
+    "Cu": [
+      "Zr",
+      "Cu",
+      "Al"
+    ],
+    "Mg": [
+      "Mg",
+      "Cu",
+      "Gd"
+    ],
+    "Ni": [
+      "Zr",
+      "Ni",
+      "Al"
+    ]
+  },
+  "inputs_sha256": {
+    "GFA_Codex_plan.md": "eb2cb35851bb9f8a8c0ffa1180df0c57782cebcd2963511a0eec8990d6bb0c68",
+    "README.md": "9433c6efa90cd71978842b08eeb6b11683e50e5c06f5ead135ae55606c499134",
+    "SHA256SUMS.txt": "074148c626454e7573b8548939bf49b7baea8eb59c00a0d74c4a75a462fc4e00",
+    "bench.py": "d533377b209ee8ea5b4414c871aae3e0d8dd29172662e52340adab4b6474146e",
+    "cache/mdf.parquet": "cd9a1341dfe5720259852ed44bbbc9bc7c4883eaef270a9ab76550ae2f0e597e",
+    "check.py": "f790fb22bde1b24ea948c37e3f0a49851f828981f5bc889ab6fe067c24f75c16",
+    "data/LICENSE_matminer.txt": "e4df766c6937dad4a0f0646e2afbbc1689aacb3a0c30db687acbd86f73083cc4",
+    "data/compositions.csv": "129a940858598ec7e46cec3e8db6c876a3a22d5cc189108440f1115b8f73a5d2",
+    "data/constants.json": "076360dae903a46549704ebb393aeb1de4df60ff693164df5ab828314d10153d",
+    "data/cu_for_verification.csv": "07976cc662484e85deb5320171517287251d57ea458d0e9d85205a3dc18fd2dd",
+    "data/observations.csv": "cd4a2028389229d6096e9ed612d75fdd42fffc29494c093850142061496a6a75",
+    "data/published.csv": "719e3cd8f5a9d5e7a661989364d9847349696eaac27e9564f1368799642b01c9",
+    "data/tabulated_indices.csv": "d426579c0a128ba9f626a3ff2fb9c3aa28b4922ca687d2e3ad8fa01ebac3b00c",
+    "forest.py": "b86e57ebe41799032a5cfc09e09a180d45d7e6e495c755ddcfb063e98cac792a",
+    "model.py": "1191088e4114cb796745e56d6925cb6a549ba59530445368780643aa79401ccf",
+    "requirements.txt": "b988b0402c006a99fa0b080e82de29df0b97b374e7c765efc6ff71f76e327399"
+  },
+  "maps": "a,b,c>0, a+b+c=100, шаг 100/divisions, 4851 или 19701 узел. Использовать все глобальные оптимумы с равными весами.",
+  "metrics": {
+    "A": "min по максимумам D* значения d=0.5 sum |p-b| в ат.%, все ближайшие b, ошибки p-b. Основное сравнение по проекции на узлы по d. Также исходная точка. Среднее по трём Zr равновесное. Mg отдельно.",
+    "B": "k=1,3. direct по индексу, Θ и медоид по d до исходного центра. center по d до глобального оптимума у всех. Выбор только из измеренных. Для каждого варианта D(k)=max выбранных, Hit@k=I[D(k)=D*], ΔD=D*−D(k). Границы математических ожиданий сохраняют открытые концы. Все равные центры, затем все сочетания на границе равновероятны. Случайный Hit=1−C(n−m,k)/C(n,k).",
+    "decision": "Θ2(H0)−P_HSS по d. Аналогично 2−1, Gallego2 против остальных. <0 в среднем, не менее двух из трёх побед, знак среднего сохраняется fine и takeuchi. При отказе победителя не объявлять. Практическая польза требует снижения ΔD(1), ΔD(3) для устойчивости. Не смешивать источники. Без значимости по узлам.",
+    "rank": "место по d среди 6, перебор 216 равновероятных вариантов независимо для Gallego и Toop, недостижимый выбор по ответам только ориентир",
+    "ties": "|u−v| ≤ 1e−10 max(1,|v|), v — оптимум или пограничная оценка"
+  },
+  "models": {
+    "H": "min H0=4 sum(i<j) xi*xj*hij, x в долях, кДж/моль. Параметры data/constants.json",
+    "P_HS": "min H0*sσ, sσ=ΔSσ/kB, model.entropy, ξ=0.64. Адаптация без окон",
+    "P_HSS": "min P_HS*sc, sc=-sum(x ln x). Адаптация без окон",
+    "RF": {
+      "blocked": [
+        [
+          "Zr",
+          "Ni",
+          "Al"
+        ],
+        [
+          "Zr",
+          "Co",
+          "Al"
+        ],
+        [
+          "Zr",
+          "Cu",
+          "Al"
+        ],
+        [
+          "Mg",
+          "Cu",
+          "Gd"
+        ]
+      ],
+      "bootstrap": false,
+      "excluded_doi": [
+        "10.1016/j.commatsci.2016.02.037",
+        "10.1016/j.jallcom.2006.01.104",
+        "10.1016/j.jallcom.2011.11.073",
+        "10.1016/j.jnoncrysol.2018.02.030",
+        "10.1016/j.msea.2006.02.429",
+        "10.1179/143307511x13109310554562",
+        "10.1557/jmr.2009.0348"
+      ],
+      "filter": "совпадение множеств, strict — любое надмножество. Медиана повторов после фильтра. 998→845→825, strict 686. 45 нормированных атомных долей, max D, без термических измерений",
+      "max_features": "sqrt",
+      "min_samples_leaf": 1,
+      "n_estimators": 500,
+      "n_jobs": 8,
+      "random_state": 0,
+      "save_precision": "round(12) мм, ниже порога равенства",
+      "url": "https://huggingface.co/datasets/foundry-ml/dataset_metallicglass_dmax/resolve/dfdbdbf1b873b56e4768120357e46b86146c8aa5/data/train-00000-of-00001.parquet"
+    },
+    "Rc": "min bench.maps, G=H0−R sc T, Rc=2e−6 kB T² exp[G/(R·295 K)]/(a³η), K/s, без фильтра BMG. Takeuchi только чувствительность",
+    "Theta": "Θ(H0) с d_ij=4hij, kohler. Γ=A/B=(xi ri−xk rk)/(xj rj−xk rk), xk=1−xi−xj, пары (i,j,k) по model.FAMILIES. ∂i(P_HSS Γ)=∂j(P_HSS/Γ)=0. Сверка с bench.candidates. Shindo только контроль Ni.",
+    "medoid": "min суммы d до точек измеренной серии. Все равные центры. Только плавки",
+    "published": "Все 6 табличных PHSS по возрастанию, основной Gallego 2, Toop отдельно. Только ранги 1,2 для плавок",
+    "random": "среднее d по всей сетке, плавки без возвращения. Полный перебор",
+    "table": "Hmix и PHSS из tabulated_indices без пересчёта, только прямое ранжирование Ni,Co, Ni16 без коррекции"
+  },
+  "order": "Контроль check.py, протокол, прогнозы и SHA-256, отдельное вычисление метрик, повтор evaluate и чистый запуск.",
+  "packages": {
+    "cloudpickle": "3.1.3",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "joblib": "1.6.0",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "narwhals": "2.31.0",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pandas": "2.3.3",
+    "pillow": "13.0.0",
+    "pip": "24.3.1",
+    "pyarrow": "27.0.0",
+    "pyparsing": "3.3.4",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0",
+    "tzdata": "2026.6"
+  },
+  "parallel": "не более 8 рабочих процессов или потоков RF, BLAS/OpenMP 1, RF после завершения пула корней, CPU",
+  "platform": "Windows-2022Server-10.0.20348-SP0",
+  "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:49:16) [MSC v.1929 64 bit (AMD64)]",
+  "registered_utc": "2026-12-23T12:22:19.276768+00:00",
+  "roots": "linspace(.06,.88,n), n=10,20, xi+xj<.96. scipy root tol 1e−10 и локальное уточнение tol 1e−12 при улучшении. L2 по свободным долям ≤1e−5 для совпадений в семействе. x≥.001, |A|,|B|≥1e−10 нм, расстояния 100|A|/(ri+rk), 100|B|/(rj+rk). Конечность, нормы абсолютных и относительных производных ≤1e−6, обе кривизны положительны при h=2e−5 и 1e−5. Ровно 2 на семейство, совпадение наборов и порядка по P_HSS на обоих стартах. Иначе отказ без замены. Использовать 20.",
+  "runs_table_divisions_strict": {
+    "base": [
+      "Gabski",
+      100,
+      false
+    ],
+    "fine": [
+      "Gabski",
+      200,
+      false
+    ],
+    "strict": [
+      "Gabski",
+      100,
+      true
+    ],
+    "takeuchi": [
+      "Takeuchi",
+      100,
+      false
+    ]
+  },
+  "series": {
+    "Co": "Yu 8, Al16. Wada 56/28/16, 18 мм отдельно, только d",
+    "Cu": "Zhou 50/42/8, 18 мм. Ряд не подтверждён, только d",
+    "Mg": "Перенос, MDF только тройка Mg Cu Gd и 10.1016/j.msea.2006.02.429, 11 различных, коническая форма",
+    "Ni": "Li 36, Ni31 Z58→Zr58, 10 интервалов [0,5), Ni30 точно 5"
+  }
+}

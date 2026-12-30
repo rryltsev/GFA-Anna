@@ -1,0 +1,14 @@
+﻿system,year,status,T_C,locator,URL
+Ce-Cu-Ga,1987,partial_Ce_0_to_33.3_at_pct,500,"Verbovytskyy et al. 2012, Table 1 p. 130, Ce, System; ref. 4",https://publications.lnu.edu.ua/chemetal/ejournal11/CMA0216.pdf#page=2
+Ce-Cu-Ga,1990,homogeneity_interval_abstract,600,"Grin90_o.json, description, sentence 3",https://api.openaire.eu/search/publications?doi=10.1016/0022-5088(90)90352-K&format=json
+Ce-Cu-Ga,2014,annealed_single_phase_samples_only,800,"Ce14_2.jpg, Methods + Crystal structure",https://www.sciencedirect.com/science/article/abs/pii/S0022369714001590
+Ce-Cu-Ga,2009,one_structure_table_text_only,,Cho09 Table 4,https://electronicsandbooks.com/edt/manual/Magazine/C/Chemistry%20of%20Materials/2009%20%20Volume%2021/Issue%2014%2C%20Pages%203027-3468/3072-3078.pdf#page=4
+Ce-Cu-Ga,1994,compositions_only,,"Ce1993_o.json, description",https://api.openaire.eu/search/publications?doi=10.1109/20.312230&format=json
+Ce-Cu-Ga,2014,CeCu4Ga_PXRD_melt_only,,"NIST1.png and NIST2.png, pp. 121109-1,2",https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=916224#page=1
+Ce-Cu-Ga,1991,CeCu4Ga_CeCu3Ga2_compositions_only,,"ce41991_o.json, description",https://api.openaire.eu/search/publications?doi=10.1016/0921-4526(91)90527-L&format=json
+Cu-Ga-Hf,1979,isotherm_reported_extent_unverified,800,"Investigation of Hf-Ni-Ga and Hf-Cu-Ga Systems. May 1979, embedded bibliographical abstract",https://www.researchgate.net/publication/388372691_One_Nickel_Too_Many_a_Distorted_HoCoGa5-type_Structure_Motif_and_Topological_Heteroclusters_in_a_Ternary_Ti2-xNi3Ga9_Intermetallic
+Cu-Ga-Hf,2004,structure_only,,Kotur et al. table p.75 row 6,https://www.researchgate.net/publication/258642283_Electrical_properties_of_the_ternary_compounds_on_the_M-M%27-T_MTi_Zr_Hf_M%27Cu_Ag_TAl_Ga_systems
+B-Ni-Pt,2025,one_structure_SCXRD,750,"NiBopen.pdf, Table 2, p. 2284",https://repositum.tuwien.at/bitstream/20.500.12708/221386/1/Salamakha-2025-Inorganic%20Chemistry-vor.pdf#page=3
+Ni-Pt-Si,2004,local_equilibria_only,,"NiPt04_o.json, description",https://api.openaire.eu/search/publications?doi=10.1007/s11661-004-0050-7&format=json
+Al-C-La,1988,catalogue_only,,"MSURuht.json, 1988",https://ld.zdb-services.de/resource/241428-4
+Ir-Ni-Ta,1973,catalogue_only,,"MSU88ht.json, 1973",https://ld.zdb-services.de/resource/391074-X

@@ -1,0 +1,35 @@
+﻿index,doi,pii,title,attempted_mmc,received_mmc,figures
+2120,10.1016/j.actamat.2020.09.042,S1359645420307369,Improving glass forming ability of off-eutectic metallic glass formers by manipulating primary crystallization reactions,mmc1.xlsx|mmc1.docx,mmc1.docx,
+2142,10.1016/j.actamat.2022.118497,S1359645422008746,Machine learning versus human learning in predicting glass-forming ability of metallic glasses,mmc1.xlsx|mmc1.docx,mmc1.docx,
+2301,10.1016/j.commatsci.2021.110480,S0927025621002056,Determination of glass forming ability of bulk metallic glasses based on machine learning,mmc1.xlsx|mmc1.docx|mmc1.pdf,,
+2308,10.1016/j.commatsci.2024.112897,S0927025624001186,Enhancing glass forming ability prediction in bulk metallic glasses: A multi-task learning with differentiation between primary and auxiliary tasks,mmc1.xlsx|mmc1.docx|mmc1.pdf,,
+2310,10.1016/j.commatsci.2024.113601,S092702562400822X,Ensemble learning predicts glass-forming ability under imbalanced datasets,mmc1.xlsx|mmc1.docx,mmc1.docx,
+2824,10.1016/j.intermet.2023.108025,S0966979523002054,Eutectic growth kinetics as an indicator for glass-forming ability,mmc1.xlsx|mmc1.docx|mmc1.pdf,,
+2839,10.1016/j.intermet.2024.108522,S0966979524003418,Development and testing of algorithms for predicting the glass-forming ability in the multicomponent Sc-Gd-Co-Al metallic alloys,mmc1.xlsx|mmc1.docx|mmc1.pdf,,
+3255,10.1016/j.jallcom.2013.09.070,S0925838813022093,Enhanced glass forming ability and plasticity of Mg-based bulk metallic glass by minor addition of Cd,mmc1.pdf|mmc1.docx,,
+3283,10.1016/j.jallcom.2014.07.214,S0925838814018477,Formation and properties of P-free Pd-based metallic glasses with high glass-forming ability,mmc1.pdf|mmc1.docx,,
+3375,10.1016/j.jallcom.2016.12.017,S0925838816339251,Development of a new family of phosphorous-free Pt-based bulk metallic glasses,mmc1.pdf|mmc1.docx,,
+3396,10.1016/j.jallcom.2017.06.262,S0925838817322715,Effect of element types on the glass forming ability of Al-TM-RE ternary metallic glasses using electron structure guiding,mmc1.xlsx|mmc1.docx|mmc1.pdf,,gr1_lrg.jpg|gr2_lrg.jpg|gr3_lrg.jpg|gr4_lrg.jpg|gr5_lrg.jpg
+3431,10.1016/j.jallcom.2018.08.292,S0925838818331876,A ameliorative criterion for predicting the glass-forming ability of metallic glasses,mmc1.xlsx|mmc1.docx|mmc1.pdf,,
+3478,10.1016/j.jallcom.2019.151661,S0925838819328944,A novel Ni-based bulk metallic glass containing high amount of tungsten and boron,mmc1.pdf|mmc1.docx,,
+3531,10.1016/j.jallcom.2021.159964,S0925838821013736,Effects of Si addition on glass-forming ability and crystallization behavior of DyCoAl bulk metallic glass,mmc1.pdf|mmc1.docx,,
+3532,10.1016/j.jallcom.2021.160040,S0925838821014493,A two-step fused machine learning approach for the prediction of glass-forming ability of metallic glasses,mmc1.xlsx|mmc1.docx|mmc1.pdf,,
+3542,10.1016/j.jallcom.2021.161054,S0925838821024634,Improving the glass-forming ability and plasticity of a TiCu-based bulk metallic glass composite by minor Ta doping,mmc1.pdf|mmc1.docx,,
+3555,10.1016/j.jallcom.2021.163606,S0925838821050167,Key feature space for predicting the glass-forming ability of amorphous alloys revealed by gradient boosted decision trees model,mmc1.xlsx,mmc1.xlsx,
+3576,10.1016/j.jallcom.2023.168930,S0925838823002335,The relation between the glass forming ability and nucleation kinetics of metastable quasicrystals in Mg–Zn–Yb liquid,mmc1.pdf|mmc1.docx,,
+3579,10.1016/j.jallcom.2023.169479,S092583882300782X,Exploring a general convolutional neural network-based prediction model for critical casting diameter of metallic glasses,mmc1.xlsx,mmc1.xlsx,
+3630,10.1016/j.jallcom.2025.180307,S0925838825018651,Introduction of sulfur into an eutectic of the Zr-Ti-Ni-Cu system: Alloy development and characterization of the (Zr50Ti16.6Ni18.3Cu15)100-xSx bulk metallic glasses,mmc1.pdf|mmc1.docx,mmc1.docx,
+3783,10.1016/j.jmrt.2020.03.039,S223878542030212X,U-Fe-Al metallic glasses with superior glass forming ability and corrosion resistance,mmc1.pdf|mmc1.docx,,gr1.jpg|gr2.jpg|gr3.jpg|gr4.jpg
+3805,10.1016/j.jmrt.2023.08.296,S2238785423021087,Role of rare earth elements addition in enhancing glass-forming ability and magnetic softness of a Co75B25 metallic glass: Theoretical prediction and experimental verification,mmc1.pdf|mmc1.docx,mmc1.docx,gr1.jpg|gr2.jpg|gr3.jpg|gr4.jpg
+3878,10.1016/j.jmst.2021.12.056,S1005030222002158,Data-driven glass-forming ability criterion for bulk amorphous metals with data augmentation,mmc1.xlsx,mmc1.xlsx,
+4249,10.1016/j.jnoncrysol.2018.01.019,S002230931830019X,Experimental investigation and thermodynamic analysis of glass forming ability of the Al–Co–Sm ternary system,mmc1.xlsx|mmc1.docx|mmc1.pdf,,gr1.jpg|gr1_lrg.jpg|gr2.jpg|gr2_lrg.jpg|gr3.jpg|gr4.jpg|gr4_lrg.jpg
+4285,10.1016/j.jnoncrysol.2019.03.001,S0022309319301474,"Theoretical prediction and experimental evaluation of glass forming ability, density and equilibrium point of Ta based bulk metallic glass alloys",mmc1.pdf|mmc1.docx,,
+4436,10.1016/j.jnoncrysol.2023.122476,S0022309323003423,Prediction of glass-forming ability in ternary alloys based on machine learning method,mmc1.xlsx|mmc1.docx,mmc1.docx,
+4497,10.1016/j.jnoncrysol.2025.123688,S0022309325003047,"Experimental investigation, thermodynamic optimization and prediction of glass-forming ability of the Nb-Ni-Sn ternary system",mmc1.xlsx|mmc1.docx|mmc1.pdf,,gr1.jpg|gr10_lrg.jpg|gr1_lrg.jpg|gr2.jpg|gr3.jpg|gr4.jpg|gr5_lrg.jpg|gr6_lrg.jpg|gr7_lrg.jpg|gr8_lrg.jpg|gr9_lrg.jpg
+4669,10.1016/j.matdes.2019.108142,S0264127519305805,Dual-cluster formulas for eutectic-type bulk metallic glasses and experimental verification in Zr-Al-Fe-Cu system,mmc1.xlsx|mmc1.docx|mmc1.pdf,,
+4702,10.1016/j.matdes.2025.115138,S026412752501559X,Elastic signatures of stability in Ir–Ni–Ta bulk metallic glasses,mmc1.pdf|mmc1.docx,mmc1.docx,gr1.jpg|gr2.jpg|gr3.jpg|gr4.jpg
+5292,10.1016/j.mtla.2026.102685,S2589152926000384,High-throughput experimental screening for ternary W-Ni-Nb metallic glasses using multi-channel powder laser melting-quenching method,mmc1.pdf|mmc1.docx,,gr1.jpg|gr2.jpg|gr3.jpg|gr4.jpg
+5645,10.1016/j.scriptamat.2021.114120,S1359646221004000,Solvent-rich magnesium-based bulk metallic glasses in the Mg–Pd–Ca and Mg–Pd–Yb alloy systems,mmc1.pdf|mmc1.docx,,
+5647,10.1016/j.scriptamat.2021.114366,S1359646221006461,Balancing data for generalizable machine learning to predict glass-forming ability of ternary alloys,mmc1.xlsx|mmc1.docx|mmc1.pdf,mmc1.pdf,
+5656,10.1016/j.scriptamat.2023.115336,S1359646223000611,OsCo-based high-temperature bulk metallic glasses with robust mechanical properties,mmc1.pdf|mmc1.docx,mmc1.docx,
+6292,10.1016/s1359-6454(00)00195-6,S1359645400001956,"Glass-forming ability of RE–Al–TM alloys (RE=Sm, Y; TM=Fe, Co, Cu)",,,gr1.gif|gr2.gif|gr3.gif|gr4.gif|gr5.gif

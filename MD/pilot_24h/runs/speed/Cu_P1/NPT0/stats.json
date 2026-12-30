@@ -1,0 +1,20 @@
+{
+  "system": "Cu_P1",
+  "stage": "NPT0",
+  "mode": "NPT",
+  "write": false,
+  "dt_fs": 1.0,
+  "duration_ps": 0.1,
+  "steps": 100,
+  "mean_T_K": 1406.8240315687367,
+  "mean_p_GPa": 0.6327028967659477,
+  "mean_v_A3": 20.0030144912628,
+  "v_tail_A3": 20.00829356955436,
+  "T_target": 2300,
+  "seconds": 14.115526476000014,
+  "rate": 7.084397466153702,
+  "warm_rate": 7.084397466153702,
+  "buffer_io_s": 0,
+  "trajectory_bytes": 0,
+  "completed": "2026-12-25T18:06:20+05:00"
+}

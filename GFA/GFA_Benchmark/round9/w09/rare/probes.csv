@@ -1,0 +1,49 @@
+﻿group,key,label,file,hits
+author,10194852,J. Huo,ax_10194852.json,85
+author,115422562,Li-Liang Shao,ax_115422562.json,25
+author,120008951,L. Xue,ax_120008951.json,37
+author,145210688,Q. Luo,ax_145210688.json,61
+author,2170965212,Hui-Yan Zhang,ax_2170965212.json,290
+author,2184495960,Fan Hu,ax_2184495960.json,19
+author,2237815388,Bao-Long Shen,ax_2237815388.json,22
+author,2276961298,Baolong Shen,ax_2276961298.json,13
+author,2281965575,F. Jin,ax_2281965575.json,7
+author,2283671378,Qiang Luo,ax_2283671378.json,24
+author,2283687281,Jingxian Cui,ax_2283687281.json,7
+author,2283748913,Qian-Zi Yang,ax_2283748913.json,9
+author,2301159649,Baolong Shen,ax_2301159649.json,15
+author,2301760672,Mingjie Zhang,ax_2301760672.json,3
+author,46604094,Bao-Long Shen,ax_46604094.json,55
+author,47451398,Q. Luo,ax_47451398.json,188
+author,6939745,B. Shen,ax_6939745.json,223
+author,98596907,C. Pang,ax_98596907.json,10
+citations,L003,10.1007/s11433-026-3041-4,cx_L003.json,0
+citations,L012,10.1002/adfm.202529663,cx_L012.json,7
+citations,L030,10.1016/j.jallcom.2025.181964,cx_L030.json,4
+citations,L040,10.1038/s41467-024-48531-7,cx_L040.json,29
+citations,L043,10.1007/s40843-023-2750-1,cx_L043.json,7
+citations,L060,10.1016/j.scriptamat.2022.115017,cx_L060.json,18
+citations,L076,10.1016/j.jmst.2021.08.076,cx_L076.json,27
+citations,L082,10.1016/j.jmmm.2021.167817,cx_L082.json,12
+citations,L083,10.1016/j.jmrt.2021.01.035,cx_L083.json,25
+citations,L085,10.1016/j.jmst.2020.11.024,cx_L085.json,29
+citations,L093,10.1016/j.jnoncrysol.2020.120354,cx_L093.json,34
+citations,L098,10.1016/j.jmmm.2020.166828,cx_L098.json,10
+citations,L100,10.1016/j.jallcom.2020.154101,cx_L100.json,55
+citations,L105,10.1016/j.jmmm.2019.166015,cx_L105.json,16
+citations,L107,10.1016/j.mattod.2019.06.001,cx_L107.json,54
+citations,L110,10.1016/j.jnoncrysol.2019.119681,cx_L110.json,17
+citations,L111,10.1016/j.jallcom.2019.151675,cx_L111.json,13
+citations,L117,10.1016/j.jallcom.2019.03.210,cx_L117.json,82
+citations,L119,10.1016/j.jnoncrysol.2019.03.005,cx_L119.json,14
+citations,L120,10.1016/j.jallcom.2019.02.224,cx_L120.json,3
+citations,L131,10.1016/j.intermet.2018.03.002,cx_L131.json,85
+citations,L135,10.1016/j.intermet.2017.11.007,cx_L135.json,30
+citations,L158,10.1016/j.jnoncrysol.2021.121222,cx_L158.json,17
+citations,Gs,10.1016/j.jnoncrysol.2022.121992,cx_Gs.json,22
+citations,Dy,10.1016/j.jallcom.2021.159964,cx_Dy.json,11
+citations,Ho,10.1016/j.jmmm.2012.07.018,cx_Ho.json,10
+citations,Li,10.1016/j.jnoncrysol.2007.08.022,cx_Li.json,79
+citations,Jin24,10.1016/j.jmrt.2024.09.026,cx_Jin24.json,5
+citations,Huo17,10.7498/aps.66.176409,cx_Huo17.json,5
+citations,M204,10.1016/j.jnoncrysol.2012.05.008,TmR.json,7

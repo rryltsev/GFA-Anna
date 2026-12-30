@@ -1,0 +1,39 @@
+{
+  "fig5": {
+    "max_err_a_px": 1.1258992805754247,
+    "max_err_b_px": 1.065621338564597
+  },
+  "sources": {
+    "rows": 6637,
+    "unique_formulas": 6549,
+    "shared_unique_formulas": 6247,
+    "shared_rows": 6335,
+    "shared_labels": 6300,
+    "missing_D_raw": 341,
+    "changed_class_raw": 341,
+    "supersets": 42,
+    "exact": 28,
+    "exact_known_D": 1
+  },
+  "controls": {
+    "mask_loss": [
+      0.0,
+      0.0,
+      0.125,
+      0.06124999999999999,
+      0.0
+    ],
+    "mask_gradient": [
+      0.0,
+      0.0,
+      0.5,
+      0.35,
+      0.0
+    ],
+    "feature_count": 39,
+    "test_label_scramble_equal": true,
+    "permutation_equal": true,
+    "repeat_fold": "Ag-Mg-Yb",
+    "repeat_max_error_mm": 2.220446049250313e-16
+  }
+}

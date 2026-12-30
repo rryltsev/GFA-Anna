@@ -1,0 +1,7 @@
+﻿system,volume,isbn,dnb,year,status,toc_current,start_page,toc_next,next_page,request_pages,source,asset,sha256
+Ag-Mg-Yb,2,9783527269426,881224421,1988,skipped_in_toc,Ag-Mg-Tl,377,Ag-Mg-Zn,379,,https://d-nb.info/881224421/04#page=2,TAtoc2.pdf,5560ec8d7792e2192db204e391bb5e5f2be3289785324298ad00891033caf2c8
+Al-C-La,3,9783527278886,900849878,1990,toc_entry,Al-C-La,498,Al-C-Mn,500,498–499,https://d-nb.info/900849878/04#page=1,TAtoc3.pdf,ce2a914066688971b6379637b2c1df99cf2ab8803f9f8287f5cffadd0e55b712
+Al-Co-Ho,4,9783527278893,910657580,1991,toc_entry,Al-Co-Ho,198,Al-Co-La,199,198,https://d-nb.info/910657580/04#page=2,TAtoc4.pdf,4e129ff63091c93a8aac25e4015d1aeda10ac102bb7165daace738061a9dc92d
+,16,393212023X,1236699017,1999,no_856_in_record,,,,,,https://d-nb.info/1236699017,DNB16.xml,f035b27fad75d5d9d119e0c0f4be30078f2e969020824a01103c44ae3a84166d
+,17,3932120248,1236699076,2000,no_856_in_record,,,,,,https://d-nb.info/1236699076,DNB17.xml,1136406854d131cc81cc11d1878e6d2548fd306af16b98e3d39cdd0ea12cd7e5
+,18,3932120256,1236699092,2001,no_856_in_record,,,,,,https://d-nb.info/1236699092,DNB18.xml,1093745c3eeda085d9d32c37b9fe5f432850600744181b1abd701008352323ac

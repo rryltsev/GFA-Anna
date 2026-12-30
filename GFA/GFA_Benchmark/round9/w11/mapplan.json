@@ -1,0 +1,17 @@
+{
+ "utc": "2026-12-29T00:14:55.491083+00:00",
+ "tasks": [
+  "Co-Nb-Ni: visual and automated detection of open phase symbols, no outcome measurements taken from charts. Compare extremes with gamma boundaries of figure 13. Constrain edge points to the known edge. Contrast H15 with observed coordinates vs convex field approximation including continuous edges and a discrete reconstruction from a local distance transform. Compare 1200,1375 K separately. Prior ORCHID values and five compositions known.",
+  "B-Fe-Pr: test nominal compounds in Chen Fig.11, with and without each compound and Pr1+x sensitivity x=0, 0.05, 0.10, 0.15. Only Fe72Pr6B22 with upper limit, no statistics. Verify optical alignment, keep uncertain origin of the lines apart from the samples."
+ ],
+ "sha256": {
+  "round9/w09/Резерв_09.csv": "8056c0252b7215caab72c01a7c6e2af3377d59b5a2ff26bafccf403bfdd78dd7",
+  "round9/w11/extra.sha256": "389edcce6231bf9323767cdff66af2533e8a027b6268807de859d1ccdb8a2fd2",
+  "round9/w11/mapplan.py": "a01f4348a84b38381a6b8d969a52c88d0e1ed1b3b0dc7bc961db9baf3f14d415",
+  "round9/w11/supp/cn18g6.png": "4134d9665a2387b1269d063a23056c73f41ffd2382c93276d31ffc2cad0b6e4c",
+  "round9/w11/supp/cn18y12.png": "32ef39d80bf9c606de897524c6c2236949ed4ce17e33416f4bbfac2bd2dc0ab2",
+  "round9/w11/supp/pr20.json": "3d625e5c106b6df79af6b97d781be7a8fb51d8c9909c5b78751aa9f7ece2a4e5",
+  "round9/w11/supp/pr20y11.jpg": "62419164b714333303b2856aa8b11f7da739b4d0b795a74a5c43042ee9192ffd",
+  "round9/w11/supp/pr20y11.png": "c3edf914bc97e610a25246d0532e519c0158cce7c3d4740212d23b68fefc8ae1"
+ }
+}

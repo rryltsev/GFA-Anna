@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-29T02:19:35+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " Pr[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Fe[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " B[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 3 AND 3 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1511145","8.796","","8.796","","12.228","","90","","90","","90","","946.076","","","","","","","","","","","","","3","P 42/m n m","-P 4n 2n","136","","Pr2 Fe14 B","","- B Fe14 Pr2 -","- B Fe14 Pr2 -","- B4 Fe56 Pr8 -","4","0.25","","Herbst, J.F.; Yelon, W.B.","Crystal and magnetic structure of Pr2 Fe14 B and Dy2 Fe14 B","Journal of Applied Physics","1985","57","","2343","2345","10.1063/1.334342","","","","","","","","","","","","","","","","","","","","","has coordinates","176435","2020-10-21","18:00:00",""
+"1511146","8.7754","","8.7754","","12.2183","","90","","90","","90","","940.903","","","","","","","","","","","","","3","P 42/m n m","-P 4n 2n","136","","Fe14 Pr2 B","","- B Fe14 Pr2 -","- B Fe14 Pr2 -","- B4 Fe56 Pr8 -","4","0.25","","Fu, J.; James, W.J.; Long, G.J.; Pringle, O.A.; Grandjean, F.; Yelon, W.B.; Xie, D.","Iron manganese praseodymium boride (9.8/4.2/2/1)","Journal of Applied Physics","1990","67","","4762","4764","10.1063/1.344778","","","","","","","","","","","","","","","","","","","","","has coordinates","176435","2020-10-21","18:00:00",""

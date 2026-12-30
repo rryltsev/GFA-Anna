@@ -1,0 +1,101 @@
+{
+  "independent_run_folder": true,
+  "files": {
+    "all_optima.csv": {
+      "match": true,
+      "sha256": "61067a96044ef09d0f61d22e9788b9bee83d9972406f31444008ea843abdbe91"
+    },
+    "centers.csv": {
+      "match": true,
+      "sha256": "ca25843173c2231f3af91fcf43295b39b31561dd6818a1ae932c165da451ae0c"
+    },
+    "films.csv": {
+      "match": true,
+      "sha256": "a8b2098f936f4c040a2c54041af2ed1e9b208621dfa284309b310aa50acf5c2a"
+    },
+    "gates.csv": {
+      "match": true,
+      "sha256": "84023423f013dcbc444d42d061b8aabcea1d69191793d7caf190ceb5833981de"
+    },
+    "grid.csv": {
+      "match": true,
+      "sha256": "0e9d1777d97d4f53b9a02d442d1d7be17648868457c06fedfc9114c8b9ab6a39"
+    },
+    "maps.npz": {
+      "match": true,
+      "sha256": "895dde6b898090e16390c880368e7c9cea0d364d5dea9e59938f6a7a870dda41"
+    },
+    "matched.csv": {
+      "match": true,
+      "sha256": "79cb23084a09414dc49bbebaad78f7449e0bff492b8017fa66f76a43448fd0ea"
+    },
+    "metrics.csv": {
+      "match": true,
+      "sha256": "64ad4f1aec3a2d0ccc57cef903ea771f9634277f1616d5e8eeebd05eee7bfcb5"
+    },
+    "prediction_hashes.json": {
+      "match": true,
+      "sha256": "007d0e8ba1ceca69bdd3f8d1e6ff82c63b4e6f14a1a6ffa73b4bd936a923d742"
+    },
+    "protocol.json": {
+      "match": true,
+      "sha256": "b135fb520fdd51bf72863ff399b8c3ea5ea55a36eb9e5f3c7ecfe1bf0df66faf"
+    },
+    "rf.json": {
+      "match": true,
+      "sha256": "74c996c768a4fab133e432c76919db96df4e806003fc21657b1e1737c86a29d3"
+    },
+    "roots.csv": {
+      "match": true,
+      "sha256": "0ea61be921448aaed79b919975463fd35c1e123406171e1e48fa3625b8375e46"
+    },
+    "scores.csv": {
+      "match": true,
+      "sha256": "372b126f5f8cfad75412530b6995936b6343e22ce258742b771f62195fff3a95"
+    },
+    "screen.csv": {
+      "match": true,
+      "sha256": "7e25f46d36a02a62a7be8aabe943621273ea7c51e2578528d772aad0eca665b3"
+    },
+    "selected.csv": {
+      "match": true,
+      "sha256": "b9af24e21d944c7b7129b5c428e490a7e71e274a69e15da7f8b4265e487108ff"
+    },
+    "summary.csv": {
+      "match": true,
+      "sha256": "bd323079c19f85f8f3cc2a636c9ad7d8d9c00c7502e88acd766919e11d05cbdb"
+    },
+    "validation.json": {
+      "match": true,
+      "sha256": "8b1e4791aa49ba59d5ddf04aac139aaf0145bc0e19f250df18c4b2ba8b2f4c28"
+    },
+    "widths.csv": {
+      "match": true,
+      "sha256": "e06b0d28b01c72fd4fbd4db0f1f38b4e8e481ce5edbfa2357be0d26867a13ee2"
+    },
+    "data/constants.json": {
+      "match": true,
+      "sha256": "8038f08feec4da46e7b174c7527ec4279cfc1ba3b44bd3f29381bf03f2eafe93"
+    },
+    "data/obs.csv": {
+      "match": true,
+      "sha256": "4902ad7f491248547b77a82ddadcd07b5bbe6d53ed8a476a0c59643ccd593ef5"
+    },
+    "data/trials.csv": {
+      "match": true,
+      "sha256": "256e89676e8e679bd14e2c48c57f17b6d04fbc1cd668c7528575ea8f21ad5402"
+    },
+    "figures/2.3.37.png": {
+      "match": true,
+      "sha256": "035f70b37abff90250d704e84a61ecc8fb6310cf5a9ae2bb2746bccfe347d1bf"
+    },
+    "figures/2.3.38.png": {
+      "match": true,
+      "sha256": "15ffd648991b2651e7ae53610c4475b82aabb20c237494dd8eb59724e91e1302"
+    },
+    "figures/2.3.39.png": {
+      "match": true,
+      "sha256": "5d3413f1ab7155e0e0a2b005c3accbe8d33f4599ce6474bc52b5da468f8b8704"
+    }
+  }
+}

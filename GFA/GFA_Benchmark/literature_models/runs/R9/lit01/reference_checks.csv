@@ -1,0 +1,51 @@
+﻿model,system,test,expected,observed,status
+W,Cu-Mg-Yb,score2,197.0,197.0,reference_pass
+negP,Cu-Mg-Yb,score2,320.0,320.0,reference_pass
+H,Cu-Mg-Yb,score2,212.0,212.0,reference_pass
+RF,Cu-Mg-Yb,score2,250.0,250.0,reference_pass
+W,Al-Co-Ho,score2,135.0,135.0,reference_pass
+negP,Al-Co-Ho,score2,168.0,168.0,reference_pass
+H,Al-Co-Ho,score2,151.0,151.0,reference_pass
+RF,Al-Co-Ho,score2,126.0,126.0,reference_pass
+W,B-Co-W,score2,56.0,56.0,reference_pass
+negP,B-Co-W,score2,54.0,54.0,reference_pass
+H,B-Co-W,score2,78.0,78.0,reference_pass
+RF,B-Co-W,score2,68.0,68.0,reference_pass
+W,Mg-Yb-Zn,score2,64.0,64.0,reference_pass
+negP,Mg-Yb-Zn,score2,58.0,58.0,reference_pass
+H,Mg-Yb-Zn,score2,68.0,68.0,reference_pass
+RF,Mg-Yb-Zn,score2,40.0,40.0,reference_pass
+W,Mg-Pd-Yb,score2,18.0,18.0,reference_pass
+negP,Mg-Pd-Yb,score2,20.0,20.0,reference_pass
+H,Mg-Pd-Yb,score2,18.0,18.0,reference_pass
+RF,Mg-Pd-Yb,score2,38.0,38.0,reference_pass
+W,Ca-Mg-Pd,score2,32.0,32.0,reference_pass
+negP,Ca-Mg-Pd,score2,36.0,36.0,reference_pass
+H,Ca-Mg-Pd,score2,32.0,32.0,reference_pass
+RF,Ca-Mg-Pd,score2,26.0,26.0,reference_pass
+W,Ce-Cu-Ga,score2,23.0,23.0,reference_pass
+negP,Ce-Cu-Ga,score2,10.0,10.0,reference_pass
+H,Ce-Cu-Ga,score2,19.0,19.0,reference_pass
+RF,Ce-Cu-Ga,score2,8.0,8.0,reference_pass
+W,Ag-Mg-Yb,score2,16.0,16.0,reference_pass
+negP,Ag-Mg-Yb,score2,16.0,16.0,reference_pass
+H,Ag-Mg-Yb,score2,16.0,16.0,reference_pass
+RF,Ag-Mg-Yb,score2,16.0,16.0,reference_pass
+W,Al-C-La,score2,6.0,6.0,reference_pass
+negP,Al-C-La,score2,12.0,12.0,reference_pass
+H,Al-C-La,score2,6.0,6.0,reference_pass
+RF,Al-C-La,score2,12.0,12.0,reference_pass
+Random,,C,0.5,0.5,reference_pass
+Random,,hit2,0.39986193907762535,0.39986193907762535,reference_pass
+Random,,regret2,1.001138,1.001138038311241,reference_pass
+gamma1,,C,0.587060381038161,0.587060381038161,reference_pass
+gamma1,,hit2,0.2222222222222222,0.2222222222222222,reference_pass
+gamma1,,regret2,1.7222222222,1.7222222222222223,reference_pass
+HE,,C,0.5057,0.5057381217498207,reference_pass
+HE,,hit2,0.3222,0.3222222222222222,reference_pass
+M13,,MSE SI3,0.61589733,0.6158973296093114,reference_pass
+M13,,RMSE test SI3,3.77397,3.773971282404272,reference_pass
+G20,,Pd40Ni40P20 K/s,7.1,7.116249392,reference_pass
+M10,,base,0.8811,0.881055000432532,reference_pass
+M10,,mixup,0.8941,0.8940869771845621,reference_pass
+W14,,Al-Cu-Y peak,Al72Cu10Y18,Al32Cu27Y41,failed

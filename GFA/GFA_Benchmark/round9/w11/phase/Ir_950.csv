@@ -1,0 +1,5 @@
+﻿system,T_C,T_K,phase,potential_w10_id,formula,xIr,xNi,xTa,detail,status,locator,URL
+Ir-Ni-Ta,950,1223.15,A,10,Ir15Ni10Ta75,0.15,0.1,0.75,"approximate, broad, prolonged anneal",secondary text only,"Savitsky ed. 1984, section Ir-Ta-Ni, Fig.5.319, note 1 Bernard 1978",https://uvelir.info/media/xvn/files/2014/01/28/187191851852e7bc4470747.pdf#page=189
+Ir-Ni-Ta,950,1223.15,X,4,,,,,"broad field, no numerical coordinates",secondary text only,"Savitsky ed. 1984, section Ir-Ta-Ni, Fig.5.319, note 1 Bernard 1978",https://uvelir.info/media/xvn/files/2014/01/28/187191851852e7bc4470747.pdf#page=189
+Ir-Ni-Ta,950,1223.15,Y,6,Ir25Ni33Ta42,0.25,0.33,0.42,reported composition,secondary text only,"Savitsky ed. 1984, section Ir-Ta-Ni, Fig.5.319, note 1 Bernard 1978",https://uvelir.info/media/xvn/files/2014/01/28/187191851852e7bc4470747.pdf#page=189
+Ir-Ni-Ta,950,1223.15,Z,7,Ir37Ni38Ta25,0.37,0.38,0.25,"reported Ta and Ir, Ni by balance",secondary text only,"Savitsky ed. 1984, section Ir-Ta-Ni, Fig.5.319, note 1 Bernard 1978",https://uvelir.info/media/xvn/files/2014/01/28/187191851852e7bc4470747.pdf#page=189

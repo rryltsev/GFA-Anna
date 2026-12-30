@@ -1,0 +1,23 @@
+{
+ "../../../round8/mining/excluded.txt": "4175d2950b5f05c6f00b3f0abd1c2ba37662d4f6528e0ced5cf1d69f904d6920",
+ "../../../round8/Dmax_строго.csv": "a0b890534f1190125a60cc452890f38d43caaa3805d6d9e7aba85b9479a6d695",
+ "../../../round8/Резерв.csv": "85ba4600ea8c6d5259895dad60346679056807901d219d76d4dae9c496b96d50",
+ "../../Резерв_01.csv": "85f1e1dd81aa06c40bafcc60d80e1cca1d1672e68a1be1ff84bbd5a472db1be9",
+ "../../w02/Резерв_02.csv": "7258c43604eb3832ac6a7339bc4dd04a5430225ef3035bee3ec4d4d76b90d515",
+ "../../w03/Резерв_03.csv": "7ae6b3b1c818466ac548252485b7bcae37171a9b62643afb0aa2dc048348c86c",
+ "../../w04/Резерв_04.csv": "87c2057d1f418986cb9edac29e4c282d91ddc815d7fe8f70aa1c8c6f97c63f90",
+ "../../w05/Резерв_05.csv": "c652579d43a201e96f5ea5e70c6f45dcc1ab1f1d9c944c9c6dcb05840c7bd724",
+ "../../w06/Резерв_06.csv": "4a42a8bf96a1d96de19a13ffd1da3ac83b35bcaec68b2f4852c01f92e2986f0d",
+ "../../w03/light/Jilani.pdf": "e08633dd083b8eb344b572dc74da536e48d084cf078a24b2da6c31beeb2a1b98",
+ "../../../expansion/rare/all_mg.tsv": "af5707d5189cbbf833308f50caac1e79160199e61a48f97dd07809c06580854d",
+ "../../../expansion/rare/notes.md": "10362c8b5d80e7fed1c3a458ded2047a2541ed85ed48818cc1edcc765b6bcc8d",
+ "../../../round3/light/Sr.pdf": "913ed23324698099e2a86aaf2c1f52ba61447572a7099b31a39af18117202fcd",
+ "JV1.json": "89070ebf320fa2d59913e06fcc1cde1965462ae17ffcb7d31eb2e572fba006a1",
+ "JV2.json": "c6fc562551a7595a85c3df9f7577e5e06a97749b5d8974c00d349fc3fc77ae84",
+ "Sr09_1.jpg": "cae69ccea9f9cc73ae4d1dc61d0237af49a3752593c1ac3ea2403913e94a6c5c",
+ "CN102002648B.pdf": "a34c8df9280bf5607f40ab0e49dd53cf0d92204c9c35e1a61c4003a4f5a956a0",
+ "../../w06/minor/index.csv": "041f0b64370e5692428832b97438e05b85478831df9abfb78849b2264c7db611",
+ "../../w06/ni/reserve.csv": "08b28e8aee0379d0f032ae833696edc379a486120a701ab215f82baaddc16120",
+ "../../../round8/light/index.csv": "4cf0f76a90fafd0ce8944fbd03b97563533967eb3249ccd084cdbbfc8d1c7b31",
+ "../../w03/light/citing.csv": "c98b6398280e0193e33e9a4cfdedb522de2e852d2bb7906430b79d188cc2ac43"
+}

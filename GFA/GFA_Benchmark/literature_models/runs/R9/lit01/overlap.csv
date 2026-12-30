@@ -1,0 +1,999 @@
+﻿obs_id,system,source_group,composition,low,high,historical,exclusion_reason,overlap,strict,extended
+D06-0,Ag-Al-Co-Cu-Zr,10.1016/j.jallcom.2011.01.078,"{""Ag"": 1.0, ""Al"": 19.8, ""Co"": 19.8, ""Cu"": 4.95, ""Zr"": 54.45}",10,10,True,,,excluded_unknown_geometry,True
+D06-1,Ag-Al-Cu-Fe-Zr,10.1016/j.jallcom.2009.08.030,"{""Ag"": 1.0, ""Al"": 9.9, ""Cu"": 22.77, ""Fe"": 4.95, ""Zr"": 61.38}",4,4,True,,,excluded_unknown_geometry,True
+D06-2,Ag-Cu-P-Pd-Si,10.1016/j.jnoncrysol.2006.09.025,"{""Ag"": 1.0, ""Cu"": 5.0, ""P"": 5.0, ""Pd"": 79.0, ""Si"": 10.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-3,Ag-Gd-Mg-Ni,10.1016/j.intermet.2010.11.029,"{""Ag"": 1.0, ""Gd"": 10.0, ""Mg"": 74.0, ""Ni"": 15.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-4,Ag-Al-Co-Cu-La-Ni,10.1038/ncomms10313,"{""Ag"": 1.8, ""Al"": 14.0, ""Co"": 5.0, ""Cu"": 9.2, ""La"": 65.0, ""Ni"": 5.0}",30,30,True,,,excluded_unknown_geometry,True
+D06-5,Ag-Al-Cu-Zr,10.1016/j.mseb.2007.09.064,"{""Ag"": 10.0, ""Al"": 10.0, ""Cu"": 40.0, ""Zr"": 40.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-6,Ag-Al-Cu-La,10.2320/matertrans.48.68,"{""Ag"": 10.0, ""Al"": 15.0, ""Cu"": 20.0, ""La"": 55.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-7,Ag-Al-Ca,10.1063/1.1637940,"{""Ag"": 10.0, ""Al"": 30.0, ""Ca"": 60.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-8,Ag-Al-Cu-Zr,10.1016/j.msea.2006.07.141,"{""Ag"": 10.0, ""Al"": 7.0, ""Cu"": 40.0, ""Zr"": 43.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-9,Ag-Ca-Cu-Mg,10.2320/matertrans.43.2578,"{""Ag"": 10.0, ""Ca"": 60.0, ""Cu"": 10.0, ""Mg"": 20.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-10,Ag-Cu-Er-Mg,10.1016/j.jallcom.2005.01.043,"{""Ag"": 10.0, ""Cu"": 15.0, ""Er"": 10.0, ""Mg"": 65.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-11,Ag-Cu-Gd-Mg,10.1557/jmr.2005.0314,"{""Ag"": 10.0, ""Cu"": 15.0, ""Gd"": 10.0, ""Mg"": 65.0}",7.5,7.5,True,,,excluded_unknown_geometry,True
+D06-12,Ag-Cu-Gd-Mg-Y,10.1016/j.msea.2007.01.033,"{""Ag"": 10.0, ""Cu"": 15.0, ""Gd"": 6.0, ""Mg"": 65.0, ""Y"": 4.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-13,Ag-Cu-Gd-Mg-Y,10.1016/j.msea.2007.01.033,"{""Ag"": 10.0, ""Cu"": 15.0, ""Gd"": 8.0, ""Mg"": 65.0, ""Y"": 2.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-14,Ag-Cu-Mg-Tb,10.1016/j.intermet.2008.08.011,"{""Ag"": 10.0, ""Cu"": 15.0, ""Mg"": 65.0, ""Tb"": 10.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-15,Ag-Cu-Zr,10.1016/j.scriptamat.2007.10.001,"{""Ag"": 10.0, ""Cu"": 40.0, ""Zr"": 50.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-16,Ag-Cu-Hf-Zr,10.1016/j.msea.2007.02.001,"{""Ag"": 10.0, ""Cu"": 45.0, ""Hf"": 10.0, ""Zr"": 35.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-17,Ag-Cu-Hf-Zr,10.1016/j.msea.2007.02.001,"{""Ag"": 10.0, ""Cu"": 45.0, ""Hf"": 20.0, ""Zr"": 25.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-18,Ag-Cu-Hf-Zr,10.1016/j.msea.2007.02.001,"{""Ag"": 10.0, ""Cu"": 45.0, ""Hf"": 30.0, ""Zr"": 15.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-19,Ag-Cu-Ni-Ti-Zr,10.1016/j.scriptamat.2006.01.023,"{""Ag"": 10.0, ""Cu"": 45.0, ""Ni"": 5.0, ""Ti"": 10.0, ""Zr"": 30.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-20,Ag-Cu-Zr,10.1016/j.mseb.2007.09.064,"{""Ag"": 10.0, ""Cu"": 45.0, ""Zr"": 45.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-21,Ag-Cu-Ti-Zr,10.1016/j.scriptamat.2007.10.001,"{""Ag"": 10.0, ""Cu"": 49.0, ""Ti"": 5.0, ""Zr"": 36.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-22,Ag-Cu-Ti-Zr,10.1016/j.scriptamat.2006.01.023,"{""Ag"": 10.0, ""Cu"": 50.0, ""Ti"": 10.0, ""Zr"": 30.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-23,Ag-Cu-Zr,10.1016/j.scriptamat.2007.10.001,"{""Ag"": 10.0, ""Cu"": 54.0, ""Zr"": 36.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-24,Ag-Cu-Mg-Y,10.1557/jmr.2006.0294,"{""Ag"": 10.5, ""Cu"": 24.5, ""Mg"": 54.0, ""Y"": 11.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-25,Ag-Cu-Ti-Zr,10.1016/j.scriptamat.2005.11.077,"{""Ag"": 11.6, ""Cu"": 46.4, ""Ti"": 7.0, ""Zr"": 35.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-26,Ag-Cu-Zr,10.1016/j.scriptamat.2007.10.001,"{""Ag"": 12.0, ""Cu"": 38.0, ""Zr"": 50.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-27,Ag-Cu-Zr,10.1016/j.msea.2007.02.001,"{""Ag"": 12.0, ""Cu"": 44.0, ""Zr"": 44.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-28,Ag-Al-Cu-Zr,10.1016/j.jallcom.2007.05.037,"{""Ag"": 13.0, ""Al"": 3.0, ""Cu"": 36.0, ""Zr"": 48.0}",4.5,4.5,True,,,excluded_unknown_geometry,True
+D06-29,Ag-Cu-Gd-Mg,10.1557/jmr.2005.0314,"{""Ag"": 15.0, ""Cu"": 10.0, ""Gd"": 10.0, ""Mg"": 65.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-30,Ag-Cu-Ti-Zr,10.1016/j.scriptamat.2006.01.023,"{""Ag"": 15.0, ""Cu"": 45.0, ""Ti"": 10.0, ""Zr"": 30.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-31,Ag-Cu-Zr,10.1016/j.msea.2007.02.001,"{""Ag"": 16.0, ""Cu"": 42.0, ""Zr"": 42.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-32,Ag-Al-Co-Cu-La-Ni,10.1016/j.jallcom.2006.07.109,"{""Ag"": 2.0, ""Al"": 14.0, ""Co"": 6.0, ""Cu"": 10.0, ""La"": 62.0, ""Ni"": 6.0}",16,16,True,,,excluded_unknown_geometry,True
+D06-33,Ag-Al-Cu-La,10.1016/j.jallcom.2006.07.109,"{""Ag"": 2.0, ""Al"": 14.0, ""Cu"": 22.0, ""La"": 62.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-34,Ag-Al-Cu-Zr,10.1557/jmr.2009.0344,"{""Ag"": 2.0, ""Al"": 6.0, ""Cu"": 48.0, ""Zr"": 44.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-35,Ag-Al-Cu-Zr,10.1016/j.jallcom.2006.06.088,"{""Ag"": 2.0, ""Al"": 7.0, ""Cu"": 43.0, ""Zr"": 48.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-36,Ag-Cu-P-Pd-Si,10.1016/j.jnoncrysol.2006.09.025,"{""Ag"": 2.0, ""Cu"": 4.0, ""P"": 5.0, ""Pd"": 79.0, ""Si"": 10.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-37,Ag-Cu-Zr,10.1016/j.scriptamat.2007.10.001,"{""Ag"": 2.0, ""Cu"": 48.0, ""Zr"": 50.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-38,Ag-Gd-Mg-Ni,10.1016/j.intermet.2010.11.029,"{""Ag"": 2.0, ""Gd"": 10.0, ""Mg"": 73.0, ""Ni"": 15.0}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-39,Ag-Al-Co-Cu-La-Ni,10.1016/j.jallcom.2008.07.087,"{""Ag"": 2.3, ""Al"": 14.0, ""Co"": 5.0, ""Cu"": 11.7, ""La"": 62.0, ""Ni"": 5.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-40,Ag-Al-Co-Cu-La-Ni,10.1016/j.jallcom.2006.07.109,"{""Ag"": 2.33, ""Al"": 14.0, ""Co"": 5.0, ""Cu"": 11.67, ""La"": 62.0, ""Ni"": 5.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-41,Ag-Cu-Mg-Tb,10.1016/j.intermet.2008.08.011,"{""Ag"": 2.5, ""Cu"": 22.5, ""Mg"": 65.0, ""Tb"": 10.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-42,Ag-Al-Co-Cu-La-Ni,10.1016/j.jallcom.2006.07.109,"{""Ag"": 2.67, ""Al"": 14.0, ""Co"": 4.0, ""Cu"": 13.33, ""La"": 62.0, ""Ni"": 4.0}",16,16,True,,,excluded_unknown_geometry,True
+D06-43,Ag-Al-Co-Cu-La-Ni,10.1016/j.jallcom.2008.07.087,"{""Ag"": 2.7, ""Al"": 14.0, ""Co"": 4.0, ""Cu"": 13.3, ""La"": 62.0, ""Ni"": 4.0}",16,16,True,,,excluded_unknown_geometry,True
+D06-44,Ag-Ca-Mg,10.2320/matertrans.43.2578,"{""Ag"": 20.0, ""Ca"": 60.0, ""Mg"": 20.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-45,Ag-Cu-Ti-Zr,10.1016/j.scriptamat.2006.01.023,"{""Ag"": 20.0, ""Cu"": 40.0, ""Ti"": 10.0, ""Zr"": 30.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-46,Ag-Cu-Gd-Mg,10.1557/jmr.2005.0314,"{""Ag"": 20.0, ""Cu"": 5.0, ""Gd"": 10.0, ""Mg"": 65.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-47,Ag-Cu-Ti-Zr,10.1016/j.scriptamat.2006.01.023,"{""Ag"": 25.0, ""Cu"": 35.0, ""Ti"": 10.0, ""Zr"": 30.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-48,Ag-Al-Co-Cu-Zr,10.1016/j.jallcom.2011.01.078,"{""Ag"": 3.0, ""Al"": 19.4, ""Co"": 19.4, ""Cu"": 4.85, ""Zr"": 53.35}",16,16,True,,,excluded_unknown_geometry,True
+D06-49,Ag-Al-Cu-Zr,10.1557/jmr.2009.0344,"{""Ag"": 3.0, ""Al"": 5.0, ""Cu"": 47.0, ""Zr"": 45.0}",15,15,True,,,excluded_unknown_geometry,True
+D06-50,Ag-Al-Cu-Zr,10.1016/j.jallcom.2006.06.088,"{""Ag"": 3.0, ""Al"": 7.0, ""Cu"": 42.0, ""Zr"": 48.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-51,Ag-Al-Cu-Zr,10.1016/j.mseb.2007.09.064,"{""Ag"": 3.0, ""Al"": 7.0, ""Cu"": 45.0, ""Zr"": 45.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-52,Ag-Al-Cu-Zr,10.1016/j.msea.2006.07.141,"{""Ag"": 3.0, ""Al"": 7.0, ""Cu"": 47.0, ""Zr"": 43.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-53,Ag-Al-Cu-Fe-Zr,10.1016/j.jallcom.2009.08.030,"{""Ag"": 3.0, ""Al"": 9.7, ""Cu"": 22.31, ""Fe"": 4.85, ""Zr"": 60.14}",10,10,True,,,excluded_unknown_geometry,True
+D06-54,Ag-Cu-P-Pd-Si,10.1016/j.jnoncrysol.2006.09.025,"{""Ag"": 3.0, ""Cu"": 3.0, ""P"": 5.0, ""Pd"": 79.0, ""Si"": 10.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-55,Ag-Al-Co-Cu-La-Ni,10.1016/j.jallcom.2008.07.087,"{""Ag"": 3.3, ""Al"": 14.0, ""Co"": 2.0, ""Cu"": 16.7, ""La"": 62.0, ""Ni"": 2.0}",16,16,True,,,excluded_unknown_geometry,True
+D06-56,Ag-Cu-Mg-Y,10.1557/jmr.2006.0294,"{""Ag"": 3.3, ""Cu"": 29.7, ""Mg"": 56.0, ""Y"": 11.0}",14,14,True,,,excluded_unknown_geometry,True
+D06-57,Ag-Al-Co-Cu-La-Ni,10.1016/j.jallcom.2006.07.109,"{""Ag"": 3.33, ""Al"": 14.0, ""Co"": 2.0, ""Cu"": 16.67, ""La"": 62.0, ""Ni"": 2.0}",16,16,True,,,excluded_unknown_geometry,True
+D06-58,Ag-Ca-Cu-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 30.77, ""Ca"": 30.77, ""Cu"": 15.38, ""Mg"": 23.08}",3,3,True,,,excluded_unknown_geometry,True
+D06-59,Ag-Ca-Cu-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 30.77, ""Ca"": 30.77, ""Cu"": 7.69, ""Mg"": 30.77}",3,3,True,,,excluded_unknown_geometry,True
+D06-60,Ag-Ca-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 38.4, ""Ca"": 23.2, ""Mg"": 38.4}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-61,Ag-Ca-Cu-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 38.46, ""Ca"": 23.08, ""Cu"": 7.69, ""Mg"": 30.77}",4,4,True,,,excluded_unknown_geometry,True
+D06-62,Ag-Ca-Cu-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 38.5, ""Ca"": 30.8, ""Cu"": 7.7, ""Mg"": 23.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-63,Ag-Al-Cu-La,10.1016/j.jallcom.2006.07.109,"{""Ag"": 4.0, ""Al"": 14.0, ""Cu"": 20.0, ""La"": 62.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-64,Ag-Al-Cu-Zr,10.1557/jmr.2009.0344,"{""Ag"": 4.0, ""Al"": 4.0, ""Cu"": 47.0, ""Zr"": 45.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-65,Ag-Al-Cu-Zr,10.1557/jmr.2009.0344,"{""Ag"": 4.0, ""Al"": 4.0, ""Cu"": 48.0, ""Zr"": 44.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-66,Ag-Al-Cu-Zr,10.1557/jmr.2009.0344,"{""Ag"": 4.0, ""Al"": 4.0, ""Cu"": 49.0, ""Zr"": 43.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-67,Ag-Al-Cu-Zr,10.1557/jmr.2009.0344,"{""Ag"": 4.0, ""Al"": 6.0, ""Cu"": 48.0, ""Zr"": 42.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-68,Ag-Cu-P-Pd-Si,10.1016/j.jnoncrysol.2006.09.025,"{""Ag"": 4.0, ""Cu"": 2.0, ""P"": 5.0, ""Pd"": 79.0, ""Si"": 10.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-69,Ag-Cu-Zr,10.1016/j.msea.2007.02.001,"{""Ag"": 4.0, ""Cu"": 48.0, ""Zr"": 48.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-70,Ag-Gd-Mg-Ni,10.1016/j.intermet.2010.11.029,"{""Ag"": 4.0, ""Gd"": 10.0, ""Mg"": 71.0, ""Ni"": 15.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-71,Ag-Al-Cu-Zr,10.1016/j.actamat.2007.12.030,"{""Ag"": 4.6, ""Al"": 7.0, ""Cu"": 41.4, ""Zr"": 47.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-72,Ag-Ca-Cu-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 46.15, ""Ca"": 22.98, ""Cu"": 7.69, ""Mg"": 23.18}",3,3,True,,,excluded_unknown_geometry,True
+D06-73,Ag-Ca-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 46.2, ""Ca"": 30.7, ""Mg"": 23.1}",1,1,True,,,excluded_unknown_geometry,True
+D06-74,Ag-Ca-Cu-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 46.29, ""Ca"": 30.56, ""Cu"": 7.72, ""Mg"": 15.43}",1,1,True,,,excluded_unknown_geometry,True
+D06-75,Ag-Ca-Cu-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 46.425357464254, ""Ca"": 28.597140285971, ""Cu"": 7.149285071493, ""Mg"": 17.828217178282}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-76,Ag-Al-Cu-La,10.1016/j.mseb.2007.09.002,"{""Ag"": 5.0, ""Al"": 10.0, ""Cu"": 20.0, ""La"": 65.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-77,Ag-Al-Co-Cu-La,10.1016/j.mseb.2007.09.002,"{""Ag"": 5.0, ""Al"": 12.5, ""Co"": 2.5, ""Cu"": 17.5, ""La"": 62.5}",8,8,True,,,excluded_unknown_geometry,True
+D06-78,Ag-Al-Co-Cu-La-Ni,10.1038/ncomms10313,"{""Ag"": 5.0, ""Al"": 12.5, ""Co"": 5.0, ""Cu"": 10.0, ""La"": 62.5, ""Ni"": 5.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-79,Ag-Al-Co-Cu-La,10.1016/j.mseb.2007.09.002,"{""Ag"": 5.0, ""Al"": 12.5, ""Co"": 5.0, ""Cu"": 15.0, ""La"": 62.5}",9,9,True,,,excluded_unknown_geometry,True
+D06-80,Ag-Al-Cu-Fe-La,10.1016/j.mseb.2007.09.002,"{""Ag"": 5.0, ""Al"": 12.5, ""Cu"": 15.0, ""Fe"": 5.0, ""La"": 62.5}",6,6,True,,,excluded_unknown_geometry,True
+D06-81,Ag-Al-Cu-La-Ni,10.1038/ncomms10313,"{""Ag"": 5.0, ""Al"": 12.5, ""Cu"": 15.0, ""La"": 62.5, ""Ni"": 5.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-82,Ag-Al-Cu-Fe-La,10.1016/j.mseb.2007.09.002,"{""Ag"": 5.0, ""Al"": 12.5, ""Cu"": 17.5, ""Fe"": 2.5, ""La"": 62.5}",7,7,True,,,excluded_unknown_geometry,True
+D06-83,Ag-Al-Cu-La,10.2320/matertrans.48.68,"{""Ag"": 5.0, ""Al"": 12.5, ""Cu"": 20.0, ""La"": 62.5}",6,6,True,,,excluded_unknown_geometry,True
+D06-84,Ag-Al-Cu-La,10.1016/j.jallcom.2006.07.109,"{""Ag"": 5.0, ""Al"": 14.0, ""Cu"": 19.0, ""La"": 62.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-85,Ag-Al-Cu-La,10.2320/matertrans.48.68,"{""Ag"": 5.0, ""Al"": 15.0, ""Cu"": 20.0, ""La"": 60.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-86,Ag-Al-Co-Cu-Zr,10.1016/j.jallcom.2011.01.078,"{""Ag"": 5.0, ""Al"": 19.0, ""Co"": 19.0, ""Cu"": 4.75, ""Zr"": 52.25}",16,16,True,,,excluded_unknown_geometry,True
+D06-87,Ag-Al-Cu-La,10.2320/matertrans.48.68,"{""Ag"": 5.0, ""Al"": 20.0, ""Cu"": 20.0, ""La"": 55.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-88,Ag-Al-Cu-La,10.1016/j.mseb.2007.09.002,"{""Ag"": 5.0, ""Al"": 25.0, ""Cu"": 15.0, ""La"": 55.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-89,Ag-Al-Ca-Mg,10.1063/1.1637940,"{""Ag"": 5.0, ""Al"": 27.5, ""Ca"": 57.5, ""Mg"": 10.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-90,Ag-Al-Ca-Mg,10.1063/1.1637940,"{""Ag"": 5.0, ""Al"": 28.5, ""Ca"": 56.5, ""Mg"": 10.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-91,Ag-Al-Ca-Mg,10.1063/1.1637940,"{""Ag"": 5.0, ""Al"": 29.5, ""Ca"": 55.5, ""Mg"": 10.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-92,Ag-Al-Ca,10.1063/1.1637940,"{""Ag"": 5.0, ""Al"": 32.0, ""Ca"": 63.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-93,Ag-Al-Cu-Zr,10.1016/j.mseb.2007.09.064,"{""Ag"": 5.0, ""Al"": 5.0, ""Cu"": 45.0, ""Zr"": 45.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-94,Ag-Al-Cu-Zr,10.1016/j.jallcom.2006.06.088,"{""Ag"": 5.0, ""Al"": 7.0, ""Cu"": 40.0, ""Zr"": 48.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-95,Ag-Al-Cu-Fe-Zr,10.1016/j.jallcom.2009.08.030,"{""Ag"": 5.0, ""Al"": 9.5, ""Cu"": 21.85, ""Fe"": 4.75, ""Zr"": 58.9}",5,5,True,,,excluded_unknown_geometry,True
+D06-96,Ag-Au-Cu-Si,10.1016/j.stam.2003.09.003,"{""Ag"": 5.0, ""Au"": 46.0, ""Cu"": 29.0, ""Si"": 20.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-97,Ag-Cu-Gd-Mg-Pd,10.1016/j.jallcom.2008.07.087,"{""Ag"": 5.0, ""Cu"": 15.0, ""Gd"": 10.0, ""Mg"": 65.0, ""Pd"": 5.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-98,Ag-Cu-Gd-Mg,10.1557/jmr.2005.0314,"{""Ag"": 5.0, ""Cu"": 20.0, ""Gd"": 10.0, ""Mg"": 65.0}",11,11,True,,,excluded_unknown_geometry,True
+D06-99,Ag-Cu-Mg-Tb,10.1016/j.intermet.2008.08.011,"{""Ag"": 5.0, ""Cu"": 20.0, ""Mg"": 65.0, ""Tb"": 10.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-100,Ag-Cu-Zr,10.1016/j.scriptamat.2007.10.001,"{""Ag"": 5.0, ""Cu"": 45.0, ""Zr"": 50.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-101,Ag-Cu-Ti-Zr,10.1016/j.scriptamat.2006.01.023,"{""Ag"": 5.0, ""Cu"": 55.0, ""Ti"": 10.0, ""Zr"": 30.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-102,Ag-Cu-Gd-Mg-Ni-Zn,10.1016/j.msea.2006.03.142,"{""Ag"": 5.0, ""Cu"": 7.5, ""Gd"": 10.0, ""Mg"": 65.0, ""Ni"": 7.5, ""Zn"": 5.0}",11,11,True,,,excluded_unknown_geometry,True
+D06-103,Ag-Cu-Gd-Mg-Ni-Y-Zn,10.1016/j.msea.2006.03.142,"{""Ag"": 5.0, ""Cu"": 7.5, ""Gd"": 2.5, ""Mg"": 65.0, ""Ni"": 7.5, ""Y"": 7.5, ""Zn"": 5.0}",9.5,9.5,True,,,excluded_unknown_geometry,True
+D06-104,Ag-Cu-Gd-Mg-Ni-Y-Zn,10.1016/j.msea.2006.03.142,"{""Ag"": 5.0, ""Cu"": 7.5, ""Gd"": 5.0, ""Mg"": 65.0, ""Ni"": 7.5, ""Y"": 5.0, ""Zn"": 5.0}",14,14,True,,,excluded_unknown_geometry,True
+D06-105,Ag-Cu-Gd-Mg-Ni-Y-Zn,10.1016/j.msea.2006.03.142,"{""Ag"": 5.0, ""Cu"": 7.5, ""Gd"": 7.5, ""Mg"": 65.0, ""Ni"": 7.5, ""Y"": 2.5, ""Zn"": 5.0}",13,13,True,,,excluded_unknown_geometry,True
+D06-106,Ag-Cu-Mg-Ni-Y-Zn,10.1016/j.msea.2006.03.142,"{""Ag"": 5.0, ""Cu"": 7.5, ""Mg"": 65.0, ""Ni"": 7.5, ""Y"": 10.0, ""Zn"": 5.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-107,Ag-Gd-Mg-Ni,10.1016/j.intermet.2010.11.029,"{""Ag"": 5.0, ""Gd"": 10.0, ""Mg"": 70.0, ""Ni"": 15.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-108,Ag-Au-Cu-Pd-Si,10.1016/j.jallcom.2008.07.087,"{""Ag"": 5.5, ""Au"": 49.0, ""Cu"": 26.9, ""Pd"": 2.3, ""Si"": 16.3}",5,5,True,,,excluded_unknown_geometry,True
+D06-109,Ag-Ca-Cu-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 50.0, ""Ca"": 30.8, ""Cu"": 7.7, ""Mg"": 11.5}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-110,Ag-Ca-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 53.8, ""Ca"": 23.1, ""Mg"": 23.1}",1,1,True,,,excluded_unknown_geometry,True
+D06-111,Ag-Ca-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 53.8, ""Ca"": 30.8, ""Mg"": 15.4}",1,1,True,,,excluded_unknown_geometry,True
+D06-112,Ag-Al-Cu-La,10.1016/j.jallcom.2006.07.109,"{""Ag"": 6.0, ""Al"": 14.0, ""Cu"": 18.0, ""La"": 62.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-113,Ag-Al-Cu-Zr,10.1016/j.mseb.2007.09.064,"{""Ag"": 6.0, ""Al"": 6.0, ""Cu"": 44.0, ""Zr"": 44.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-114,Ag-Be-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Ag"": 6.0, ""Be"": 23.0, ""Cu"": 9.0, ""Ni"": 10.0, ""Ti"": 24.0, ""Zr"": 28.0}",14,14,True,,,excluded_unknown_geometry,True
+D06-115,Ag-Be-Cu-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Ag"": 6.0, ""Be"": 26.0, ""Cu"": 10.0, ""Ti"": 27.0, ""Zr"": 31.0}",14,14,True,,,excluded_unknown_geometry,True
+D06-116,Ag-Cu-Ti-Zr,10.1016/j.scriptamat.2005.11.077,"{""Ag"": 6.0, ""Cu"": 54.0, ""Ti"": 7.0, ""Zr"": 33.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-117,Ag-Gd-Mg-Ni,10.1016/j.intermet.2010.11.029,"{""Ag"": 6.0, ""Gd"": 10.0, ""Mg"": 69.0, ""Ni"": 15.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-118,Ag-Cu-Gd-Mg,10.1038/ncomms10313,"{""Ag"": 6.6, ""Cu"": 23.0, ""Gd"": 11.0, ""Mg"": 59.4}",34,34,True,,,excluded_unknown_geometry,True
+D06-119,Ag-Ca-Mg,10.1016/j.jallcom.2011.10.097,"{""Ag"": 61.5, ""Ca"": 23.1, ""Mg"": 15.4}",1,1,True,,,excluded_unknown_geometry,True
+D06-120,Ag-Al-Cu-La,10.1016/j.jallcom.2006.07.109,"{""Ag"": 7.0, ""Al"": 14.0, ""Cu"": 17.0, ""La"": 62.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-121,Ag-Al-Co-Cu-Zr,10.1016/j.jallcom.2011.01.078,"{""Ag"": 7.0, ""Al"": 18.6, ""Co"": 18.6, ""Cu"": 4.65, ""Zr"": 51.15}",14,14,True,,,excluded_unknown_geometry,True
+D06-122,Ag-Al-Cu-Zr,10.1016/j.mseb.2007.09.064,"{""Ag"": 7.0, ""Al"": 3.0, ""Cu"": 45.0, ""Zr"": 45.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-123,Ag-Al-Cu-Zr,10.1016/j.msea.2006.07.141,"{""Ag"": 7.0, ""Al"": 7.0, ""Cu"": 43.0, ""Zr"": 43.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-124,Ag-Al-Cu-Fe-Zr,10.1016/j.jallcom.2009.08.030,"{""Ag"": 7.0, ""Al"": 9.3, ""Cu"": 21.39, ""Fe"": 4.65, ""Zr"": 57.66}",4,4,True,,,excluded_unknown_geometry,True
+D06-125,Ag-Cu-Mg-Y,10.1557/jmr.2006.0294,"{""Ag"": 7.0, ""Cu"": 28.0, ""Mg"": 54.0, ""Y"": 11.0}",16,16,True,,,excluded_unknown_geometry,True
+D06-126,Ag-Cu-In-Zr,10.1016/j.scriptamat.2007.10.001,"{""Ag"": 7.0, ""Cu"": 43.0, ""In"": 7.0, ""Zr"": 43.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-127,Ag-Cu-Ti-Zr,10.1016/j.scriptamat.2007.10.001,"{""Ag"": 7.0, ""Cu"": 43.0, ""Ti"": 10.0, ""Zr"": 40.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-128,Ag-Cu-Ti-Zr,10.1016/j.scriptamat.2007.10.001,"{""Ag"": 7.0, ""Cu"": 43.0, ""Ti"": 7.0, ""Zr"": 43.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-129,Ag-Cu-Zr,10.1016/j.scriptamat.2007.10.001,"{""Ag"": 7.0, ""Cu"": 43.0, ""Zr"": 50.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-130,Ag-Cu-Zr,10.1016/j.scriptamat.2007.10.001,"{""Ag"": 7.0, ""Cu"": 57.0, ""Zr"": 36.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-131,Ag-Gd-Mg-Ni,10.1016/j.intermet.2010.11.029,"{""Ag"": 7.0, ""Gd"": 10.0, ""Mg"": 68.0, ""Ni"": 15.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-132,Ag-Al-Cu-La,10.2320/matertrans.48.68,"{""Ag"": 7.5, ""Al"": 17.5, ""Cu"": 20.0, ""La"": 55.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-133,Ag-Cu-Mg-Tb,10.1016/j.intermet.2008.08.011,"{""Ag"": 7.5, ""Cu"": 17.5, ""Mg"": 65.0, ""Tb"": 10.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-134,Ag-Al-Cu-Zr,10.1016/j.actamat.2007.12.030,"{""Ag"": 7.6, ""Al"": 9.0, ""Cu"": 30.4, ""Zr"": 53.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-135,Ag-Al-Cu-La,10.1016/j.jallcom.2006.07.109,"{""Ag"": 8.0, ""Al"": 14.0, ""Cu"": 16.0, ""La"": 62.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-136,Ag-Al-Cu-Zr,10.1016/j.jallcom.2006.06.088,"{""Ag"": 8.0, ""Al"": 7.0, ""Cu"": 37.0, ""Zr"": 48.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-137,Ag-Al-Au-Cu-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Au"": 2.0, ""Cu"": 36.0, ""Zr"": 46.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-138,Ag-Al-Au-Cu-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Au"": 4.0, ""Cu"": 36.0, ""Zr"": 44.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-139,Ag-Al-Au-Cu-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Au"": 6.0, ""Cu"": 36.0, ""Zr"": 42.0}",15,15,True,,,excluded_unknown_geometry,True
+D06-140,Ag-Al-Cu-Pd-Zr,10.2320/matertrans.mf200620,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 34.0, ""Pd"": 2.0, ""Zr"": 48.0}",30,30,True,,,excluded_unknown_geometry,True
+D06-141,Ag-Al-Cu-Zr,10.1016/j.mseb.2007.09.064,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 34.0, ""Zr"": 50.0}",15,15,True,,,excluded_unknown_geometry,True
+D06-142,Ag-Al-Cu-Fe-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Fe"": 2.0, ""Zr"": 46.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-143,Ag-Al-Cu-Fe-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Fe"": 4.0, ""Zr"": 44.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-144,Ag-Al-Cu-Fe-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Fe"": 6.0, ""Zr"": 42.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-145,Ag-Al-Cu-Hf-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Hf"": 2.0, ""Zr"": 46.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-146,Ag-Al-Cu-Hf-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Hf"": 4.0, ""Zr"": 44.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-147,Ag-Al-Cu-Nb-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Nb"": 2.0, ""Zr"": 46.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-148,Ag-Al-Cu-Nb-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Nb"": 4.0, ""Zr"": 44.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-149,Ag-Al-Cu-Ni-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Ni"": 2.0, ""Zr"": 46.0}",25,25,True,,,excluded_unknown_geometry,True
+D06-150,Ag-Al-Cu-Ni-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Ni"": 4.0, ""Zr"": 44.0}",30,30,True,,,excluded_unknown_geometry,True
+D06-151,Ag-Al-Cu-Ni-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Ni"": 6.0, ""Zr"": 42.0}",25,25,True,,,excluded_unknown_geometry,True
+D06-152,Ag-Al-Cu-Pd-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Pd"": 2.0, ""Zr"": 46.0}",30,30,True,,,excluded_unknown_geometry,True
+D06-153,Ag-Al-Cu-Pd-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Pd"": 4.0, ""Zr"": 44.0}",25,25,True,,,excluded_unknown_geometry,True
+D06-154,Ag-Al-Cu-Pd-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Pd"": 6.0, ""Zr"": 42.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-155,Ag-Al-Cu-Ti-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Ti"": 2.0, ""Zr"": 46.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-156,Ag-Al-Cu-Ti-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Ti"": 4.0, ""Zr"": 44.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-157,Ag-Al-Cu-Ti-Zr,10.1016/j.jallcom.2010.02.052,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Ti"": 6.0, ""Zr"": 42.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-158,Ag-Al-Cu-Zr,10.1002/adem.200800130,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 36.0, ""Zr"": 48.0}",25,25,True,,,excluded_unknown_geometry,True
+D06-159,Ag-Al-Cu-Zr,10.1002/adem.200800130,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 38.0, ""Zr"": 46.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-160,Ag-Al-Cu-Zr,10.1016/j.mseb.2007.09.064,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 40.0, ""Zr"": 44.0}",15,15,True,,,excluded_unknown_geometry,True
+D06-161,Ag-Al-Cu-Zr,10.1557/jmr.2008.0183,"{""Ag"": 8.0, ""Al"": 8.0, ""Cu"": 42.0, ""Zr"": 42.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-162,Ag-Al-Cu-Zr,10.1016/j.actamat.2007.12.030,"{""Ag"": 8.0, ""Al"": 9.0, ""Cu"": 32.0, ""Zr"": 51.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-163,Ag-Cu-Zr,10.1016/j.msea.2007.02.001,"{""Ag"": 8.0, ""Cu"": 46.0, ""Zr"": 46.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-164,Ag-Al-Be-Cu-Zr,10.1016/j.jallcom.2011.02.107,"{""Ag"": 8.36, ""Al"": 8.0, ""Be"": 10.0, ""Cu"": 27.64, ""Zr"": 46.0}",35,35,True,,,excluded_unknown_geometry,True
+D06-165,Ag-Al-Cu-Zr,10.1016/j.actamat.2007.12.030,"{""Ag"": 8.4, ""Al"": 8.0, ""Cu"": 33.6, ""Zr"": 50.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-166,Ag-Al-Cu-Zr,10.1007/s10973-018-7050-0,"{""Ag"": 8.7, ""Al"": 8.7, ""Cu"": 41.3, ""Zr"": 41.3}",20,20,True,,,excluded_unknown_geometry,True
+D06-167,Ag-Cu-Er-Mg,10.1016/j.msea.2008.10.008,"{""Ag"": 8.7, ""Cu"": 20.3, ""Er"": 10.0, ""Mg"": 61.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-168,Ag-Al-Cu-Zr,10.1016/j.actamat.2007.12.030,"{""Ag"": 8.8, ""Al"": 8.0, ""Cu"": 35.2, ""Zr"": 48.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-169,Ag-Al-Cu-Zr,10.1016/j.actamat.2007.12.030,"{""Ag"": 9.6, ""Al"": 7.0, ""Cu"": 38.4, ""Zr"": 45.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-170,Ag-Cu-Er-Mg,10.1016/j.msea.2008.10.008,"{""Ag"": 9.83, ""Cu"": 19.67, ""Er"": 10.0, ""Mg"": 60.5}",11,11,True,,,excluded_unknown_geometry,True
+D06-171,Al-B-Co-Fe-Mo-Y-Zr,10.1016/j.jallcom.2008.07.087,"{""Al"": 1.0, ""B"": 15.0, ""Co"": 6.0, ""Fe"": 61.0, ""Mo"": 7.0, ""Y"": 2.0, ""Zr"": 8.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-172,Al-Cu-Hf-Ti,10.1002/adem0.200700048,"{""Al"": 1.0, ""Cu"": 54.0, ""Hf"": 25.0, ""Ti"": 20.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-173,Al-B-Ce-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""B"": 2.0, ""Ce"": 68.0, ""Cu"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-174,Al-Bi-Ce-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Bi"": 2.0, ""Ce"": 70.0, ""Cu"": 18.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-175,Al-C-Ce-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""C"": 2.0, ""Ce"": 68.0, ""Cu"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-176,Al-Ca-Cu-Mg,10.1007/s11661-007-9255-x,"{""Al"": 10.0, ""Ca"": 50.0, ""Cu"": 20.0, ""Mg"": 20.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-177,Al-Ca-Mg-Zn,10.1007/s11661-007-9255-x,"{""Al"": 10.0, ""Ca"": 55.0, ""Mg"": 20.0, ""Zn"": 15.0}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-178,Al-Ca-Cu-Mg,10.1007/s11661-007-9255-x,"{""Al"": 10.0, ""Ca"": 60.0, ""Cu"": 10.0, ""Mg"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-179,Al-Ca-Mg-Zn,10.1007/s11661-007-9255-x,"{""Al"": 10.0, ""Ca"": 60.0, ""Mg"": 20.0, ""Zn"": 10.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-180,Al-Ca-Mg,10.2320/matertrans.mj200731,"{""Al"": 10.0, ""Ca"": 75.0, ""Mg"": 15.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-181,Al-Ce-Co-La,10.1007/s10973-018-7050-0,"{""Al"": 10.0, ""Ce"": 13.0, ""Co"": 25.0, ""La"": 52.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-182,Al-Ce-Co-La,10.1007/s10973-018-7050-0,"{""Al"": 10.0, ""Ce"": 19.5, ""Co"": 25.0, ""La"": 45.5}",25,25,True,,,excluded_unknown_geometry,True
+D06-183,Al-Ce-Co-La,10.1007/s10973-018-7050-0,"{""Al"": 10.0, ""Ce"": 26.0, ""Co"": 25.0, ""La"": 39.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-184,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 10.0, ""Ce"": 27.5, ""Co"": 35.0, ""La"": 27.5}",3,3,True,,,excluded_unknown_geometry,True
+D06-185,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 10.0, ""Ce"": 27.5, ""Cu"": 35.0, ""La"": 27.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-186,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 10.0, ""Ce"": 30.0, ""Co"": 30.0, ""La"": 30.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-187,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 10.0, ""Ce"": 30.0, ""Cu"": 30.0, ""La"": 30.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-188,Al-Ce-Co-La,10.1007/s10973-018-7050-0,"{""Al"": 10.0, ""Ce"": 32.5, ""Co"": 25.0, ""La"": 32.5}",15,15,True,,,excluded_unknown_geometry,False
+D06-189,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 10.0, ""Ce"": 32.5, ""Co"": 25.0, ""La"": 32.5}",12,12,True,,,excluded_unknown_geometry,False
+D06-190,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 10.0, ""Ce"": 32.5, ""Cu"": 25.0, ""La"": 32.5}",8,8,True,,,excluded_unknown_geometry,True
+D06-191,Al-Ce-Co-La,10.1142/s0217979209060749,"{""Al"": 10.0, ""Ce"": 35.0, ""Co"": 20.0, ""La"": 35.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-192,Al-Ce-Cu-La,10.1016/j.actamat.2007.02.026,"{""Al"": 10.0, ""Ce"": 35.0, ""Cu"": 20.0, ""La"": 35.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-193,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 10.0, ""Ce"": 37.5, ""Cu"": 15.0, ""La"": 37.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-194,Al-Ce-Co-La,10.1007/s10973-018-7050-0,"{""Al"": 10.0, ""Ce"": 39.0, ""Co"": 25.0, ""La"": 26.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-195,Al-Ce-Co-La,10.1007/s10973-018-7050-0,"{""Al"": 10.0, ""Ce"": 45.5, ""Co"": 25.0, ""La"": 19.5}",9,9,True,,,excluded_unknown_geometry,True
+D06-196,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 10.0, ""Ce"": 52.0, ""Co"": 25.0, ""La"": 13.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-197,Al-Ce-Cu-Fe,10.2320/matertrans.46.2541,"{""Al"": 10.0, ""Ce"": 57.6, ""Cu"": 22.4, ""Fe"": 10.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-198,Al-Ce-Cu-Zn,10.2320/matertrans.47.2599,"{""Al"": 10.0, ""Ce"": 57.6, ""Cu"": 22.4, ""Zn"": 10.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-199,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 10.0, ""Ce"": 58.5, ""Co"": 25.0, ""La"": 6.5}",4,4,True,,,excluded_unknown_geometry,True
+D06-200,Al-Ce-Cu-Fe,10.2320/matertrans.46.2541,"{""Al"": 10.0, ""Ce"": 59.4, ""Cu"": 23.1, ""Fe"": 7.5}",8,8,True,,,excluded_unknown_geometry,True
+D06-201,Al-Ce-Cu-Zn,10.2320/matertrans.47.2599,"{""Al"": 10.0, ""Ce"": 59.4, ""Cu"": 23.1, ""Zn"": 7.5}",6,6,True,,,excluded_unknown_geometry,True
+D06-202,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 10.0, ""Ce"": 6.5, ""Co"": 25.0, ""La"": 58.5}",6,6,True,,,excluded_unknown_geometry,True
+D06-203,Al-Ce-Cu-Ni,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 60.0, ""Cu"": 20.0, ""Ni"": 10.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-204,Al-Ce-Cu-Fe,10.2320/matertrans.46.2541,"{""Al"": 10.0, ""Ce"": 61.2, ""Cu"": 23.8, ""Fe"": 5.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-205,Al-Ce-Cu-Zn,10.2320/matertrans.47.2599,"{""Al"": 10.0, ""Ce"": 61.2, ""Cu"": 23.8, ""Zn"": 5.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-206,Al-Ce-Cu-Zn,10.2320/matertrans.47.2599,"{""Al"": 10.0, ""Ce"": 63.0, ""Cu"": 24.5, ""Zn"": 2.5}",5,5,True,,,excluded_unknown_geometry,True
+D06-207,Al-Ce-Cu,10.2320/matertrans.46.1857,"{""Al"": 10.0, ""Ce"": 64.8, ""Cu"": 25.2}",5,5,True,,,excluded_unknown_geometry,True
+D06-208,Al-Ce-Co,10.1016/j.jallcom.2008.07.224,"{""Al"": 10.0, ""Ce"": 65.0, ""Co"": 25.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-209,Al-Ce-Co-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 65.0, ""Co"": 5.0, ""Cu"": 20.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-210,Al-Ce-Cu-Nb,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 67.0, ""Cu"": 20.0, ""Nb"": 3.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-211,Al-Ce-Co-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 68.0, ""Co"": 2.0, ""Cu"": 20.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-212,Al-Ce-Cu-Fe,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 68.0, ""Cu"": 20.0, ""Fe"": 2.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-213,Al-Ce-Cu-Nb,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 68.0, ""Cu"": 20.0, ""Nb"": 2.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-214,Al-Ce-Cu-Ni,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 68.0, ""Cu"": 20.0, ""Ni"": 2.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-215,Al-Ce-Cu-Si,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 68.0, ""Cu"": 20.0, ""Si"": 2.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-216,Al-Ce-Co-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 69.0, ""Co"": 1.0, ""Cu"": 20.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-217,Al-Ce-Cu-Nb,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 69.0, ""Cu"": 20.0, ""Nb"": 1.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-218,Al-Ce-Co-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 69.5, ""Co"": 0.5, ""Cu"": 20.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-219,Al-Ce-Co-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 69.8, ""Co"": 0.2, ""Cu"": 20.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-220,Al-Ce-Cu-Zn,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 70.0, ""Cu"": 17.0, ""Zn"": 3.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-221,Al-Ce-Cu-Zn,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 70.0, ""Cu"": 18.0, ""Zn"": 2.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-222,Al-Ce-Cu-Zn,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 70.0, ""Cu"": 19.0, ""Zn"": 1.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-223,Al-Ce-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 70.0, ""Cu"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-224,Al-Ce-Ni,10.1016/j.actamat.2006.02.044,"{""Al"": 10.0, ""Ce"": 70.0, ""Ni"": 20.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-225,Al-Co-Gd,10.1016/j.msea.2006.12.028,"{""Al"": 10.0, ""Co"": 30.0, ""Gd"": 60.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-226,Al-Cu-Nb-Ni-Zr,10.1038/ncomms10313,"{""Al"": 10.0, ""Cu"": 15.4, ""Nb"": 5.0, ""Ni"": 12.6, ""Zr"": 57.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-227,Al-Cu-Ni-Ti-Zr,10.1038/ncomms10313,"{""Al"": 10.0, ""Cu"": 17.9, ""Ni"": 14.6, ""Ti"": 5.0, ""Zr"": 52.5}",18,18,True,,,excluded_unknown_geometry,True
+D06-228,Al-Cu-Fe-Zr,10.1016/j.scriptamat.2009.03.056,"{""Al"": 10.0, ""Cu"": 20.0, ""Fe"": 10.0, ""Zr"": 60.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-229,Al-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2008.07.087,"{""Al"": 10.0, ""Cu"": 20.0, ""Ni"": 8.0, ""Ti"": 5.0, ""Zr"": 57.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-230,Al-Cu-Fe-Zr,10.1016/j.scriptamat.2009.03.056,"{""Al"": 10.0, ""Cu"": 22.5, ""Fe"": 7.5, ""Zr"": 60.0}",15,15,True,,,excluded_unknown_geometry,True
+D06-231,Al-Cu-Fe-Zr,10.1016/j.jallcom.2009.08.030,"{""Al"": 10.0, ""Cu"": 23.0, ""Fe"": 5.0, ""Zr"": 62.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-232,Al-Cu-Fe-Zr,10.1016/j.scriptamat.2009.03.056,"{""Al"": 10.0, ""Cu"": 25.0, ""Fe"": 5.0, ""Zr"": 60.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-233,Al-Cu-Fe-Zr,10.1016/j.scriptamat.2009.03.056,"{""Al"": 10.0, ""Cu"": 27.5, ""Fe"": 2.5, ""Zr"": 60.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-234,Al-Cu-Ni-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 10.0, ""Cu"": 30.0, ""Ni"": 5.0, ""Zr"": 55.0}",5.2000000000000002,5.2000000000000002,False,,,excluded_unknown_geometry,False
+D06-235,Al-Cu-Zr,10.1016/j.scriptamat.2009.03.056,"{""Al"": 10.0, ""Cu"": 30.0, ""Zr"": 60.0}",8,8,False,,,excluded_unknown_geometry,False
+D06-236,Al-Cu-Ti-Zr,10.1016/j.jallcom.2008.07.087,"{""Al"": 10.0, ""Cu"": 38.0, ""Ti"": 2.0, ""Zr"": 50.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-237,Al-Cu-Zr,10.1038/ncomms10313,"{""Al"": 10.0, ""Cu"": 40.0, ""Zr"": 50.0}",22,22,False,,,excluded_unknown_geometry,False
+D06-238,Al-Cu-Zr,10.1016/j.jnoncrysol.2005.03.012,"{""Al"": 10.0, ""Cu"": 45.0, ""Zr"": 45.0}",3,3,False,,,excluded_unknown_geometry,False
+D06-239,Al-Fe-Mn-Pr,10.1016/j.jallcom.2005.12.081,"{""Al"": 10.0, ""Fe"": 25.0, ""Mn"": 5.0, ""Pr"": 60.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-240,Al-Fe-Pr,10.1016/j.jallcom.2005.12.081,"{""Al"": 10.0, ""Fe"": 30.0, ""Pr"": 60.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-241,Al-Fe-Y,10.1016/j.jallcom.2008.07.087,"{""Al"": 10.0, ""Fe"": 30.0, ""Y"": 60.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-242,Al-Ni-Ti-Zr,10.1016/j.matlet.2006.08.017,"{""Al"": 10.0, ""Ni"": 45.0, ""Ti"": 20.0, ""Zr"": 25.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-243,Al-Cu-Ni-Zr,10.1016/j.jallcom.2008.01.016,"{""Al"": 10.1, ""Cu"": 11.7, ""Ni"": 14.2, ""Zr"": 64.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-244,Al-Cu-Nb-Ni-Zr,10.1038/ncomms10313,"{""Al"": 10.3, ""Cu"": 15.6, ""Nb"": 2.8, ""Ni"": 12.8, ""Zr"": 58.5}",32,32,True,,,excluded_unknown_geometry,True
+D06-245,Al-Cu-La-Mg,10.1016/j.jallcom.2010.03.102,"{""Al"": 10.5, ""Cu"": 24.0, ""La"": 62.0, ""Mg"": 3.5}",10,10,True,,,excluded_unknown_geometry,True
+D06-246,Al-Cu-Ni-Zr,10.1063/1.2899633,"{""Al"": 10.7, ""Cu"": 10.7, ""Ni"": 15.1, ""Zr"": 63.5}",6,6,True,,,excluded_unknown_geometry,True
+D06-247,Al-Cu-Ni-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 10.7, ""Cu"": 13.65, ""Ni"": 14.15, ""Zr"": 61.5}",5.5,5.5,False,,,excluded_unknown_geometry,False
+D06-248,Al-Cu-La-Mg,10.1016/j.jallcom.2010.03.102,"{""Al"": 10.8, ""Cu"": 24.0, ""La"": 62.0, ""Mg"": 3.2}",10,10,True,,,excluded_unknown_geometry,True
+D06-249,Al-Ca-Cu-Mg,10.1007/s11661-007-9255-x,"{""Al"": 11.0, ""Ca"": 60.0, ""Cu"": 20.0, ""Mg"": 9.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-250,Al-Cu-Y-Zr,10.1179/174328408x287691,"{""Al"": 11.0, ""Cu"": 43.0, ""Y"": 4.6, ""Zr"": 41.4}",12,12,True,,,excluded_unknown_geometry,True
+D06-251,Al-Cu-Ni-Zr,10.1063/1.2899633,"{""Al"": 11.4, ""Cu"": 9.3, ""Ni"": 16.3, ""Zr"": 63.0}",6.5,6.5,True,,,excluded_unknown_geometry,True
+D06-252,Al-Cu-Hf-Ni,10.1016/j.intermet.2007.12.016,"{""Al"": 12.0, ""Cu"": 27.75, ""Hf"": 51.0, ""Ni"": 9.25}",8,8,True,,,excluded_unknown_geometry,True
+D06-253,Al-Cu-Ni-Zr,10.1016/j.jallcom.2008.01.016,"{""Al"": 12.1, ""Cu"": 7.95, ""Ni"": 17.45, ""Zr"": 62.5}",7.5,7.5,True,,,excluded_unknown_geometry,True
+D06-254,Al-Cu-Ni-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 12.3, ""Cu"": 28.0, ""Ni"": 9.0, ""Zr"": 50.7}",7,7,False,,,excluded_unknown_geometry,False
+D06-255,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 12.4, ""Cu"": 8.8, ""La"": 70.0, ""Ni"": 8.8}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-256,Al-Cu-Hf-Ni,10.1016/j.intermet.2007.12.016,"{""Al"": 13.0, ""Cu"": 29.25, ""Hf"": 48.0, ""Ni"": 9.75}",10,10,True,,,excluded_unknown_geometry,True
+D06-257,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 13.2, ""Cu"": 9.4, ""La"": 68.0, ""Ni"": 9.4}",1,1,True,,,excluded_unknown_geometry,True
+D06-258,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 14.0, ""Cu"": 10.0, ""La"": 66.0, ""Ni"": 10.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-259,Al-Cu-La-Ni,10.1016/j.jallcom.2006.07.007,"{""Al"": 14.0, ""Cu"": 12.0, ""La"": 62.0, ""Ni"": 12.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-260,Al-Cu-Ni-Y-Zr,10.1016/s0022-3093(02)01876-8,"{""Al"": 14.0, ""Cu"": 19.0, ""Ni"": 10.0, ""Y"": 4.0, ""Zr"": 53.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-261,Al-Cu-La,10.1016/j.msea.2006.06.053,"{""Al"": 14.0, ""Cu"": 20.0, ""La"": 66.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-262,Al-Cu-La,10.1016/j.jallcom.2006.07.109,"{""Al"": 14.0, ""Cu"": 24.0, ""La"": 62.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-263,Al-Cu-Hf-Ni,10.1016/j.intermet.2007.12.016,"{""Al"": 14.0, ""Cu"": 29.25, ""Hf"": 47.0, ""Ni"": 9.75}",10,10,True,,,excluded_unknown_geometry,True
+D06-264,Al-Cu-Ni-Zr,10.1016/j.actamat.2008.11.007,"{""Al"": 14.3, ""Cu"": 23.3, ""Ni"": 10.5, ""Zr"": 51.9}",10,10,True,,,excluded_unknown_geometry,True
+D06-265,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 14.6, ""Cu"": 10.4, ""La"": 64.6, ""Ni"": 10.4}",5,5,True,,,excluded_unknown_geometry,True
+D06-266,Al-Ca-Mg-Zn,10.1007/s11661-007-9255-x,"{""Al"": 15.0, ""Ca"": 55.0, ""Mg"": 20.0, ""Zn"": 10.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-267,Al-Ca-Mg-Zn,10.1007/s11661-007-9255-x,"{""Al"": 15.0, ""Ca"": 60.0, ""Mg"": 18.0, ""Zn"": 7.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-268,Al-Ca-Mg,10.2320/matertrans.mj200731,"{""Al"": 15.0, ""Ca"": 70.0, ""Mg"": 15.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-269,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 15.0, ""Ce"": 25.0, ""Co"": 35.0, ""La"": 25.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-270,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 15.0, ""Ce"": 25.0, ""Cu"": 35.0, ""La"": 25.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-271,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 15.0, ""Ce"": 27.5, ""Co"": 30.0, ""La"": 27.5}",6,6,True,,,excluded_unknown_geometry,True
+D06-272,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 15.0, ""Ce"": 27.5, ""Cu"": 30.0, ""La"": 27.5}",4,4,True,,,excluded_unknown_geometry,True
+D06-273,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 15.0, ""Ce"": 30.0, ""Co"": 25.0, ""La"": 30.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-274,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 15.0, ""Ce"": 30.0, ""Cu"": 25.0, ""La"": 30.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-275,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 15.0, ""Ce"": 32.5, ""Co"": 20.0, ""La"": 32.5}",12,12,True,,,excluded_unknown_geometry,True
+D06-276,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 15.0, ""Ce"": 32.5, ""Cu"": 20.0, ""La"": 32.5}",4,4,True,,,excluded_unknown_geometry,True
+D06-277,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 15.0, ""Ce"": 35.0, ""Co"": 15.0, ""La"": 35.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-278,Al-Ce-Cu-La,10.1016/j.actamat.2007.02.026,"{""Al"": 15.0, ""Ce"": 35.0, ""Cu"": 15.0, ""La"": 35.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-279,Al-Ce-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 15.0, ""Ce"": 65.0, ""Cu"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-280,Al-Ce-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 15.0, ""Ce"": 70.0, ""Cu"": 15.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-281,Al-Ce-Ni,10.1016/j.actamat.2006.02.044,"{""Al"": 15.0, ""Ce"": 70.0, ""Ni"": 15.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-282,Al-Co-Gd,10.1016/j.msea.2006.12.028,"{""Al"": 15.0, ""Co"": 25.0, ""Gd"": 60.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-283,Al-Cu-Ni-Y-Zr,10.1016/s0022-3093(02)01876-8,"{""Al"": 15.0, ""Cu"": 19.0, ""Ni"": 10.0, ""Y"": 2.0, ""Zr"": 54.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-284,Al-Gd-Ni,10.1016/j.msea.2006.12.028,"{""Al"": 15.0, ""Gd"": 60.0, ""Ni"": 25.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-285,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 15.2, ""Cu"": 10.85, ""La"": 63.1, ""Ni"": 10.85}",10,10,True,,,excluded_unknown_geometry,True
+D06-286,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 15.6, ""Cu"": 11.2, ""La"": 62.0, ""Ni"": 11.2}",11,11,True,,,excluded_unknown_geometry,True
+D06-287,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 15.9, ""Cu"": 11.35, ""La"": 61.4, ""Ni"": 11.35}",10.5,10.5,True,,,excluded_unknown_geometry,True
+D06-288,Al-Ce-Co-Cu-La-Ni,10.1016/j.jallcom.2006.07.007,"{""Al"": 16.0, ""Ce"": 32.0, ""Co"": 10.0, ""Cu"": 5.0, ""La"": 32.0, ""Ni"": 5.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-289,Al-Ce-Co-Cu-La-Ni,10.1016/j.jallcom.2006.07.007,"{""Al"": 16.0, ""Ce"": 32.0, ""Co"": 3.0, ""Cu"": 12.0, ""La"": 32.0, ""Ni"": 5.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-290,Al-Ce-Co-Cu-La-Ni,10.1016/j.jallcom.2006.07.007,"{""Al"": 16.0, ""Ce"": 32.0, ""Co"": 5.0, ""Cu"": 10.0, ""La"": 32.0, ""Ni"": 5.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-291,Al-Ce-Co-Cu-La-Ni,10.1016/j.jallcom.2006.07.007,"{""Al"": 16.0, ""Ce"": 32.0, ""Co"": 8.0, ""Cu"": 7.0, ""La"": 32.0, ""Ni"": 5.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-292,Al-Ce-Cu-La-Ni,10.1016/j.jallcom.2006.07.007,"{""Al"": 16.0, ""Ce"": 32.0, ""Cu"": 15.0, ""La"": 32.0, ""Ni"": 5.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-293,Al-Co-Cu-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 16.0, ""Co"": 21.0, ""Cu"": 7.0, ""Zr"": 56.0}",1,1,False,,,excluded_unknown_geometry,False
+D06-294,Al-Co-Cu-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 16.0, ""Co"": 22.0, ""Cu"": 6.0, ""Zr"": 56.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-295,Al-Co-Cu-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 16.0, ""Co"": 23.0, ""Cu"": 5.0, ""Zr"": 56.0}",1.5,1.5,False,,,excluded_unknown_geometry,False
+D06-296,Al-Co-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 16.0, ""Co"": 26.0, ""Zr"": 58.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-297,Al-Co-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 16.0, ""Co"": 27.0, ""Zr"": 57.0}",5,5,False,,,excluded_unknown_geometry,False
+D06-298,Al-Co-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 16.0, ""Co"": 28.0, ""Zr"": 56.0}",7,7,False,,,excluded_unknown_geometry,False
+D06-299,Al-Co-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 16.0, ""Co"": 29.0, ""Zr"": 55.0}",7,7,False,,,excluded_unknown_geometry,False
+D06-300,Al-Co-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 16.0, ""Co"": 30.0, ""Zr"": 54.0}",6,6,False,,,excluded_unknown_geometry,False
+D06-301,Al-Co-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 16.0, ""Co"": 31.0, ""Zr"": 53.0}",5,5,False,,,excluded_unknown_geometry,False
+D06-302,Al-Co-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 16.0, ""Co"": 32.0, ""Zr"": 52.0}",3,3,False,,,excluded_unknown_geometry,False
+D06-303,Al-Co-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 16.0, ""Co"": 33.0, ""Zr"": 51.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-304,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 16.3, ""Cu"": 11.6, ""La"": 60.5, ""Ni"": 11.6}",8,8,True,,,excluded_unknown_geometry,True
+D06-305,Al-Cu-Ni-Zr,10.1016/j.actamat.2008.11.007,"{""Al"": 16.3, ""Cu"": 18.7, ""Ni"": 12.0, ""Zr"": 53.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-306,Al-Cu-Ni-Zr,10.1016/j.jnoncrysol.2006.02.098,"{""Al"": 16.3, ""Cu"": 20.7, ""Ni"": 12.0, ""Zr"": 51.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-307,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 16.6, ""Cu"": 11.9, ""La"": 59.6, ""Ni"": 11.9}",8,8,True,,,excluded_unknown_geometry,True
+D06-308,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 17.0, ""Cu"": 12.2, ""La"": 58.6, ""Ni"": 12.2}",5,5,True,,,excluded_unknown_geometry,True
+D06-309,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 17.5, ""Cu"": 12.45, ""La"": 57.6, ""Ni"": 12.45}",8,8,True,,,excluded_unknown_geometry,True
+D06-310,Al-Cu-La,10.2320/matertrans.48.68,"{""Al"": 17.5, ""Cu"": 20.0, ""La"": 62.5}",3,3,True,,,excluded_unknown_geometry,True
+D06-311,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 17.9, ""Cu"": 12.8, ""La"": 56.5, ""Ni"": 12.8}",2,2,True,,,excluded_unknown_geometry,True
+D06-312,Al-Cu-La-Ni,10.1016/j.intermet.2007.12.002,"{""Al"": 18.4, ""Cu"": 13.1, ""La"": 55.4, ""Ni"": 13.1}",2,2,True,,,excluded_unknown_geometry,True
+D06-313,Al-Ca-Mg-Zn,10.1007/s11661-007-9255-x,"{""Al"": 19.0, ""Ca"": 55.0, ""Mg"": 20.0, ""Zn"": 6.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-314,Al-Cu-Hf-Ti,10.1002/adem0.200700049,"{""Al"": 2.0, ""Cu"": 53.0, ""Hf"": 25.0, ""Ti"": 20.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-315,Al-B-C-Cr-Fe-Mo-P-Si,10.1016/j.msea.2006.02.262,"{""Al"": 2.1, ""B"": 6.7, ""C"": 6.9, ""Cr"": 2.2, ""Fe"": 68.3, ""Mo"": 2.5, ""P"": 8.8, ""Si"": 2.5}",4,4,True,,,excluded_unknown_geometry,True
+D06-316,Al-Ca-Mg-Zn,10.1007/s11661-007-9255-x,"{""Al"": 20.0, ""Ca"": 55.0, ""Mg"": 18.0, ""Zn"": 7.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-317,Al-Ca-Mg,10.2320/matertrans.mj200731,"{""Al"": 20.0, ""Ca"": 65.0, ""Mg"": 15.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-318,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 20.0, ""Ce"": 27.5, ""Co"": 25.0, ""La"": 27.5}",5,5,True,,,excluded_unknown_geometry,True
+D06-319,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 20.0, ""Ce"": 27.5, ""Cu"": 25.0, ""La"": 27.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-320,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 20.0, ""Ce"": 30.0, ""Co"": 20.0, ""La"": 30.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-321,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 20.0, ""Ce"": 30.0, ""Cu"": 20.0, ""La"": 30.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-322,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 20.0, ""Ce"": 32.5, ""Co"": 15.0, ""La"": 32.5}",6,6,True,,,excluded_unknown_geometry,True
+D06-323,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 20.0, ""Ce"": 32.5, ""Cu"": 15.0, ""La"": 32.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-324,Al-Ce-Co-La,10.1142/s0217979209060749,"{""Al"": 20.0, ""Ce"": 35.0, ""Co"": 10.0, ""La"": 35.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-325,Al-Ce-Co,10.1016/j.actamat.2006.02.044,"{""Al"": 20.0, ""Ce"": 60.0, ""Co"": 20.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-326,Al-Ce-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 20.0, ""Ce"": 60.0, ""Cu"": 20.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-327,Al-Co-Gd,10.1016/j.msea.2006.12.028,"{""Al"": 20.0, ""Co"": 20.0, ""Gd"": 60.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-328,Al-Co-Zr,10.1038/ncomms10313,"{""Al"": 20.0, ""Co"": 25.0, ""Zr"": 55.0}",10,10,False,,,excluded_unknown_geometry,False
+D06-329,Al-Co-Zr,10.2320/matertrans.43.2843,"{""Al"": 20.0, ""Co"": 25.0, ""Zr"": 55.0}",2.5,2.5,False,,,excluded_unknown_geometry,False
+D06-330,Al-Cu-La,10.2320/matertrans.48.68,"{""Al"": 20.0, ""Cu"": 20.0, ""La"": 60.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-331,Al-Gd-Mn-Ni,10.1016/j.commatsci.2016.02.037,"{""Al"": 20.0, ""Gd"": 55.0, ""Mn"": 3.0, ""Ni"": 22.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-332,Al-Gd-Ni,10.1016/j.msea.2006.12.028,"{""Al"": 20.0, ""Gd"": 60.0, ""Ni"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-333,Al-Co-Ni-Sc-Y,10.1016/j.msea.2006.06.053,"{""Al"": 24.0, ""Co"": 10.0, ""Ni"": 10.0, ""Sc"": 20.0, ""Y"": 36.0}",25,25,True,,,excluded_unknown_geometry,True
+D06-334,Al-Co-Sc-Y,10.1016/j.msea.2006.06.053,"{""Al"": 24.0, ""Co"": 20.0, ""Sc"": 20.0, ""Y"": 36.0}",25,25,True,,,excluded_unknown_geometry,False
+D06-335,Al-Co-Sc-Y,10.1063/1.1614420,"{""Al"": 24.0, ""Co"": 20.0, ""Sc"": 20.0, ""Y"": 36.0}",2,2,True,,,excluded_unknown_geometry,False
+D06-336,Al-Co-Y,10.1016/j.msea.2006.06.053,"{""Al"": 24.0, ""Co"": 20.0, ""Y"": 56.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-337,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 25.0, ""Ce"": 27.5, ""Co"": 20.0, ""La"": 27.5}",4,4,True,,,excluded_unknown_geometry,True
+D06-338,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 25.0, ""Ce"": 27.5, ""Cu"": 20.0, ""La"": 27.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-339,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 25.0, ""Ce"": 30.0, ""Co"": 15.0, ""La"": 30.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-340,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 25.0, ""Ce"": 30.0, ""Cu"": 15.0, ""La"": 30.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-341,Al-Ce-Co-La,10.1142/s0217979209060749,"{""Al"": 25.0, ""Ce"": 32.5, ""Co"": 10.0, ""La"": 32.5}",3,3,True,,,excluded_unknown_geometry,True
+D06-342,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 25.0, ""Ce"": 35.0, ""Co"": 5.0, ""La"": 35.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-343,Al-Ce-Cu,10.1016/j.actamat.2006.02.044,"{""Al"": 25.0, ""Ce"": 55.0, ""Cu"": 20.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-344,Al-Co-Gd,10.1016/j.msea.2006.12.028,"{""Al"": 25.0, ""Co"": 15.0, ""Gd"": 60.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-345,Al-Co-Cu-La-Ni,10.1016/j.jallcom.2008.07.087,"{""Al"": 25.0, ""Co"": 5.0, ""Cu"": 10.0, ""La"": 55.0, ""Ni"": 5.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-346,Al-Cu-La-Ni,10.2320/matertrans1989.34.351,"{""Al"": 25.0, ""Cu"": 10.0, ""La"": 55.0, ""Ni"": 10.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-347,Al-Cu-La,10.2320/matertrans.48.68,"{""Al"": 25.0, ""Cu"": 20.0, ""La"": 55.0}",2,2,True,,,excluded_unknown_geometry,False
+D06-348,Al-Cu-La,10.2320/matertrans1989.34.351,"{""Al"": 25.0, ""Cu"": 20.0, ""La"": 55.0}",3,3,True,,,excluded_unknown_geometry,False
+D06-349,Al-Gd-Ni,10.1016/j.msea.2006.12.028,"{""Al"": 25.0, ""Gd"": 60.0, ""Ni"": 15.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-350,Al-La-Ni,10.1016/j.msea.2006.06.053,"{""Al"": 25.0, ""La"": 55.0, ""Ni"": 20.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-351,Al-Co-Gd,10.1063/1.3246616,"{""Al"": 27.0, ""Co"": 20.0, ""Gd"": 53.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-352,Al-Ca-Cu-Mg,10.1063/1.1637940,"{""Al"": 28.5, ""Ca"": 56.5, ""Cu"": 5.0, ""Mg"": 10.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-353,Al-Ca-Mg,10.1063/1.1637940,"{""Al"": 28.5, ""Ca"": 56.5, ""Mg"": 15.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-354,Al-Co-Gd,10.1063/1.3246616,"{""Al"": 28.5, ""Co"": 18.0, ""Gd"": 53.5}",3,3,True,,,excluded_unknown_geometry,True
+D06-355,Al-Co-Y,10.1063/1.1614420,"{""Al"": 29.27, ""Co"": 2.44, ""Y"": 68.29}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-356,Al-Cu-Ni-Pr,10.1016/j.jallcom.2007.05.037,"{""Al"": 3.0, ""Cu"": 12.5, ""Ni"": 12.5, ""Pr"": 72.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-357,Al-Co-Cu-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 3.12, ""Co"": 3.12, ""Cu"": 7.81, ""Zr"": 85.95}",5,5,False,,,excluded_unknown_geometry,False
+D06-358,Al-Ca-Mg,10.2320/matertrans.mj200731,"{""Al"": 30.0, ""Ca"": 55.0, ""Mg"": 15.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-359,Al-Ca-Cu,10.1063/1.1637940,"{""Al"": 30.0, ""Ca"": 60.0, ""Cu"": 10.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-360,Al-Ca-Mg,10.1063/1.1637940,"{""Al"": 30.0, ""Ca"": 60.0, ""Mg"": 10.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-361,Al-Ca-Zn,10.1063/1.1637940,"{""Al"": 30.0, ""Ca"": 60.0, ""Zn"": 10.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-362,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 30.0, ""Ce"": 27.5, ""Cu"": 15.0, ""La"": 27.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-363,Al-Gd-Ni,10.1016/j.msea.2006.12.028,"{""Al"": 30.0, ""Gd"": 60.0, ""Ni"": 10.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-364,Al-Ca-Mg,10.1063/1.1637940,"{""Al"": 32.0, ""Ca"": 58.0, ""Mg"": 10.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-365,Al-Ca-Cu,10.1016/j.intermet.2006.10.017,"{""Al"": 32.0, ""Ca"": 63.0, ""Cu"": 5.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-366,Al-Ca,10.1016/j.intermet.2006.10.017,"{""Al"": 33.6, ""Ca"": 66.4}",1,1,True,,,excluded_unknown_geometry,True
+D06-367,Al-Ce-La-Ni,10.1016/j.scriptamat.2008.08.003,"{""Al"": 35.0, ""Ce"": 20.0, ""La"": 30.0, ""Ni"": 15.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-368,Al-Co-Er-Gd,10.1016/j.scriptamat.2008.08.003,"{""Al"": 35.0, ""Co"": 15.0, ""Er"": 17.0, ""Gd"": 33.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-369,Al-Co-Gd-La-Ni,10.1016/j.scriptamat.2008.08.003,"{""Al"": 35.0, ""Co"": 5.0, ""Gd"": 17.0, ""La"": 33.0, ""Ni"": 10.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-370,Al-La-Ni,10.1016/j.scriptamat.2008.08.003,"{""Al"": 35.0, ""La"": 50.0, ""Ni"": 15.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-371,Al-Co-Cu-Zr,10.1016/j.jallcom.2007.05.037,"{""Al"": 4.0, ""Co"": 0.3, ""Cu"": 47.7, ""Zr"": 48.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-372,Al-Cr-Cu-Zr,10.1016/j.jallcom.2007.05.037,"{""Al"": 4.0, ""Cr"": 0.5, ""Cu"": 47.5, ""Zr"": 48.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-373,Al-Cu-Ga-Zr,10.1016/j.jallcom.2007.05.037,"{""Al"": 4.0, ""Cu"": 45.0, ""Ga"": 3.0, ""Zr"": 48.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-374,Al-Cu-Nb-Zr,10.1016/j.jallcom.2007.05.037,"{""Al"": 4.0, ""Cu"": 46.5, ""Nb"": 1.5, ""Zr"": 48.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-375,Al-Cu-Fe-Zr,10.1016/j.jallcom.2007.05.037,"{""Al"": 4.0, ""Cu"": 47.5, ""Fe"": 0.5, ""Zr"": 48.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-376,Al-Cu-Ni-Zr,10.1016/j.jallcom.2007.05.037,"{""Al"": 4.0, ""Cu"": 47.5, ""Ni"": 0.5, ""Zr"": 48.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-377,Al-Cu-V-Zr,10.1016/j.jallcom.2007.05.037,"{""Al"": 4.0, ""Cu"": 47.5, ""V"": 0.5, ""Zr"": 48.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-378,Al-Cu-Zr,10.1016/j.jnoncrysol.2005.03.012,"{""Al"": 4.0, ""Cu"": 48.0, ""Zr"": 48.0}",5,5,False,,,excluded_unknown_geometry,False
+D06-379,Al-Cu-Hf-Ti,10.1002/adem0.200700050,"{""Al"": 4.0, ""Cu"": 51.0, ""Hf"": 25.0, ""Ti"": 20.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-380,Al-Nb-Ni-Ta-Zr,10.1016/j.msea.2006.06.017,"{""Al"": 4.0, ""Nb"": 7.0, ""Ni"": 61.0, ""Ta"": 6.0, ""Zr"": 22.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-381,Al-Nb-Ni-Zr,10.1016/j.jallcom.2004.08.014,"{""Al"": 4.0, ""Nb"": 7.0, ""Ni"": 61.0, ""Zr"": 28.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-382,Al-La-Ni-Y,10.1016/j.scriptamat.2008.08.003,"{""Al"": 40.0, ""La"": 35.0, ""Ni"": 15.0, ""Y"": 10.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-383,Al-Ca-Cu-Mg,10.1007/s11661-007-9255-x,"{""Al"": 5.0, ""Ca"": 50.0, ""Cu"": 22.5, ""Mg"": 22.5}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-384,Al-Ce-Co-La,10.1016/j.actamat.2007.02.026,"{""Al"": 5.0, ""Ce"": 32.5, ""Co"": 30.0, ""La"": 32.5}",5,5,True,,,excluded_unknown_geometry,True
+D06-385,Al-Ce-Cu-La,10.1142/s0217979209060749,"{""Al"": 5.0, ""Ce"": 32.5, ""Cu"": 30.0, ""La"": 32.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-386,Al-Ce-Cu,10.2320/matertrans.46.1857,"{""Al"": 5.0, ""Ce"": 68.4, ""Cu"": 26.6}",2,2,True,,,excluded_unknown_geometry,True
+D06-387,Al-Nb-Ni-Ti-Zr,10.1016/j.jallcom.2008.07.087,"{""Al"": 5.0, ""Nb"": 10.0, ""Ni"": 60.0, ""Ti"": 5.0, ""Zr"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-388,Al-Nb-Ni-Ti-Zr,10.1016/j.jallcom.2008.07.087,"{""Al"": 5.0, ""Nb"": 12.5, ""Ni"": 60.0, ""Ti"": 2.5, ""Zr"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-389,Al-Nb-Ni-Zr,10.1016/j.jallcom.2008.01.075,"{""Al"": 5.0, ""Nb"": 12.5, ""Ni"": 60.0, ""Zr"": 22.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-390,Al-Nb-Ni-Zr,10.1016/j.scriptamat.2007.07.032,"{""Al"": 5.0, ""Nb"": 15.0, ""Ni"": 60.0, ""Zr"": 20.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-391,Al-Nb-Ni-Zr,10.1016/j.jallcom.2008.01.075,"{""Al"": 5.0, ""Nb"": 17.5, ""Ni"": 60.0, ""Zr"": 17.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-392,Al-Nb-Ni-Zr,10.1016/j.jallcom.2008.01.075,"{""Al"": 5.0, ""Nb"": 20.0, ""Ni"": 60.0, ""Zr"": 15.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-393,Al-Nb-Ni-Ti-Zr,10.1016/j.jallcom.2008.07.087,"{""Al"": 5.0, ""Nb"": 7.5, ""Ni"": 60.0, ""Ti"": 7.5, ""Zr"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-394,Al-Cu-Ni-Zr,10.1016/j.jallcom.2008.07.087,"{""Al"": 5.6, ""Cu"": 22.4, ""Ni"": 6.5, ""Zr"": 65.5}",3,3,True,,,excluded_unknown_geometry,True
+D06-395,Al-Be-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Al"": 6.0, ""Be"": 23.0, ""Cu"": 9.0, ""Ni"": 10.0, ""Ti"": 24.0, ""Zr"": 28.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-396,Al-Be-Cu-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Al"": 6.0, ""Be"": 26.0, ""Cu"": 10.0, ""Ti"": 27.0, ""Zr"": 31.0}",13,13,True,,,excluded_unknown_geometry,True
+D06-397,Al-Cu-Zr,10.1016/j.jnoncrysol.2005.03.012,"{""Al"": 6.0, ""Cu"": 47.0, ""Zr"": 47.0}",5,5,False,,,excluded_unknown_geometry,False
+D06-398,Al-Cu-Si-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 6.86, ""Cu"": 49.0, ""Si"": 2.0, ""Zr"": 42.14}",3,3,False,,,excluded_unknown_geometry,False
+D06-399,Al-Cu-Si-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 6.93, ""Cu"": 49.5, ""Si"": 1.0, ""Zr"": 42.57}",12,12,False,,,excluded_unknown_geometry,False
+D06-400,Al-B-Cu-Hf-Ni-Si-Ti,10.1016/j.jnoncrysol.2005.09.033,"{""Al"": 7.0, ""B"": 0.5, ""Cu"": 15.0, ""Hf"": 3.0, ""Ni"": 18.5, ""Si"": 3.0, ""Ti"": 53.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-401,Al-B-Cu-Ni-Sc-Si-Ti,10.1016/j.jnoncrysol.2005.09.033,"{""Al"": 7.0, ""B"": 0.5, ""Cu"": 15.0, ""Ni"": 18.5, ""Sc"": 3.0, ""Si"": 3.0, ""Ti"": 53.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-402,Al-Be-Cu-Zr,10.1016/j.jallcom.2008.07.087,"{""Al"": 7.0, ""Be"": 3.0, ""Cu"": 47.0, ""Zr"": 43.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-403,Al-Be-Cu-Zr,10.1016/j.msea.2006.07.141,"{""Al"": 7.0, ""Be"": 7.0, ""Cu"": 43.0, ""Zr"": 43.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-404,Al-Cu-Pr,10.1016/j.jallcom.2008.07.087,"{""Al"": 7.0, ""Cu"": 25.0, ""Pr"": 68.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-405,Al-Cu-Gd-Zr,10.1016/j.intermet.2006.12.010,"{""Al"": 7.0, ""Cu"": 45.0, ""Gd"": 2.0, ""Zr"": 46.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-406,Al-Cu-Gd-Zr,10.1016/j.intermet.2006.12.010,"{""Al"": 7.0, ""Cu"": 45.0, ""Gd"": 3.0, ""Zr"": 45.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-407,Al-Cu-Gd-Zr,10.1016/j.intermet.2006.12.010,"{""Al"": 7.0, ""Cu"": 45.0, ""Gd"": 5.0, ""Zr"": 43.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-408,Al-Cu-Nd-Zr,10.1016/j.intermet.2006.12.010,"{""Al"": 7.0, ""Cu"": 45.0, ""Nd"": 2.0, ""Zr"": 46.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-409,Al-Cu-Zr,10.1016/j.intermet.2006.12.010,"{""Al"": 7.0, ""Cu"": 45.0, ""Zr"": 48.0}",5,5,False,,,excluded_unknown_geometry,False
+D06-410,Al-Cu-Y-Zr,10.1016/j.msea.2006.06.053,"{""Al"": 7.0, ""Cu"": 46.0, ""Y"": 10.0, ""Zr"": 37.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-411,Al-Cu-Y-Zr,10.1016/j.msea.2006.06.053,"{""Al"": 7.0, ""Cu"": 46.0, ""Y"": 2.0, ""Zr"": 45.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-412,Al-Cu-Y-Zr,10.1016/j.msea.2006.06.053,"{""Al"": 7.0, ""Cu"": 46.0, ""Y"": 5.0, ""Zr"": 42.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-413,Al-Cu-Zr,10.1016/j.intermet.2006.10.017,"{""Al"": 7.0, ""Cu"": 46.0, ""Zr"": 47.0}",3,3,False,,,excluded_unknown_geometry,False
+D06-414,Al-Cu-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 7.0, ""Cu"": 50.0, ""Zr"": 43.0}",10,10,False,,,excluded_unknown_geometry,False
+D06-415,Al-Cu-Zr,10.1016/j.msea.2006.07.141,"{""Al"": 7.0, ""Cu"": 50.0, ""Zr"": 43.0}",4,4,False,,,excluded_unknown_geometry,False
+D06-416,Al-Cu-Ni-Zr,10.1016/j.jallcom.2008.07.087,"{""Al"": 7.5, ""Cu"": 17.5, ""Ni"": 10.0, ""Zr"": 65.0}",16,16,True,,,excluded_unknown_geometry,True
+D06-417,Al-Cu-Hf,10.1016/j.intermet.2006.10.017,"{""Al"": 7.5, ""Cu"": 52.5, ""Hf"": 40.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-418,Al-Cu-Ni-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 8.0, ""Cu"": 11.0, ""Ni"": 11.0, ""Zr"": 70.0}",8,8,False,,,excluded_unknown_geometry,False
+D06-419,Al-Cu-Ni-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 8.0, ""Cu"": 13.5, ""Ni"": 8.5, ""Zr"": 70.0}",10,10,False,,,excluded_unknown_geometry,False
+D06-420,Al-Cu-Ni-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 8.0, ""Cu"": 16.0, ""Ni"": 6.0, ""Zr"": 70.0}",6,6,False,,,excluded_unknown_geometry,False
+D06-421,Al-Cu-Ni-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 8.0, ""Cu"": 19.0, ""Ni"": 3.0, ""Zr"": 70.0}",1.5,1.5,False,,,excluded_unknown_geometry,False
+D06-422,Al-Cu-Ni-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 8.0, ""Cu"": 3.0, ""Ni"": 19.0, ""Zr"": 70.0}",1.5,1.5,False,,,excluded_unknown_geometry,False
+D06-423,Al-Cu-Zr,10.1016/j.actamat.2007.12.030,"{""Al"": 8.0, ""Cu"": 46.0, ""Zr"": 46.0}",5,5,False,,,excluded_unknown_geometry,False
+D06-424,Al-Cu-Ni-Si-Ti-Zr,10.1016/j.jallcom.2005.10.018,"{""Al"": 8.0, ""Cu"": 5.0, ""Ni"": 42.0, ""Si"": 2.5, ""Ti"": 20.0, ""Zr"": 22.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-425,Al-Cu-Ni-Si-Ti-Zr,10.1016/j.jallcom.2005.10.018,"{""Al"": 8.0, ""Cu"": 5.0, ""Ni"": 42.0, ""Si"": 3.5, ""Ti"": 19.0, ""Zr"": 22.5}",3,3,True,,,excluded_unknown_geometry,True
+D06-426,Al-Cu-Ni-Si-Ti-Zr,10.1016/j.jallcom.2005.10.018,"{""Al"": 8.0, ""Cu"": 5.0, ""Ni"": 42.0, ""Si"": 3.5, ""Ti"": 20.0, ""Zr"": 21.5}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-427,Al-Cu-Ni-Si-Ti-Zr,10.1016/j.jallcom.2005.10.018,"{""Al"": 8.0, ""Cu"": 5.0, ""Ni"": 42.0, ""Si"": 4.5, ""Ti"": 20.0, ""Zr"": 20.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-428,Al-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2005.10.018,"{""Al"": 8.0, ""Cu"": 5.0, ""Ni"": 42.0, ""Ti"": 20.0, ""Zr"": 25.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-429,Al-Cu-Ni-Zr,10.1016/j.commatsci.2016.02.037,"{""Al"": 8.0, ""Cu"": 6.0, ""Ni"": 16.0, ""Zr"": 70.0}",8,8,False,,,excluded_unknown_geometry,False
+D06-430,Al-Cu-Ni-Zr,10.1063/1.2899633,"{""Al"": 8.7, ""Cu"": 14.4, ""Ni"": 11.9, ""Zr"": 65.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-431,Al-Cu-Gd-Zr,10.1007/s10853-009-3523-7,"{""Al"": 8.7, ""Cu"": 39.09, ""Gd"": 0.02, ""Zr"": 52.19}",5,5,True,,,excluded_unknown_geometry,True
+D06-432,Al-Cu-Zr,10.1007/s10853-009-3523-7,"{""Al"": 8.7, ""Cu"": 39.1, ""Zr"": 52.2}",3,3,False,,,excluded_unknown_geometry,False
+D06-433,Al-Pr,10.1016/j.jallcom.2007.05.037,"{""Al"": 8.86, ""Pr"": 91.14}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-434,Al-Cu-Y-Zr,10.1179/174328408x287691,"{""Al"": 9.0, ""Cu"": 45.0, ""Y"": 3.45, ""Zr"": 42.55}",14,14,True,,,excluded_unknown_geometry,True
+D06-435,Al-Cu-Hf,10.1016/j.scriptamat.2006.02.042,"{""Al"": 9.0, ""Cu"": 49.0, ""Hf"": 42.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-436,Al-Cu-Ti-Y-Zr,10.1109/icist.2011.5765113,"{""Al"": 9.5, ""Cu"": 36.1, ""Ti"": 1.9, ""Y"": 5.0, ""Zr"": 47.5}",6,6,True,,,excluded_unknown_geometry,True
+D06-437,Al-Cu-Ti-Y-Zr,10.1109/icist.2011.5765113,"{""Al"": 9.7, ""Cu"": 36.86, ""Ti"": 1.94, ""Y"": 3.0, ""Zr"": 48.5}",16,16,True,,,excluded_unknown_geometry,True
+D06-438,Al-Cu-La-Mg,10.1016/j.commatsci.2016.02.037,"{""Al"": 9.8, ""Cu"": 24.0, ""La"": 62.0, ""Mg"": 4.2}",10,10,False,,,excluded_unknown_geometry,False
+D06-439,Al-Cu-Ti-Y-Zr,10.1109/icist.2011.5765113,"{""Al"": 9.8, ""Cu"": 37.24, ""Ti"": 1.96, ""Y"": 2.0, ""Zr"": 49.0}",20,20,True,,,excluded_unknown_geometry,True
+D06-440,Al-Cu-Ti-Y-Zr,10.1109/icist.2011.5765113,"{""Al"": 9.9, ""Cu"": 37.62, ""Ti"": 1.98, ""Y"": 1.0, ""Zr"": 49.5}",18,18,True,,,excluded_unknown_geometry,True
+D06-441,Au-Pd-Si,10.1038/ncomms10313,"{""Au"": 4.0, ""Pd"": 79.5, ""Si"": 16.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-442,Au-Cu-Pd-Si,10.1016/j.stam.2003.09.003,"{""Au"": 52.0, ""Cu"": 29.2, ""Pd"": 2.3, ""Si"": 16.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-443,Au-Cu-Si,10.1016/j.jallcom.2008.07.087,"{""Au"": 55.0, ""Cu"": 25.0, ""Si"": 20.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-444,Au-Ge-Si,10.1038/ncomms10313,"{""Au"": 77.0, ""Ge"": 13.6, ""Si"": 9.4}",0.059999999999999998,0.059999999999999998,True,,,excluded_unknown_geometry,True
+D06-445,B-La-Mg-Ni,10.1016/j.jallcom.2009.05.002,"{""B"": 0.5, ""La"": 15.9, ""Mg"": 60.0, ""Ni"": 23.6}",2,2,True,,,excluded_unknown_geometry,True
+D06-446,B-Cu-Ni-Si-Sn-Ti,10.1016/j.jallcom.2008.07.087,"{""B"": 1.0, ""Cu"": 20.0, ""Ni"": 24.0, ""Si"": 2.0, ""Sn"": 3.0, ""Ti"": 50.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-447,B-Cr-Nb-Ni-P,10.1038/ncomms10313,"{""B"": 1.5, ""Cr"": 8.5, ""Nb"": 3.0, ""Ni"": 69.0, ""P"": 18.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-448,B-Fe-P-Si,10.1016/j.mseb.2007.09.010,"{""B"": 10.0, ""Fe"": 76.0, ""P"": 5.0, ""Si"": 9.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-449,B-Fe-Si,10.1038/ncomms10313,"{""B"": 11.0, ""Fe"": 79.0, ""Si"": 10.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-450,B-Fe-Si-Zr,10.1016/j.matdes.2016.05.102,"{""B"": 13.79, ""Fe"": 76.55, ""Si"": 6.9, ""Zr"": 2.76}",1,1,True,,,excluded_unknown_geometry,True
+D06-451,B-Fe-Si-Zr,10.1016/j.matdes.2016.05.102,"{""B"": 14.29, ""Fe"": 75.71, ""Si"": 7.14, ""Zr"": 2.86}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-452,B-Fe-Nb-Si,10.1016/j.msea.2003.10.058,"{""B"": 14.4, ""Fe"": 72.0, ""Nb"": 4.0, ""Si"": 9.6}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-453,B-Fe-Nb-Si,10.1016/j.msea.2003.10.058,"{""B"": 14.7, ""Fe"": 73.5, ""Nb"": 2.0, ""Si"": 9.8}",1,1,True,,,excluded_unknown_geometry,True
+D06-454,B-Fe-Si-Zr,10.1016/j.matdes.2016.05.102,"{""B"": 14.81, ""Fe"": 74.82, ""Si"": 7.41, ""Zr"": 2.96}",2,2,True,,,excluded_unknown_geometry,True
+D06-455,B-Fe-Nb-Si,10.1016/j.msea.2003.10.058,"{""B"": 14.85, ""Fe"": 74.25, ""Nb"": 1.0, ""Si"": 9.9}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-456,B-Fe-Si-Zr,10.1016/j.msea.2003.10.058,"{""B"": 14.85, ""Fe"": 74.25, ""Si"": 9.9, ""Zr"": 1.0}",0.75,0.75,True,,,excluded_unknown_geometry,True
+D06-457,B-Co-Cr-Fe-Mo-Y-Zr,10.1016/j.jallcom.2008.07.087,"{""B"": 15.0, ""Co"": 5.0, ""Cr"": 2.0, ""Fe"": 61.0, ""Mo"": 7.0, ""Y"": 2.0, ""Zr"": 8.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-458,B-Co-Fe-Mo-Y-Zr,10.1016/j.jallcom.2008.07.087,"{""B"": 15.0, ""Co"": 7.0, ""Fe"": 61.0, ""Mo"": 7.0, ""Y"": 2.0, ""Zr"": 8.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-459,B-Fe-Si-Zr,10.1016/j.matdes.2016.05.102,"{""B"": 15.38, ""Fe"": 73.85, ""Si"": 7.69, ""Zr"": 3.08}",2,2,True,,,excluded_unknown_geometry,True
+D06-460,B-Fe-Si-Zr,10.1016/j.matdes.2016.05.102,"{""B"": 16.0, ""Fe"": 72.8, ""Si"": 8.0, ""Zr"": 3.2}",2,2,True,,,excluded_unknown_geometry,True
+D06-461,B-Fe-Hf-Si,10.1016/j.matdes.2016.05.102,"{""B"": 16.67, ""Fe"": 70.0, ""Hf"": 5.0, ""Si"": 8.33}",1,1,True,,,excluded_unknown_geometry,True
+D06-462,B-Fe-Hf-Si,10.1016/j.matdes.2016.05.102,"{""B"": 16.67, ""Fe"": 70.83, ""Hf"": 4.17, ""Si"": 8.33}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-463,B-Fe-Hf-Si,10.1016/j.matdes.2016.05.102,"{""B"": 16.67, ""Fe"": 71.67, ""Hf"": 3.33, ""Si"": 8.33}",2,2,True,,,excluded_unknown_geometry,True
+D06-464,B-Fe-Si-Zr,10.1016/j.matdes.2016.05.102,"{""B"": 16.67, ""Fe"": 71.67, ""Si"": 8.33, ""Zr"": 3.33}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-465,B-Fe-Hf-Si,10.1016/j.matdes.2016.05.102,"{""B"": 16.67, ""Fe"": 72.5, ""Hf"": 2.5, ""Si"": 8.33}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-466,B-Fe-Hf-Si,10.1016/j.matdes.2016.05.102,"{""B"": 16.67, ""Fe"": 73.33, ""Hf"": 1.67, ""Si"": 8.33}",1,1,True,,,excluded_unknown_geometry,True
+D06-467,B-Fe-Mn-Y,10.2320/matertrans.45.2770,"{""B"": 17.0, ""Fe"": 65.0, ""Mn"": 13.0, ""Y"": 5.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-468,B-Fe-Nb-Y,10.1016/j.jallcom.2004.08.014,"{""B"": 17.0, ""Fe"": 74.0, ""Nb"": 6.0, ""Y"": 3.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-469,B-Ni-Si,10.1038/ncomms10313,"{""B"": 17.0, ""Ni"": 75.0, ""Si"": 8.0}",0.80000000000000004,0.80000000000000004,True,,,excluded_unknown_geometry,True
+D06-470,B-Co-Cr-Fe-Nb-Si,10.1016/j.jallcom.2008.07.087,"{""B"": 18.43, ""Co"": 27.65, ""Cr"": 4.0, ""Fe"": 41.47, ""Nb"": 3.84, ""Si"": 4.61}",3,3,True,,,excluded_unknown_geometry,True
+D06-471,B-Co-Cr-Fe-Nb-Si,10.1016/j.jallcom.2008.07.087,"{""B"": 18.6, ""Co"": 27.9, ""Cr"": 3.0, ""Fe"": 41.9, ""Nb"": 3.9, ""Si"": 4.7}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-472,B-Co-Cr-Fe-Nb-Si,10.1016/j.jallcom.2008.07.087,"{""B"": 18.62, ""Co"": 27.94, ""Cr"": 3.0, ""Fe"": 41.9, ""Nb"": 3.88, ""Si"": 4.66}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-473,B-Co-Fe-Gd-Nb-Si,10.1016/j.jallcom.2017.02.098,"{""B"": 18.8, ""Co"": 28.2, ""Fe"": 42.3, ""Gd"": 2.0, ""Nb"": 4.0, ""Si"": 4.7}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-474,B-Co-Fe-Nb-Si-Y,10.1016/j.jallcom.2017.02.098,"{""B"": 18.8, ""Co"": 28.2, ""Fe"": 42.3, ""Nb"": 4.0, ""Si"": 4.7, ""Y"": 2.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-475,B-Co-Cr-Fe-Nb-Si,10.1016/j.jallcom.2008.07.087,"{""B"": 18.82, ""Co"": 28.22, ""Cr"": 2.0, ""Fe"": 42.34, ""Nb"": 3.92, ""Si"": 4.7}",4,4,True,,,excluded_unknown_geometry,True
+D06-476,B-Co-Fe-Mo-Nb-Si,10.1016/j.jallcom.2017.02.098,"{""B"": 19.0, ""Co"": 28.5, ""Fe"": 42.75, ""Mo"": 1.0, ""Nb"": 4.0, ""Si"": 4.75}",2,2,True,,,excluded_unknown_geometry,True
+D06-477,B-Co-Fe-Nb-Si-Y,10.1016/j.jallcom.2017.02.098,"{""B"": 19.0, ""Co"": 28.5, ""Fe"": 42.75, ""Nb"": 4.0, ""Si"": 4.75, ""Y"": 1.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-478,B-Co-Fe-Nb-Si-Zr,10.1016/j.jallcom.2017.02.098,"{""B"": 19.0, ""Co"": 28.5, ""Fe"": 42.75, ""Nb"": 4.0, ""Si"": 4.75, ""Zr"": 1.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-479,B-Co-Cr-Fe-Nb-Si,10.1016/j.jallcom.2008.07.087,"{""B"": 19.01, ""Co"": 28.51, ""Cr"": 1.0, ""Fe"": 42.77, ""Nb"": 3.96, ""Si"": 4.75}",4,4,True,,,excluded_unknown_geometry,True
+D06-480,B-Fe-Nb-Si-Tb,10.1016/j.jallcom.2012.09.087,"{""B"": 19.02, ""Fe"": 69.42, ""Nb"": 3.96, ""Si"": 4.75, ""Tb"": 2.85}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-481,B-Co-Fe-Nb-Si,10.1016/j.msea.2006.06.053,"{""B"": 19.2, ""Co"": 14.4, ""Fe"": 57.6, ""Nb"": 4.0, ""Si"": 4.8}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-482,B-Co-Fe-Nb-Si,10.1016/j.msea.2006.06.053,"{""B"": 19.2, ""Co"": 21.6, ""Fe"": 50.4, ""Nb"": 4.0, ""Si"": 4.8}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-483,B-Co-Fe-Nb-Si,10.1016/j.msea.2006.06.053,"{""B"": 19.2, ""Co"": 28.8, ""Fe"": 43.2, ""Nb"": 4.0, ""Si"": 4.8}",4,4,True,,,excluded_unknown_geometry,True
+D06-484,B-Co-Fe-Nb-Si,10.1016/j.msea.2006.06.053,"{""B"": 19.2, ""Co"": 36.0, ""Fe"": 36.0, ""Nb"": 4.0, ""Si"": 4.8}",5,5,True,,,excluded_unknown_geometry,True
+D06-485,B-Co-Fe-Nb-Si,10.1016/j.intermet.2006.01.038,"{""B"": 19.2, ""Co"": 43.2, ""Fe"": 28.8, ""Nb"": 4.0, ""Si"": 4.8}",4,4,True,,,excluded_unknown_geometry,True
+D06-486,B-Co-Fe-Nb-Si,10.1016/j.intermet.2006.01.038,"{""B"": 19.2, ""Co"": 50.4, ""Fe"": 21.6, ""Nb"": 4.0, ""Si"": 4.8}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-487,B-Co-Fe-Nb-Si,10.1016/j.intermet.2006.01.038,"{""B"": 19.2, ""Co"": 57.6, ""Fe"": 14.4, ""Nb"": 4.0, ""Si"": 4.8}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-488,B-Co-Fe-Nb-Si,10.1016/j.intermet.2006.01.038,"{""B"": 19.2, ""Co"": 64.8, ""Fe"": 7.2, ""Nb"": 4.0, ""Si"": 4.8}",2,2,True,,,excluded_unknown_geometry,True
+D06-489,B-Co-Fe-Nb-Si,10.1016/j.msea.2006.06.053,"{""B"": 19.2, ""Co"": 7.2, ""Fe"": 64.8, ""Nb"": 4.0, ""Si"": 4.8}",2,2,True,,,excluded_unknown_geometry,True
+D06-490,B-Fe-Nb-Ni-Si,10.1063/1.2204440,"{""B"": 19.2, ""Fe"": 14.4, ""Nb"": 4.0, ""Ni"": 57.6, ""Si"": 4.8}",2,2,True,,,excluded_unknown_geometry,True
+D06-491,B-Fe-Nb-Ni-Si,10.1063/1.2204440,"{""B"": 19.2, ""Fe"": 21.6, ""Nb"": 4.0, ""Ni"": 50.4, ""Si"": 4.8}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-492,B-Fe-Nb-Ni-Si,10.1063/1.2204440,"{""B"": 19.2, ""Fe"": 28.8, ""Nb"": 4.0, ""Ni"": 43.2, ""Si"": 4.8}",3,3,True,,,excluded_unknown_geometry,True
+D06-493,B-Fe-Nb-Si-Tb,10.1016/j.jallcom.2012.09.087,"{""B"": 19.2, ""Fe"": 66.24, ""Nb"": 4.0, ""Si"": 4.8, ""Tb"": 5.76}",3,3,True,,,excluded_unknown_geometry,True
+D06-494,B-Fe-Nb-Si-Tb,10.1016/j.jallcom.2012.09.087,"{""B"": 19.2, ""Fe"": 67.2, ""Nb"": 4.0, ""Si"": 4.8, ""Tb"": 4.8}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-495,B-Fe-Nb-Si-Tb,10.1016/j.jallcom.2012.09.087,"{""B"": 19.2, ""Fe"": 68.16, ""Nb"": 4.0, ""Si"": 4.8, ""Tb"": 3.84}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-496,B-Fe-Nb-Si-Y,10.1016/j.msea.2006.07.073,"{""B"": 19.2, ""Fe"": 69.12, ""Nb"": 3.84, ""Si"": 3.84, ""Y"": 4.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-497,B-Fe-Nb-Ni-Si,10.1016/j.jallcom.2012.09.087,"{""B"": 19.2, ""Fe"": 7.2, ""Nb"": 4.0, ""Ni"": 64.8, ""Si"": 4.8}",1,1,True,,,excluded_unknown_geometry,True
+D06-498,B-Fe-Nb-Si-Tb,10.1016/j.jallcom.2012.09.087,"{""B"": 19.2, ""Fe"": 71.04, ""Nb"": 4.0, ""Si"": 4.8, ""Tb"": 0.96}",1,1,True,,,excluded_unknown_geometry,True
+D06-499,B-Fe-Nb-Si,10.1016/j.msea.2006.06.053,"{""B"": 19.2, ""Fe"": 72.0, ""Nb"": 4.0, ""Si"": 4.8}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-500,B-Nb-Ni-Si,10.1063/1.2204440,"{""B"": 19.2, ""Nb"": 4.0, ""Ni"": 72.0, ""Si"": 4.8}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-501,B-Fe-Nb-Si-Y,10.1016/j.msea.2006.07.073,"{""B"": 19.4, ""Fe"": 69.84, ""Nb"": 3.88, ""Si"": 3.88, ""Y"": 3.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-502,B-Fe-Nb-Si-Y,10.1016/j.msea.2006.07.073,"{""B"": 19.6, ""Fe"": 70.56, ""Nb"": 3.92, ""Si"": 3.92, ""Y"": 2.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-503,B-Fe-Nb-Si-Y,10.1016/j.msea.2006.07.073,"{""B"": 19.8, ""Fe"": 71.28, ""Nb"": 3.96, ""Si"": 3.96, ""Y"": 1.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-504,B-C-Fe-Mo-Nb-P,10.1016/s1003-6326(11)61032-7,"{""B"": 2.0, ""C"": 10.0, ""Fe"": 71.0, ""Mo"": 2.0, ""Nb"": 3.0, ""P"": 12.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-505,B-C-Fe-Mo-Nb-P,10.1016/s1003-6326(11)61032-7,"{""B"": 2.0, ""C"": 10.0, ""Fe"": 71.0, ""Mo"": 3.0, ""Nb"": 2.0, ""P"": 12.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-506,B-C-Fe-Mo-Nb-P,10.1016/s1003-6326(11)61032-7,"{""B"": 2.0, ""C"": 10.0, ""Fe"": 71.0, ""Mo"": 4.0, ""Nb"": 1.0, ""P"": 12.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-507,B-C-Cr-Fe-P,10.1063/1.2189910,"{""B"": 2.0, ""C"": 9.0, ""Cr"": 2.0, ""Fe"": 78.0, ""P"": 9.0}",1.8,1.8,True,,,excluded_unknown_geometry,True
+D06-508,B-C-Cr-Fe-P,10.1063/1.2189910,"{""B"": 2.0, ""C"": 9.0, ""Cr"": 5.0, ""Fe"": 75.0, ""P"": 9.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-509,B-C-Cr-Fe-P,10.1063/1.2189910,"{""B"": 2.0, ""C"": 9.0, ""Cr"": 8.0, ""Fe"": 72.0, ""P"": 9.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-510,B-C-Fe-P,10.1063/1.2189910,"{""B"": 2.0, ""C"": 9.0, ""Fe"": 80.0, ""P"": 9.0}",1.8,1.8,True,,,excluded_unknown_geometry,True
+D06-511,B-Nb-Ni-Sn,10.1063/1.1544434,"{""B"": 2.0, ""Nb"": 35.0, ""Ni"": 60.0, ""Sn"": 3.0}",1,1,True,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-512,B-Fe-Nb-Si-Tb,10.1016/j.commatsci.2016.02.037,"{""B"": 2.32, ""Fe"": 83.56, ""Nb"": 4.84, ""Si"": 5.8, ""Tb"": 3.48}",3,3,False,,,excluded_unknown_geometry,False
+D06-513,B-Fe-Nb-Si,10.1016/j.jallcom.2008.07.087,"{""B"": 2.32, ""Fe"": 87.04, ""Nb"": 4.84, ""Si"": 5.8}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-514,B-C-Cr-Fe-Mo-Ni-P,10.1038/ncomms10313,"{""B"": 2.5, ""C"": 5.0, ""Cr"": 2.0, ""Fe"": 68.0, ""Mo"": 5.0, ""Ni"": 5.0, ""P"": 12.5}",6,6,True,,,excluded_unknown_geometry,True
+D06-515,B-C-Fe-Mo-P,10.1038/ncomms10313,"{""B"": 2.5, ""C"": 5.0, ""Fe"": 74.5, ""Mo"": 5.5, ""P"": 12.5}",3,3,True,,,excluded_unknown_geometry,True
+D06-516,B-La-Mg-Ni,10.1016/j.commatsci.2016.02.037,"{""B"": 2.89, ""La"": 13.51, ""Mg"": 60.0, ""Ni"": 23.6}",1,1,False,,,excluded_unknown_geometry,False
+D06-517,B-Fe-Hf-Nb-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 20.0, ""Fe"": 70.0, ""Hf"": 3.0, ""Nb"": 4.0, ""Y"": 3.0}",3.5,3.5,False,,,excluded_unknown_geometry,False
+D06-518,B-Fe-Hf-Nb-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 20.0, ""Fe"": 71.0, ""Hf"": 3.0, ""Nb"": 4.0, ""Y"": 2.0}",4,4,False,,,excluded_unknown_geometry,False
+D06-519,B-Fe-Hf-Nb-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 20.0, ""Fe"": 72.0, ""Hf"": 3.0, ""Nb"": 4.0, ""Y"": 1.0}",3,3,False,,,excluded_unknown_geometry,False
+D06-520,B-Fe-Nb-Si,10.1016/j.msea.2006.07.073,"{""B"": 20.0, ""Fe"": 72.0, ""Nb"": 4.0, ""Si"": 4.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-521,B-Fe-Hf-Nb,10.1016/j.matdes.2016.05.102,"{""B"": 20.0, ""Fe"": 73.0, ""Hf"": 3.0, ""Nb"": 4.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-522,B-Fe-Nb-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 21.56, ""Fe"": 70.56, ""Nb"": 2.0, ""Y"": 5.88}",4,4,False,,,excluded_unknown_geometry,False
+D06-523,B-Fe-Ta-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 21.56, ""Fe"": 70.56, ""Ta"": 2.0, ""Y"": 5.88}",4,4,False,,,excluded_unknown_geometry,False
+D06-524,B-Fe-Ti-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 21.56, ""Fe"": 70.56, ""Ti"": 2.0, ""Y"": 5.88}",3,3,False,,,excluded_unknown_geometry,False
+D06-525,B-Co-Fe-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Co"": 10.0, ""Fe"": 62.0, ""Y"": 6.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-526,B-Co-Fe-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Co"": 12.0, ""Fe"": 60.0, ""Y"": 6.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-527,B-Co-Fe-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Co"": 14.0, ""Fe"": 58.0, ""Y"": 6.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-528,B-Co-Fe-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Co"": 16.0, ""Fe"": 56.0, ""Y"": 6.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-529,B-Co-Fe-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Co"": 2.0, ""Fe"": 70.0, ""Y"": 6.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-530,B-Co-Fe-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Co"": 4.0, ""Fe"": 68.0, ""Y"": 6.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-531,B-Co-Fe-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Co"": 6.0, ""Fe"": 66.0, ""Y"": 6.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-532,B-Co-Fe-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Co"": 8.0, ""Fe"": 64.0, ""Y"": 6.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-533,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 22.0, ""Cr"": 10.0, ""Fe"": 63.0, ""Nb"": 5.0}",1.2,1.2,True,,,excluded_unknown_geometry,True
+D06-534,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 22.0, ""Cr"": 11.0, ""Fe"": 61.0, ""Nb"": 6.0}",2.6000000000000001,2.6000000000000001,True,,,excluded_unknown_geometry,True
+D06-535,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 22.0, ""Cr"": 4.0, ""Fe"": 66.0, ""Nb"": 8.0}",1.3999999999999999,1.3999999999999999,True,,,excluded_unknown_geometry,True
+D06-536,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 22.0, ""Cr"": 4.0, ""Fe"": 67.0, ""Nb"": 7.0}",3.2000000000000002,3.2000000000000002,True,,,excluded_unknown_geometry,True
+D06-537,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 22.0, ""Cr"": 5.0, ""Fe"": 65.0, ""Nb"": 8.0}",1.8999999999999999,1.8999999999999999,True,,,excluded_unknown_geometry,True
+D06-538,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 22.0, ""Cr"": 6.0, ""Fe"": 66.0, ""Nb"": 6.0}",2.7999999999999998,2.7999999999999998,True,,,excluded_unknown_geometry,True
+D06-539,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 22.0, ""Cr"": 8.0, ""Fe"": 62.0, ""Nb"": 8.0}",1.8,1.8,True,,,excluded_unknown_geometry,True
+D06-540,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 22.0, ""Cr"": 8.0, ""Fe"": 64.0, ""Nb"": 6.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-541,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 22.0, ""Cr"": 9.0, ""Fe"": 63.0, ""Nb"": 6.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-542,B-Fe-W-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 22.0, ""Fe"": 66.0, ""W"": 6.0, ""Y"": 6.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-543,B-Fe-Mo-Y,10.1007/s10973-018-7050-0,"{""B"": 22.0, ""Fe"": 67.0, ""Mo"": 5.0, ""Y"": 6.0}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-544,B-Fe-Ni-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Fe"": 67.0, ""Ni"": 5.0, ""Y"": 6.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-545,B-Fe-W-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 22.0, ""Fe"": 67.0, ""W"": 5.0, ""Y"": 6.0}",3,3,False,,,excluded_unknown_geometry,False
+D06-546,B-Fe-Mo-Y,10.1007/s10973-018-7050-0,"{""B"": 22.0, ""Fe"": 68.0, ""Mo"": 4.0, ""Y"": 6.0}",6.5,6.5,True,,,excluded_unknown_geometry,True
+D06-547,B-Fe-Ni-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Fe"": 68.0, ""Ni"": 4.0, ""Y"": 6.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-548,B-Fe-W-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 22.0, ""Fe"": 68.0, ""W"": 4.0, ""Y"": 6.0}",4,4,False,,,excluded_unknown_geometry,False
+D06-549,B-Fe-Mo-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Fe"": 69.0, ""Mo"": 3.0, ""Y"": 6.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-550,B-Fe-Ni-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Fe"": 69.0, ""Ni"": 3.0, ""Y"": 6.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-551,B-Fe-W-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 22.0, ""Fe"": 69.0, ""W"": 3.0, ""Y"": 6.0}",4,4,False,,,excluded_unknown_geometry,False
+D06-552,B-Fe-Mo-Y,10.1007/s10973-018-7050-0,"{""B"": 22.0, ""Fe"": 70.0, ""Mo"": 2.0, ""Y"": 6.0}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-553,B-Fe-Ni-Y,10.1016/j.jallcom.2007.09.063,"{""B"": 22.0, ""Fe"": 70.0, ""Ni"": 2.0, ""Y"": 6.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-554,B-Fe-W-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 22.0, ""Fe"": 70.0, ""W"": 2.0, ""Y"": 6.0}",3,3,False,,,excluded_unknown_geometry,False
+D06-555,B-Fe-Mo-Y,10.1007/s10973-018-7050-0,"{""B"": 22.0, ""Fe"": 71.0, ""Mo"": 1.0, ""Y"": 6.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-556,B-Fe-Ni-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 22.0, ""Fe"": 71.0, ""Ni"": 1.0, ""Y"": 6.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-557,B-Fe-W-Y,10.1007/s10973-018-7050-0,"{""B"": 22.0, ""Fe"": 71.0, ""W"": 1.0, ""Y"": 6.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-558,B-Fe-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 22.0, ""Fe"": 72.0, ""Y"": 6.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-559,B-Dy-Fe-Mo,10.1007/s10973-018-7050-0,"{""B"": 22.32, ""Dy"": 7.0, ""Fe"": 66.96, ""Mo"": 3.72}",2,2,True,,,excluded_unknown_geometry,True
+D06-560,B-Co-Dy-Fe-Mo,10.1016/j.jallcom.2017.02.098,"{""B"": 22.56, ""Co"": 20.3, ""Dy"": 6.0, ""Fe"": 47.38, ""Mo"": 3.76}",2,2,True,,,excluded_unknown_geometry,True
+D06-561,B-Co-Dy-Fe-Mo,10.1016/j.jallcom.2017.02.098,"{""B"": 22.56, ""Co"": 27.07, ""Dy"": 6.0, ""Fe"": 40.61, ""Mo"": 3.76}",2,2,True,,,excluded_unknown_geometry,True
+D06-562,B-Co-Dy-Fe-Mo,10.1016/j.jallcom.2017.02.098,"{""B"": 22.56, ""Co"": 33.84, ""Dy"": 6.0, ""Fe"": 33.84, ""Mo"": 3.76}",2,2,True,,,excluded_unknown_geometry,True
+D06-563,B-Co-Dy-Fe-Mo,10.1016/j.jallcom.2017.02.098,"{""B"": 22.56, ""Co"": 6.77, ""Dy"": 6.0, ""Fe"": 60.91, ""Mo"": 3.76}",2,2,True,,,excluded_unknown_geometry,True
+D06-564,B-Dy-Fe-Mo,10.1007/s10973-018-7050-0,"{""B"": 22.56, ""Dy"": 6.0, ""Fe"": 67.68, ""Mo"": 3.76}",3,3,True,,,excluded_unknown_geometry,True
+D06-565,B-Dy-Fe-Mo,10.1007/s10973-018-7050-0,"{""B"": 22.8, ""Dy"": 5.0, ""Fe"": 68.4, ""Mo"": 3.8}",2,2,True,,,excluded_unknown_geometry,True
+D06-566,B-Co-Fe-Nb,10.1016/j.commatsci.2016.02.037,"{""B"": 23.0, ""Co"": 14.2, ""Fe"": 56.8, ""Nb"": 6.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-567,B-Fe-Nb,10.1016/j.commatsci.2016.02.037,"{""B"": 23.0, ""Fe"": 71.0, ""Nb"": 6.0}",1.5,1.5,False,,,excluded_unknown_geometry,False
+D06-568,B-Dy-Fe-Mo,10.1007/s10973-018-7050-0,"{""B"": 23.04, ""Dy"": 4.0, ""Fe"": 69.12, ""Mo"": 3.84}",2,2,True,,,excluded_unknown_geometry,True
+D06-569,B-Er-Fe-Nb,10.1016/j.jallcom.2014.07.222,"{""B"": 23.04, ""Er"": 4.8, ""Fe"": 68.16, ""Nb"": 4.0}",5.5,5.5,True,,,excluded_unknown_geometry,True
+D06-570,B-Fe-Gd-Nb,10.1016/j.jallcom.2014.07.222,"{""B"": 23.04, ""Fe"": 68.16, ""Gd"": 4.8, ""Nb"": 4.0}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-571,B-Fe-Ho-Nb,10.1016/j.jallcom.2014.07.222,"{""B"": 23.04, ""Fe"": 68.16, ""Ho"": 4.8, ""Nb"": 4.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-572,B-Fe-Nb-Tb,10.1016/j.jallcom.2014.07.222,"{""B"": 23.04, ""Fe"": 68.16, ""Nb"": 4.0, ""Tb"": 4.8}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-573,B-Fe-Nb-Tm,10.1016/j.jallcom.2014.07.222,"{""B"": 23.04, ""Fe"": 68.16, ""Nb"": 4.0, ""Tm"": 4.8}",6.5,6.5,True,,,excluded_unknown_geometry,True
+D06-574,B-Co-Fe-Nb,10.1016/j.commatsci.2016.02.037,"{""B"": 24.0, ""Co"": 14.2, ""Fe"": 55.8, ""Nb"": 6.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-575,B-Co-Fe-Nb,10.1016/j.commatsci.2016.02.037,"{""B"": 24.0, ""Co"": 14.2, ""Fe"": 56.8, ""Nb"": 5.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-576,B-Co-Fe-Mo-Si-Ti-Zr,10.1016/j.jmatprotec.2007.12.048,"{""B"": 24.0, ""Co"": 40.0, ""Fe"": 27.0, ""Mo"": 1.5, ""Si"": 1.5, ""Ti"": 3.0, ""Zr"": 3.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-577,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 24.0, ""Cr"": 10.0, ""Fe"": 60.0, ""Nb"": 6.0}",1.8,1.8,True,,,excluded_unknown_geometry,True
+D06-578,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 24.0, ""Cr"": 10.0, ""Fe"": 61.0, ""Nb"": 5.0}",2.2000000000000002,2.2000000000000002,True,,,excluded_unknown_geometry,True
+D06-579,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 24.0, ""Cr"": 5.0, ""Fe"": 63.0, ""Nb"": 8.0}",2.2000000000000002,2.2000000000000002,True,,,excluded_unknown_geometry,True
+D06-580,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 24.0, ""Cr"": 6.0, ""Fe"": 64.0, ""Nb"": 6.0}",3.2999999999999998,3.2999999999999998,True,,,excluded_unknown_geometry,True
+D06-581,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 24.0, ""Cr"": 8.0, ""Fe"": 60.0, ""Nb"": 8.0}",3.3999999999999999,3.3999999999999999,True,,,excluded_unknown_geometry,True
+D06-582,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 24.0, ""Cr"": 8.0, ""Fe"": 62.0, ""Nb"": 6.0}",1.7,1.7,True,,,excluded_unknown_geometry,True
+D06-583,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 24.24, ""Cr"": 3.03, ""Fe"": 64.65, ""Nb"": 8.08}",1.7,1.7,True,,,excluded_unknown_geometry,True
+D06-584,B-Co-Fe-Nb,10.1016/j.commatsci.2016.02.037,"{""B"": 25.0, ""Co"": 13.45, ""Fe"": 56.05, ""Nb"": 5.5}",2.5,2.5,False,,,excluded_unknown_geometry,False
+D06-585,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 26.0, ""Cr"": 4.0, ""Fe"": 63.0, ""Nb"": 7.0}",3.6000000000000001,3.6000000000000001,True,,,excluded_unknown_geometry,True
+D06-586,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 26.0, ""Cr"": 6.0, ""Fe"": 62.0, ""Nb"": 6.0}",3.1000000000000001,3.1000000000000001,True,,,excluded_unknown_geometry,True
+D06-587,B-Cr-Fe-Nb,10.1016/j.msea.2008.03.019,"{""B"": 26.0, ""Cr"": 8.0, ""Fe"": 61.0, ""Nb"": 5.0}",2.8999999999999999,2.8999999999999999,True,,,excluded_unknown_geometry,True
+D06-588,B-Cr-Nb-Ni-P,10.1038/ncomms10313,"{""B"": 3.0, ""Cr"": 8.5, ""Nb"": 3.0, ""Ni"": 69.0, ""P"": 16.5}",10,10,True,,,excluded_unknown_geometry,True
+D06-589,B-Co-Fe-Ta,10.1016/j.actamat.2003.12.008,"{""B"": 31.5, ""Co"": 43.0, ""Fe"": 20.0, ""Ta"": 5.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-590,B-C-Co-Fe-Mo-P-Si,10.1063/1.2820608,"{""B"": 4.0, ""C"": 4.0, ""Co"": 10.0, ""Fe"": 66.0, ""Mo"": 4.0, ""P"": 9.0, ""Si"": 3.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-591,B-C-Co-Fe-Mo-P-Si,10.1063/1.2820608,"{""B"": 4.0, ""C"": 4.0, ""Co"": 20.0, ""Fe"": 56.0, ""Mo"": 4.0, ""P"": 9.0, ""Si"": 3.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-592,B-C-Co-Fe-Mo-P-Si,10.1016/j.jallcom.2017.02.098,"{""B"": 4.0, ""C"": 4.0, ""Co"": 30.0, ""Fe"": 46.0, ""Mo"": 4.0, ""P"": 9.0, ""Si"": 3.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-593,B-C-Fe-Ga-Mo-P-Si,10.1016/j.commatsci.2016.02.037,"{""B"": 4.0, ""C"": 4.0, ""Fe"": 73.0, ""Ga"": 3.0, ""Mo"": 4.0, ""P"": 10.0, ""Si"": 2.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-594,B-C-Fe-Ga-Mo-P-Si,10.1016/j.commatsci.2016.02.037,"{""B"": 4.0, ""C"": 4.0, ""Fe"": 74.0, ""Ga"": 2.0, ""Mo"": 4.0, ""P"": 10.0, ""Si"": 2.0}",1.5,1.5,False,,,excluded_unknown_geometry,False
+D06-595,B-C-Fe-Mo-P-Si,10.1063/1.2189910,"{""B"": 4.0, ""C"": 4.0, ""Fe"": 74.0, ""Mo"": 5.0, ""P"": 10.0, ""Si"": 3.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-596,B-C-Fe-Ga-Mo-P-Si,10.1103/physrevb.73.104204,"{""B"": 4.0, ""C"": 4.0, ""Fe"": 75.0, ""Ga"": 3.0, ""Mo"": 2.0, ""P"": 10.0, ""Si"": 2.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-597,B-C-Fe-Mo-P-Si,10.1063/1.2189910,"{""B"": 4.0, ""C"": 4.0, ""Fe"": 75.0, ""Mo"": 4.0, ""P"": 10.0, ""Si"": 3.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-598,B-C-Fe-Ga-Mo-P-Si,10.1103/physrevb.73.104204,"{""B"": 4.0, ""C"": 4.0, ""Fe"": 76.0, ""Ga"": 2.0, ""Mo"": 2.0, ""P"": 10.0, ""Si"": 2.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-599,B-C-Fe-Mo-P-Si,10.1063/1.2189910,"{""B"": 4.0, ""C"": 4.0, ""Fe"": 76.0, ""Mo"": 3.0, ""P"": 10.0, ""Si"": 3.0}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-600,B-C-Fe-Mo-P-Si,10.1063/1.2189910,"{""B"": 4.0, ""C"": 4.0, ""Fe"": 76.0, ""Mo"": 4.0, ""P"": 9.0, ""Si"": 3.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-601,B-C-Fe-Mo-P-Si,10.1063/1.2189910,"{""B"": 4.0, ""C"": 4.0, ""Fe"": 77.0, ""Mo"": 2.0, ""P"": 10.0, ""Si"": 3.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-602,B-C-Fe-Mo-P-Si,10.1063/1.2189910,"{""B"": 4.0, ""C"": 4.0, ""Fe"": 78.0, ""Mo"": 1.0, ""P"": 10.0, ""Si"": 3.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-603,B-C-Fe-P-Si,10.1063/1.2189910,"{""B"": 4.0, ""C"": 4.0, ""Fe"": 79.0, ""P"": 10.0, ""Si"": 3.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-604,B-C-Cr-Fe-P,10.1063/1.2189910,"{""B"": 4.0, ""C"": 7.0, ""Cr"": 5.0, ""Fe"": 75.0, ""P"": 9.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-605,B-Cr-Nb-Ni-P,10.1038/ncomms10313,"{""B"": 4.0, ""Cr"": 8.5, ""Nb"": 3.0, ""Ni"": 69.0, ""P"": 15.5}",7,7,True,,,excluded_unknown_geometry,True
+D06-606,B-C-Co-Fe-Ni-P,10.1016/j.commatsci.2016.02.037,"{""B"": 5.0, ""C"": 10.0, ""Co"": 20.0, ""Fe"": 40.0, ""Ni"": 15.0, ""P"": 10.0}",2.5,2.5,False,,,excluded_unknown_geometry,False
+D06-607,B-C-Co-Fe-P,10.1016/j.commatsci.2016.02.037,"{""B"": 5.0, ""C"": 10.0, ""Co"": 35.0, ""Fe"": 40.0, ""P"": 10.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-608,B-C-Fe-Ni-P,10.1016/j.commatsci.2016.02.037,"{""B"": 5.0, ""C"": 10.0, ""Fe"": 40.0, ""Ni"": 35.0, ""P"": 10.0}",1.5,1.5,False,,,excluded_unknown_geometry,False
+D06-609,B-C-Co-Fe-Ni-P-Si,10.1016/j.commatsci.2016.02.037,"{""B"": 5.0, ""C"": 2.5, ""Co"": 25.0, ""Fe"": 25.0, ""Ni"": 25.0, ""P"": 10.0, ""Si"": 7.5}",1,1,False,,,excluded_unknown_geometry,False
+D06-610,B-C-Co-Fe-Ni-P-Si,10.1016/j.commatsci.2016.02.037,"{""B"": 5.0, ""C"": 2.5, ""Co"": 25.0, ""Fe"": 25.0, ""Ni"": 25.0, ""P"": 12.5, ""Si"": 5.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-611,B-C-Co-Fe-Ni-P-Si,10.1016/j.commatsci.2016.02.037,"{""B"": 5.0, ""C"": 5.0, ""Co"": 25.0, ""Fe"": 25.0, ""Ni"": 25.0, ""P"": 10.0, ""Si"": 5.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-612,B-C-Fe-Ga-P-Si,10.1016/j.matdes.2016.05.102,"{""B"": 5.0, ""C"": 7.0, ""Fe"": 72.0, ""Ga"": 4.0, ""P"": 8.7, ""Si"": 3.3}",2,2,True,,,excluded_unknown_geometry,True
+D06-613,B-C-Fe-Ga-P-Si,10.1016/j.commatsci.2016.02.037,"{""B"": 5.0, ""C"": 7.0, ""Fe"": 74.0, ""Ga"": 2.0, ""P"": 8.7, ""Si"": 3.3}",3,3,False,,,excluded_unknown_geometry,False
+D06-614,B-C-Fe-Ga-P-Si,10.1016/j.commatsci.2016.02.037,"{""B"": 5.0, ""C"": 7.0, ""Fe"": 75.0, ""Ga"": 1.0, ""P"": 8.7, ""Si"": 3.3}",3,3,False,,,excluded_unknown_geometry,False
+D06-615,B-C-Fe-P-Si,10.1016/j.commatsci.2016.02.037,"{""B"": 5.0, ""C"": 7.0, ""Fe"": 76.0, ""P"": 8.7, ""Si"": 3.3}",1,1,False,,,excluded_unknown_geometry,False
+D06-616,B-C-Co-Fe-Ni-P-Si,10.1016/j.commatsci.2016.02.037,"{""B"": 5.0, ""C"": 7.5, ""Co"": 25.0, ""Fe"": 25.0, ""Ni"": 25.0, ""P"": 10.0, ""Si"": 2.5}",1,1,False,,,excluded_unknown_geometry,False
+D06-617,B-Cr-Nb-Ni-P,10.1038/ncomms10313,"{""B"": 5.0, ""Cr"": 8.5, ""Nb"": 3.0, ""Ni"": 69.0, ""P"": 14.5}",5,5,True,,,excluded_unknown_geometry,True
+D06-618,B-C-Cr-Fe-Ga-Mo-P,10.1016/j.commatsci.2016.02.037,"{""B"": 5.5, ""C"": 5.0, ""Cr"": 4.0, ""Fe"": 65.5, ""Ga"": 4.0, ""Mo"": 4.0, ""P"": 12.0}",3,3,False,,,excluded_unknown_geometry,False
+D06-619,B-C-Cr-Er-Fe-Mn-Mo,10.1016/j.jallcom.2008.07.087,"{""B"": 6.0, ""C"": 12.0, ""Cr"": 7.0, ""Er"": 2.0, ""Fe"": 56.0, ""Mn"": 5.0, ""Mo"": 12.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-620,B-C-Co-Cr-Fe-Mo-Y,10.1016/j.jallcom.2017.02.098,"{""B"": 6.0, ""C"": 15.0, ""Co"": 3.0, ""Cr"": 15.0, ""Fe"": 45.0, ""Mo"": 14.0, ""Y"": 2.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-621,B-C-Co-Cr-Er-Mo,10.1557/jmr.2006.0109,"{""B"": 6.0, ""C"": 15.0, ""Co"": 48.0, ""Cr"": 15.0, ""Er"": 2.0, ""Mo"": 14.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-622,B-C-Co-Cr-Fe-Mo-Y,10.1016/j.jallcom.2017.02.098,"{""B"": 6.0, ""C"": 15.0, ""Co"": 5.0, ""Cr"": 15.0, ""Fe"": 43.0, ""Mo"": 14.0, ""Y"": 2.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-623,B-C-Co-Cr-Mo,10.1557/jmr.2006.0109,"{""B"": 6.0, ""C"": 15.0, ""Co"": 50.0, ""Cr"": 15.0, ""Mo"": 14.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-624,B-C-Co-Cr-Fe-Mo-Y,10.1016/j.jallcom.2017.02.098,"{""B"": 6.0, ""C"": 15.0, ""Co"": 7.0, ""Cr"": 15.0, ""Fe"": 41.0, ""Mo"": 14.0, ""Y"": 2.0}",16,16,True,,,excluded_unknown_geometry,True
+D06-625,B-C-Co-Cr-Fe-Mo-Y,10.1016/j.jallcom.2017.02.098,"{""B"": 6.0, ""C"": 15.0, ""Co"": 9.0, ""Cr"": 15.0, ""Fe"": 39.0, ""Mo"": 14.0, ""Y"": 2.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-626,B-C-Cr-Er-Fe-Mo,10.1016/j.jallcom.2017.02.098,"{""B"": 6.0, ""C"": 15.0, ""Cr"": 15.0, ""Er"": 2.0, ""Fe"": 48.0, ""Mo"": 14.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-627,B-C-Cr-Fe-Mo-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 6.0, ""C"": 15.0, ""Cr"": 15.0, ""Fe"": 48.0, ""Mo"": 14.0, ""Y"": 2.0}",7,7,False,,,excluded_unknown_geometry,False
+D06-628,B-C-Cr-Fe-Mo-Y,10.1038/ncomms10313,"{""B"": 6.0, ""C"": 15.0, ""Cr"": 15.0, ""Fe"": 48.0, ""Mo"": 14.0, ""Y"": 2.0}",9,9,True,,,excluded_unknown_geometry,False
+D06-629,B-C-Cr-Fe-Mo-W-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 6.0, ""C"": 15.0, ""Cr"": 20.0, ""Fe"": 41.0, ""Mo"": 10.0, ""W"": 6.0, ""Y"": 2.0}",6,6,False,,,excluded_unknown_geometry,False
+D06-630,B-C-Cr-Fe-Mo-W-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 6.0, ""C"": 15.0, ""Cr"": 20.0, ""Fe"": 43.0, ""Mo"": 10.0, ""W"": 4.0, ""Y"": 2.0}",8,8,False,,,excluded_unknown_geometry,False
+D06-631,B-C-Cr-Fe-Mo-W-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 6.0, ""C"": 15.0, ""Cr"": 20.0, ""Fe"": 45.0, ""Mo"": 10.0, ""W"": 2.0, ""Y"": 2.0}",6,6,False,,,excluded_unknown_geometry,False
+D06-632,B-C-Cr-Fe-Mo-Y,10.1016/j.commatsci.2016.02.037,"{""B"": 6.0, ""C"": 15.0, ""Cr"": 20.0, ""Fe"": 47.0, ""Mo"": 10.0, ""Y"": 2.0}",5,5,False,,,excluded_unknown_geometry,False
+D06-633,B-C-Cr-Er-Fe-Mo,10.1016/j.jallcom.2008.07.087,"{""B"": 6.0, ""C"": 15.0, ""Cr"": 5.0, ""Er"": 2.0, ""Fe"": 58.0, ""Mo"": 14.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-634,B-C-Er-Fe-Mo,10.1016/j.jallcom.2008.07.087,"{""B"": 6.0, ""C"": 15.0, ""Er"": 2.0, ""Fe"": 63.0, ""Mo"": 14.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-635,B-Cr-Nb-Ni-P,10.1038/ncomms10313,"{""B"": 6.0, ""Cr"": 8.5, ""Nb"": 3.0, ""Ni"": 69.0, ""P"": 13.5}",4,4,True,,,excluded_unknown_geometry,True
+D06-636,B-C-Co-Fe-Ni-P-Si,10.1016/j.commatsci.2016.02.037,"{""B"": 7.5, ""C"": 2.5, ""Co"": 25.0, ""Fe"": 25.0, ""Ni"": 25.0, ""P"": 10.0, ""Si"": 5.0}",1.5,1.5,False,,,excluded_unknown_geometry,False
+D06-637,B-C-Co-Fe-Ni-P-Si,10.1016/j.commatsci.2016.02.037,"{""B"": 7.5, ""C"": 5.0, ""Co"": 25.0, ""Fe"": 25.0, ""Ni"": 25.0, ""P"": 7.5, ""Si"": 5.0}",1,1,False,,,excluded_unknown_geometry,False
+D06-638,Be-Cu-Ti-Zr,10.1016/s1359-6462(03)00285-9,"{""Be"": 0.11, ""Cu"": 59.93, ""Ti"": 9.99, ""Zr"": 29.97}",5,5,True,,,excluded_unknown_geometry,True
+D06-639,Be-Cu-Ti-Zr,10.2320/matertrans.42.1800,"{""Be"": 10.0, ""Cu"": 54.0, ""Ti"": 9.0, ""Zr"": 27.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-640,Be-Cu-Zr,10.1016/j.actamat.2008.02.044,"{""Be"": 12.5, ""Cu"": 47.5, ""Zr"": 40.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-641,Be-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 18.0, ""Cu"": 10.0, ""Ni"": 9.0, ""Ti"": 49.5, ""Zr"": 13.5}",7,7,True,,,excluded_unknown_geometry,True
+D06-642,Be-Cu-Nb-Ni-Zr,10.1016/s0022-3093(02)01876-8,"{""Be"": 18.0, ""Cu"": 14.0, ""Nb"": 8.0, ""Ni"": 12.0, ""Zr"": 48.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-643,Be-Cu-Ni-Ti-Zr,10.1016/j.msea.2006.06.053,"{""Be"": 18.0, ""Cu"": 9.0, ""Ni"": 8.0, ""Ti"": 40.0, ""Zr"": 25.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-644,Be-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 18.0, ""Cu"": 9.0, ""Ni"": 8.0, ""Ti"": 50.0, ""Zr"": 15.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-645,Be-Cu-Ni-Ti-Zr,10.1016/j.msea.2006.06.053,"{""Be"": 18.0, ""Cu"": 9.0, ""Ni"": 8.0, ""Ti"": 55.0, ""Zr"": 10.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-646,Be-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 18.4, ""Cu"": 8.0, ""Ni"": 9.2, ""Ti"": 50.6, ""Zr"": 13.8}",8,8,True,,,excluded_unknown_geometry,True
+D06-647,Be-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 18.8, ""Cu"": 6.0, ""Ni"": 9.4, ""Ti"": 51.7, ""Zr"": 14.1}",8,8,True,,,excluded_unknown_geometry,True
+D06-648,Be-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 19.2, ""Cu"": 4.0, ""Ni"": 9.6, ""Ti"": 52.8, ""Zr"": 14.4}",10,10,True,,,excluded_unknown_geometry,True
+D06-649,Be-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 19.6, ""Cu"": 2.0, ""Ni"": 9.8, ""Ti"": 53.9, ""Zr"": 14.7}",7,7,True,,,excluded_unknown_geometry,True
+D06-650,Be-Cu-Mg-Tb,10.1016/j.intermet.2008.08.011,"{""Be"": 2.0, ""Cu"": 25.0, ""Mg"": 63.0, ""Tb"": 10.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-651,Be-Co-Hf-Ti-Zr,10.1016/j.commatsci.2016.02.037,"{""Be"": 20.0, ""Co"": 20.0, ""Hf"": 20.0, ""Ti"": 20.0, ""Zr"": 20.0}",3,3,False,,,excluded_unknown_geometry,False
+D06-652,Be-Cu-Fe-Mg-Nb-Ni-Y-Zr,10.1016/s0022-3093(02)01876-8,"{""Be"": 20.0, ""Cu"": 10.0, ""Fe"": 2.0, ""Mg"": 12.0, ""Nb"": 12.0, ""Ni"": 6.0, ""Y"": 2.0, ""Zr"": 36.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-653,Be-Cu-Mg-Nb-Ni-Y-Zr,10.1016/s0022-3093(02)01876-8,"{""Be"": 20.0, ""Cu"": 10.0, ""Mg"": 12.0, ""Nb"": 12.0, ""Ni"": 8.0, ""Y"": 2.0, ""Zr"": 36.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-654,Be-Cu-Hf-Ti-Zr,10.1016/j.commatsci.2016.02.037,"{""Be"": 20.0, ""Cu"": 20.0, ""Hf"": 20.0, ""Ti"": 20.0, ""Zr"": 20.0}",5,5,False,,,excluded_unknown_geometry,False
+D06-655,Be-Cu-Mg-Ni-Ti-Y-Zr,10.1016/s0022-3093(02)01876-8,"{""Be"": 20.0, ""Cu"": 8.0, ""Mg"": 24.0, ""Ni"": 8.0, ""Ti"": 10.0, ""Y"": 4.0, ""Zr"": 26.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-656,Be-Hf-Ni-Ti-Zr,10.1016/j.commatsci.2016.02.037,"{""Be"": 20.0, ""Hf"": 20.0, ""Ni"": 20.0, ""Ti"": 20.0, ""Zr"": 20.0}",8,8,False,,,excluded_unknown_geometry,False
+D06-657,Be-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 20.0, ""Ni"": 10.0, ""Ti"": 55.0, ""Zr"": 15.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-658,Be-Cu-Mg-Ni-Ti-Y-Zr,10.1016/s0022-3093(02)01876-8,"{""Be"": 21.5, ""Cu"": 11.0, ""Mg"": 0.5, ""Ni"": 11.0, ""Ti"": 15.0, ""Y"": 1.0, ""Zr"": 40.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-659,Be-C-Cu-Ni-Ti-Zr,10.1016/s0022-3093(02)01876-8,"{""Be"": 22.5, ""C"": 2.0, ""Cu"": 12.5, ""Ni"": 8.0, ""Ti"": 14.0, ""Zr"": 41.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-660,Be-C-Cu-Ni-Ti-Zr,10.1016/s0022-3093(02)01876-8,"{""Be"": 22.5, ""C"": 8.0, ""Cu"": 12.5, ""Ni"": 2.0, ""Ti"": 14.0, ""Zr"": 41.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-661,Be-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2008.07.087,"{""Be"": 22.5, ""Cu"": 12.5, ""Ni"": 10.0, ""Ti"": 13.8, ""Zr"": 41.2}",50,50,True,,,excluded_unknown_geometry,True
+D06-662,Be-Cu-Zr,10.1016/j.scriptamat.2007.10.040,"{""Be"": 22.5, ""Cu"": 12.5, ""Zr"": 65.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-663,Be-Cr-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 23.0, ""Cr"": 6.0, ""Cu"": 9.0, ""Ni"": 10.0, ""Ti"": 24.0, ""Zr"": 28.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-664,Be-Cu-Fe-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 23.0, ""Cu"": 9.0, ""Fe"": 6.0, ""Ni"": 10.0, ""Ti"": 24.0, ""Zr"": 28.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-665,Be-Cu-Ni-Ti-V-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 23.0, ""Cu"": 9.0, ""Ni"": 10.0, ""Ti"": 24.0, ""V"": 6.0, ""Zr"": 28.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-666,Be-Cu-Fe-Nb-Zr,10.1016/s0022-3093(02)01876-8,"{""Be"": 24.0, ""Cu"": 12.0, ""Fe"": 8.0, ""Nb"": 8.0, ""Zr"": 48.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-667,Be-Cu-Ti-Zr,10.1016/j.scriptamat.2008.09.001,"{""Be"": 25.0, ""Cu"": 20.0, ""Ti"": 11.0, ""Zr"": 44.0}",2.1299999999999999,2.1299999999999999,True,,,excluded_unknown_geometry,True
+D06-668,Be-Cr-Cu-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 26.0, ""Cr"": 6.0, ""Cu"": 10.0, ""Ti"": 27.0, ""Zr"": 31.0}",14,14,True,,,excluded_unknown_geometry,True
+D06-669,Be-Cu-Fe-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 26.0, ""Cu"": 10.0, ""Fe"": 6.0, ""Ti"": 27.0, ""Zr"": 31.0}",13,13,True,,,excluded_unknown_geometry,True
+D06-670,Be-Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 26.0, ""Cu"": 10.0, ""Ni"": 6.0, ""Ti"": 27.0, ""Zr"": 31.0}",15,15,True,,,excluded_unknown_geometry,True
+D06-671,Be-Cu-Ti-V-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 26.0, ""Cu"": 10.0, ""Ti"": 27.0, ""V"": 6.0, ""Zr"": 31.0}",15,15,True,,,excluded_unknown_geometry,True
+D06-672,Be-Cu-Ti-Zr,10.1016/j.scriptamat.2008.09.001,"{""Be"": 27.5, ""Cu"": 15.0, ""Ti"": 24.0, ""Zr"": 33.5}",2.1600000000000001,2.1600000000000001,True,,,excluded_unknown_geometry,True
+D06-673,Be-Cr-Ti-Zr,10.1016/j.scriptamat.2007.10.040,"{""Be"": 30.0, ""Cr"": 5.0, ""Ti"": 40.0, ""Zr"": 25.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-674,Be-Cr-Ti-Zr,10.1016/j.scriptamat.2007.10.040,"{""Be"": 30.0, ""Cr"": 5.0, ""Ti"": 45.0, ""Zr"": 20.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-675,Be-Ti-Zr,10.1016/j.actamat.2008.02.001,"{""Be"": 35.0, ""Ti"": 30.0, ""Zr"": 35.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-676,Be-Ti-Zr,10.1016/j.actamat.2008.02.001,"{""Be"": 35.0, ""Ti"": 35.0, ""Zr"": 30.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-677,Be-Ti-Zr,10.1016/j.actamat.2008.02.001,"{""Be"": 35.0, ""Ti"": 40.0, ""Zr"": 25.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-678,Be-Ti-Zr,10.1016/j.actamat.2008.02.001,"{""Be"": 35.0, ""Ti"": 45.0, ""Zr"": 20.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-679,Be-Cu-Ni-Sn-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Be"": 7.0, ""Cu"": 25.0, ""Ni"": 15.0, ""Sn"": 3.0, ""Ti"": 45.0, ""Zr"": 5.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-680,Be-Cu-Ni-Sn-Ti,10.1016/j.jallcom.2018.11.299,"{""Be"": 7.0, ""Cu"": 25.0, ""Ni"": 15.0, ""Sn"": 3.0, ""Ti"": 50.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-681,Be-Cu-Ni-Ti-Zr,10.1038/ncomms10313,"{""Be"": 78.97, ""Cu"": 2.37, ""Ni"": 2.87, ""Ti"": 2.37, ""Zr"": 13.42}",12,12,True,,,excluded_unknown_geometry,True
+D06-682,C-Fe-P-Si-Tm,10.1016/j.jmatprotec.2007.12.048,"{""C"": 13.99, ""Fe"": 81.41, ""P"": 0.1, ""Si"": 3.8, ""Tm"": 0.7}",1,1,True,,,excluded_unknown_geometry,True
+D06-683,C-Fe-P-Si-Tm,10.1016/j.jmatprotec.2007.12.048,"{""C"": 13.99, ""Fe"": 81.43, ""P"": 0.08, ""Si"": 3.8, ""Tm"": 0.7}",1,1,True,,,excluded_unknown_geometry,True
+D06-684,C-Fe-P,10.1038/ncomms10313,"{""C"": 7.0, ""Fe"": 80.0, ""P"": 13.0}",0.71999999999999997,0.71999999999999997,True,,,excluded_unknown_geometry,True
+D06-685,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 18.1, ""Cu"": 45.5, ""Mg"": 36.4}",2,2,False,,,excluded_unknown_geometry,False
+D06-686,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 18.2, ""Cu"": 54.5, ""Mg"": 27.3}",0.5,0.5,False,,,excluded_unknown_geometry,False
+D06-687,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 22.7, ""Cu"": 40.9, ""Mg"": 36.4}",1.5,1.5,False,,,excluded_unknown_geometry,False
+D06-688,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 22.7, ""Cu"": 45.5, ""Mg"": 31.8}",1.3,1.3,False,,,excluded_unknown_geometry,False
+D06-689,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 27.2, ""Cu"": 36.4, ""Mg"": 36.4}",5,5,False,,,excluded_unknown_geometry,False
+D06-690,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 27.2, ""Cu"": 45.5, ""Mg"": 27.3}",1.5,1.5,False,,,excluded_unknown_geometry,False
+D06-691,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 27.3, ""Cu"": 40.9, ""Mg"": 31.8}",3,3,False,,,excluded_unknown_geometry,False
+D06-692,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 27.3, ""Cu"": 50.0, ""Mg"": 22.7}",1.5,1.5,False,,,excluded_unknown_geometry,False
+D06-693,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 27.3, ""Cu"": 54.5, ""Mg"": 18.2}",1,1,False,,,excluded_unknown_geometry,False
+D06-694,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 30.0, ""Cu"": 45.0, ""Mg"": 25.0}",2.5,2.5,False,,,excluded_unknown_geometry,False
+D06-695,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 31.8, ""Cu"": 36.4, ""Mg"": 31.8}",8,8,False,,,excluded_unknown_geometry,False
+D06-696,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 31.8, ""Cu"": 40.9, ""Mg"": 27.3}",4,4,False,,,excluded_unknown_geometry,False
+D06-697,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 31.8, ""Cu"": 45.5, ""Mg"": 22.7}",3,3,False,,,excluded_unknown_geometry,False
+D06-698,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 31.8, ""Cu"": 50.0, ""Mg"": 18.2}",2,2,False,,,excluded_unknown_geometry,False
+D06-699,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 33.333333333333, ""Cu"": 33.333333333333, ""Mg"": 33.333333333333}",3,3,False,,,excluded_unknown_geometry,False
+D06-700,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 35.0, ""Cu"": 40.0, ""Mg"": 25.0}",3.5,3.5,False,,,excluded_unknown_geometry,False
+D06-701,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 36.4, ""Cu"": 36.4, ""Mg"": 27.2}",8,8,False,,,excluded_unknown_geometry,False
+D06-702,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 36.4, ""Cu"": 40.9, ""Mg"": 22.7}",5,5,False,,,excluded_unknown_geometry,False
+D06-703,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 36.4, ""Cu"": 45.5, ""Mg"": 18.1}",3,3,False,,,excluded_unknown_geometry,False
+D06-704,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 40.0, ""Cu"": 30.0, ""Mg"": 30.0}",0.5,0.5,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-705,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 40.0, ""Cu"": 35.0, ""Mg"": 25.0}",4,4,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-706,Ca-Cu-Mg,10.1016/j.commatsci.2016.02.037,"{""Ca"": 40.9, ""Cu"": 40.9, ""Mg"": 18.2}",3,3,False,,,excluded_unknown_geometry,False
+D06-707,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 45.0, ""Cu"": 25.0, ""Mg"": 30.0}",1,1,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-708,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 45.0, ""Cu"": 30.0, ""Mg"": 25.0}",6,6,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-709,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 45.0, ""Cu"": 36.0, ""Mg"": 19.0}",0.5,0.5,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-710,Ca-Cu-Mg-Zn,10.1016/j.intermet.2006.01.024,"{""Ca"": 47.0, ""Cu"": 27.0, ""Mg"": 19.0, ""Zn"": 7.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-711,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 47.5, ""Cu"": 30.0, ""Mg"": 22.5}",6,6,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-712,Ca-Cu-Mg-Zn,10.1016/j.intermet.2006.01.024,"{""Ca"": 50.0, ""Cu"": 10.0, ""Mg"": 25.0, ""Zn"": 15.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-713,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 50.0, ""Cu"": 20.0, ""Mg"": 30.0}",2,2,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-714,Ca-Cu-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 50.0, ""Cu"": 25.0, ""Mg"": 10.0, ""Zn"": 15.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-715,Ca-Cu-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 50.0, ""Cu"": 25.0, ""Mg"": 15.0, ""Zn"": 10.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-716,Ca-Cu-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 50.0, ""Cu"": 25.0, ""Mg"": 20.0, ""Zn"": 5.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-717,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 50.0, ""Cu"": 25.0, ""Mg"": 25.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-718,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 50.0, ""Cu"": 27.5, ""Mg"": 22.5}",10,10,True,,,excluded_unknown_geometry,True
+D06-719,Ca-Cu-Mg,10.1007/s11661-007-9255-x,"{""Ca"": 50.0, ""Cu"": 30.0, ""Mg"": 20.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-720,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 53.0, ""Cu"": 24.0, ""Mg"": 23.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-721,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 55.0, ""Cu"": 20.0, ""Mg"": 25.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-722,Ca-Cu-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 55.0, ""Cu"": 23.0, ""Mg"": 11.0, ""Zn"": 11.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-723,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 55.0, ""Cu"": 25.0, ""Mg"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-724,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 55.0, ""Cu"": 30.0, ""Mg"": 15.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-725,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 55.0, ""Cu"": 35.0, ""Mg"": 10.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-726,Ca-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 55.0, ""Mg"": 15.0, ""Zn"": 30.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-727,Ca-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 55.0, ""Mg"": 18.0, ""Zn"": 27.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-728,Ca-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 55.0, ""Mg"": 20.0, ""Zn"": 25.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-729,Ca-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 55.0, ""Mg"": 25.0, ""Zn"": 20.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-730,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 58.0, ""Cu"": 24.0, ""Mg"": 18.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-731,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 60.0, ""Cu"": 15.0, ""Mg"": 25.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-732,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 60.0, ""Cu"": 20.0, ""Mg"": 20.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-733,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 60.0, ""Cu"": 25.0, ""Mg"": 15.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-734,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 60.0, ""Cu"": 27.0, ""Mg"": 13.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-735,Ca-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 60.0, ""Mg"": 10.0, ""Zn"": 30.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-736,Ca-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 60.0, ""Mg"": 15.0, ""Zn"": 25.0}",6,6,True,,,excluded_unknown_geometry,False
+D06-737,Ca-Mg-Zn,10.4028/www.scientific.net/msf.475-479.3415,"{""Ca"": 60.0, ""Mg"": 15.0, ""Zn"": 25.0}",11,11,True,cone_in_original,,excluded_unknown_geometry,False
+D06-738,Ca-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 60.0, ""Mg"": 17.5, ""Zn"": 22.5}",10,10,True,,,excluded_unknown_geometry,True
+D06-739,Ca-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 60.0, ""Mg"": 20.0, ""Zn"": 20.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-740,Ca-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 60.0, ""Mg"": 25.0, ""Zn"": 15.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-741,Ca-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 62.5, ""Mg"": 17.5, ""Zn"": 20.0}",10,10,True,,,excluded_unknown_geometry,True
+D06-742,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 65.0, ""Cu"": 10.0, ""Mg"": 25.0}",0.5,0.5,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-743,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 65.0, ""Cu"": 15.0, ""Mg"": 20.0}",2,2,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-744,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 65.0, ""Cu"": 20.0, ""Mg"": 15.0}",4,4,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-745,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 65.0, ""Cu"": 25.0, ""Mg"": 10.0}",2,2,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-746,Ca-Cu-Mg,10.1016/j.jallcom.2006.01.104,"{""Ca"": 65.0, ""Cu"": 30.0, ""Mg"": 5.0}",0.5,0.5,False,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-747,Ca-Mg-Zn,10.1016/j.intermet.2006.01.024,"{""Ca"": 65.0, ""Mg"": 10.0, ""Zn"": 25.0}",2,2,True,,,excluded_unknown_geometry,False
+D06-748,Ca-Mg-Zn,10.4028/www.scientific.net/msf.475-479.3415,"{""Ca"": 65.0, ""Mg"": 10.0, ""Zn"": 25.0}",6,6,True,cone_in_original,,excluded_unknown_geometry,False
+D06-749,Ca-Mg-Zn,10.1016/j.intermet.2006.01.024,"{""Ca"": 65.0, ""Mg"": 15.0, ""Zn"": 20.0}",6,6,True,,,excluded_unknown_geometry,False
+D06-750,Ca-Mg-Zn,10.4028/www.scientific.net/msf.475-479.3415,"{""Ca"": 65.0, ""Mg"": 15.0, ""Zn"": 20.0}",15,15,True,cone_in_original,,excluded_unknown_geometry,False
+D06-751,Ca-Mg-Zn,10.1016/j.intermet.2006.01.024,"{""Ca"": 65.0, ""Mg"": 20.0, ""Zn"": 15.0}",5,5,True,,,excluded_unknown_geometry,False
+D06-752,Ca-Mg-Zn,10.4028/www.scientific.net/msf.475-479.3415,"{""Ca"": 65.0, ""Mg"": 20.0, ""Zn"": 15.0}",9,9,True,cone_in_original,,excluded_unknown_geometry,False
+D06-753,Ca-Mg-Zn,10.1016/j.intermet.2006.01.024,"{""Ca"": 65.0, ""Mg"": 25.0, ""Zn"": 10.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-754,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 70.0, ""Cu"": 10.0, ""Mg"": 20.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-755,Ca-Cu-Mg,10.1016/j.jallcom.2008.07.087,"{""Ca"": 70.0, ""Cu"": 20.0, ""Mg"": 10.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-756,Ca-Mg-Zn,10.1016/j.jallcom.2008.07.087,"{""Ca"": 70.0, ""Mg"": 10.0, ""Zn"": 20.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-757,Ca-Mg-Zn,10.1016/j.intermet.2006.01.024,"{""Ca"": 70.0, ""Mg"": 15.0, ""Zn"": 15.0}",0.5,0.5,True,,,excluded_unknown_geometry,False
+D06-758,Ca-Mg-Zn,10.4028/www.scientific.net/msf.475-479.3415,"{""Ca"": 70.0, ""Mg"": 15.0, ""Zn"": 15.0}",5,5,True,cone_in_original,,excluded_unknown_geometry,False
+D06-759,Co-Nb-Ni-Zr,10.1016/j.jallcom.2008.01.075,"{""Co"": 2.0, ""Nb"": 32.75, ""Ni"": 60.25, ""Zr"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-760,Co-Nb-Ni-Sn,10.1557/jmr.2008.0084,"{""Co"": 3.0, ""Nb"": 36.0, ""Ni"": 56.0, ""Sn"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-761,Co-Nb-Ni-Zr,10.1016/j.jallcom.2008.01.075,"{""Co"": 4.0, ""Nb"": 32.75, ""Ni"": 58.25, ""Zr"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-762,Co-Nb-Ni-Zr,10.1016/j.jallcom.2008.01.075,"{""Co"": 5.0, ""Nb"": 33.0, ""Ni"": 57.0, ""Zr"": 5.0}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-763,Co-Nb-Ni-Sn,10.1557/jmr.2008.0084,"{""Co"": 6.0, ""Nb"": 34.0, ""Ni"": 54.0, ""Sn"": 6.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-764,Co-Nb-Ni-Zr,10.1016/j.jallcom.2008.01.075,"{""Co"": 7.0, ""Nb"": 33.0, ""Ni"": 55.0, ""Zr"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-765,Co-Nb-Ni-Sn,10.1557/jmr.2008.0084,"{""Co"": 7.5, ""Nb"": 34.0, ""Ni"": 52.5, ""Sn"": 6.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-766,Cr-Nb-Ni-P,10.1038/ncomms10313,"{""Cr"": 8.5, ""Nb"": 3.0, ""Ni"": 69.0, ""P"": 19.5}",1,1,True,,,excluded_unknown_geometry,True
+D06-767,Cu-Gd-Mg-Ni,10.1016/j.jnoncrysol.2005.01.061,"{""Cu"": 10.0, ""Gd"": 10.0, ""Mg"": 75.0, ""Ni"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-768,Cu-Pd-Si,10.1016/j.msea.2006.06.053,"{""Cu"": 10.0, ""Pd"": 73.5, ""Si"": 16.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-769,Cu-Mg-Ni-Y,10.1557/jmr.2007.0032,"{""Cu"": 10.3, ""Mg"": 80.0, ""Ni"": 3.4, ""Y"": 6.3}",4,4,True,,,excluded_unknown_geometry,True
+D06-770,Cu-Pd-Si,10.1016/j.msea.2006.06.053,"{""Cu"": 12.0, ""Pd"": 71.5, ""Si"": 16.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-771,Cu-Ni-Ti-Zr,10.1016/j.commatsci.2016.02.037,"{""Cu"": 14.0, ""Ni"": 20.0, ""Ti"": 17.0, ""Zr"": 49.0}",3,3,False,,,excluded_unknown_geometry,False
+D06-772,Cu-Ni-P-Pt,10.1063/1.1738945,"{""Cu"": 14.7, ""Ni"": 5.3, ""P"": 22.5, ""Pt"": 57.5}",16,16,True,,,excluded_unknown_geometry,True
+D06-773,Cu-Gd-Mg,10.1016/j.jnoncrysol.2005.01.061,"{""Cu"": 15.0, ""Gd"": 10.0, ""Mg"": 75.0}",2.5,2.5,False,,,excluded_unknown_geometry,False
+D06-774,Cu-Ni-Ti-Zr,10.1016/j.commatsci.2016.02.037,"{""Cu"": 17.0, ""Ni"": 20.0, ""Ti"": 14.0, ""Zr"": 49.0}",4,4,False,,,excluded_unknown_geometry,False
+D06-775,Cu-Mg-Ni-Y,10.1557/jmr.2006.0294,"{""Cu"": 18.0, ""Mg"": 65.0, ""Ni"": 6.0, ""Y"": 11.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-776,Cu-Nb-Ni-Zr,10.1016/j.jallcom.2008.01.075,"{""Cu"": 2.0, ""Nb"": 32.75, ""Ni"": 60.25, ""Zr"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-777,Cu-Pd-Si,10.1016/j.msea.2006.06.053,"{""Cu"": 2.0, ""Pd"": 81.5, ""Si"": 16.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-778,Cu-Pd-Si,10.1016/j.msea.2006.06.053,"{""Cu"": 2.22, ""Pd"": 90.56, ""Si"": 7.22}",2,2,True,,,excluded_unknown_geometry,True
+D06-779,Cu-Gd-Mg-Ni,10.1016/j.jallcom.2008.07.087,"{""Cu"": 20.0, ""Gd"": 10.0, ""Mg"": 65.0, ""Ni"": 5.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-780,Cu-Mg-Tb-Zn,10.1016/j.jnoncrysol.2008.09.032,"{""Cu"": 20.0, ""Mg"": 65.0, ""Tb"": 10.0, ""Zn"": 5.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-781,Cu-Mg-Tb-Zn,10.1016/j.jnoncrysol.2008.09.032,"{""Cu"": 22.5, ""Mg"": 65.0, ""Tb"": 10.0, ""Zn"": 2.5}",6,6,True,,,excluded_unknown_geometry,True
+D06-782,Cu-Mg-Ni-Y,10.1557/jmr.2006.0294,"{""Cu"": 22.8, ""Mg"": 63.0, ""Ni"": 3.2, ""Y"": 11.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-783,Cu-Gd-Mg,10.1016/j.msea.2006.02.429,"{""Cu"": 24.5, ""Gd"": 11.0, ""Mg"": 64.5}",6,6,False,cone_in_original,,excluded_unknown_geometry,False
+D06-784,Cu-Dy-Mg,10.1016/j.intermet.2006.10.017,"{""Cu"": 25.0, ""Dy"": 10.0, ""Mg"": 65.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-785,Cu-Er-Mg,10.1016/j.jallcom.2005.01.043,"{""Cu"": 25.0, ""Er"": 10.0, ""Mg"": 65.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-786,Cu-Gd-Mg,10.1016/j.intermet.2006.10.017,"{""Cu"": 25.0, ""Gd"": 10.0, ""Mg"": 65.0}",8,8,False,,,excluded_unknown_geometry,False
+D06-787,Cu-Gd-Mg,10.1016/j.msea.2006.02.429,"{""Cu"": 25.0, ""Gd"": 10.0, ""Mg"": 65.0}",7,7,False,cone_in_original,,excluded_unknown_geometry,False
+D06-788,Cu-Gd-Mg-Y,10.1016/j.jallcom.2008.07.087,"{""Cu"": 25.0, ""Gd"": 5.0, ""Mg"": 65.0, ""Y"": 5.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-789,Cu-Ho-Mg,10.1016/j.intermet.2006.10.017,"{""Cu"": 25.0, ""Ho"": 10.0, ""Mg"": 65.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-790,Cu-Mg-Nd,10.1016/j.intermet.2006.10.017,"{""Cu"": 25.0, ""Mg"": 65.0, ""Nd"": 10.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-791,Cu-Mg-Pr,10.1016/j.intermet.2006.10.017,"{""Cu"": 25.0, ""Mg"": 65.0, ""Pr"": 10.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-792,Cu-Mg-Tb,10.1016/j.intermet.2008.08.011,"{""Cu"": 25.0, ""Mg"": 65.0, ""Tb"": 10.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-793,Cu-Mg-Tb-Y,10.1016/j.jnoncrysol.2004.07.057,"{""Cu"": 25.0, ""Mg"": 65.0, ""Tb"": 7.0, ""Y"": 3.0}",5,5,True,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-794,Cu-Mg-Tb-Y,10.1016/j.jnoncrysol.2004.07.057,"{""Cu"": 25.0, ""Mg"": 65.0, ""Tb"": 8.0, ""Y"": 2.0}",5,5,True,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-795,Cu-Mg-Tb-Y,10.1016/j.jnoncrysol.2004.07.057,"{""Cu"": 25.0, ""Mg"": 65.0, ""Tb"": 9.0, ""Y"": 1.0}",5,5,True,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-796,Cu-Mg-Y,10.1016/j.intermet.2006.10.017,"{""Cu"": 25.0, ""Mg"": 65.0, ""Y"": 10.0}",4,4,True,,,excluded_unknown_geometry,False
+D06-797,Cu-Mg-Y,10.1016/j.jnoncrysol.2004.07.057,"{""Cu"": 25.0, ""Mg"": 65.0, ""Y"": 10.0}",2,2,True,,,excluded_unknown_geometry,False
+D06-798,Cu-Mg-Y,10.1038/ncomms10313,"{""Cu"": 25.0, ""Mg"": 65.0, ""Y"": 10.0}",7,7,True,,,excluded_unknown_geometry,False
+D06-799,Cu-Gd-Mg,10.1016/j.msea.2006.02.429,"{""Cu"": 25.43, ""Gd"": 9.01, ""Mg"": 65.56}",6,6,False,cone_in_original,,excluded_unknown_geometry,False
+D06-800,Cu-Gd-Mg,10.1016/j.msea.2006.02.429,"{""Cu"": 26.5, ""Gd"": 11.0, ""Mg"": 62.5}",9,9,False,cone_in_original,,excluded_unknown_geometry,False
+D06-801,Cu-Gd-Mg,10.1016/j.msea.2006.02.429,"{""Cu"": 27.0, ""Gd"": 10.0, ""Mg"": 63.0}",4,4,False,cone_in_original,,excluded_unknown_geometry,False
+D06-802,Cu-Mg-Y,10.1557/jmr.2006.0294,"{""Cu"": 27.0, ""Mg"": 63.0, ""Y"": 10.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-803,Cu-Ni-P-Pt,10.1063/1.1738945,"{""Cu"": 27.0, ""Ni"": 9.5, ""P"": 21.0, ""Pt"": 42.5}",20,20,True,,,excluded_unknown_geometry,True
+D06-804,Cu-Gd-Mg,10.1016/j.msea.2006.02.429,"{""Cu"": 27.5, ""Gd"": 9.0, ""Mg"": 63.5}",4,4,False,cone_in_original,,excluded_unknown_geometry,False
+D06-805,Cu-Ni-Sn-Ti,10.1016/j.jallcom.2018.11.299,"{""Cu"": 27.827217278272, ""Ni"": 26.087391260874, ""Sn"": 2.609739026097, ""Ti"": 43.475652434757}",1,1,True,,,excluded_unknown_geometry,True
+D06-806,Cu-Gd-Mg,10.1063/1.2821755,"{""Cu"": 28.0, ""Gd"": 11.0, ""Mg"": 61.0}",12,12,False,,,excluded_unknown_geometry,False
+D06-807,Cu-Gd-Mg,10.1016/j.msea.2006.02.429,"{""Cu"": 28.5, ""Gd"": 11.0, ""Mg"": 60.5}",8,8,False,cone_in_original,,excluded_unknown_geometry,False
+D06-808,Cu-Gd-Mg,10.1016/j.msea.2006.02.429,"{""Cu"": 29.0, ""Gd"": 10.0, ""Mg"": 61.0}",4,4,False,cone_in_original,,excluded_unknown_geometry,False
+D06-809,Cu-Mg-Y,10.1557/jmr.2006.0294,"{""Cu"": 29.0, ""Mg"": 60.0, ""Y"": 11.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-810,Cu-Mg-Y,10.1557/jmr.2006.0294,"{""Cu"": 29.0, ""Mg"": 61.0, ""Y"": 10.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-811,Cu-Gd-Mg,10.1016/j.msea.2006.02.429,"{""Cu"": 29.5, ""Gd"": 9.0, ""Mg"": 61.5}",4,4,False,cone_in_original,,excluded_unknown_geometry,False
+D06-812,Cu-Ni-P-Pd,10.1016/j.jallcom.2008.07.087,"{""Cu"": 30.0, ""Ni"": 10.0, ""P"": 20.0, ""Pd"": 40.0}",72,72,True,,,excluded_unknown_geometry,False
+D06-813,Cu-Ni-P-Pd,10.1038/ncomms10313,"{""Cu"": 30.0, ""Ni"": 10.0, ""P"": 20.0, ""Pd"": 40.0}",85,85,True,,,excluded_unknown_geometry,False
+D06-814,Cu-Ni-P-Pd,10.1038/ncomms10313,"{""Cu"": 30.0, ""Ni"": 7.5, ""P"": 20.0, ""Pd"": 42.5}",150,150,True,,,excluded_unknown_geometry,True
+D06-815,Cu-Pd-Ti-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 30.0, ""Pd"": 20.0, ""Ti"": 40.0, ""Zr"": 10.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-816,Cu-Gd-Mg,10.1016/j.msea.2006.02.429,"{""Cu"": 30.5, ""Gd"": 11.0, ""Mg"": 58.5}",8,8,False,cone_in_original,,excluded_unknown_geometry,False
+D06-817,Cu-Mg-Y,10.1557/jmr.2006.0294,"{""Cu"": 30.5, ""Mg"": 58.0, ""Y"": 11.5}",9,9,True,,,excluded_unknown_geometry,True
+D06-818,Cu-Mg-Y,10.1016/j.scriptamat.2006.05.029,"{""Cu"": 30.5, ""Mg"": 58.5, ""Y"": 11.0}",9,9,True,,,excluded_unknown_geometry,True
+D06-819,Cu-Gd-Mg,10.1016/j.msea.2006.02.429,"{""Cu"": 31.0, ""Gd"": 10.0, ""Mg"": 59.0}",4,4,False,cone_in_original,,excluded_unknown_geometry,False
+D06-820,Cu-Mg-Nd-Y,10.1016/j.scriptamat.2006.05.029,"{""Cu"": 31.0, ""Mg"": 57.0, ""Nd"": 5.4, ""Y"": 6.6}",14,14,True,,,excluded_unknown_geometry,True
+D06-821,Cu-Mg-Y,10.1557/jmr.2006.0294,"{""Cu"": 31.0, ""Mg"": 58.0, ""Y"": 11.0}",8,8,True,,,excluded_unknown_geometry,True
+D06-822,Cu-Mg-Nd-Y,10.1016/j.scriptamat.2006.05.029,"{""Cu"": 31.5, ""Mg"": 57.0, ""Nd"": 2.3, ""Y"": 9.2}",10,10,True,,,excluded_unknown_geometry,True
+D06-823,Cu-Mg-Nd-Y,10.1016/j.scriptamat.2006.05.029,"{""Cu"": 31.5, ""Mg"": 57.0, ""Nd"": 3.5, ""Y"": 8.0}",12,12,True,,,excluded_unknown_geometry,True
+D06-824,Cu-Pd-Ti-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 32.0, ""Pd"": 18.0, ""Ti"": 40.0, ""Zr"": 10.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-825,Cu-Pd-Ti-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 34.0, ""Pd"": 16.0, ""Ti"": 40.0, ""Zr"": 10.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-826,Cu-Ni-Ti,10.1007/s11661-008-9647-6,"{""Cu"": 36.0, ""Ni"": 9.0, ""Ti"": 55.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-827,Cu-Pd-Ti-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 36.0, ""Pd"": 14.0, ""Ti"": 40.0, ""Zr"": 10.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-828,Cu-Ni-Sn-Ti-Zr,10.1016/j.commatsci.2016.02.037,"{""Cu"": 36.24, ""Ni"": 9.06, ""Sn"": 1.96, ""Ti"": 43.15, ""Zr"": 9.59}",3,3,False,,,excluded_unknown_geometry,False
+D06-829,Cu-Ni-Sn-Ti-Zr,10.1016/j.commatsci.2016.02.037,"{""Cu"": 37.04, ""Ni"": 7.06, ""Sn"": 2.0, ""Ti"": 44.1, ""Zr"": 9.8}",2,2,False,,,excluded_unknown_geometry,False
+D06-830,Cu-Hf-Ni-Si-Sn-Ti-Zr,10.1016/j.commatsci.2016.02.037,"{""Cu"": 37.5, ""Hf"": 5.0, ""Ni"": 7.5, ""Si"": 1.0, ""Sn"": 5.0, ""Ti"": 41.5, ""Zr"": 2.5}",6,6,False,,,excluded_unknown_geometry,False
+D06-831,Cu-Ni-Ti-Zr,10.2320/matertrans.46.2218,"{""Cu"": 37.5, ""Ni"": 7.5, ""Ti"": 50.0, ""Zr"": 5.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-832,Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Cu"": 37.8, ""Ni"": 7.2, ""Ti"": 45.0, ""Zr"": 10.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-833,Cu-Ni-Ti-Zr,10.1007/s11661-008-9647-6,"{""Cu"": 38.0, ""Ni"": 10.0, ""Ti"": 44.2, ""Zr"": 7.8}",3,3,True,,,excluded_unknown_geometry,True
+D06-834,Cu-Ni-Ti-Zr,10.1007/s11661-008-9647-6,"{""Cu"": 38.0, ""Ni"": 9.0, ""Ti"": 47.2, ""Zr"": 5.8}",2,2,True,,,excluded_unknown_geometry,True
+D06-835,Cu-Pd-Ti-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 38.0, ""Pd"": 12.0, ""Ti"": 40.0, ""Zr"": 10.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-836,Cu-Ni-Ti-Zr,10.1007/s11661-008-9647-6,"{""Cu"": 39.0, ""Ni"": 8.0, ""Ti"": 45.05, ""Zr"": 7.95}",3,3,True,,,excluded_unknown_geometry,True
+D06-837,Cu-Ni-Ti-Zr,10.1007/s11661-008-9647-6,"{""Cu"": 39.0, ""Ni"": 8.0, ""Ti"": 47.2, ""Zr"": 5.8}",2,2,True,,,excluded_unknown_geometry,True
+D06-838,Cu-Ni-Ti-Zr,10.1007/s11661-008-9647-6,"{""Cu"": 39.0, ""Ni"": 9.0, ""Ti"": 44.2, ""Zr"": 7.8}",3,3,True,,,excluded_unknown_geometry,True
+D06-839,Cu-Pd-Si,10.1016/j.msea.2006.06.053,"{""Cu"": 4.0, ""Pd"": 79.5, ""Si"": 16.5}",0.75,0.75,True,,,excluded_unknown_geometry,True
+D06-840,Cu-Ni-Ti-Zr,10.2320/matertrans.46.2218,"{""Cu"": 40.0, ""Ni"": 5.0, ""Ti"": 50.0, ""Zr"": 5.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-841,Cu-Ni-Ti-Zr,10.1007/s11661-008-9647-6,"{""Cu"": 40.0, ""Ni"": 8.0, ""Ti"": 44.2, ""Zr"": 7.8}",3,3,True,,,excluded_unknown_geometry,True
+D06-842,Cu-Pd-Ti-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 40.0, ""Pd"": 10.0, ""Ti"": 40.0, ""Zr"": 10.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-843,Cu-Hf-Ni-Si-Ti-Zr,10.1016/j.jallcom.2006.03.006,"{""Cu"": 42.5, ""Hf"": 5.0, ""Ni"": 7.5, ""Si"": 1.0, ""Ti"": 41.5, ""Zr"": 2.5}",2,2,True,,,excluded_unknown_geometry,False
+D06-844,Cu-Hf-Ni-Si-Ti-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 42.5, ""Hf"": 5.0, ""Ni"": 7.5, ""Si"": 1.0, ""Ti"": 41.5, ""Zr"": 2.5}",5,5,True,,,excluded_unknown_geometry,False
+D06-845,Cu-Hf-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Cu"": 42.5, ""Hf"": 5.0, ""Ni"": 7.5, ""Ti"": 42.5, ""Zr"": 2.5}",2.5,2.5,True,,,excluded_unknown_geometry,False
+D06-846,Cu-Hf-Ni-Ti-Zr,10.2320/matertrans.45.3223,"{""Cu"": 42.5, ""Hf"": 5.0, ""Ni"": 7.5, ""Ti"": 42.5, ""Zr"": 2.5}",2.25,2.25,True,,,excluded_unknown_geometry,False
+D06-847,Cu-Ni-Ti-Zr,10.2320/matertrans.46.2218,"{""Cu"": 42.5, ""Ni"": 2.5, ""Ti"": 50.0, ""Zr"": 5.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-848,Cu-Ni-Ti-Zr,10.2320/matertrans.46.2218,"{""Cu"": 42.5, ""Ni"": 5.0, ""Ti"": 42.5, ""Zr"": 10.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-849,Cu-Ni-Ti-Zr,10.1016/j.jallcom.2018.11.299,"{""Cu"": 42.5, ""Ni"": 7.5, ""Ti"": 47.5, ""Zr"": 2.5}",1.5,1.5,True,,,excluded_unknown_geometry,False
+D06-850,Cu-Ni-Ti-Zr,10.2320/matertrans.45.3223,"{""Cu"": 42.5, ""Ni"": 7.5, ""Ti"": 47.5, ""Zr"": 2.5}",1.25,1.25,True,,,excluded_unknown_geometry,False
+D06-851,Cu-Ni-Ti,10.1016/j.jallcom.2018.11.299,"{""Cu"": 42.5, ""Ni"": 7.5, ""Ti"": 50.0}",0.20000000000000001,0.20000000000000001,True,,,excluded_unknown_geometry,True
+D06-852,Cu-Hf-Ti-Y,10.1080/14786430903110526,"{""Cu"": 45.0, ""Hf"": 25.0, ""Ti"": 20.0, ""Y"": 10.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-853,Cu-Ni-Ti-Zr,10.2320/matertrans.46.2218,"{""Cu"": 45.0, ""Ni"": 5.0, ""Ti"": 42.5, ""Zr"": 7.5}",3,3,True,,,excluded_unknown_geometry,True
+D06-854,Cu-Ni-Ti-Zr,10.2320/matertrans.46.2218,"{""Cu"": 45.0, ""Ni"": 5.0, ""Ti"": 45.0, ""Zr"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-855,Cu-Ti-Zr,10.2320/matertrans.46.2218,"{""Cu"": 45.0, ""Ti"": 50.0, ""Zr"": 5.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-856,Cu-Zr,10.1016/j.commatsci.2016.02.037,"{""Cu"": 46.0, ""Zr"": 54.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-857,Cu-Nb-Ni-Si-Ti,10.1016/j.jnoncrysol.2005.02.019,"{""Cu"": 47.0, ""Nb"": 11.0, ""Ni"": 8.0, ""Si"": 1.0, ""Ti"": 33.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-858,Cu-Nb-Ni-Si-Ti-Zr,10.1016/j.jnoncrysol.2005.02.019,"{""Cu"": 47.0, ""Nb"": 2.0, ""Ni"": 8.0, ""Si"": 1.0, ""Ti"": 33.0, ""Zr"": 9.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-859,Cu-Nb-Ni-Si-Ti-Zr,10.1016/j.jnoncrysol.2005.02.019,"{""Cu"": 47.0, ""Nb"": 4.0, ""Ni"": 8.0, ""Si"": 1.0, ""Ti"": 33.0, ""Zr"": 7.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-860,Cu-Nb-Ni-Si-Ti-Zr,10.1016/j.jnoncrysol.2005.02.019,"{""Cu"": 47.0, ""Nb"": 6.0, ""Ni"": 8.0, ""Si"": 1.0, ""Ti"": 33.0, ""Zr"": 5.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-861,Cu-Nb-Ni-Si-Ti-Zr,10.1016/j.jnoncrysol.2005.02.019,"{""Cu"": 47.0, ""Nb"": 8.0, ""Ni"": 8.0, ""Si"": 1.0, ""Ti"": 33.0, ""Zr"": 3.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-862,Cu-Ni-Ti-Zr,10.1016/j.scriptamat.2006.01.023,"{""Cu"": 47.0, ""Ni"": 13.0, ""Ti"": 10.0, ""Zr"": 30.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-863,Cu-Ni-Si-Sn-Ti-Zr,10.1016/j.jallcom.2008.07.087,"{""Cu"": 47.0, ""Ni"": 6.0, ""Si"": 1.0, ""Sn"": 2.0, ""Ti"": 33.0, ""Zr"": 11.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-864,Cu-Ni-Si-Ti-Zr,10.1016/j.jnoncrysol.2005.02.019,"{""Cu"": 47.0, ""Ni"": 8.0, ""Si"": 1.0, ""Ti"": 33.0, ""Zr"": 11.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-865,Cu-Ni-Ti-Zr,10.1016/j.jallcom.2008.07.087,"{""Cu"": 47.0, ""Ni"": 8.0, ""Ti"": 34.0, ""Zr"": 11.0}",4.5,4.5,True,,,excluded_unknown_geometry,False
+D06-866,Cu-Ni-Ti-Zr,10.1016/s1359-6462(03)00285-9,"{""Cu"": 47.0, ""Ni"": 8.0, ""Ti"": 34.0, ""Zr"": 11.0}",3,3,True,,,excluded_unknown_geometry,False
+D06-867,Cu-Ni-Ti-Zr,10.1038/ncomms10313,"{""Cu"": 47.0, ""Ni"": 8.0, ""Ti"": 34.0, ""Zr"": 11.0}",4,4,True,,,excluded_unknown_geometry,False
+D06-868,Cu-Ni-Ti-Zr,10.1063/1.360537,"{""Cu"": 47.0, ""Ni"": 8.0, ""Ti"": 34.0, ""Zr"": 11.0}",6,6,True,,,excluded_unknown_geometry,False
+D06-869,Cu-Hf-Si-Ti,10.1080/14786430903110526,"{""Cu"": 48.0, ""Hf"": 25.0, ""Si"": 7.0, ""Ti"": 20.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-870,Cu-Hf-Ti-Y,10.1080/14786430903110526,"{""Cu"": 48.0, ""Hf"": 25.0, ""Ti"": 20.0, ""Y"": 7.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-871,Cu-Si-Sn-Ti-Zr,10.1016/j.msea.2005.12.102,"{""Cu"": 49.4, ""Si"": 0.6, ""Sn"": 0.6, ""Ti"": 7.41, ""Zr"": 41.99}",7,7,True,,,excluded_unknown_geometry,True
+D06-872,Cu-Si-Ti-Zr,10.1016/j.msea.2005.12.102,"{""Cu"": 49.5, ""Si"": 1.0, ""Ti"": 7.42, ""Zr"": 42.08}",6,6,True,,,excluded_unknown_geometry,True
+D06-873,Cu-Sn-Ti-Zr,10.1016/j.msea.2005.12.102,"{""Cu"": 49.5, ""Sn"": 1.0, ""Ti"": 7.42, ""Zr"": 42.08}",6,6,True,,,excluded_unknown_geometry,True
+D06-874,Cu-Gd-Mg-Ni,10.1016/j.jnoncrysol.2005.01.061,"{""Cu"": 5.0, ""Gd"": 10.0, ""Mg"": 75.0, ""Ni"": 10.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-875,Cu-Hf-Si-Ti,10.1080/14786430903110526,"{""Cu"": 50.0, ""Hf"": 25.0, ""Si"": 5.0, ""Ti"": 20.0}",7,7,True,,,excluded_unknown_geometry,True
+D06-876,Cu-Hf-Ti-Y,10.1080/14786430903110526,"{""Cu"": 50.0, ""Hf"": 25.0, ""Ti"": 20.0, ""Y"": 5.0}",5.5,5.5,True,,,excluded_unknown_geometry,True
+D06-877,Cu-Ni-Ti-Zr,10.2320/matertrans.mrp2008066,"{""Cu"": 50.0, ""Ni"": 8.0, ""Ti"": 24.0, ""Zr"": 18.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-878,Cu-Ti-Zr,10.1016/j.msea.2005.08.207,"{""Cu"": 50.0, ""Ti"": 10.0, ""Zr"": 40.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-879,Cu-Ti-Zr,10.1016/j.msea.2005.08.207,"{""Cu"": 50.0, ""Ti"": 15.0, ""Zr"": 35.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-880,Cu-Ti-Zr,10.1016/j.msea.2005.08.207,"{""Cu"": 50.0, ""Ti"": 35.0, ""Zr"": 15.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-881,Cu-Ti-Zr,10.1016/j.msea.2005.08.207,"{""Cu"": 50.0, ""Ti"": 40.0, ""Zr"": 10.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-882,Cu-Ti-Zr,10.1016/j.msea.2005.08.207,"{""Cu"": 50.0, ""Ti"": 45.0, ""Zr"": 5.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-883,Cu-Ti-Zr,10.1016/j.msea.2005.08.207,"{""Cu"": 50.0, ""Ti"": 5.0, ""Zr"": 45.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-884,Cu-Ti-Zr,10.2320/matertrans.46.1692,"{""Cu"": 50.0, ""Ti"": 7.5, ""Zr"": 42.5}",5,5,True,,,excluded_unknown_geometry,True
+D06-885,Cu-Zr,10.1016/j.actamat.2008.02.044,"{""Cu"": 50.0, ""Zr"": 50.0}",2,2,True,,,excluded_unknown_geometry,False
+D06-886,Cu-Zr,10.1038/ncomms10313,"{""Cu"": 50.0, ""Zr"": 50.0}",2.5,2.5,True,,,excluded_unknown_geometry,False
+D06-887,Cu-Hf-Mn-Ti,10.1002/adem0.200700056,"{""Cu"": 51.0, ""Hf"": 25.0, ""Mn"": 4.0, ""Ti"": 20.0}",0.029999999999999999,0.029999999999999999,True,,,excluded_unknown_geometry,True
+D06-888,Cu-Hf-Ti-V,10.1002/adem0.200700053,"{""Cu"": 51.0, ""Hf"": 25.0, ""Ti"": 20.0, ""V"": 4.0}",0.029999999999999999,0.029999999999999999,True,,,excluded_unknown_geometry,True
+D06-889,Cu-Hf-Si-Ti,10.1080/14786430903110526,"{""Cu"": 52.0, ""Hf"": 25.0, ""Si"": 3.0, ""Ti"": 20.0}",6,6,True,,,excluded_unknown_geometry,True
+D06-890,Cu-Hf-Ti-Y,10.1080/14786430903110526,"{""Cu"": 52.0, ""Hf"": 25.0, ""Ti"": 20.0, ""Y"": 3.0}",6.5,6.5,True,,,excluded_unknown_geometry,True
+D06-891,Cu-Ga-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 52.5, ""Ga"": 5.0, ""Zr"": 42.5}",2,2,True,,,excluded_unknown_geometry,True
+D06-892,Cu-Ga-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 52.5, ""Ga"": 7.5, ""Zr"": 40.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-893,Cu-Hf-Mn-Ti,10.1002/adem0.200700055,"{""Cu"": 53.0, ""Hf"": 25.0, ""Mn"": 2.0, ""Ti"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-894,Cu-Hf-Ti-V,10.1002/adem0.200700052,"{""Cu"": 53.0, ""Hf"": 25.0, ""Ti"": 20.0, ""V"": 2.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-895,Cu-Hf-Mn-Ti,10.1002/adem0.200700054,"{""Cu"": 54.0, ""Hf"": 25.0, ""Mn"": 1.0, ""Ti"": 20.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-896,Cu-Hf-Si-Ti,10.1080/14786430903110526,"{""Cu"": 54.0, ""Hf"": 25.0, ""Si"": 1.0, ""Ti"": 20.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-897,Cu-Hf-Ti-V,10.1002/adem.200700051,"{""Cu"": 54.0, ""Hf"": 25.0, ""Ti"": 20.0, ""V"": 1.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-898,Cu-Hf-Ti-Y,10.1080/14786430903110526,"{""Cu"": 54.0, ""Hf"": 25.0, ""Ti"": 20.0, ""Y"": 1.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-899,Cu-Ti-Zr,10.1063/1.360537,"{""Cu"": 54.1, ""Ti"": 7.7, ""Zr"": 38.2}",4,4,True,,,excluded_unknown_geometry,True
+D06-900,Cu-Ga-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 55.0, ""Ga"": 2.5, ""Zr"": 42.5}",1,1,True,,,excluded_unknown_geometry,True
+D06-901,Cu-Ga-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 55.0, ""Ga"": 5.0, ""Zr"": 40.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-902,Cu-Hf-Ti,10.1002/adem0.200700047,"{""Cu"": 55.0, ""Hf"": 25.0, ""Ti"": 20.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-903,Cu-Ni-Ti-Zr,10.1016/j.scriptamat.2006.01.023,"{""Cu"": 55.0, ""Ni"": 5.0, ""Ti"": 10.0, ""Zr"": 30.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-904,Cu-Hf-Nb-Ti,10.1016/j.actamat.2005.04.037,"{""Cu"": 55.2, ""Hf"": 23.0, ""Nb"": 8.0, ""Ti"": 13.8}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-905,Cu-Ni-Ti-Zr,10.1557/jmr.2007.0206,"{""Cu"": 55.8, ""Ni"": 7.0, ""Ti"": 9.3, ""Zr"": 27.9}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-906,Cu-Hf-Nb-Ti,10.1016/j.actamat.2005.04.037,"{""Cu"": 56.4, ""Hf"": 23.5, ""Nb"": 6.0, ""Ti"": 14.1}",4,4,True,,,excluded_unknown_geometry,True
+D06-907,Cu-Ni-Ti-Zr,10.1557/jmr.2007.0206,"{""Cu"": 57.0, ""Ni"": 5.0, ""Ti"": 9.5, ""Zr"": 28.5}",3,3,True,,,excluded_unknown_geometry,True
+D06-908,Cu-Ga-Zr,10.1016/j.msea.2006.06.053,"{""Cu"": 57.5, ""Ga"": 5.0, ""Zr"": 37.5}",1,1,True,,,excluded_unknown_geometry,True
+D06-909,Cu-Hf-Nb-Ti,10.1016/j.actamat.2005.04.037,"{""Cu"": 57.6, ""Hf"": 24.0, ""Nb"": 4.0, ""Ti"": 14.4}",4,4,True,,,excluded_unknown_geometry,True
+D06-910,Cu-Hf-Nb-Ti,10.1016/j.actamat.2005.04.037,"{""Cu"": 58.8, ""Hf"": 24.5, ""Nb"": 2.0, ""Ti"": 14.7}",4,4,True,,,excluded_unknown_geometry,True
+D06-911,Cu-Ti-Y-Zr,10.1016/s1359-6462(03)00285-9,"{""Cu"": 58.8, ""Ti"": 9.8, ""Y"": 2.0, ""Zr"": 29.4}",5,5,True,,,excluded_unknown_geometry,True
+D06-912,Cu-Sn-Ti-Zr,10.1016/s1359-6462(03)00285-9,"{""Cu"": 59.4, ""Sn"": 1.0, ""Ti"": 9.9, ""Zr"": 29.7}",5,5,True,,,excluded_unknown_geometry,True
+D06-913,Cu-P-Pd-Si,10.1016/j.jnoncrysol.2006.09.025,"{""Cu"": 6.0, ""P"": 5.0, ""Pd"": 79.0, ""Si"": 10.0}",5,5,True,,,excluded_unknown_geometry,True
+D06-914,Cu-Pd-Si,10.1016/j.msea.2006.06.053,"{""Cu"": 6.0, ""Pd"": 77.0, ""Si"": 17.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-915,Cu-Pd-Si,10.1016/j.msea.2006.06.053,"{""Cu"": 6.0, ""Pd"": 77.5, ""Si"": 16.5}",1.5,1.5,True,,,excluded_unknown_geometry,False
+D06-916,Cu-Pd-Si,10.1038/ncomms10313,"{""Cu"": 6.0, ""Pd"": 77.5, ""Si"": 16.5}",11,11,True,,,excluded_unknown_geometry,False
+D06-917,Cu-Hf-Ti,10.1016/j.jnoncrysol.2006.12.068,"{""Cu"": 60.0, ""Hf"": 17.5, ""Ti"": 22.5}",3,3,True,,,excluded_unknown_geometry,True
+D06-918,Cu-Hf-Ti,10.1016/j.jnoncrysol.2006.12.068,"{""Cu"": 60.0, ""Hf"": 20.0, ""Ti"": 20.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-919,Cu-Hf-Ti,10.1016/j.actamat.2005.04.037,"{""Cu"": 60.0, ""Hf"": 25.0, ""Ti"": 15.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-920,Cu-Ti-Zr,10.1016/j.scriptamat.2006.01.023,"{""Cu"": 60.0, ""Ti"": 10.0, ""Zr"": 30.0}",2,2,True,,,excluded_unknown_geometry,False
+D06-921,Cu-Ti-Zr,10.1016/s1359-6462(03)00285-9,"{""Cu"": 60.0, ""Ti"": 10.0, ""Zr"": 30.0}",4,4,True,,,excluded_unknown_geometry,False
+D06-922,Cu-Ti-Zr,10.1016/j.scriptamat.2005.11.077,"{""Cu"": 60.0, ""Ti"": 7.0, ""Zr"": 33.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-923,Cu-Zr,10.1016/j.actamat.2008.02.044,"{""Cu"": 60.0, ""Zr"": 40.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-924,Cu-Zr,10.1016/j.scriptamat.2007.10.001,"{""Cu"": 64.0, ""Zr"": 36.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-925,Cu-Mg-Ni-Y,10.1557/jmr.2007.0032,"{""Cu"": 7.7, ""Mg"": 85.0, ""Ni"": 2.6, ""Y"": 4.7}",4,4,True,,,excluded_unknown_geometry,True
+D06-926,Cu-Mg-Ni-Y,10.1557/jmr.2007.0032,"{""Cu"": 8.7, ""Mg"": 83.0, ""Ni"": 2.9, ""Y"": 5.4}",4,4,True,,,excluded_unknown_geometry,True
+D06-927,Cu-Mg-Ni-Y,10.1557/jmr.2007.0032,"{""Cu"": 9.5, ""Mg"": 81.5, ""Ni"": 3.2, ""Y"": 5.8}",4,4,True,,,excluded_unknown_geometry,True
+D06-928,Fe-Nb-Ni-Zr,10.1016/j.jallcom.2008.01.075,"{""Fe"": 2.0, ""Nb"": 32.75, ""Ni"": 60.25, ""Zr"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-929,Gd-Mg-Ni,10.1016/j.commatsci.2016.02.037,"{""Gd"": 10.0, ""Mg"": 75.0, ""Ni"": 15.0}",3,3,False,,,excluded_unknown_geometry,False
+D06-930,Gd-Mg-Ni,10.1016/j.jnoncrysol.2005.01.061,"{""Gd"": 10.0, ""Mg"": 75.0, ""Ni"": 15.0}",2,2,True,,,excluded_unknown_geometry,False
+D06-931,Gd-Mg-Nd-Ni,10.1557/jmr.2009.0438,"{""Gd"": 6.0, ""Mg"": 80.0, ""Nd"": 2.0, ""Ni"": 12.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-932,La-Mg-Ni,10.1016/j.commatsci.2016.02.037,"{""La"": 10.0, ""Mg"": 70.0, ""Ni"": 20.0}",0.40000000000000002,0.40000000000000002,False,,,excluded_unknown_geometry,False
+D06-933,La-Mg-Ni,10.1016/j.commatsci.2016.02.037,"{""La"": 11.0, ""Mg"": 71.0, ""Ni"": 18.0}",0.5,0.5,False,,,excluded_unknown_geometry,False
+D06-934,La-Mg-Ni,10.1016/j.commatsci.2016.02.037,"{""La"": 13.0, ""Mg"": 69.0, ""Ni"": 18.0}",0.5,0.5,False,,,excluded_unknown_geometry,False
+D06-935,La-Mg-Ni,10.1016/j.commatsci.2016.02.037,"{""La"": 15.0, ""Mg"": 65.0, ""Ni"": 20.0}",0.5,0.5,False,,,excluded_unknown_geometry,False
+D06-936,La-Mg-Ni-Y,10.1016/j.commatsci.2016.02.037,"{""La"": 15.4, ""Mg"": 60.0, ""Ni"": 23.6, ""Y"": 1.0}",3,3,False,,,excluded_unknown_geometry,False
+D06-937,La-Mg-Ni-Y,10.1016/j.commatsci.2016.02.037,"{""La"": 15.65, ""Mg"": 60.0, ""Ni"": 23.6, ""Y"": 0.75}",4,4,False,,,excluded_unknown_geometry,False
+D06-938,La-Mg-Ni-Si-Y,10.1016/j.commatsci.2016.02.037,"{""La"": 15.7, ""Mg"": 59.78, ""Ni"": 23.52, ""Si"": 0.5, ""Y"": 0.5}",1,1,False,,,excluded_unknown_geometry,False
+D06-939,La-Mg-Ni-Si-Y,10.1016/j.commatsci.2016.02.037,"{""La"": 15.8, ""Mg"": 60.0, ""Ni"": 23.6, ""Si"": 0.1, ""Y"": 0.5}",1.5,1.5,False,,,excluded_unknown_geometry,False
+D06-940,La-Mg-Ni-Si-Y,10.1016/j.commatsci.2016.02.037,"{""La"": 15.9, ""Mg"": 60.0, ""Ni"": 23.6, ""Si"": 0.25, ""Y"": 0.25}",2,2,False,,,excluded_unknown_geometry,False
+D06-941,La-Mg-Ni-Si,10.1016/j.commatsci.2016.02.037,"{""La"": 15.9, ""Mg"": 60.0, ""Ni"": 23.6, ""Si"": 0.5}",1,1,False,,,excluded_unknown_geometry,False
+D06-942,La-Mg-Ni-Y,10.1016/j.commatsci.2016.02.037,"{""La"": 15.9, ""Mg"": 60.0, ""Ni"": 23.6, ""Y"": 0.5}",4,4,False,,,excluded_unknown_geometry,False
+D06-943,La-Mg-Ni,10.1016/j.commatsci.2016.02.037,"{""La"": 16.0, ""Mg"": 69.0, ""Ni"": 15.0}",1,1,False,,,excluded_unknown_geometry,False
+D06-944,La-Mg-Ni-Si,10.1016/j.commatsci.2016.02.037,"{""La"": 16.15, ""Mg"": 60.0, ""Ni"": 23.6, ""Si"": 0.25}",1,1,False,,,excluded_unknown_geometry,False
+D06-945,La-Mg-Ni-Y,10.1016/j.commatsci.2016.02.037,"{""La"": 16.15, ""Mg"": 60.0, ""Ni"": 23.6, ""Y"": 0.25}",3.5,3.5,False,,,excluded_unknown_geometry,False
+D06-946,La-Mg-Ni,10.1016/j.commatsci.2016.02.037,"{""La"": 16.4, ""Mg"": 60.0, ""Ni"": 23.6}",2.5,2.5,False,,,excluded_unknown_geometry,False
+D06-947,La-Mg-Ni,10.1016/j.commatsci.2016.02.037,"{""La"": 17.0, ""Mg"": 57.0, ""Ni"": 26.0}",2,2,False,,,excluded_unknown_geometry,False
+D06-948,La-Mg-Ni,10.1016/j.commatsci.2016.02.037,"{""La"": 17.0, ""Mg"": 70.0, ""Ni"": 13.0}",0.40000000000000002,0.40000000000000002,False,,,excluded_unknown_geometry,False
+D06-949,La-Mg-Ni,10.1016/j.commatsci.2016.02.037,"{""La"": 20.0, ""Mg"": 50.0, ""Ni"": 30.0}",1,1,False,,,excluded_unknown_geometry,False
+D06-950,Mg-Ni-Pr,10.1016/j.matlet.2004.09.049,"{""Mg"": 48.0, ""Ni"": 31.0, ""Pr"": 21.0}",3,3,True,only_lower_bound,,excluded_unknown_geometry,False
+D06-951,Mg-Ni-Pr,10.1016/j.matlet.2004.09.049,"{""Mg"": 63.0, ""Ni"": 22.0, ""Pr"": 15.0}",3,3,True,only_lower_bound,,excluded_unknown_geometry,False
+D06-952,Mg-Nd-Ni,10.1016/j.msea.2006.06.053,"{""Mg"": 65.0, ""Nd"": 15.0, ""Ni"": 20.0}",3.5,3.5,True,,,excluded_unknown_geometry,True
+D06-953,Mg-Ni-Pr,10.1016/j.matlet.2004.09.049,"{""Mg"": 65.0, ""Ni"": 21.0, ""Pr"": 14.0}",3,3,True,only_lower_bound,,excluded_unknown_geometry,False
+D06-954,Mg-Nd-Ni,10.1016/j.msea.2006.06.053,"{""Mg"": 70.0, ""Nd"": 15.0, ""Ni"": 15.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-955,Mg-Nd-Ni,10.1016/j.msea.2006.06.053,"{""Mg"": 75.0, ""Nd"": 10.0, ""Ni"": 15.0}",2.7999999999999998,2.7999999999999998,True,,,excluded_unknown_geometry,True
+D06-956,Mg-Nd-Ni,10.1016/j.msea.2006.06.053,"{""Mg"": 80.0, ""Nd"": 10.0, ""Ni"": 10.0}",0.59999999999999998,0.59999999999999998,True,,,excluded_unknown_geometry,True
+D06-957,Nb-Ni-Pd-Zr,10.1557/jmr.2008.0242,"{""Nb"": 15.0, ""Ni"": 52.5, ""Pd"": 12.5, ""Zr"": 20.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-958,Nb-Ni-Pd-Zr,10.1557/jmr.2008.0242,"{""Nb"": 15.0, ""Ni"": 55.0, ""Pd"": 10.0, ""Zr"": 20.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-959,Nb-Ni-Pd-Zr,10.1557/jmr.2008.0242,"{""Nb"": 15.0, ""Ni"": 57.5, ""Pd"": 7.5, ""Zr"": 20.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-960,Nb-Ni-Pd-Zr,10.1557/jmr.2008.0242,"{""Nb"": 15.0, ""Ni"": 60.0, ""Pd"": 5.0, ""Zr"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-961,Nb-Ni-Zr,10.1016/j.jallcom.2006.08.292,"{""Nb"": 15.0, ""Ni"": 60.0, ""Zr"": 25.0}",0.10000000000000001,0.10000000000000001,True,,,excluded_unknown_geometry,True
+D06-962,Nb-Ni-Pd-Zr,10.1557/jmr.2008.0242,"{""Nb"": 15.0, ""Ni"": 62.5, ""Pd"": 2.5, ""Zr"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-963,Nb-Ni-Zr,10.1016/j.jallcom.2006.08.292,"{""Nb"": 20.0, ""Ni"": 60.0, ""Zr"": 20.0}",0.5,0.5,True,,,excluded_unknown_geometry,True
+D06-964,Nb-Ni-Zr,10.1016/j.jallcom.2006.08.292,"{""Nb"": 25.0, ""Ni"": 60.0, ""Zr"": 15.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-965,Nb-Ni-Ta,10.1016/j.intermet.2006.10.017,"{""Nb"": 30.0, ""Ni"": 60.0, ""Ta"": 10.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-966,Nb-Ni-Zr,10.1016/j.jallcom.2006.08.292,"{""Nb"": 30.0, ""Ni"": 60.0, ""Zr"": 10.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-967,Nb-Ni-Sn-Zr,10.1016/j.jallcom.2008.01.075,"{""Nb"": 30.75, ""Ni"": 62.25, ""Sn"": 2.0, ""Zr"": 5.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-968,Nb-Ni-Ti-Zr,10.1016/j.jallcom.2008.01.075,"{""Nb"": 30.75, ""Ni"": 62.25, ""Ti"": 2.0, ""Zr"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-969,Nb-Ni-Zr,10.1016/j.jallcom.2007.02.114,"{""Nb"": 32.0, ""Ni"": 62.0, ""Zr"": 6.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-970,Nb-Ni-Zr,10.1016/j.jallcom.2007.02.114,"{""Nb"": 32.0, ""Ni"": 63.0, ""Zr"": 5.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-971,Nb-Ni-Zr,10.1016/j.jallcom.2007.02.114,"{""Nb"": 32.5, ""Ni"": 62.5, ""Zr"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-972,Nb-Ni-Zr,10.1016/j.jallcom.2008.01.075,"{""Nb"": 32.75, ""Ni"": 62.25, ""Zr"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-973,Nb-Ni-Zr,10.1016/j.jallcom.2007.02.114,"{""Nb"": 33.0, ""Ni"": 61.0, ""Zr"": 6.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-974,Nb-Ni-Zr,10.1016/j.jallcom.2008.01.075,"{""Nb"": 33.0, ""Ni"": 62.0, ""Zr"": 5.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-975,Nb-Ni-Zr,10.1016/j.jallcom.2007.02.114,"{""Nb"": 33.0, ""Ni"": 63.0, ""Zr"": 4.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-976,Nb-Ni-Sn,10.1063/1.1544434,"{""Nb"": 33.6, ""Ni"": 59.5, ""Sn"": 6.9}",2,2,True,,,excluded_unknown_geometry,True
+D06-977,Nb-Ni-Zr,10.1016/j.jallcom.2007.02.114,"{""Nb"": 34.0, ""Ni"": 61.0, ""Zr"": 5.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-978,Nb-Ni-Zr,10.1016/j.jallcom.2007.02.114,"{""Nb"": 34.0, ""Ni"": 62.0, ""Zr"": 4.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-979,Nb-Ni-Sn,10.1063/1.1544434,"{""Nb"": 34.45, ""Ni"": 59.35, ""Sn"": 6.2}",3,3,True,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-980,Nb-Ni-Sn,10.1557/jmr.2008.0084,"{""Nb"": 35.0, ""Ni"": 59.0, ""Sn"": 6.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-981,Nb-Ni-Sn,10.1063/1.1544434,"{""Nb"": 35.0, ""Ni"": 60.0, ""Sn"": 5.0}",2,2,True,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-982,Nb-Ni-Zr,10.1016/j.jallcom.2006.08.292,"{""Nb"": 35.0, ""Ni"": 60.0, ""Zr"": 5.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-983,Nb-Ni-Sn,10.1557/jmr.2008.0084,"{""Nb"": 35.0, ""Ni"": 62.0, ""Sn"": 3.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-984,Nb-Ni-Sn,10.1063/1.1544434,"{""Nb"": 37.0, ""Ni"": 60.0, ""Sn"": 3.0}",2,2,True,Zmax_equals_Dmax,,excluded_unknown_geometry,False
+D06-985,Nb-Ni,10.1016/j.jallcom.2006.08.292,"{""Nb"": 40.0, ""Ni"": 60.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-986,Ni-P-Pd,10.1038/ncomms10313,"{""Ni"": 16.0, ""P"": 20.0, ""Pd"": 64.0}",4,4,True,,,excluded_unknown_geometry,True
+D06-987,Ni-Ti-Zr,10.1016/j.commatsci.2016.02.037,"{""Ni"": 34.0, ""Ti"": 21.0, ""Zr"": 45.0}",0.69999999999999996,0.69999999999999996,False,,,excluded_unknown_geometry,False
+D06-988,Ni-Pd-S,10.1016/j.actamat.2018.07.039,"{""Ni"": 36.0, ""Pd"": 36.0, ""S"": 28.0}",0.29999999999999999,0.29999999999999999,True,,,excluded_unknown_geometry,True
+D06-989,Ni-Pd-S,10.1016/j.actamat.2018.07.039,"{""Ni"": 37.0, ""Pd"": 37.0, ""S"": 26.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-990,Ni-Pd-S,10.1016/j.actamat.2018.07.039,"{""Ni"": 38.0, ""Pd"": 38.0, ""S"": 24.0}",0.29999999999999999,0.29999999999999999,True,,,excluded_unknown_geometry,True
+D06-991,Ni-P-Pd,10.1016/j.msea.2006.06.053,"{""Ni"": 40.0, ""P"": 20.0, ""Pd"": 40.0}",25,25,True,,,excluded_unknown_geometry,True
+D06-992,Ni-Pd-S,10.1016/j.actamat.2018.07.039,"{""Ni"": 42.0, ""Pd"": 31.0, ""S"": 27.0}",1.5,1.5,True,,,excluded_unknown_geometry,True
+D06-993,Ni-Si-Sn-Ti-Zr,10.1016/j.jnoncrysol.2003.10.011,"{""Ni"": 59.0, ""Si"": 2.0, ""Sn"": 3.0, ""Ti"": 16.0, ""Zr"": 20.0}",3,3,True,,,excluded_unknown_geometry,True
+D06-994,Ni-Si-Ti-Zr,10.1016/j.jnoncrysol.2003.10.011,"{""Ni"": 59.0, ""Si"": 5.0, ""Ti"": 16.0, ""Zr"": 20.0}",2,2,True,,,excluded_unknown_geometry,True
+D06-995,Ni-Sn-Ti-Zr,10.1016/j.jnoncrysol.2003.10.011,"{""Ni"": 59.0, ""Sn"": 5.0, ""Ti"": 16.0, ""Zr"": 20.0}",1,1,True,,,excluded_unknown_geometry,True
+D06-996,Ni-P-Pd,10.1038/ncomms10313,"{""Ni"": 64.0, ""P"": 20.0, ""Pd"": 16.0}",2.5,2.5,True,,,excluded_unknown_geometry,True
+D06-997,Ni-P,10.1038/ncomms10313,"{""Ni"": 80.0, ""P"": 20.0}",0.12,0.12,True,,,excluded_unknown_geometry,True

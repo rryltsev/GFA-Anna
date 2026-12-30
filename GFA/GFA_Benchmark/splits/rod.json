@@ -1,0 +1,455 @@
+[
+ {
+  "seed": 20261228,
+  "fold": 0,
+  "train": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Zhang06:T1.10:rod"
+  ]
+ },
+ {
+  "seed": 20261228,
+  "fold": 1,
+  "train": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Zhang06:T1.1:rod",
+   "Zhang06:T1.2:rod",
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.6:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Zhang06:T1.9:rod"
+  ]
+ },
+ {
+  "seed": 20261228,
+  "fold": 2,
+  "train": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Zhang06:T1.11:rod",
+   "Zhang06:T1.12:rod"
+  ]
+ },
+ {
+  "seed": 20261228,
+  "fold": 3,
+  "train": [
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod"
+  ]
+ },
+ {
+  "seed": 20261228,
+  "fold": 4,
+  "train": [
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod"
+  ],
+  "test": [
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ]
+ },
+ {
+  "seed": 20261228,
+  "fold": 5,
+  "train": [
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Wei05:F1.T1.4:rod",
+   "Wei05:F1.T1.1:rod",
+   "Wei05:F1.T1.2:rod",
+   "Wei05:F1.T1.3:rod"
+  ]
+ },
+ {
+  "seed": 20261229,
+  "fold": 0,
+  "train": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Zhang06:T1.10:rod"
+  ]
+ },
+ {
+  "seed": 20261229,
+  "fold": 1,
+  "train": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Zhang06:T1.1:rod",
+   "Zhang06:T1.2:rod",
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.6:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Zhang06:T1.9:rod"
+  ]
+ },
+ {
+  "seed": 20261229,
+  "fold": 2,
+  "train": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Zhang06:T1.11:rod",
+   "Zhang06:T1.12:rod"
+  ]
+ },
+ {
+  "seed": 20261229,
+  "fold": 3,
+  "train": [
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod"
+  ]
+ },
+ {
+  "seed": 20261229,
+  "fold": 4,
+  "train": [
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod"
+  ],
+  "test": [
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ]
+ },
+ {
+  "seed": 20261229,
+  "fold": 5,
+  "train": [
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Wei05:F1.T1.4:rod",
+   "Wei05:F1.T1.1:rod",
+   "Wei05:F1.T1.2:rod",
+   "Wei05:F1.T1.3:rod"
+  ]
+ },
+ {
+  "seed": 20261230,
+  "fold": 0,
+  "train": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Zhang06:T1.10:rod"
+  ]
+ },
+ {
+  "seed": 20261230,
+  "fold": 1,
+  "train": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Zhang06:T1.1:rod",
+   "Zhang06:T1.2:rod",
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.6:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Zhang06:T1.9:rod"
+  ]
+ },
+ {
+  "seed": 20261230,
+  "fold": 2,
+  "train": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Zhang06:T1.11:rod",
+   "Zhang06:T1.12:rod"
+  ]
+ },
+ {
+  "seed": 20261230,
+  "fold": 3,
+  "train": [
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod"
+  ]
+ },
+ {
+  "seed": 20261230,
+  "fold": 4,
+  "train": [
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod"
+  ],
+  "test": [
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ]
+ },
+ {
+  "seed": 20261230,
+  "fold": 5,
+  "train": [
+   "Zhang06:T1.3:rod",
+   "Zhang06:T1.4:rod",
+   "Zhang06:T1.5:rod",
+   "Zhang06:T1.7:rod",
+   "Zhang06:T1.8:rod",
+   "Jiao12:T1.1:rod",
+   "Jiao12:T1.2:rod",
+   "Jiao12:T1.3:rod",
+   "Jiao12:T1.4:rod",
+   "Jiao12:T1.5:rod",
+   "Jiao12:T1.6:rod",
+   "Jiao12:T1.7:rod",
+   "Zhang04:T1.1:rod",
+   "Zhang04:T1.2:rod",
+   "Zhang04:T1.4:rod",
+   "Zhang04:T1.5:rod",
+   "Zhang04:T1.6:rod"
+  ],
+  "test": [
+   "Wei05:F1.T1.4:rod",
+   "Wei05:F1.T1.1:rod",
+   "Wei05:F1.T1.2:rod",
+   "Wei05:F1.T1.3:rod"
+  ]
+ }
+]

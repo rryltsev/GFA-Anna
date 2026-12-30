@@ -1,0 +1,8 @@
+﻿formula,x_Al_on_Co_site,Al,Co,Ho,nearest,L1_atpct,structure,use,source,url
+HoCo1.96Al0.04,0.02,0.013333333333333334,0.6533333333333333,0.3333333333333333,Co2Ho,2.6666666666666665,C15 MgCu2,"measured sample, not a phase boundary","Ivanova et al. (2014) Experimental, Fig. 1",https://doi.org/10.1016/j.jallcom.2013.12.171
+HoCo1.92Al0.08,0.04,0.02666666666666667,0.64,0.3333333333333333,Co2Ho,5.333333333333333,C15 MgCu2,"measured sample, not a phase boundary","Ivanova et al. (2014) Experimental, Fig. 1",https://doi.org/10.1016/j.jallcom.2013.12.171
+HoCo1.88Al0.12,0.06,0.04,0.6266666666666667,0.3333333333333333,Co2Ho,8.0,C15 MgCu2,"measured sample, not a phase boundary","Ivanova et al. (2014) Experimental, Fig. 1",https://doi.org/10.1016/j.jallcom.2013.12.171
+HoCo1.8Al0.2,0.1,0.06666666666666667,0.6,0.3333333333333333,Co2Ho,13.333333333333334,C15 MgCu2,"measured sample, not a phase boundary","Ivanova et al. (2014) Experimental, Fig. 2",https://doi.org/10.1016/j.jallcom.2013.12.171
+HoCo1.72Al0.28,0.14,0.09333333333333334,0.5733333333333334,0.3333333333333333,Co2Ho,18.666666666666668,C15 MgCu2,"measured sample, not a phase boundary","Ivanova et al. (2014) Experimental, Fig. 2",https://doi.org/10.1016/j.jallcom.2013.12.171
+HoCo1.6Al0.4,0.2,0.13333333333333333,0.5333333333333333,0.3333333333333333,Ho3Co3Al,20.952380952380953,C15 MgCu2,"measured sample, not a phase boundary","Ivanova et al. (2014) Experimental, Fig. 2",https://doi.org/10.1016/j.jallcom.2013.12.171
+Ho2CoAl3,0.75,0.5,0.16666666666666666,0.3333333333333333,HoCo0.3Al1.7,13.333333333333334,C15 MgCu2,"measured sample, not a phase boundary","Meng et al. (2017), abstract, Fig. 1d",https://doi.org/10.1016/j.jallcom.2017.04.321

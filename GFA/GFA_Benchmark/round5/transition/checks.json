@@ -1,0 +1,23 @@
+{
+  "chemical_system": "Al-Fe-Nd",
+  "no_exclusion": true,
+  "points": 7,
+  "comparable": 14,
+  "sensitivity_pairs": 20,
+  "markers": 30,
+  "max_error_fe": 0.16600000000000037,
+  "max_error_mm": 0.028999999999999915,
+  "matching_readings": 30,
+  "hashes": {
+    "nd96early.pdf": "9cf752166983b76925ec166d55c2e2a059550bd4c36659e76e7dab36e1984bac",
+    "nd_manual.csv": "db27147db8517ee5100d9c5c151a619689b960b328a72baf4c10a958c799aa15",
+    "nd_checked.csv": "64d34e2980d3f3bc220f04dff0ebfc35cd076e081b57b70fa566d0369514280e",
+    "nd_bounds.csv": "d44d1406e76c531c051629278afd6bf486bab38a5e711000a64e3c89091129f0",
+    "primary.tsv": "2934891553c707d7330cff490cab24cbaf6cb339c76e32a16f7391d7ee5e522d",
+    "extra.tsv": "f940530feef3ee1752ecdc6e367ed2aba1c4d2a6ec0534724f4088a4558b9d77",
+    "../early/Nd_reader2.csv": "2180d5fb7e1062862119ada6ea3f561bf8fd879c2b8ce4835b701f9f51297cfe",
+    "Roth00_Cambridge.html": "d815ee48cae32aa46ea96c01e1dbe82b7bc1c832a4a37e84ef172c5ad8c875ae",
+    "US5725684A.pdf": "1c1395d9cffb4613e4bf138ab83e54fad549f95a3051bf85668957a4e1906f58",
+    "US5725684A.html": "3bacf998de1acc0e5c0187f1768a3af4c3e79ae7e93a64c899686695e59921b0"
+  }
+}

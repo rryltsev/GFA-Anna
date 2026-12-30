@@ -1,0 +1,6 @@
+﻿system,formula,source,loc,series,comment
+Nb-Ni-Sb,Ni61.41538462Nb38.38461538Sb0.2,https://doi.org/10.1088/1742-6596/144/1/012052,"Lu 2009, PDF p. 3, Fig. 1","Lu 2009, Fig. 1","Rod D=3 mm, lower bound. XRD fine features agree with Zhang 2010. Lu Fig. 2 DSC 20 K/min differs from 40 K/min in Zhang."
+Nb-Ni-Sb,Ni61.23076923Nb38.26923077Sb0.5,https://doi.org/10.1016/s1875-5372(13)60045-4,"title or abstract, Sb0.5",Lu 2013,"Passivation, same nominal, no transfer of rod sizes."
+Nb-Ni-Sb,Ni61.23076923Nb38.26923077Sb0.5,https://doi.org/10.1109/INEC.2010.5425131,"title or abstract, Sb0.5",Lu 2010,"Crystallization, same nominal, no transfer of rod sizes."
+Ni-Ta-Ti-Zr,Ni60Ta15Ti20Zr5,https://doi.org/10.2320/matertrans.47.2358,"p. 2360, Fig. 5, Discussion",Arai 2006 Fig. 5,Quaternary specimen at 1 mm and crystalline phase at 1.5 mm. Same composition also in later diagram.
+Cu-Pt-Zr,Zr70Cu29Pt1,https://doi.org/10.2320/matertrans.MT-M2024007,"p. 723, §2",Kudo 2024,"The same composition as Saida Fig. 15. Simulation, not a melt."

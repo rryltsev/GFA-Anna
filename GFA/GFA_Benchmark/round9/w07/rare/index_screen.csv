@@ -1,0 +1,647 @@
+﻿index,doi,symbols_in_title,title,rough_screen,requested
+7,10.1063/1.1453331,B-Co-Fe-Pr,Bulk nanocomposite permanent magnets produced by crystallization of Fe66.5Co10Pr3.5B20 bulk glassy alloy,4+ labels,False
+9,10.1149/ma2008-02/18/1608,B-C-Co-Cr-Fe-Mn-Mo-Y,Corrosion Behaviour of the Bulk Glassy (Fe44.3Cr5Co5Mo12.8Mn11.2C15.8B5.9)98.5Y1.5 Alloy,4+ labels,False
+31,10.1063/1.1456259,B-Co-Dy-Fe-Nd,"Bulk nanocomposite permanent magnets produced by crystallization of (Fe,Co)–(Nd,Dy)–B bulk glassy alloy",4+ labels,False
+82,10.4028/www.scientific.net/amr.488-489.861,B-C-Co-Cr-Fe-Mo-Y,The Effect of Microstructural Changes Induced by Annealing on Mechanical Properties of FeCoCrMoCBY Bulk Glassy Alloy,4+ labels,False
+92,10.1016/j.jallcom.2007.03.119,Al-Co-Fe-Gd,"Glass formation ability, structure and magnetocaloric effect of a heavy rare-earth bulk metallic glassy Gd55Co20Fe5Al20 alloy",4+ labels,False
+115,10.2320/matertrans1989.41.846,Ag-Cu-Mg-Y,Fabrication of Bulk Mg&ndash;Cu&ndash;Ag&ndash;Y Glassy Alloy by Squeeze Casting,4+ labels,False
+140,10.1016/s1359-6462(99)00225-0,Al-Cu-Mg-Y,Bulk amorphous (Mg0.98Al0.02)60Cu30Y10 alloy,4+ labels,False
+141,10.1016/j.matdes.2015.12.129,Al-Ni-Y,Quantitative phase analysis in Al86Ni8Y6 bulk glassy alloy synthesized by consolidating mechanically alloyed amorphous powder via spark plasma sintering,matching excluded name,False
+147,10.1023/a:1010997020957,Al-Co-Cu-Ni-Y,Al80Ni6Y8Co4Cu2 glassy alloy containing nanoscale particles by quenching,4+ labels,False
+159,10.1109/tmag.2009.2033344,B-Fe-Nb-Si-Y,Thermal and Magnetic Properties in (FeBSi)NbY Bulk Glassy Alloys,4+ labels,False
+162,10.1016/j.msea.2006.07.073,B-Fe-Nb-Si-Y,Effect of Y addition on thermal stability and the glass forming ability in Fe–Nb–B–Si bulk glassy alloy,4+ labels,False
+218,10.1016/s1003-6326(11)61252-1,Cu-Mg-Y,Crystallization microstructure of Mg65Cu25Y10 bulk amorphous alloy,matching excluded name,False
+220,10.1557/jmr.2005.0181,Ag-Cu-Gd-Mg-Ni-Y-Zn,Formation of Mg–Cu–Ni–Ag–Zn–Y–Gd Bulk Glassy Alloy by Casting into Cone-shaped Copper Mold in Air Atmosphere,4+ labels,False
+222,10.1063/1.1456957,Fe-Ni-P-Pd,Magnetocaloric effect in bulk amorphous Pd40Ni22.5Fe17.5P20 alloy,4+ labels,False
+231,10.1016/0022-3093(83)90016-9,Co-Dy,Magnetic properties of bulk amorphous alloy Dy4Co3,check,False
+236,10.1016/0038-1098(84)90929-3,Ag-Gd-Y,Bulk magnetic properties of amorphous Gd20Y30Ag50 alloy,matching excluded name,False
+298,10.1023/a:1006792131754,Be-Cu-Mg-Ni-Ti-Y-Zr,Preparation of a new Zr42Ti12Cu14Ni10Be20Mg1Y1 bulk amorphous alloy,4+ labels,False
+312,10.1016/j.jmmm.2004.11.413,B-Co-Fe-Pr,PrFeCoB-based magnets derived from bulk alloy glass,4+ labels,False
+349,10.4028/www.scientific.net/jmnm.24-25.117,B-Co-Fe,"Thermal Stability and Magnetic Properties of (Fe,Co)-RE-B Bulk Glassy Alloys",matching excluded name,False
+358,10.1016/s1452-3981(23)14367-7,Al-Fe-H-La-Na-O-S,Passivation Behavior of Al88Fe6La6 Glassy Alloy in NaOH and H2SO4 Solutions,4+ labels,False
+359,10.1016/s0966-9795(02)00147-4,Al-Co-Fe-Nd,Magnetic properties and microstructural characteristics of bulk Nd–Al–Fe–Co glassy alloys,4+ labels,False
+397,10.1016/s1005-8850(07)60106-6,Cu-Mg-Y-Zn-Zr,Mg-Cu-Zn-Y-Zr bulk metallic glassy composite with high strength and plasticity,4+ labels,False
+400,10.1063/1.4817379,B-C-Cr-Fe-Mo-Y,Nanocrystallization in spark plasma sintered Fe48Cr15Mo14Y2C15B6 bulk amorphous alloy,4+ labels,False
+414,10.1016/j.matlet.2003.11.020,B-Co-Dy-Fe-Nd,Bulk glass forming and thermal stability in Fe67.0Co9.5Nd3.0Dy0.5B20 alloy,4+ labels,False
+426,10.1007/s11661-009-0041-9,La,"Structures at Glassy, Supercooled Liquid, and Liquid States in La-Based Bulk Metallic Glasses",check,False
+444,10.1063/1.3573510,Al-B-Co-Fe-Nd,Microstructure and magnetic viscosity of bulk amorphous Nd60Fe20Al5Co10B5 alloy,4+ labels,False
+460,10.1360/132012-285,Ce,Dynamical mechanical behaviors of Ce-based bulk amorphous alloy,check,False
+461,10.37358/rc.17.10.5896,B-Co-Fe-Y,Microstructure and Structural Defects of Bulk Amorphous Fe64Co10Y6B20 Alloy,4+ labels,False
+477,10.2320/matertrans.42.2042,Cu-Ti-Y-Zr,Thermal and Mechanical Properties of Cu-Based Cu-Zr-Ti-Y Bulk Glassy Alloys,4+ labels,False
+512,10.1016/j.intermet.2006.01.033,Al-Fe-Nd,Glass forming ability and microstructure of hard magnetic Nd60Al20Fe20 glass forming alloy,matching excluded name,False
+517,10.1007/s10853-006-0477-x,Al-Gd-Ni,Glass forming ability of Gd55Al15Ni30 ternary alloy,matching excluded name,False
+519,10.2320/matertrans1989.41.1397,La,Glass Formation and Glass Forming Ability of La Based Alloys,check,False
+524,10.1007/s11661-007-9287-2,Cu-Mg-Nd,Glass-Forming Ability for Mg-Cu-Nd Alloys,matching excluded name,False
+527,10.1016/j.scriptamat.2005.03.042,Y,The effect of Y on glass forming ability,check,False
+542,10.1016/j.ceramint.2019.08.119,Er,Glass-forming ability control of Er3+-Doped lithium-modified fluorozirconate glass,check,False
+560,10.1016/j.jnoncrysol.2015.04.042,Al-Gd-Ni-Zn,Glass forming ability and magnetic properties of a Gd55Ni25Al18Zn2 bulk metallic glass,4+ labels,False
+561,10.1063/1.1897426,B-C-Co-Cr-Fe-Mo-Y,Exceptionally high glass-forming ability of an FeCoCrMoCBY alloy,4+ labels,False
+563,10.1016/0022-3093(94)90041-8,,Glass-forming ability of rare earths in fluorozirconate glasses,check,False
+568,10.1016/j.jallcom.2006.05.072,Al-Co-Sm,Ternary Sm–Al–Co bulk metallic glass with high glass-forming ability,previous reference,False
+577,10.4028/www.scientific.net/jmnm.13.39,Co-Cu-Mg-Y,Glass-Forming Ability of Mg-Cu-Co-Y Alloy,4+ labels,False
+584,10.1063/1.2214333,B-Co-Dy-Fe-Nd,Glass-forming ability and fragility parameter of amorphous Fe67Co9.5Nd3Dy0.5B20,4+ labels,False
+585,10.1016/j.jnoncrysol.2008.04.035,Al-Ce-Ni,Glass forming ability of the Al–Ce–Ni system,matching excluded name,False
+592,10.4028/www.scientific.net/msf.386-388.39,Co-Cu-Mg-Y,Glass-Forming Ability of Mg-Cu-Co-Y Alloy,4+ labels,False
+604,10.1016/j.jallcom.2013.07.137,Al-Gd-Ni-Sn,Excellent glass forming ability and refrigeration capacity of a Gd55Al18Ni25Sn2 bulk metallic glass,4+ labels,False
+606,10.1016/j.jallcom.2011.03.120,Al-Gd-Mn-Ni,Enhanced glass forming ability and refrigerant capacity of a Gd55Ni22Mn3Al20 bulk metallic glass,4+ labels,False
+609,10.1016/s1359-6454(02)00156-8,Al-Fe-Nd-Y,Glass-forming ability and thermal stability of Nd70−Fe20Al10Y alloys,4+ labels,False
+612,10.1007/s10973-005-6962-7,Ba-F-Pr-Zr,Glass forming ability and thermal stability in the system ZrF46BaF26PrF3,4+ labels,False
+614,10.1016/s1005-8850(07)60099-1,Al-Cu-Fe-Nd-Ni,"Glass forming ability, microstructure and magnetic property of NdAlNiCuFe alloys",4+ labels,False
+625,10.1016/j.jnoncrysol.2012.03.018,Al-Ce-Ni,Investigation of glass forming ability in Ce–Al–Ni alloys,matching excluded name,False
+633,10.1103/physrevb.73.092201,,Superior glass-forming ability through microalloying in cerium-based alloys,check,False
+636,10.1016/j.jnoncrysol.2006.09.027,Al-Cu-La-Ni,"Glass forming ability criteria for La–Al–(Cu, Ni) alloys",4+ labels,False
+643,10.56042/ijpap.v59i12.55506,Zr,Yttrium Enhanced Glass-Forming Ability of Zr-Based Metallic Glasses,check,False
+645,10.18577/2307-6046-2015-0-7-8-8,B-C-F-H-I-N-O-S-U-V-Y,ON THE QUESTION OF GLASS-FORMING ABILITY TENDENCY EVALUATION (review),4+ labels,False
+652,10.1016/j.jallcom.2015.02.217,Al-Ce-Ni-Y,Insight on the glass-forming ability of Al–Y–Ni–Ce bulk metallic glass,4+ labels,False
+659,10.1016/j.jnoncrysol.2006.02.098,Zr,Enhanced glass-forming ability of a Zr-based bulk metallic glass with yttrium doping,check,False
+662,10.1016/j.jmatprotec.2007.11.030,Al-Co-Y-Zr,Effect of Zr on glass-forming ability and crystallization kinetics of Y56Al24Co20 metallic glass,4+ labels,False
+667,10.1002/adem.200700046,Ce,Composition Selection and Glass Forming Ability of Ce‐Based Amorphous Alloys,check,False
+684,10.1016/j.jallcom.2011.01.026,Al-Ni-Sm,Topological instability and glass forming ability of Al–Ni–Sm alloys,matching excluded name,False
+693,10.1002/chin.198348017,B-C-F-I-N-O-S-Y,ChemInform Abstract: GLASS‐FORMING ABILITY OF ALLOYS BASED ON IRON‐CARBON,4+ labels,False
+697,10.2320/matertrans.42.551,Al-Cu-La,Glass Forming Ability of La-rich La-Al-Cu Ternary Alloys,matching excluded name,False
+698,10.1016/0925-8388(92)90462-i,Al-Ce,Glass-forming ability of the Al-Ce system: a thermodynamic approach,check,False
+702,10.1088/0256-307x/26/6/066105,Al-Cu-Si-Zr,Effect of Yttrium Addition on Glass Forming Ability of ZrCuAlSi Alloy,4+ labels,False
+716,10.1016/j.jallcom.2015.08.037,Al-La-Ni-Si,Glass forming ability of Al–Ni–La alloys with Si addition,4+ labels,False
+719,10.1016/j.jnoncrysol.2013.05.019,Al-Ce-Co-Cu,Investigation of glass forming ability in Ce–Al–Co (Cu) alloys,4+ labels,False
+726,10.1016/j.jallcom.2013.02.135,Al-B-Ni-Y,Effects of B upon glass forming ability of Al87Y8Ni5 amorphous alloy,4+ labels,False
+732,10.1016/j.jallcom.2006.07.105,Al-Ni-Pr,The glass-forming ability of Pr–Ni–Al bulk metallic glasses,previous reference,False
+742,10.1016/j.jallcom.2009.11.021,Al-La-Ni,Crystallisation behaviour and glass-forming ability in Al–La–Ni system,matching excluded name,False
+749,10.1016/j.optmat.2015.07.022,O-Te,Glass forming ability and enhanced 2.7μm emission of erbium ions in TeO2 doped fluoroaluminate glass,check,False
+753,10.1016/j.intermet.2010.11.029,Ag-Gd-Mg-Ni,Mg–Ni–Gd–Ag bulk metallic glass with improved glass-forming ability and mechanical properties,4+ labels,False
+757,10.1016/j.jallcom.2006.07.009,Al-Ni-Pr-Zr,Effect of Pr addition on glass-forming ability of Al–Ni–Zr metallic glass alloy,4+ labels,False
+760,10.2320/matertrans.45.1395,,Glass Forming Ability and Mechanical Properties of Misch Metal-Based Bulk Metallic Glass Matrix Composite,check,False
+763,10.1016/s0925-8388(96)02419-x,B-C-Fe-Nd-Ti,Changes in glass formation and glass forming ability of Nd2Fe14B by the addition of TiC,4+ labels,False
+771,10.1016/j.msea.2003.10.193,Al-Co-Cu-Fe-Mn-Nd-Ni,"Glass forming ability of Nd60TM30Al10 (TM=Fe, Co, Ni, Cu, Mn) alloys",4+ labels,False
+781,10.1016/j.scriptamat.2005.11.023,Pr,Fragility of superheated melts and glass-forming ability in Pr-based alloys,check,False
+782,10.1016/j.scriptamat.2006.05.036,Pr,Dilatometric measurements and glass-forming ability in Pr-based bulk metallic glasses,check,False
+784,10.1557/jmr.2003.0088,Al-Cu-Ni-Pr,"Glass-forming ability of Pr–(Cu,Ni)–Al alloys in eutectic system",4+ labels,False
+789,10.1016/j.intermet.2012.01.005,Al-Ce-Ni,Glass forming ability and primary crystallization behavior of Al–Ni–Ce alloys,matching excluded name,False
+794,10.1016/s0022-3093(01)00650-0,Al-Ni-Sm,Glass forming ability and crystallisation processes within the Al–Ni–Sm system,matching excluded name,False
+803,10.1016/j.cryogenics.2025.104107,Al-Cu-Gd-Ho,"Glass-forming ability, magnetic and cryogenic magnetocaloric properties of Gd30Ho30Cu20Al20 amorphous ribbon",4+ labels,False
+813,10.1007/s11595-009-4640-5,,Glass-forming ability and chemical stability of magneto-optical glass heavily doped with rare earth oxide,check,False
+823,10.1016/j.jallcom.2022.164679,Al-Cu-Ni-Sc-Ti-Zr,Improving the glass forming ability and plasticity of ZrCuNiAlTi metallic glass by substituting Zr with Sc,4+ labels,False
+827,10.1016/j.vacuum.2017.04.017,B-C-Co-Cr-Fe-Mo-Y,Mössbauer study of the ultrahigh glass-forming ability in FeCoCrMoCBY alloy system,4+ labels,False
+834,10.3363/prb1992.13.0_197,B-C-F-H-I-N-O-P-S-U-Y,"GLASS-FORMING ABILITY, THERMAL STABILITY AND CHEMICAL DURABILITY OF LEAD BOROPHOSPHATE GLASSES",4+ labels,False
+843,10.1038/s41526-025-00520-w,La-Nb-O,Glass-forming ability of La2O3–Nb2O5 evaluated via thermophysical properties under microgravity,check,False
+847,10.1016/s1003-6326(25)66767-7,Al-Cu-Ga-Y-Zr,Effect of Ga doping on glass-forming ability and mechanical properties of CuZrAlY metallic glass composites,4+ labels,False
+849,10.1016/j.jallcom.2009.06.049,B-Fe-Y,Origin of high glass forming ability of Y-containing FeB-based alloys,previous reference,False
+865,10.4028/www.scientific.net/msf.688.426,Al-Cu-Zr,Rare Earth Elements on Glass-Forming Ability and Thermal Stability of Cu-Zr-Al Metallic Glass,matching excluded name,False
+870,10.1016/j.jallcom.2021.159964,Al-Co-Dy-Si,Effects of Si addition on glass-forming ability and crystallization behavior of DyCoAl bulk metallic glass,4+ labels,False
+882,10.1016/j.jallcom.2025.183600,Ag-Al-Cu-Ni-Zr,Concentration threshold of yttrium addition on glass-forming ability and mechanical properties of ZrCuNiAlAg bulk metallic glass,4+ labels,False
+889,10.1557/jmr.2003.0207,Cu-Gd-Mg,Fabrication of ternary Mg–Cu–Gd bulk metallic glass with high glass-forming ability under air atmosphere,matching excluded name,False
+891,10.1007/s11661-011-0854-1,Cu-Dy-Mg-Ni-Y-Zn,The Effect of Dy Substitution on the Glass-Forming Ability and Crystallization Behavior of Mg65Cu10Ni10Y10Zn5 Metallic Glass,4+ labels,False
+901,10.1016/s0022-3093(00)00412-9,Ag-Cu-Mg-Y,The effect of Ag addition on the glass-forming ability of Mg–Cu–Y metallic glass alloys,4+ labels,False
+905,10.2320/matertrans.mbw200732,B-Fe-Nb-Y,Excellent Thermal Stability and Bulk Glass Forming Ability of Fe-B-Nb-Y Soft Magnetic Metallic Glass,4+ labels,False
+909,10.1016/j.msea.2004.04.050,Al-Cu-Nd-Ni,"Glass-forming ability and crystallization behavior of Nd60Al10Ni10Cu20−xFex (x = 0, 2, 4) bulk metallic glass with distinct glass transition",4+ labels,False
+910,10.3390/ma15072516,Al-Cu-Ho-Ni-Zr,Effect of Ho Addition on the Glass-Forming Ability and Crystallization Behaviors of Zr54Cu29Al10Ni7 Bulk Metallic Glass,4+ labels,False
+913,10.2320/matertrans.46.2291,Ce,Ce-Rich Misch Metal-Based Bulk Metallic Glasses with High Glass-Forming Ability,previous reference,False
+916,10.1134/s0031918x13220043,Al-Gd-Ni,Thermodynamic assessment of the glass-forming ability of Gd-Ni-Al alloy system,matching excluded name,False
+928,10.1016/j.jallcom.2008.07.234,Cu-Gd-Mg-Y,Effect of silver on the glass forming ability of MgCuGdY bulk metallic glasses,4+ labels,False
+941,10.1063/1.2821755,Ag-Cu-Gd-Mg,High glass-forming ability correlated with fragility of Mg–Cu(Ag)–Gd alloys,4+ labels,False
+942,10.1088/0022-3727/38/24/012,Al-Fe-Nd,"Microstructure, glass forming ability and magnetic properties of Nd60Al20Fe20glass forming alloys",matching excluded name,False
+944,10.1016/j.intermet.2009.12.027,Al-Ce-Ni,Correlation between thermodynamics and glass forming ability in the Al–Ce–Ni system,matching excluded name,False
+948,10.1016/j.jallcom.2008.08.124,Cu-Mg-Y,Glass forming ability and mechanical properties characterization on Mg58Cu31Y11−xGdx bulk metallic glasses,matching excluded name,False
+949,10.1590/s1516-14392013005000116,B-Co-Cr-Fe-Mo-Nb-Si-Y,"Corrosion resistance and glass forming ability of Fe47Co7Cr15M9Si5B15Y2 (M=Mo, Nb) amorphous alloys",4+ labels,False
+962,10.1016/j.msea.2009.11.042,B-Fe-W-Y,"Glass forming ability, mechanical and magnetic properties in Fe–W–Y–B alloys",4+ labels,False
+966,10.3390/met12091399,Co-Ni-Tb,"Glass Forming Ability, Magnetic Properties and Magnetocaloric Effect of the Tb65Ni15Co20 Amorphous Alloy",previous reference,False
+976,10.3390/met16050557,Co-Ni-Tb,"Glass Forming Ability, Magnetic Properties and Magnetocaloric Effect of the Tb65Co25Ni10 Amorphous Tape",check,False
+982,10.3139/146.101676,Co,Effect of yttrium addition on the glass forming ability of Co-based alloys,check,False
+984,10.1002/chin.197922009,B-F-H-I-N-O-S-U-Y,ChemInform Abstract: GLASS‐FORMING ABILITY IN THE GERMANIUM‐ANTIMONY‐TELLURIUM‐SELENIUM QUATERNARY SYSTEM,4+ labels,False
+986,10.1063/1.2786598,Y,The role of Y/lanthanides on the glass forming ability of amorphous steel,check,False
+987,10.1016/j.jallcom.2013.11.234,Al-Ce,"Glass forming ability, thermal stability and indentation characteristics of Ce75Al25−xGax metallic glasses",check,False
+991,10.4028/www.scientific.net/amr.960-961.161,Al-La-Mg-Ni,Glass Forming Ability and Crystallization Kinetics of Al-Mg-Ni-La Metallic Glasses,4+ labels,False
+1003,10.1063/1.2908047,,Thulium-based bulk metallic glass,previous reference,False
+1004,10.1016/j.jnoncrysol.2005.06.039,Al-Cu-La-Ni,Bulk metallic superconductive La60Cu20Ni10Al10 glass,4+ labels,False
+1009,10.1016/j.msea.2006.01.156,Al-Ce-Cu-Fe-Si,High glass-forming CeCuFeAlSi bulk metallic glass alloys,4+ labels,False
+1015,10.7498/aps.52.652,Al-Cu-Fe-Pr,Hard magnetic Pr55Al12Fe30Cu3 bulk metallic glass,4+ labels,False
+1022,10.1016/j.jnoncrysol.2004.07.057,Cu-Mg-Tb,Highly processable Mg65Cu25Tb10 bulk metallic glass,previous reference,False
+1030,10.4028/www.scientific.net/amr.295-297.1259,Al-Cu-Si-Y-Zr,Crystallization Kinetics of ZrCuAlSiY Bulk Metallic Glass,4+ labels,False
+1037,10.1007/s11433-014-5470-9,Ce-Cu-Ga,Isothermal crystallization in Ce70Ga6Cu24 bulk metallic glass,matching excluded name,False
+1038,10.1063/1.3544049,Cu-Gd-Mg,Atomic packing in Mg61Cu28Gd11 bulk metallic glass,matching excluded name,False
+1073,10.1007/s11661-007-9369-1,Al-Cu-La-Ni,Structural Relaxation of La55Al25Ni10Cu10 Bulk Metallic Glass,4+ labels,False
+1079,10.1149/ma2008-02/18/1616,Ag-Cu-Gd-Mg-Ni-Y-Zn,Corrosion Behaviour of Mg65Cu7.5Ni7.5Ag5Zn5Gd5Y5 Bulk Metallic Glass,4+ labels,False
+1111,10.1016/j.jallcom.2006.05.092,Al-Ni-Pr,Strong liquid behavior of Pr55Ni25Al20 bulk metallic glass,matching excluded name,False
+1130,10.1016/j.jallcom.2007.03.101,Al-Co-Gd-Y,Large magnetocaloric effect in Gd36Y20Al24Co20 bulk metallic glass,4+ labels,False
+1149,10.1007/s11661-007-9415-z,Cu-Mg-Tb,Multistage Devitrification Behavior of Mg65Cu25Tb10 Bulk Metallic Glass,matching excluded name,False
+1168,10.1016/j.msea.2003.10.026,Ag-Cu-Mg-Y,Corrosion behaviour of the Mg65Y10Cu15Ag10 bulk metallic glass,4+ labels,False
+1183,10.1016/s1359-6462(03)00447-0,Cu-Mg-Y-Zn,Ceramics particulate reinforced Mg65Cu20Zn5Y10 bulk metallic glass composites,4+ labels,False
+1196,10.1016/j.jnoncrysol.2011.10.030,B-Co-Fe-Nb-Y,Low expansion in [(Fe0.9Co0.1)0.72B0.24Nb0.04]95.5Y4.5 bulk metallic glass,4+ labels,False
+1206,10.1007/bf02900613,Al-Co-Fe-Nd,Domain structure of hard magnetic NdAlFeCo bulk metallic glass,4+ labels,False
+1226,10.1016/j.jmmm.2019.165404,B-Co-Fe-Mo-Ni-P,Magnetocaloric effect of Fe25Co25Ni25Mo5P10B10 high-entropy bulk metallic glass,4+ labels,False
+1232,10.7498/aps.55.5975,Al-Co-Fe-Nd,Elastic behaviour of Nd60Al10Fe20Co10 bulk metallic glass under pressure,4+ labels,False
+1238,10.1016/j.ijhydene.2013.02.043,La-Mg-Ni,Hydrogen absorption/desorption behavior of Mg50La20Ni30 bulk metallic glass,matching excluded name,False
+1251,10.1016/j.msea.2006.02.323,Cu-Nd-Ni-Ti-Y-Zr,Pulsed Nd:YAG laser welding of Cu54Ni6Zr22Ti18 bulk metallic glass,4+ labels,False
+1255,10.1016/j.jnoncrysol.2019.119506,Al-Co-Gd-Ni,Magnetocaloric effect in Gd60Al25(NiCo)15 bulk metallic glass,4+ labels,False
+1267,10.1063/1.2196231,,Aging and stability of cerium-based bulk metallic glass,check,False
+1274,10.1007/s11085-018-9840-y,B-C-Co-Cr-Fe-Mo-Ta-Y,Air Oxidation Behavior of (Fe41Cr15Mo14C12B9Co7Y2)97Ta3 Bulk Metallic Glass,4+ labels,False
+1284,10.1016/j.scriptamat.2009.04.044,Yb,High-pressure behaviors of Yb-based bulk metallic glass,check,False
+1288,10.1103/physrevb.74.064422,Pr,Multiple spin-glass-like behaviors in a Pr-based bulk metallic glass,check,False
+1289,10.1016/j.physb.2011.06.006,Al-Co-Gd,Excellent magnetocaloric effect of a Gd55Al20Co25 bulk metallic glass,matching excluded name,False
+1294,10.1016/j.scriptamat.2006.04.016,Ce,Compressive deformation of a bulk Ce-based metallic glass,check,False
+1301,10.1063/1.2773751,Al-Co-Cu-La,Preparation of La68Al10Cu20Co2 bulk metallic glass by rapid compression,4+ labels,False
+1306,10.15826/chimtech.2023.10.2.07,Al-Co-Gd-Sc-Y,Crystallization kinetics of GdYScAlCo high-entropy bulk metallic glass,4+ labels,False
+1309,10.1016/s0921-5093(01)01893-7,Al-Co-Fe-Nd,Glass transition and thermal stability of hard magnetic bulk NdAlFeCo metallic glass,4+ labels,False
+1310,10.1166/asl.2011.1492,Tb,Tb-Based Bulk Metallic Glass with High Elastic Modulus,check,False
+1313,10.1016/j.jallcom.2016.02.114,,Memory phenomenon in a lanthanum based bulk metallic glass,check,False
+1314,10.1088/1742-6596/500/11/112016,Al-Ce,Dynamic behavior of a Ce-Al bulk metallic glass,check,False
+1319,10.1016/j.jmmm.2008.09.034,Tb,Spin-glass behavior and magnetocaloric effect in Tb-based bulk metallic glass,check,False
+1347,10.1016/j.matlet.2008.05.069,Nd,Dual magnetic phases in Nd-based bulk metallic glass,check,False
+1352,10.1016/j.intermet.2006.01.036,B-C-Cr-Fe-Mo-Y,Critical cooling rate for Fe48Cr15Mo14Y2C15B6 bulk metallic glass formation,4+ labels,False
+1359,10.1557/s43578-024-01339-z,Al-Ce-Co-Cu,Glass transition and crystallization of Ce68Al10Cu20Co2 bulk metallic glass studied by Flash DSC,4+ labels,False
+1373,10.1016/j.jnoncrysol.2005.07.005,,A bulk metallic glass based on heavy rare earth gadolinium,check,True
+1379,10.1016/j.optlaseng.2012.01.003,Cu-Gd-Mg,Pulsed laser micromachining of Mg–Cu–Gd bulk metallic glass,matching excluded name,False
+1385,10.1016/j.matlet.2011.10.116,B-C-Cl-Co-Cr-Fe-Mo-Na-Y,Corrosion behavior of Fe41Co7Cr15Mo14C15B6Y2 bulk metallic glass in NaCl solution,4+ labels,False
+1401,10.1016/j.scriptamat.2007.03.043,La,Room-temperature nanoindentation measurements of La-based bulk metallic glass,check,False
+1426,10.1002/adem.200900100,Al-La-Ni,Synthesis and Properties of Al‐Ni‐La Bulk Metallic Glass,matching excluded name,False
+1432,10.1142/s0217979209060919,B-C-F-H-I-K-N-O-S-U-V-Y,THE YIELD BEHAVIOR AND YIELD CRITERION OF BULK METALLIC GLASS,4+ labels,False
+1433,10.1016/j.ssc.2009.03.012,Al-Co-Gd-Ge,Magnetic entropy change of Gd60Co26Al10Ge4 bulk metallic glass matrix composite,4+ labels,False
+1455,10.7498/aps.53.850,Pr,A new Pr-based bulk metallic glass and its properties,check,False
+1463,10.1016/j.electacta.2007.12.001,Ag-Cu-Gd-Mg-Ni-Y-Zn,Corrosion behaviour of Mg65Cu7.5Ni7.5Ag5Zn5Gd5Y5 bulk metallic glass in aqueous environments,4+ labels,False
+1473,10.1016/j.cplett.2020.137511,B-C-Co-Cr-Fe-Mo-Y,Mechanical properties of Fe-based bulk amorphous Fe41Co7Cr15Mo14C15B6Y2 alloy rods,4+ labels,False
+1480,10.1016/j.jmmm.2011.11.038,B-Co-Fe-Mo-W-Zr,Magnetization behavior and magnetocaloric effect in bulk amorphous Fe60Co5Zr8Mo5W2B20 alloy,4+ labels,False
+1484,10.1016/s0304-8853(01)00934-9,Al-Fe-Nd,Investigation on bulk Nd–Fe–Al amorphous/nano-crystalline alloy,matching excluded name,False
+1490,10.1016/j.matlet.2011.11.080,Al-Co-La-Ni-Y,Local structure and site substitution in Al86Ni6Co2Y4.5La1.5 bulk amorphous alloy,4+ labels,False
+1492,10.1016/j.jmmm.2015.04.032,B-Co-Fe-Hf-Ti-W-Y-Zr,Magnetic properties of the suction-cast bulk amorphous alloy: (Fe0.61Co0.10Zr0.025Hf0.025Ti0.02W0.02B0.20)96Y4,4+ labels,False
+1494,10.17222/mit.2014.175,B-Co-Fe-Ti-Y,"Microstructure, magnetic and mechanical properties of the bulk amorphous alloy Fe61Co10Ti4Y5B20",4+ labels,False
+1515,10.1016/j.intermet.2007.03.012,Cu-Mg-Y,Viscous flow behavior and thermal properties of bulk amorphous Mg58Cu31Y11 alloy,matching excluded name,False
+1523,10.1007/s00339-013-8058-8,B-Fe-Nd,Formation and crystallization kinetics of Nd–Fe–B-based bulk amorphous alloy,matching excluded name,False
+1527,10.1016/s0304-8853(00)00343-7,Al-Fe-Nd,Effect of boron addition to the hard magnetic bulk Nd60Fe30Al10 amorphous alloy,matching excluded name,False
+1535,10.37358/rc.17.9.5848,B-Co-Fe-Y,Investigation of the Structure and Magnetic Properties of Bulk Amorphous FeCoYB Alloy,4+ labels,False
+1540,10.1016/j.msea.2004.11.045,Al-Cu-Nb-Ni-Y-Zr,Effect of crystallization on the mechanical properties of Zr56.7Cu15.3Ni12.5Nb5.0Al10.0Y0.5 bulk amorphous alloy,4+ labels,False
+1543,10.4028/www.scientific.net/msf.488-489.211,Cu-Gd-Mg,Fabrication of Bulk Amorphous Mg65Cu25Gd10 Alloy of 12mm Rod by Water Quenching,matching excluded name,False
+1546,10.1016/j.intermet.2006.01.010,B-C-Fe-Y,Air oxidation of an Fe72B22Y6 bulk amorphous alloy at 600–700°C,4+ labels,False
+1549,10.1016/s0167-577x(01)00498-0,Al-Co-Cu-Nd-Ni,Formation and thermal stability of cluster structure in Nd55Cu15Ni10Co5Al15 bulk amorphous alloy,4+ labels,False
+1565,10.7498/aps.50.1747,B-Be-C-Cu-F-H-I-K-N-Ni-O-P-S-Ti-U-W-Y-Zr,LOW TEMPERATURE SPECIFIC HEAT ON BULK AMORPHOUS Zr-Ti-Cu-Ni-Be ALLOY,4+ labels,False
+1570,10.1016/j.jmmm.2018.08.058,Al-Fe-Nd,Magnetic characteristics of the ferromagnetic Fe-rich clusters in bulk amorphous Nd60Fe30Al10 alloy,previous reference,False
+1578,10.1016/j.msea.2006.03.081,Al-Co-Gd-Ni,Nanostructured Al86Gd6Ni6Co2 bulk alloy produced by twist extrusion of amorphous melt-spun ribbons,4+ labels,False
+1585,10.37358/rc.18.8.6481,B-Co-Fe-Mo-Y,Structural and Magnetic Relaxation of Fe61Co10Y8Mo1B20 Bulk Amorphous Alloy Obtained Using Two Methods,4+ labels,False
+1603,10.4028/www.scientific.net/jmnm.20-21.685,Nd,Effect of Solidification Process on Magnetic Properties of Nd-Based Bulk Amorphous Forming Alloy,check,False
+1605,10.1002/pssa.2210620254,Fe-Sm,Magnetic properties of bulk amorphous alloy SmFe2 prepared from the melt by rapid quenching,check,False
+1611,10.1142/s0218625x1450067x,B-C-F-H-I-K-N-O-P-S-U-W-Y,EFFECT OF THE TEMPERATURE ON THE FRICTION AND WEAR PROPERTIES OF BULK AMORPHOUS ALLOY,4+ labels,False
+1617,10.1016/j.jallcom.2009.06.008,Al-Cu-Nd-Ni-Y-Zr,Evolution of microstructure in Zr55Cu30Al10Ni5 bulk amorphous alloy by high power pulsed Nd:YAG laser,4+ labels,False
+1619,10.1063/1.2826281,B-Fe-Nd-Y-Zr,Fe–Zr–Nd–Y–B permanent magnet derived from crystallization of bulk amorphous alloy,4+ labels,False
+1628,10.17222/mit.2014.144,B-Co-Fe-Ti-Y,"Magnetic properties and microstructure of a bulk amorphous Fe61Co10Ti3Y6B20 alloy, fabricated as rods and tubes",4+ labels,False
+1634,10.1016/j.msea.2010.08.030,Cu-Mg-Si-Y,Influence of Si on glass forming ability and properties of the bulk amorphous alloy Mg60Cu30Y10,4+ labels,False
+1648,10.37358/rc.19.7.7409,B-Co-Fe-W-Y,"Structure, Core Losses, Curie Temperature, Defects in the Structure of the Bulk Amorphous Alloy Fe55Co15W2Y8B20",4+ labels,False
+1670,10.1088/0305-4608/9/1/019,Ag-Tb,Magnetic after-effect in the bulk amorphous alloy Tb52Ag48,check,False
+1678,10.1051/jphyscol:1979592,Ag-Tb,Magnetic after-effect in the bulk amorphous alloy Tb52Ag48,check,False
+1683,10.1142/s021797920906083x,B-C-F-H-I-K-N-O-P-S-U-Y,PRELIMINARY STUDY OF FABRICATING BULK FE-BASED AMORPHOUS ALLOY BY COLD GAS DYNAMIC SPRAYING,4+ labels,False
+1742,10.1016/j.physb.2017.02.025,B-Co-Fe-Ti-Y,Structural relaxations in the bulk amorphous alloy Fe 61 Co 10 Ti 3 Y 6 B 20,4+ labels,False
+1744,10.37358/rc.17.1.5380,B-Co-Fe-Ti-Y,The Effect of Isothermal Annealing on the Structural and Magnetic Properties of the Bulk Amorphous Alloy: FeCoTiYB,4+ labels,False
+1749,10.1007/s10853-005-5619-z,B-Co-Dy-Fe-Nd,Fabrication of bulk amorphous Fe67Co9.5Nd3Dy0.5B20 alloy by hot extrusion of ribbon and study of the magnetic properties,4+ labels,False
+1856,10.1016/j.msea.2006.02.387,Cu-Gd-Mg,Corrosion behavior of the Mg65Cu25Gd10 bulk amorphous alloys,matching excluded name,False
+1863,10.1016/s0304-8853(01)01340-3,Al-Fe-Nd,Large unidirectional anisotropy in Nd60Fe30Al10 bulk amorphous alloys,matching excluded name,False
+1866,10.1016/s1005-0302(10)60124-7,B-C-Cr-Fe-Gd-Mo,Synthesis and Characterization of Fe50Cr14Mo14C14B6Gd2 Bulk Amorphous Steel,4+ labels,False
+1885,10.1002/pssa.2210690147,Co-Tb,The Bulk Amorphous Alloy Tb4Co3 - An Example for a System with a Transition to a “Spin-Glass-Like” State,check,False
+1886,10.1143/jjap.33.4021,Cu-Mg-Y,Crystallization Behavior of A Bulk Amorphous Mg62Cu26Y12Alloy,matching excluded name,False
+1888,10.17222/mit.2015.151,B-Co-Fe-Mo-Y,The influence of an isothermal annealing process on the structure and magnetic properties of the bulk amorphous alloy FeCoBYMo,4+ labels,False
+1897,10.1007/s11434-011-4785-4,Al-Ce-Ni,Bulk amorphous Al85Ni10Ce5 composite fabricated by cold hydro-mechanical pressing of partially amorphous powders,matching excluded name,False
+1932,10.1016/j.jnoncrysol.2016.05.026,Al-C-La,Microalloying-induced large plasticity in La-Al-C bulk metallic glass,previous reference,False
+1944,10.3390/cryst9090483,Ce,The Microalloying Effect of Ce on the Mechanical Properties of Medium Entropy Bulk Metallic Glass Composites,check,False
+1947,10.1016/j.msea.2025.149263,Cu-Zr,Enhanced super-elasticity and ductility in ZrCu-based bulk metallic glass composites via multi-element microalloying,check,False
+1986,10.1063/5.0260846,Ce,Microalloying suppresses the formation of ultrastable Ce-based bulk metallic glasses,check,False
+1988,10.1080/09500830410001716113,Al-Fe-Ti-Y,Improved Al–Y–Fe glass formation by microalloying with Ti,4+ labels,False
+2158,10.1016/j.jnoncrysol.2007.06.063,Al-Fe-Y,Effects of microalloying with 3d transition metals on glass formation in AlYFe alloys,matching excluded name,False
+2325,10.1016/j.actamat.2007.04.021,La,La-based bulk metallic glasses with critical diameter up to 30 mm,check,False
+2443,10.1016/s1005-8850(07)60098-x,La,Critical serrated flow features during nanoindentation in La-based bulk metallic glasses,check,False
+2457,10.2320/matertrans.mj200722,Cu-Gd-Mg,Compression Behavior of Mg-Cu-Gd Bulk Metallic Glasses with Various Specimen Height to Diameter Ratios,matching excluded name,False
+2471,10.1557/jmr.2005.0281,,Bulk Scandium-based Metallic Glasses,check,True
+2533,10.1088/1674-1056/26/1/018106,Ga-La,LaGa-based bulk metallic glasses,previous reference,False
+2726,10.1016/j.jnoncrysol.2009.02.006,,Rare earth based bulk metallic glasses,previous reference,False
+2820,10.1016/j.intermet.2010.05.005,Al-Sm,Local structure in marginal glass forming Al–Sm alloy,check,False
+2825,10.1016/j.jallcom.2005.12.020,Al-Ni-Y-Zr,Composition optimization of the NiZrYAl glass forming alloys,4+ labels,False
+2835,10.1016/s1003-6326(15)63798-0,Al-Gd,Thermal conductivity of Al–Gd–TM glass-forming alloys,check,False
+2842,10.1007/s11661-015-3257-x,Al-Gd,Magnetic Properties of Al-Gd-TM Glass-Forming Alloys,check,False
+2853,10.1590/s1516-14392012005000094,Gd-Sm-Zr,New Zr-based glass-forming alloys containing Gd and Sm,check,False
+2859,10.1016/j.intermet.2007.02.004,Nb-Ni-Y,Electrode characteristics of two-phase glass-forming Ni–Nb–Y alloys,matching excluded name,False
+2863,10.1557/proc-1048-z02-08,C-F-H-I-N-O-P-S-Y,AN ANALYSIS OF THERMOPHYSICAL AND MECHANICAL PROPERTIES OF GLASS-FORMING ALLOYS,4+ labels,False
+2868,10.1016/j.ssc.2022.115044,Al-Ce-Sm,"Relaxation processes in Al-R (R= Ce, Sm) glass-forming alloys",check,False
+2883,10.1088/1742-6596/98/6/062038,Al-Ce-Co,Magnetic susceptibility of glass-forming Al-Co-Ce alloys at high temperatures,matching excluded name,False
+2887,10.2320/matertrans.m2018177,Al-Co-Y,On the Optimal Glass-Forming Composition of Al–Co–Y Amorphous Alloys,matching excluded name,False
+2908,10.1016/j.scriptamat.2004.01.019,Al,Glass forming ranges of Al–rare earth metal alloys: thermodynamic and kinetic analysis,check,False
+2924,10.1051/jphyscol:1985891,B-C-F-H-I-N-O-P-S-U-Y,THE STRUCTURE OF AMORPHOUS ALLOYS SYNTHESIZED BY MECHANICAL ALLOYING-NON GLASS FORMING SYSTEMS,4+ labels,False
+2926,10.1016/j.matchemphys.2006.10.008,Al-Cu-Ni-Pr-Si,"Correlation of superheated fragility and glass-forming ability in AlNiPr(Si,Cu) alloys",4+ labels,False
+2927,10.1016/j.physb.2011.12.090,Al-Fe-Nd,Microstructure and hard magnetic properties in bulk rods of Nd60Fe30Al10 glass forming alloys,matching excluded name,False
+2928,10.1007/s12598-012-0499-2,Mg-Ni-Y,Glass‐forming ability and crystallization of Mg‐Ni amorphous alloys with Y addition,matching excluded name,False
+2931,10.1016/j.jnoncrysol.2017.07.015,Cu-Gd-Mg,Correlation of the glass formation and phase selection of the Mg-Cu-Gd bulk metallic glass forming alloys,matching excluded name,False
+2932,10.1016/j.jallcom.2006.09.002,Al-Ce-Ni-Si,Effects of Ce and Mm additions on the glass forming ability of Al–Ni–Si metallic glass alloys,4+ labels,False
+2942,10.1016/j.scriptamat.2006.08.021,Al-Ce-Co-Gd-Nd-Pr-Sm,"Glass-forming ability and fragility of RE55Al25Co20 (RE=Ce, Pr, Nd, Sm, Gd) alloys",4+ labels,False
+2944,10.1016/0304-8853(89)90335-1,B-Fe-Nd,Glass forming ability and kinetics of crystallisation of rapidly quenched Nd-Fe-B alloys,matching excluded name,False
+2948,10.1016/j.msea.2009.03.025,Al-Cu-Ni-Zr,Characteristics of near-eutectic and off-eutectic Zr–Al–Ni–Cu glass forming alloys,4+ labels,False
+2950,10.1016/j.jnoncrysol.2005.01.061,Cu-Gd-Mg-Ni,"Structural relaxation, glass-forming ability and mechanical properties of Mg–Cu–Ni–Gd alloys",4+ labels,False
+2956,10.1134/s0036024418050035,Er-Fe,"Analysis of the Glass-Forming Ability of Fe–Er Alloys, Based on Thermodynamic Modeling",check,False
+2958,10.1016/j.msea.2006.09.177,Al-Cu-Zr,Influence of yttrium addition on the glass forming ability in Cu–Zr–Al alloys,matching excluded name,False
+2975,10.1016/j.jallcom.2013.11.077,Al-Co-Gd-Sm,"Effect of remelting treatment on glass forming ability of RE (Gd, Sm)56Al26Co18 alloys",4+ labels,False
+2981,10.1016/j.jallcom.2008.07.224,Ce-La,Effect of similar elements on improving glass-forming ability of La–Ce-based alloys,check,False
+2987,10.1016/s1359-6454(99)00058-0,Al-Co-Cu-La-Ni,Glass formation in La-based La–Al–Ni–Cu–(Co) alloys by Bridgman solidification and their glass forming ability,4+ labels,False
+2999,10.1557/opl.2014.92,Mg-Y,The Influence of Compositional Changes on the Glass-Forming Ability of Y-Containing Mg Alloys,check,False
+3004,10.12677/ms.2011.12010,Al-Cd-Co-Si,Effect of Si Addition on Glass-forming and Magnetocaloric Effect in CdCoAl Bulk Glassy Alloys,4+ labels,False
+3007,10.2320/matertrans.44.2271,Cu-Mg-Y-Zn,"Thermal Stability, Glass-Forming Ability and Mechanical Properties of Mg-Y-Zn-Cu Glassy Alloys",4+ labels,False
+3013,10.1134/s0018151x10040061,Al-Ce-Co-Dy,"Magnetic susceptibility of Al-Co-R (R = Ce, Dy) glass-forming alloys at high temperatures",4+ labels,False
+3015,10.1016/j.jallcom.2025.185117,Al-Co-Dy-Fe-Gd-Tb,"Glass-forming ability and magnetocaloric performance of Gd18.34Tb18.33Dy18.33Al20M25 (M = Fe, Co) high-entropy amorphous alloys",4+ labels,False
+3024,10.1016/j.jallcom.2013.07.077,Al-Co-Cu-Gd,Effect of melt superheated treatment on glass forming ability and thermal expansion of Gd55Al25Cu10Co10 alloys,4+ labels,False
+3027,10.1557/jmr.2007.0057,B-Fe-Nb-Y,Development of quaternary Fe–B–Y–Nb bulk glassy alloys with high glass-forming ability,4+ labels,False
+3043,10.1016/j.jnoncrysol.2013.04.013,Cu-Mg,Nickel improves glass-forming ability of mischmetal substituted yttrium in the Mg–Cu based alloys,check,False
+3071,10.1016/s1359-6454(00)00195-6,Al-Co-Cu-Fe-Sm-Y,"Glass-forming ability of RE–Al–TM alloys (RE=Sm, Y; TM=Fe, Co, Cu)",4+ labels,False
+3078,10.3390/app14010152,Al-Ce-Fe-Mn,Glass-Forming Ability and Magnetic Properties of Al82Fe16Ce2 and Al82Fe14Mn2Ce2 Alloys Prepared by Mechanical Alloying,4+ labels,False
+3092,10.1016/j.jallcom.2004.06.022,Cu-Gd-Mg-Ni,The effect of Ni substitution on the glass-forming ability and mechanical properties of Mg–Cu–Gd metallic glass alloys,4+ labels,False
+3096,10.1063/1.1528297,Al-Co-Cu-La-Ni,Glass-forming tendency of bulk La–Al–Ni–Cu–(Co) metallic glass-forming liquids,4+ labels,False
+3121,10.59957/jctm.v61.i3.2026.12,C-F-Ge-H-I-In-N-O-P-S-Se-Te-Y,GLASS-FORMING REGION IN THE GeSe2-In2Te3-GeTe SYSTEM AND SOME PHYSICOCHEMICAL PROPERTIES OF GLASSY ALLOYS,4+ labels,False
+3125,10.1016/0956-716x(93)90322-j,Al-Ce-Ni-Ti-Zr,High-strength powder metallurgy aluminum alloys in glass-forming AlNiCe(Ti or Zr) systems,4+ labels,False
+3126,10.1016/j.jallcom.2010.03.043,B-Co-Fe-Mo-Y,Glass-forming ability and magnetic properties of CoFeMoYB bulk glassy alloys with large supercooled liquid region,4+ labels,False
+3127,10.1016/j.jallcom.2024.176070,Al-Ce-Ga-Ni,"Compositional dependence of glass-forming ability, mechanical and magnetic properties of Ce-Ni-Al (Ga) alloys",previous reference,False
+3130,10.1016/j.jallcom.2008.04.011,Al-Fe-La-Si,Effect of Si addition on glass forming ability and thermal stability of Al–Fe–La alloys,4+ labels,False
+3137,10.1016/j.intermet.2006.10.023,Al-Cu-La-Ni,"Effect of liquidus temperature depression on glass forming ability criteria for La–Al–(Cu,Ni) alloys",4+ labels,False
+3140,10.3390/ma14071581,Al-Y,"Glass-Forming Ability and Corrosion Resistance of Al88Y8−xFe4+x (x = 0, 1, 2 at.%) Alloys",check,False
+3144,10.1063/1.3298502,B-Fe,The role of rare earth elements in the structures of FeB-based glass forming liquid alloys,check,False
+3148,10.1007/s11433-017-9043-4,B-Co-Fe-Zr,Effect of Co substitution on the glass forming ability and magnetocaloric effect of Fe88Zr8B4 amorphous alloys,4+ labels,False
+3149,10.1016/j.scriptamat.2005.01.038,Cu-Mg-Y,Prediction of composition dependency of glass forming ability of Mg–Cu–Y alloys by thermodynamic approach,matching excluded name,False
+3151,10.1016/s1002-0721(07)60573-0,Cu-Pr,Effects of Microalloying on Glass Forming Ability and Thermodynamic Fragility of Cu-Pr-Based Amorphous Alloys,check,False
+3248,10.1016/0304-8853(84)90152-5,B-Fe,Crystallization of Fe-RE-B quasi-binary glassy alloys,check,False
+3538,10.71330/thenucleus.2011.869,B-C-F-I-K-N-O-P-S-U-Y-Zr,EFFECT OF MINOR ALLOYING ADDITION ON PROPERTIES OF Zr-BASED BULK METALLIC GLASS,4+ labels,False
+3540,10.2139/ssrn.4241789,Gd-Pd,Impact of Gd Minor Alloying on the Crystallization Kinetics of Pd40ni40p20 Bulk Metallic Glass,check,False
+3541,10.1016/j.jnoncrysol.2023.122290,Gd-Ni-P-Pd,Impact of Gd minor alloying on the crystallization kinetics of Pd40Ni40P20 bulk metallic glass,4+ labels,False
+3543,10.1016/j.jmst.2020.11.024,Al-Co-Gd-Si,Liquid dynamics and glass formation of Gd55Co20Al25 metallic glass with minor Si addition,4+ labels,False
+3545,10.1063/1.2357160,Al-Cu-Zr,Glass formation mechanism of minor yttrium addition in CuZrAl alloys,matching excluded name,False
+3549,10.3390/ma13173704,B-C-Co-Cr-Fe-Mo-Y,Isokinetic Analysis of Fe41Co7Cr15Mo14Y2C15B6 Bulk Metallic Glass: Effect of Minor Copper Addition,4+ labels,False
+3561,10.1016/j.jallcom.2009.05.002,La-Mg-Ni,Influence of minor alloying additions on the glass-forming ability of Mg–Ni–La bulk metallic glasses,matching excluded name,False
+3595,10.1016/j.jmrt.2021.01.035,Al-Co-Dy-Er-Gd-Si,Effects of minor Si addition on structural heterogeneity and glass formation of GdDyErCoAl high-entropy bulk metallic glass,4+ labels,False
+3637,10.1016/s1359-6454(98)00430-3,Nb-Y,Interface-driven alloying and metallic glass formation in nano-multilayers in an immiscible Y–Nb system,check,False
+3763,10.1016/j.msea.2004.04.072,Al-Co-Cu-La-Ni,Mechanical alloying of La55Al25Cu10Ni5Co5 glass-forming alloy with refractory metals,4+ labels,False
+3765,10.4028/www.scientific.net/msf.269-272.761,Cu-Mg-Y,Formation and Stability of Bulk Metallic Glass Forming Mg-Y-Cu Alloys Produced by Mechanical Alloying and Rapid Quenching,matching excluded name,False
+3793,10.5922/gikbfu-2022-4-7,C-F-I-N-O-P-S-Y,PERIODIC GLASS FORMATION SYSTEM,4+ labels,False
+3823,10.1016/j.intermet.2008.05.005,,Susceptibility of minor alloying to corrosion behavior in yttrium-containing bulk amorphous steel,check,False
+4031,10.1007/s10948-012-1998-y,B-Cu-Fe-Nb-Ni-Pt-Si-Ti-Y-Zr,"Glass Forming Ability and Magnetic Properties of Fe36Ni36B19.2Si4.8Nb4−x M x (M=Cu, Zr, Ti, Y, Pt) Bulk Glassy Alloys Fabricated by Suction Casting",4+ labels,False
+4118,10.1016/j.jallcom.2016.05.142,Fe,Extraordinary magnetocaloric effect of Fe-based bulk glassy rods by combining fluxing treatment and J-quenching technique,check,False
+4668,10.2320/matertrans1989.37.636,Al-Fe-Nd,Hard Magnetic Bulk Amorphous Nd&ndash;Fe&ndash;Al Alloys of 12 mm in Diameter Made by Suction Casting,previous reference,False
+4731,10.2320/matertrans1989.33.937,Cu-Mg-Y,Mg&ndash;Cu&ndash;Y Bulk Amorphous Alloys with High Tensile Strength Produced by a High-Pressure Die Casting Method,matching excluded name,False
+4851,10.1016/j.matlet.2017.03.048,Al-O-S-Y,Fabrication of bulk amorphous and nanocrystalline Al2O3-YSZ materials,4+ labels,False
+4871,10.2320/matertrans.45.2474,Ag-Cu-Gd-Mg-Y,Bulk Glass Formation in Mg-Cu-Ag-Y-Gd Alloy,previous reference,False
+5190,10.1016/j.solidstatesciences.2011.08.003,Al-Gd-Ni,Enhanced magnetocaloric effect of a partially crystalline Gd55Al20Ni25 bulk metallic glass,matching excluded name,False
+5202,10.1016/j.actamat.2006.02.044,,Formation of cerium-based bulk metallic glasses,check,False
+5270,10.1016/j.jnoncrysol.2014.02.018,Ce,β relaxation and its composition dependence in Ce-based bulk metallic glasses,check,False
+5297,10.1557/jmr.2007.0039,Ce,Strain rate dependence of plastic flow in Ce-based bulk metallic glass during nanoindentation,check,False
+5340,10.1039/c5cp00556f,Cu-Mg-Y,Computation assisted design of favored composition for ternary Mg–Cu–Y metallic glass formation,matching excluded name,False
+5341,10.1063/1.3246616,Al-Co-Gd,Amorphous composition in Gd–Co–Al system extracted from bulk metallic glass matrix composite,matching excluded name,False
+5343,10.1142/s0217979210064873,B-C-F-I-K-N-O-P-S-U-Y,COMPOSITION DESIGN AND GLASS-FORMING ABILITY OF TI-BASED BULK METALLIC GLASSES,4+ labels,False
+5350,10.5488/cmp.2.2.285,C-F-I-Mg-N-O-P-S-U-V-Y-Zn,SPECTRA OF TRANSVERSE EXCITATIONS IN LIQUID GLASS-FORMING METALLIC ALLOY Mg_{70}Zn_{30}: TEMPERATURE DEPENDENCE,4+ labels,False
+5392,10.1007/s11661-026-08423-5,,Thermodynamic Description and Composition Prediction of Metallic Glass-Forming in the Nickel–Aluminum–Samarium Ternary System,check,False
+5466,10.4028/www.scientific.net/msf.534-536.205,Cu-Mg-Y,Mg-Y-Cu Bulk Metallic Glass Obtained by Mechanical Alloying and Powder Consolidation,matching excluded name,False
+5467,10.1016/j.jmmm.2012.07.018,Al-Co-Ho,"Glass formation, magnetic properties and magnetocaloric effect of ternary Ho–Al–Co bulk metallic glass",previous reference,False
+5479,10.1016/s1005-8850(07)60108-x,Co-I-Sm,Glass formation of ternary Sin-based Sm-AI-Co bulk metallic glasses,previous reference,False
+5494,10.1016/j.msea.2006.02.237,Cu-Mg-Y,Fabrication of Mg–Y–Cu bulk metallic glass by mechanical alloying and hot consolidation,matching excluded name,False
+5495,10.1016/j.intermet.2006.01.023,Cu-Mg-Y,Mg–Y–Cu bulk metallic glass prepared by mechanical alloying and vacuum hot-pressing,matching excluded name,False
+5517,10.1016/j.jnoncrysol.2018.05.021,B-C-Co-Cr-Cu-Fe-Mo-Y,"Enhanced glass forming ability, mechanical, and magnetic properties of Fe41Co7Cr15Mo14Y2C15B6 bulk metallic glass with minor addition of Cu",4+ labels,False
+5530,10.4028/www.scientific.net/msf.561-565.1267,Al-Co-Sm,Ternary Sm-Al-Co Bulk Metallic Glass Formation Designed Using a Cluster Line Approach,previous reference,False
+5557,10.1142/s0217979209060865,B-C-F-I-K-N-O-S-U-Y,BONDING OF ALUMINA AND METAL USING BULK METALLIC GLASS FORMING ALLOY,4+ labels,False
+5562,10.1016/j.physb.2016.08.012,Al-Cu-Ni-Zr,Improvement of the thermoplastic formability of Zr65Cu17.5Ni10Al7.5 bulk metallic glass by minor addition of Erbium,4+ labels,False
+5565,10.1007/s10853-014-8693-2,Al-Co-Gd-Zn,Achieving a large adiabatic temperature rise of Gd55Co25Al20 bulk metallic glass by minor Zn addition,4+ labels,False
+5569,10.1007/s42243-020-00489-8,B-Co-Nb-Y,Enhancement of glass-forming ability and thermal stability of a soft magnetic Co75B25 metallic glass by micro-alloying Y and Nb,4+ labels,False
+5589,10.1142/s0217984915501985,Al-Co-Fe-Gd,Improvement of glass forming ability and magnetic properties of a Gd55Al20Co25 bulk metallic glass by minor Fe substitution for Co,4+ labels,False
+5605,10.1016/j.actamat.2025.121126,Y-Zr,On the scavenging and alloying effects of Y in the oxygen-contaminated Zr-based bulk metallic glass,check,False
+5636,10.1016/j.ssc.2007.10.007,Gd,Large magnetic entropy change of Gd-based ternary bulk metallic glass in liquid-nitrogen temperature range,check,False
+5641,10.1557/jmr.2005.0307,Cu-Mg-Y,Doubling the Critical Size for Bulk Metallic Glass Formation in the Mg–Cu–Y Ternary System,matching excluded name,False
+5642,10.1007/s10853-009-3822-z,Cu-Dy-Mg,Synthesis and mechanical behavior of ternary Mg–Cu–Dy in situ bulk metallic glass matrix composite,matching excluded name,False
+5649,10.1007/s11661-025-07821-5,Zr,Enhancing Glass-Forming Ability and Thermal Stability of Zr-Based Bulk Metallic Glasses Through Rare Earth Element Alloying,check,False
+5672,10.1142/s0217979216500284,Al-Fe-Gd-Ni,Effect of minor Fe substitution for Ni on the magnetic properties of a Gd55Al20Ni25 bulk metallic glass,4+ labels,False
+5699,10.1016/j.intermet.2014.03.020,Al-C-La,Ternary La–Al–C bulk metallic glasses,previous reference,False
+5702,10.1016/j.intermet.2012.09.015,Ce-Cu-Ga,Superior glass-forming ability and its correlation with density in Ce–Ga–Cu ternary bulk metallic glasses,previous reference,False
+5704,10.1016/j.intermet.2006.10.007,Al-Ni-Sm,Ternary Sm–Al–Ni bulk metallic glasses,matching excluded name,False
+5761,10.1016/j.scriptamat.2006.05.029,Cu-Mg-Nd-Y,"Mg–Cu–(Y,Nd) pseudo-ternary bulk metallic glasses: The effects of Nd on glass-forming ability and plasticity",4+ labels,False
+5764,10.1063/1.2208550,Al-Cu-Y-Zr,Thermophysical properties of a Cu46Zr42Al7Y5 bulk metallic glass-forming liquid,4+ labels,False
+5766,10.1016/j.jnoncrysol.2021.121119,B-Fe,General role of rare earth elements in dynamic characteristic of series of FeB-based bulk-glass-forming liquids,check,True
+5777,10.1557/jmr.2014.132,Al-Cu-Dy-Zr,Enhancement of glass-forming ability and plasticity of Cu-rich Cu–Zr–Al bulk metallic glasses by minor addition of Dy,4+ labels,False
+5782,10.1063/1.367167,Cu-Mg-Y,Thermodynamics and kinetics of the Mg65Cu25Y10 bulk metallic glass forming liquid,matching excluded name,False
+5786,10.1063/1.1458070,Al-Fe-Nd,Microstructure-controlled magnetic properties of the bulk glass-forming alloy Nd60Fe30Al10,matching excluded name,False
+5790,10.1016/s0921-5093(00)01401-5,Cu-Mg-Y,Stability of the bulk glass-forming Mg65Y10Cu25 alloy in aqueous electrolytes,matching excluded name,False
+5799,10.1002/pssa.200306807,Al-Co-Fe-Nd,Magnetic properties and magnetic domain structure of bulk glass forming Nd60Al10Fe20Co10 alloy,4+ labels,False
+5800,10.1016/j.jallcom.2011.01.106,Ce,Thermodynamics and structural relaxation in Ce-based bulk metallic glass-forming liquids,check,False
+5816,10.1016/j.jallcom.2006.08.182,Al-Co-Ni-Y,The best glass-forming compositions in Al–Co(or Ni)–Y ternary systems,4+ labels,False
+5821,10.21608/amme.2018.34965,B-C-Cu-F-H-I-K-Mg-N-O-P-S-U-V-Y,SYNTHESIS OF Mg-Cu-Y BULK METALLIC GLASS PLATE VIA SPRAY FORMING PROCESS,4+ labels,False
+5823,10.3390/ma17133136,Al-Cu-Hf-Nb-Ni-Y-Zr,"Glass-Forming Ability, Mechanical Properties, and Energetic Characteristics of ZrCuNiAlNbHfY Bulk Metallic Glasses",4+ labels,False
+5828,10.1007/s11433-008-0017-6,Al-Ni-Pr,Viscosity properties and strong liquid behavior of Pr60Ni25Al15 bulk metallic glass-forming liquids,matching excluded name,False
+5851,10.17721/fujcv7i2p68-79,Gd-Ge-Mn,Thermochemical properties and glass forming tendency modeling for the ternary Ge–Mn–Gd melts,check,False
+5859,10.3390/met13030521,Al-Cu-Ni-Zr,"Effect of Yttrium Doping on Glass-Forming Ability, Thermal Stability, and Corrosion Resistance of Zr50.7Cu28Ni9Al12.3 Bulk Metallic Glass",4+ labels,False
+5863,10.1557/jmr.2004.0050,Cu-Gd-H-Mg,"Comments on “Fabrication of ternary Mg–Cu–Gd bulk metallic glass with high glass-forming ability under air atmosphere” [H. Men and D.H. Kim, J. Mater. Res. 18, 1502 (2003)]",4+ labels,False
+5866,10.1557/jmr.2004.19.2.427,Cu-Gd-H-Mg,"Comments on “Fabrication of ternary Mg–Cu–Gd bulk metallic glass with high glass-forming ability under air atmosphere” [H. Men and D.H. Kim, J. Mater. Res. 18, 1502 (2003)]",4+ labels,False
+5879,10.1016/j.vacuum.2016.08.012,B-C-Co-Cr-Fe-Mo-Y,Vibrational properties of FeCoCrMoCBY bulk metallic glasses and their correlation with glass-forming ability,4+ labels,False
+5880,10.1007/s10853-007-1830-4,Al-Gd-Ni,Gd–Ni–Al bulk glasses with great glass-forming ability and better mechanical properties,matching excluded name,False
+5885,10.1063/1.3485117,Gd,Structural origin of the high glass-forming ability in Gd doped bulk metallic glasses,check,False
+5886,10.1557/jmr.2010.0236,Y,Structural origin of the high glass-forming ability in Y-doped bulk metallic glasses,check,False
+5890,10.1166/sam.2012.1366,Ag-Cu-Gd-Mg,Mg-Cu(Ag)-Gd Bulk Metallic Glass Forming Alloy: Phase Selection of Melt Crystallization,4+ labels,False
+5891,10.1016/j.jnoncrysol.2006.08.006,Ce,The slow β-relaxation observed in Ce-based bulk metallic glass-forming supercooled liquid,check,False
+5895,10.1007/s11661-023-07176-9,Zr,Advancing Bulk Metallic Glass Formation: Utilizing Rare-Earth Elements in Zr-Based Alloys,check,False
+5896,10.1016/s1005-8850(07)60101-7,Al-Ce-Co-Y,Thermal stability and glass-forming ability of Y-Ce-Co-Al bulk metallic glasses,4+ labels,False
+5897,10.1007/s12666-013-0367-2,Cu-Gd-Mg-Ni,Glass-Forming Ability of Mg–Cu–Ni–Gd Bulk Metallic Glasses with High Strength,4+ labels,False
+5904,10.1088/0256-307x/29/9/096103,Al-Co-Gd-Ni,Effect of Minor Co Substitution for Ni on the Glass Forming Ability and Magnetic Properties of Gd 55 Al 20 Ni 25 Bulk Metallic Glass,4+ labels,False
+5936,10.4028/www.scientific.net/msf.747-748.217,Cu-Gd-Mg-Ni-Re-Tm,Formation of a New Mg-Cu-Ni-Gd Bulk Metallic Glass: Effects of Rare Earth on Glass-Forming Ability of Mg-Tm-Re Bulk Metallic Glasses,4+ labels,False
+5946,10.1142/s0217979218500856,Co-Gd-Zr,Achieving better glass-forming ability and magnetocaloric effect in the minor Zr-substituted Gd50Co50 amorphous alloy,previous reference,False
+5950,10.1016/s0921-5093(00)01563-x,Al-Cu-La-Ni-Pd-Si,Glass forming ability of La–Al–Ni–Cu and Pd–Si–Cu bulk metallic glasses,4+ labels,False
+5956,10.1016/j.jnoncrysol.2020.120474,Al-Co-Cu-Fe-Ni-O-Ti-Y-Zr,Tailoring Nano-crystallization in Zr50Ti4Y1Al10Cu25Ni7Co2Fe1 complex multicomponent bulk metallic glass by O doping,4+ labels,False
+5965,10.1016/j.jallcom.2006.08.190,Fe-Y,Fe-based bulk metallic glasses with Y addition,check,False
+5971,10.1016/j.jallcom.2010.05.070,,Thermal stability of cerium-based bulk metallic glasses. Influence of iron addition,check,False
+5978,10.1016/s1875-5372(14)60124-7,Cu-Zr,Formation of Bulk Metallic Glasses from Cu-Zr Based Alloys with Yttrium Addition,check,False
+5984,10.1016/j.scriptamat.2005.05.003,Zr,Formation of Zr-based bulk metallic glasses from low purity materials by scandium addition,check,False
+5991,10.1016/j.jallcom.2006.07.007,Ce-La,Centimeter-sized (La0.5Ce0.5)-based bulk metallic glasses,check,False
+6007,10.1063/1.1768308,,“Soft” bulk metallic glasses based on cerium,check,False
+6015,10.1016/s1002-0721(09)60071-5,Al-Ce-Co-Fe,Crystallization mechanism of CeAlFeCo bulk metallic glasses,4+ labels,False
+6029,10.1016/j.scriptamat.2005.10.044,,Erbium- and cerium-based bulk metallic glasses,check,False
+6036,10.2320/matertrans1989.41.1410,Zr,Formation of Zr-Based Bulk Metallic Glasses from Low Purity of Materials by Yttrium Addition,check,False
+6055,10.1063/1.2338770,Gd,Magnetocaloric effect in Gd-based bulk metallic glasses,check,False
+6081,10.1063/1.2201863,,Hard and fragile holmium-based bulk metallic glasses,check,False
+6103,10.1016/j.matlet.2004.09.049,Mg-Ni-Pr,Formation of MgNiPr bulk metallic glasses in air,matching excluded name,False
+6108,10.1016/j.jmmm.2010.04.040,Sm,Magnetic properties of Sm-based bulk metallic glasses,check,False
+6136,10.1016/j.jnoncrysol.2010.11.046,,Bulk metallic glasses based on ytterbium and calcium,check,False
+6144,10.20964/2017.07.47,Cl-Na-Zr,Effect of Yttrium Addition on Corrosion Resistance of Zr-based Bulk Metallic Glasses in NaCl Solution,check,False
+6145,10.1016/j.matlet.2007.03.102,Be-Cu-Gd-Mg-Y,"Strengthening and toughening of Mg–Cu–(Y, Gd) bulk metallic glasses by minor addition of Be",4+ labels,False
+6148,10.4028/www.scientific.net/amr.29-30.47,Ag-Al-Cu-Gd-Zr,Multifarious Fracture Features of CuZrAlGd(Ag) Bulk Metallic Glasses,4+ labels,False
+6153,10.1080/09500839408240503,,Formation of bulk metallic glasses in neodymium-based alloys,check,False
+6159,10.1007/s12034-011-0351-6,Cu-Dy-Mg,Formation of ternary Mg-Cu-Dy bulk metallic glasses,matching excluded name,False
+6160,10.1016/j.scriptamat.2005.07.036,,Bulk metallic glasses based on heavy rare earth dysprosium,check,True
+6182,10.1016/j.jnoncrysol.2008.07.012,,Lutetium and thulium based rare earth bulk metallic glasses,previous reference,False
+6189,10.1016/j.jallcom.2010.01.125,,Magnetocaloric effect in rare earth-based bulk metallic glasses,check,False
+6194,10.1063/1.4903978,La,Thermal behaviors of liquid La-based bulk metallic glasses,check,False
+6202,10.1557/jmr.2006.0067,Pr,Formation and properties of Pr-based bulk metallic glasses,previous reference,False
+6205,10.1557/jmr.2007.0086,Al-Ni-Sm,Sm-based Sm–Al–Ni ternary bulk metallic glasses,matching excluded name,False
+6207,10.1007/s11661-018-4482-x,Al-Cu-Sm-Zr,Nanocrystallization in Cu-Zr-Al-Sm Bulk Metallic Glasses,4+ labels,False
+6211,10.1016/j.jallcom.2008.01.066,B-Co-Fe-Hf-Mo-Y,Preparation and magnetic properties of FeCoHfMoBY bulk metallic glasses,4+ labels,False
+6212,10.1007/s11434-011-4855-7,Al-Co-Er,Magnetocaloric effect in Er-Al-Co bulk metallic glasses,previous reference,False
+6225,10.1016/j.jnoncrysol.2009.04.007,,Bulk metallic glasses based on binary rare earth elements,previous reference,False
+6238,10.1007/s11661-010-0266-7,Al-Cu-Y-Zr,Fracture Behavior in Cu46.5Zr46.5Al7 and Cu46.5Zr41.5Al7Y5 Bulk Metallic Glasses,4+ labels,False
+6246,10.1063/1.4788811,,High compressibility of rare earth-based bulk metallic glasses,check,False
+6252,10.56646/jjapcp.7.0_011103,Ce,Positron lifetime studies for Ce-based bulk metallic glasses,check,False
+6257,10.1016/s1002-0721(07)60071-4,,Crystallization Kinetics of Misch Metal Based Bulk Metallic Glasses,check,False
+6263,10.1142/s0217984909020928,B-C-F-H-I-K-N-O-P-S-U-Y,MECHANICAL PROPERTIES OF BULK METALLIC GLASSES AT CRYOGENIC TEMPERATURES,4+ labels,False
+6265,10.1016/j.jnoncrysol.2012.09.020,Tm,Giant magnetocaloric effect in Tm-based bulk metallic glasses,previous reference,False
+6303,10.1016/j.jallcom.2019.05.219,Al-Cu-Ni-Y-Zr,The effect of Y addition on the crystallization behaviors of Zr-Cu-Ni-Al bulk metallic glasses,4+ labels,False
+6307,10.1016/j.jallcom.2019.151675,B-Fe-Ho-Nb,"Effects of Ho addition on thermal stability, thermoplastic deformation and magnetic properties of FeHoNbB bulk metallic glasses",4+ labels,False
+6325,10.1088/0953-8984/23/14/142202,La,Pronounced slow β-relaxation in La-based bulk metallic glasses,check,False
+6328,10.1016/j.jallcom.2015.01.036,Al-Cu-Zr,Roles of minor rare-earth elements addition in formation and properties of Cu–Zr–Al bulk metallic glasses,matching excluded name,False
+6331,10.1016/j.intermet.2019.106603,Ce-Cu-Ga-Ni,Mechanism of glass-forming ability enhancement upon micro solute addition for Ce-Ga-Cu-Ni bulk metallic glasses,4+ labels,False
+6335,10.1088/0022-3727/38/13/013,Dy-Fe,Magnetic transitions in Dy-microalloyed Fe-based bulk metallic glasses,check,False
+6350,10.1016/j.matlet.2013.07.091,,Pressure-induced polyamorphic transitions in ytterbium-based bulk metallic glasses,check,False
+6368,10.1007/s11433-013-5253-8,Al-La-Ni,Alloying effects of the elements with a positive heat of mixing on the glass forming ability of Al-La-Ni amorphous alloys,matching excluded name,False
+6369,10.4283/jmag.2018.23.4.541,Fe-Y,Effect of Y addition on Glass Forming Ability and Magnetic Properties in Fe-based Amorphous Ribbons,check,False
+6377,10.1016/j.msea.2010.10.092,La-Ni-Zr,Effect of La addition on glass-forming ability and stability of mechanically alloyed Zr–Ni amorphous alloys,previous reference,False
+6378,10.4028/www.scientific.net/amr.1120-1121.440,Fe,Effect of Neodymium on the Glass-Forming Ability and Magnetic Properties of Fe-Based Bulk Amorphous Alloys,check,False
+6381,10.1016/j.jallcom.2006.03.013,B-C-Cr-Fe-Mo,Effect of yttrium on the glass-forming ability of Fe–Cr–Mo–C–B bulk amorphous alloys,4+ labels,False
+6395,10.1088/0256-307x/33/1/016102,Al-Co-Gd,Effect of Al Addition on the Glass-Forming Ability and Magnetic Properties of a Gd–Co Binary Amorphous Alloy,matching excluded name,False
+6398,10.1557/jmr.2006.0294,Ag-Cu-Mg-Ni-Y,Improving glass-forming ability of Mg−Cu−Y via substitutional alloying: Effects of Ag versus Ni,4+ labels,False
+6407,10.1007/s11595-018-1916-7,Ag-Al-Cu-Y-Zr,"Glass Forming Ability and Crystallization Kinetics of Cu-Zr-Al-(Y, Ag) Amorphous Alloy",4+ labels,False
+6409,10.1016/j.jallcom.2010.12.035,La-Ni-Pd-Si-Zr,"Effect of Si, Pd and La additions on glass forming ability and thermal stability of Zr–Ni-based amorphous alloys",4+ labels,False
+6420,10.1016/j.jmmm.2024.172504,Co-Cu-Ho,"Glass-forming ability, magnetic phase transition, and low-temperature magnetocaloric performance of Ho60Co20Cu20 amorphous ribbon",previous reference,False
+6429,10.1016/j.jnoncrysol.2022.121478,Al-Fe-Ni-Ti-Y,The effect of Ni and Ti additions on the glass forming ability and magnetic properties of Al-Fe-Y alloy prepared by mechanical alloying,4+ labels,False
+6433,10.4028/www.scientific.net/jmnm.8.97,Al-Co-Cu-Fe-Nd,Effect of Co and Cu Alloying on Nd-Fe-Al Based Bulk Amorphous Alloys,4+ labels,False
+6438,10.4028/www.scientific.net/msf.343-346.97,Al-Co-Cu-Fe-Nd,Effect of Co and Cu Alloying on Nd-Fe-Al Based Bulk Amorphous Alloys,4+ labels,False
+6446,10.1016/j.jallcom.2022.166707,B-Dy-Fe-Gd-Tb-Zr,"Effect of heavy rare-earth (Dy, Tb, Gd) addition on the glass-forming ability and magneto-caloric properties of Fe89Zr7B4 amorphous alloy",4+ labels,False
+6450,10.1016/j.jmst.2015.09.007,Al,Effect of Rare Earth and Transition Metal Elements on the Glass Forming Ability of Mechanical Alloyed Al–TM–RE Based Amorphous Alloys,check,False
+6452,10.21883/tp.2022.01.52530.165-21,B-Co-Fe-Nb-Si,The influence of rare-earth metals on glass-forming ability and crystallization of CoFeSiBNb amorphous alloys,4+ labels,False
+6465,10.1016/s1005-0302(10)60024-2,Al-La-Ni,Influences of Similar Elements on Glass Forming Ability and Magnetic Properties in Al-Ni-La Amorphous Alloy,matching excluded name,False
+6467,10.1016/j.jallcom.2021.162633,Al-Co-Er-Ho-Tm,"Glass forming ability, magnetic properties and cryogenic magnetocaloric effects in RE60Co20Al20 (RE = Ho, Er, Tm) amorphous ribbons",4+ labels,False
+6471,10.1016/j.matchar.2013.10.001,La-Mg-Ni,"Study on glass-forming ability and hydrogen storage properties of amorphous Mg60Ni30La10−xCox (x=0, 4) alloys",matching excluded name,False
+6512,10.1016/j.jnoncrysol.2025.123802,B-Co-Cu-Fe-Sc-Si-Y,Effect of rare-earth elements microalloying on the glass-forming ability and soft magnetic properties of FeCoSiBCuRE (RE = Sc and Y) amorphous/nanocrystalline alloys,4+ labels,False
+6517,10.2320/matertrans.mj200738,Mg,Glass Forming Ability and Thermal Properties of the Mg-Based Amorphous Alloys with Dual Rare Earth Elements Addition,check,False
+6523,10.1007/s10853-010-4614-1,B-Co-Fe-Nd-Zr,Glass forming ability of Fe–Co–Zr–Nd–B alloys and bulk permanent magnets derived from amorphous precursor,4+ labels,False
+6525,10.2497/jjspm.65.395,B-Co-Dy-Fe-Nb-Nd-Si-Sm,"Glass-Forming Ability and Magnetization of (Fe, Co)-B-Si-(Nb, RE) (RE = Nd, Sm, Dy) Amorphous Alloys",4+ labels,False
+6526,10.4028/www.scientific.net/amr.287-290.1144,Al-Ni-Y,Mechanism of Melt Treatment Improving Thermal Stability and Glass Forming Ability of the Al-Ni-Y Amorphous Alloy,matching excluded name,False
+6527,10.1016/j.msea.2006.02.396,Cu-Gd-Mg-Y,"Effect of alloying elements on the crystallization kinetics of Mg–Cu–(Y, Gd) bulk amorphous alloys",4+ labels,False
+6539,10.1016/s0921-5093(97)80050-0,Al-Co-Cu-Fe-Nd-Ni,"Thermal stability and glass-forming ability of amorphous Nd-Al-TM (TM = Fe, Co, Ni or Cu) alloys",previous reference,False
+6572,10.2320/matertrans1989.40.1144,B-Co-Fe,Effect of Lanthanide Element on Glass-Forming Ability and Local Atomic Structure of Fe&ndash;Co&ndash;(Ln)&ndash;B Amorphous Alloys,matching excluded name,False
+6596,10.1016/j.jallcom.2026.189489,Fe,Simultaneously enhancing glass-forming ability and magnetic softness of high-Fe amorphous alloys via a rare-earth purification strategy,check,False
+6599,10.1080/14786430802385286,Al-Fe-Hf-Y-Zr,Zr and Hf microalloying in an Al–Y–Fe amorphous alloy. Relation between local structure and glass-forming ability,4+ labels,False
+6600,10.1016/j.intermet.2025.109113,Al-Dy-Er-Fe-Gd,"Glass-forming ability and magnetocaloric performance of Gd18.34+Dy18.33Er18.33-Al20Fe25 (x = 0, 3, 6, 9) high-entropy amorphous alloys",4+ labels,False
+6601,10.7498/aps.61.157502,B-Fe-Si-Y,Influence of Y addition on the glass forming ability and soft magnetic properties of Fe-Si-B amorphous alloy,4+ labels,False
+6605,10.1007/s10853-018-2257-9,Co-Ho-Ni-Tm,"Structure, glass-forming ability, magnetic and cryogenic magneto-caloric properties in the amorphous Ni30Co10RE60 (RE = Ho and Tm) ribbons",4+ labels,False
+6618,10.1016/j.intermet.2014.12.005,B-Cr-Fe-Nb-Y,Magnetic properties and magnetocaloric effect of FeCrNbYB metallic glasses with high glass-forming ability,4+ labels,False
+6669,10.1134/s0036023620050198,Al-Co-Ni,Effects of Rare-Earth Metals on the Thermal Stability and Glass-Forming Ability of Al–Ni–Co–R Amorphous Alloys,matching excluded name,False
+6749,10.1080/09500830802585105,Al-Cu-I-Nb-Ni-Y-Zr,Glass-forming ability and I-phase formation in Y-doped Zr–Nb–Cu–Ni–Al glassy alloys,4+ labels,False
+6761,10.6060/tcct.20186104-05.5637,As-F-I-La-N-O-Pr-S-Y,GLASS FORMATION IN TERNARY SYSTEM La2O3–As2S3–Pr6O11,4+ labels,False
+6773,10.1016/s0022-3093(98)00792-3,Al-Ni-Y,Glass formation in metallic Al–Ni–Y,matching excluded name,False
+6782,10.1007/s10720-005-0017-9,Ga-La-O-Pr-S,Glass formation in the La2O3-Ga2S3-Pr2O3 ternary system,4+ labels,False
+6787,10.1134/s0036023618070021,As-Er-La-O-S,Glass Formation in the Ternary System La2O3–As2S3–Er2O3,4+ labels,False
+6788,10.1007/s11595-016-1350-7,Al-Cu-Lu-Nb-Ni-Zr,Formation and mechanical properties of Zr-Nb-Cu-Ni-Al-Lu bulk glassy alloys with superior glass-forming ability,4+ labels,False
+6805,10.1111/j.1151-2916.1932.tb13902.x,B-C-F-H-I-N-O-S-U-Y,CONTRIBUTIONS TO THE THEORY OF GLASS FORMATION AND THE GLASSY STATE*,4+ labels,False
+6827,10.1557/jmr.2011.39,Al-Co-Cu-La-Ni,"The effect of various transition metals on glass formation in ternary La-TM-Al (TM = Co, Ni, Cu) alloys",4+ labels,False
+6833,10.7498/aps.39.836,B-C-F-H-I-K-N-Ni-O-P-Pd-S-U-Y,RESEARCH OF UNDERCOOLING AND FORMATION OF BULK METALLIC GLASS OF Pd-Ni-P SYSTEM IN A CONTAINERLESS PROCESSING,4+ labels,False
+6861,10.1002/adem.200700040,Cu-Mg-Y,Ternary Compounds and Glass Formation in the Cu‐Mg‐Y System,matching excluded name,False
+6888,10.1080/14786430701537961,Al-Ce-La-Nd-Ni-Pr,"Glass formation and microstructure evolution in Al–Ni–RE (RE = La, Ce, Pr, Nd and misch metal) ternary systems",4+ labels,False
+6889,10.1007/bf00372200,Mg-Nd-Ni,Easy glass formation in magnesium-based Mg-Ni-Nd alloys,matching excluded name,False
+6928,10.1002/chin.198531358,C-F-H-I-N-O-P-S-U-V-Y,ChemInform Abstract: GLASS FORMATION AND HIGH CONDUCTIVITY IN THE TERNARY SYSTEM SILVER IODIDE + SILVER ARSENATE (AG3ASO4) + SILVER METAPHOSPHATE (AGPO3): HOST TO GLASSY α‐SILVER IODIDE?,4+ labels,False
+6962,10.61640/ujeas.2026.1213,As-Er-Ho-S,Glass formation and phase formation in the Ho–As–S and Er–As–S ternary systems,4+ labels,False
+6983,10.1002/chin.197708002,C-F-H-I-N-O-P-S-U-Y,ChemInform Abstract: GLASS FORMATION AND CRYSTALLIZATION IN TERNARY PHOSPHATE SYSTEMS CONTAINING ALUMINUM OXIDE,4+ labels,False
+6996,10.4028/www.scientific.net/msf.312-314.247,La-Pd,Easy Glass Formation in La- and Pd-Based Alloys by Bridgman Solidification,check,False
+6998,10.4028/www.scientific.net/jmnm.2-6.247,La-Pd,Easy Glass Formation in La- and Pd-Based Alloys by Bridgman Solidification,check,False
+7015,10.1002/chin.197912037,C-F-H-I-N-O-P-S-U-V-Y,ChemInform Abstract: GLASS FORMATION AND PROPERTIES OF CHALCOGENIDE SYSTEMS. XVII. CHEMISTRY OF GLASSY GERMANIUM DISULFIDE,4+ labels,False
+7027,10.1016/j.jallcom.2018.12.005,Al-Co-Y-Zr,Formation of two-glassy-phase bulk metallic glass in Zr-Co-Al-Y immiscible system,4+ labels,False
+7038,10.1063/1.1457522,Ge-Nd-Ni-Si,"Factors influencing glass formation in rapidly solidified Si,Ge–Ni and Si,Ge–Ni–Nd alloys",4+ labels,False
+7049,10.1016/j.jnoncrysol.2006.12.068,B-Cu-Hf-Ti-Y,"Bulk glass formation and mechanical properties for Cu–Hf–Ti–M (M = B,Y) alloys",4+ labels,False
+7064,10.1016/s1002-0721(08)60044-7,Gd,Effect of niobium on glass-formation ability and soft magnetic properties of Gd-doping glassy alloys,check,False
+7080,10.1016/j.jallcom.2008.11.117,Al-Cu-La-Ni,Effect of Ni–Al atomic ratio on glass formation in La–Al–Cu–Ni bulk metallic glasses,4+ labels,False
+7132,10.1007/s10853-019-03363-5,Al-Cu-Er-Ni-Zr,A thermal processing map of a ZrCuNiAlEr bulk metallic glass in the supercooled liquid region,4+ labels,False
+7158,10.1016/j.jallcom.2010.02.116,Cu-Mg-Y,Viscosity-related properties of Mg65Cu25Y10 bulk metallic glass determined by uniaxial tension in the supercooled liquid region,matching excluded name,False
+7180,10.1016/s1002-0721(17)61010-x,Al-Cu-Zr,Effect of yttrium addition on flow behavior of Cu-Zr-Al bulk metallic glass in the supercooled liquid region,matching excluded name,False
+7200,10.1007/s40195-017-0625-0,Al-Cu-Y-Zr,Non-isothermal Crystallization Kinetics and Isothermal Crystallization Kinetics in Supercooled Liquid Region of Cu–Zr–Al–Y Bulk Metallic Glass,4+ labels,False
+7274,10.1016/j.actamat.2025.121090,Al-Cu-Y-Zr,Liquid-liquid phase transition and chemical phase separation in Cu-Zr-Al-Y bulk glass-forming supercooled liquid,4+ labels,False
+7284,10.1007/s10853-014-8392-z,B-Fe-Nb-Y,Influence of melt temperature on the Invar effect in (Fe71.2B24Y4.8)96Nb4 bulk metallic glass,4+ labels,False
+7346,10.1016/j.jallcom.2015.09.205,Al-Co-Gd,Achieving an enhanced magneto-caloric effect by melt spinning a Gd55Co25Al20 bulk metallic glass into amorphous ribbons,matching excluded name,False
+7464,10.4236/ms.2011.12010,Al-Cd-Co-Gd-Si,Si添加对GdCoAl系合金非晶形成能力和磁热效应的影响&lt;br&gt;Effect of Si Addition on Glass-forming and Magnetocaloric Effect in CdCoAl Bulk Glassy Alloys,4+ labels,False
+7535,10.1007/s40843-020-1497-0,Al-Cu-Gd-Zr,Oxidation of a Zr46Cu46Al7Gd1 bulk metallic glass detected via optical characterizations,4+ labels,False
+8284,10.1016/j.physb.2013.03.003,Al-C-Co-Fe-Nd-Pr,"RETRACTED: Study on the magnetic viscosity of Nd45Pr15Fe30−Co Al10 (x=0, 10) bulk amorphous Alloys",4+ labels,False
+8304,10.1016/j.mseb.2007.09.002,Ag-Al-Cu-La,Effects of additional Ag on the thermal stability and glass-forming ability of La–Al–Cu bulk glassy alloys,4+ labels,False
+8322,10.1016/j.scriptamat.2005.11.074,Al-Ce-Co-La-Nd-Pr,Formation and mechanical properties of (Ce–La–Pr–Nd)–Co–Al bulk glassy alloys with superior glass-forming ability,previous reference,False
+8324,10.1088/1742-6596/674/1/012008,Al-Cu-Zr,Study of local structure in hyper-eutectic Zr-Cu-Al bulk glassy alloys by positron annihilation techniques,matching excluded name,False
+8347,10.2320/matertrans.48.68,La,Formation and Properties of New La-Based Bulk Glassy Alloys with Diameters up to Centimeter Order,check,False
+8356,10.1016/j.jallcom.2004.08.014,B-Fe-Nb-Y,Synthesis of ferromagnetic Fe-based bulk glassy alloys in the Fe–Nb–B–Y system,4+ labels,False
+8357,10.1142/s021797920503219x,Al-B-C-F-Fe-H-I-K-N-Nd-O-S-U-W-Y,GLASS FORMING ABILITY OF HARD MAGNETIC Nd55Al20Fe25 BULK GLASSY ALLOY WITH DISTINCT GLASS TRANSITION,4+ labels,False
+8365,10.1016/j.mseb.2009.04.010,B-Fe-Hf-Nb-Y,Y effects on magnetic and mechanical properties of Fe-based Fe–Nb–Hf–Y–B bulk glassy alloys with high glass-forming ability,4+ labels,False
+8429,,B-Co-Dy-Fe-Nd,"Bulk nanocomposite permanent magnets produced by crystallization of (Fe,Co)-(Nd,Dy)-B bulk glassy alloy",4+ labels,False
+8431,,B-Co-Fe-Pr,Bulk nanocomposite permanent magnets produced by crystallization of Fe66.5Co10Pr3.5B20 bulk glassy alloy,4+ labels,False
+8434,,B-C-Cu-Fe-Nb-Ni-Pt-Si-Ti-Y-Zr,Effect of MC 800 Liquid Asphalt on the Mechanical and Magnetic Properties of Fe36Ni36B19 2Si4 8Nb4 xMx M Cu Zr Ti Y Pt Bulk Glassy Alloys Fabricated,4+ labels,False
+8435,,La-Mg-Ni,Effect of mischmetal substitution on the glass-forming ability of Mg-Ni-La bulk metallic glasses,matching excluded name,False
+8446,,Cu-Gd-Mg,High temperature deformation of a Mg-Cu-Gd bulk metallic glass: Impact of partial crystallization,matching excluded name,False
+8450,,B-C-F-I-K-N-O-P-S-U-Y,MICROSTRUCTURE FORMATION ON A TITANIUM-BASED BULK METALLIC GLASS PLATE BY FEMTOSECOND LASER IRRADIATION,4+ labels,False
+8451,,B-C-F-H-I-K-N-O-P-S-U-Y,PREPARATION AND MAGNETIC CHARACTERIZATION OF (FE78B14SI8)-NB-Y BULK METALLIC GLASS,4+ labels,False
+8459,,Ca-Mg-Yb-Zn,Kinetic Analysis of Crystallization Behaviors in Zn38Mg12Ca32Yb18 Bulk Metallic Glass [Zn38Mg12Ca32Yb18大块金属玻璃的晶化动力学行为],4+ labels,False
+8486,,Al-B-Co-Fe-Nd,Investigations on the Magnetic Properties of High-Coercivity Nd40Fe30Co15Al10B5 Bulk Amorphous Alloys.,4+ labels,False
+8487,,B-C-Cr-F-Fe-H-I-K-Mo-N-O-P-S-U-W-Y,A DETAILED STUDY TOWARD THE NANO -CRYSTALLIZATION OF α – Fe IN Fe55-X Cr18Mo7B16C4 BULK AMORPHOUS ALLOY,4+ labels,False
+8498,10.1142/9789812793959_0005,B-C-F-H-I-K-N-O-P-S-U-Y,SYNTHESIS AND SOFT MAGNETIC PROPERTIES OF FE-BASED BULK AMORPHOUS ALLOYS,4+ labels,False
+8503,10.1007/978-981-96-3932-8_12,B-C-Co-Cr-Fe-Mo-Y,Non-isothermal Crystallization Kinetics of Fe41Co7Cr15Mo14Y2C15B6 Bulk Amorphous Alloy,4+ labels,False
+8518,10.4028/www.scientific.net/amm.670-671.86,Al-Co-Nd-Y,Critical Cooling Rate of Y36Nd20Al24Co20 Bulk Amorphous Alloy,4+ labels,False
+8519,,B-C-H-I-K-N-O-P-S-U-V-Y,CONSUMER ELECTRONICS PORT HAVING BULK AMORPHOUS ALLOY CORE AND A DUCTILE CLADDING,4+ labels,False
+8523,,B-C-F-H-I-K-N-O-P-S-U-Y,BERYLLIUM-FREE ZIRCONIUM-BASED BULK AMORPHOUS ALLOY,4+ labels,False
+8527,,B-C-F-H-I-K-N-O-P-S-U-Y,ALLOYING TECHNIQUE FOR FE-BASED BULK AMORPHOUS ALLOY,4+ labels,False
+8529,,B-C-F-H-I-K-N-O-P-S-U-Y,BULK AMORPHOUS ALLOY MADE OF NICKEL-FREE ZIRCONIUM,4+ labels,False
+8532,,B-H-I-K-N-O-P-S-U-Y,BULK AMORPHOUS ALLOY HEAT SINK,4+ labels,False
+8535,,B-C-F-H-I-K-N-O-P-S-U-W-Y,INSERT CASTING OR TACK WELDING OF MACHINABLE METAL IN BULK AMORPHOUS ALLOY PART AND POST MACHINING THE MACHINABLE METAL INSERT,4+ labels,False
+8541,,B-Co-Fe-Ti-Y,"Microstructure, magnetic and mechanical properties of the bulk amorphous alloy Fe61Co10Ti4Y5B20: Mikrostruktura, magnetne in mehanske lastnosti masivne amorfne zlitine Fe61Co10Ti4Y5B20:",4+ labels,False
+8542,,B-Co-Fe-Mo-Y,The influence of an isothermal annealing process on the structure and magnetic properties of the bulk amorphous alloy FeCoBYMo: Vpliv izotermnega žarjenja na strukturo in magnetne lastnosti masivne amorfne zlitine FeCoBYMo:,4+ labels,False
+8546,10.1016/j.intermet.2004.04.020,B-Co-Fe-Nd-Zr,"(Fe,Co)–Zr–Nd–B bulk amorphous alloys with good soft magnetic properties",4+ labels,False
+8555,10.4028/www.scientific.net/ddf.373.130,Al-Cu-Zr,Structural Relaxation of Open Volume in Hyper-Eutectic Zr-Cu-Al Bulk Amorphous Alloys Measured by Positron Annihilation,matching excluded name,False
+8557,10.1016/j.msea.2003.10.201,Al-Fe-Nd-Pr,"Size dependence of soft to hard magnetic transition in (Nd, Pr)–Fe–Al bulk amorphous alloys",4+ labels,False
+8567,10.2320/matertrans.42.670,Fe-Nd-Si,Low Field Magnetic Properties of Nd50Fe40Si10-xAlx Melt-Spun and Bulk Amorphous Alloys,matching excluded name,False
+8568,10.1016/j.jallcom.2006.09.064,Al-Fe-Gd,Thermal stability and magnetic properties of Gd–Fe–Al bulk amorphous alloys,previous reference,False
+8577,10.1016/s0925-8388(02)00841-1,Nd,Coercivity mechanism in mold-cast Nd60FexCo30−xAl10 bulk amorphous alloys,check,False
+8580,10.1016/j.jallcom.2019.153420,Fe-Nb-Y,"Relationship between the shape of X-ray diffraction patterns and magnetic properties of bulk amorphous alloys Fe65Nb5Y5+xHf5-xB20 (where: x = 0, 1,2, 3, 4, 5)",matching excluded name,False
+8581,10.12693/aphyspola.127.413,B-Co-Fe-Hf-Ti-W-Y-Zr,Approach to Ferromagnetic Saturation for the Bulk Amorphous Alloy: (Fe0.61Co0.10Zr0.025Hf0.025Ti0.02W0.02B0.20)97Y3,4+ labels,False
+8587,10.2320/matertrans1989.41.1435,Al-Cu-Mg-Y,Preparation and Properties of Mg&ndash;Cu&ndash;Y&ndash;Al Bulk Amorphous Alloys,4+ labels,False
+8596,10.4028/www.scientific.net/msf.343-346.123,Al-Cu-Mg-Y,Bulk Amorphous Alloys: Preparation and Properties of (Mg0.98Al0.02)x(Cu0.75Y0.25)100-x,4+ labels,False
+8597,10.3390/ma13061367,B-Fe-Hf-Nb-Y,The Process of Magnetizing FeNbYHfB Bulk Amorphous Alloys in Strong Magnetic Fields,4+ labels,False
+8607,10.1016/j.scriptamat.2005.12.002,Al-Cu-Zr,Metallographic analysis of Cu–Zr–Al bulk amorphous alloys with yttrium addition,matching excluded name,False
+8616,10.37358/rc.19.2.6994,Fe-Y,"Effect of Heat Treatment on Magnetic Properties of Bulk Amorphous Alloys Fe63+xCo10Y7-xB20 (x=0, 2)",check,False
+8617,10.4028/www.scientific.net/msf.449-452.941,Al-Ni-Y-Zr,Crystallization Behaviors of the Bulk Amorphous Alloy Ni60Zr25Al8Y7,4+ labels,False
+8626,10.12693/aphyspola.126.112,B-Co-Fe-Mo-Y,Influence of the Production Method on Magnetization Processes of the Fe_{61}Co_{10}Y_{8}Mo_{1}B_{20} Bulk Amorphous Alloys,4+ labels,False
+8630,10.4028/www.scientific.net/msf.539-543.2117,Al-C-Co-Y,Oxidation Behavior of the Y56Al24Co20 Bulk Amorphous Alloy Containing Crystalline Composites at 325-450°C,4+ labels,False
+8632,10.1016/s0921-5093(00)01596-3,Fe-Nd-Si,On the magnetic and structural behaviour of the Nd50Fe40(Si1−xAlx)10 bulk amorphous alloys,matching excluded name,False
+8641,10.1016/j.jallcom.2005.01.043,Ag-Cu-Er-Mg,Formation and mechanical properties of Mg65Cu25Er10 and Mg65Cu15Ag10Er10 bulk amorphous alloys,4+ labels,False
+8642,10.2320/matertrans1989.41.1460,Ag-Cu-Mg-Pd-Y,"Thermal Stability and Mechanical Properties of Mg&ndash;Y&ndash;Cu&ndash;M (M = Ag, Pd) Bulk Amorphous Alloys",4+ labels,False
+8643,10.1016/j.physb.2013.09.032,Al-B-Co-Fe-Nd-Pr,"Retraction notice to “Study on the magnetic viscosity of Nd45Pr15Fe30−Co Al10 (x=0, 10) bulk amorphous alloys” [Physica B 418 (2013) 65–68]",4+ labels,False
+8653,10.3724/sp.j.1037.2010.01391,B-C-F-H-I-K-N-O-P-S-U-Y,RECENT PROGRESS IN THE AREA OF BULK AMORPHOUS ALLOYS AND COMPOSITES,4+ labels,False
+8654,10.1557/proc-877-s6.22,Al-B-Co-Fe-Nd,Investigations on the Magnetic Properties of High-Coercivity Nd40Fe30Co15Al10B5 Bulk Amorphous Alloys,4+ labels,False
+8655,10.1109/20.951218,Al-Fe-Nd,Magnetic behavior of Nd/sub 50/Fe/sub 40/Al/sub 10/ bulk amorphous alloys,matching excluded name,False
+8656,10.1557/proc-674-u2.7,Al-Nd,Investigations on the Magnetic Properties of High-Coercivity (Nd1−xFex)90Al10 Bulk Amorphous Alloys,check,False
+8657,10.1557/proc-754-cc11.21,La,Mechanical Properties of La-based Bulk Amorphous Alloys and Composites,check,False
+8662,10.20944/preprints201904.0135.v1,Ti,Effect of Niobium and Yttrium Modified Ti-Based Bulk Amorphous Alloy on Correlation of Plastic Deformation Energy and Ductility,check,False
+8667,10.1007/978-981-96-3932-8_10,B-C-Cr-Fe-Mo,Effect of Yttrium on the Glass-Forming Ability of Fe–Cr–Mo–C–B Bulk Amorphous Alloys,4+ labels,False
+8670,10.3233/jae-2002-331,Al-Fe-Nd,High-coercivity Nd_{90-x}Fe_{x}Al_{10} bulk amorphous alloys,matching excluded name,False
+8678,10.1016/j.matlet.2008.01.061,Co-Sm,A novel route for preparing binary Sm–Co bulk amorphous alloys,check,False
+8688,10.12693/aphyspola.126.108,B-Co-Fe-Nb-Y,Time and Thermal Stability of Magnetic Properties in Fe_{61}Co_{10}Y_{8}Nb_{1}B_{20} Bulk Amorphous Alloys,4+ labels,False
+8691,10.4028/www.scientific.net/amr.326.11,Al-Cu-Nb-Ni-Y-Zr,Influence of Y and Nb Addition on Crystallization Behavior and Mechanical Properties of Zr-Ni-Al-Cu-M Bulk Amorphous Alloys,4+ labels,False
+8701,,Cu-Mg-Y,Mg–Cu–Y Bulk Amorphous Alloys with High Tensile Strength Produced by a High-Pressure Die Casting Method,matching excluded name,False
+8702,,Ag-Cu-Mg-Pd-Y,"Thermal Stability and Mechanical Properties of Mg–Y–Cu–M (M = Ag, Pd) Bulk Amorphous Alloys",4+ labels,False
+8703,,Al-Cu-Mg-Y,Preparation and Properties of Mg–Cu–Y–Al Bulk Amorphous Alloys,4+ labels,False
+8709,,Fe-Nd-Si,Low Field Magnetic Properties of Nd50Fe40Si10-xAlx Melt-Spun and Bulk Amorphous Alloys,matching excluded name,False
+8712,,B-C-F-H-I-K-N-O-P-S-U-V-Y,NON-DESTRUCTIVE DETERMINATION OF VOLUMETRIC CRYSTALLINITY OF BULK AMORPHOUS ALLOY,4+ labels,False
+8728,,Al-Cu-Ni-Pr,"Glass Forming Ability in Pr-(Cu, Ni)-Al Alloys",4+ labels,False
+8737,,Al-Cu-Ni-Y-Zr,Glass-forming ability and mechanical properties of a Zr52.8Cu29.1Ni7.3Al9.8Y1 bulk metallic glass prepared by hereditary process,4+ labels,False
+8739,,Al-O-Si-Y,Dependence of glass-forming ability on starting compositions in Y2O3–Al2O3–SiO2 system,4+ labels,False
+8757,10.1007/s40195-024-01722-z,B-Co-Er,Novel Soft Magnetic Co-Based Ternary Co–Er–B Bulk Metallic Glasses,previous reference,False
+8770,10.1016/j.jallcom.2011.01.126,Al-Co-Gd,Magnetic and magnetocaloric properties of ternary Gd–Co–Al bulk metallic glasses,matching excluded name,False
+8771,10.1557/jmr.2007.0034,Gd-Mg-Ni,Mg-rich Mg–Ni–Gd ternary bulk metallic glasses with high compressive specific strength and ductility,matching excluded name,False
+8774,10.1016/j.scriptamat.2006.09.023,Cu-Gd-Mg,Critical size and strength of the best bulk metallic glass former in the Mg–Cu–Gd ternary system,matching excluded name,False
+8777,10.4028/0-87849-462-6.1267,Al-Co-Sm,Ternary Sm-Al-Co Bulk Metallic Glass Formation Designed Using a Cluster Line Approach,matching excluded name,False
+8778,10.1109/intmag.2005.1463576,B-Co-Fe-Ni-Y,"Soft magnetic ternary and quarternary Y-M-B bulk metallic glasses (M= Fe, Co, Ni)",previous reference,False
+8784,10.1063/1.2836956,Gd,Large magnetocaloric effect and enhanced magnetic refrigeration in ternary Gd-based bulk metallic glasses,check,False
+8787,10.1016/j.electacta.2008.08.017,Fe,Influence of yttrium as a minority alloying element on the corrosion behavior in Fe-based bulk metallic glasses,check,False
+8791,10.1016/j.jallcom.2007.12.057,Cu-Gd-Mg-Nb-Y,"Improving the strength and the toughness of Mg–Cu–(Y, Gd) bulk metallic glass by minor addition of Nb",4+ labels,False
+8807,10.2139/ssrn.5394205,,Enhanced Super-Elasticity and Ductility in Zrcu-Based Bulk Metallic Glass Composites Via Multi-Element Microalloying,check,False
+8813,10.3390/met6040067,Al-Cu-Y-Zr,Structural Origin of the Enhanced Glass-Forming Ability Induced by Microalloying Y in the ZrCuAl Alloy,4+ labels,False
+8815,10.1063/1.3481923,Al-Co-Gd-Zr,Enhancement of the glass-forming ability by Zr microalloying and its influence on the magnetocaloric properties of bulk amorphous Gd–Co–Al,4+ labels,False
+8819,10.1016/j.jallcom.2006.08.083,Cu-Pr,Effect of microalloying on glass formation and thermal stability of Cu–Pr-based amorphous alloys,previous reference,False
+8823,10.12693/aphyspola.142.60,B-Co-Cu-Fe-Nb-Y,Effect of the Nb and Cu Addition on Thermal Stability and Glass-Forming Ability of the Fe36Co36Y8B20 BMG,4+ labels,False
+8824,10.1007/s40195-022-01506-3,B-Co-Nb-Y,Structural Origins for Enhanced Thermal Stability and Glass-Forming Ability of Co–B Metallic Glasses with Y and Nb Addition,4+ labels,False
+8827,10.1016/s0921-5093(03)01132-8,Ag-Cu-Mg-Y,Effect of Ag addition on the glass-forming ability and thermal stability of Mg?Cu?Y alloys,4+ labels,False
+8830,10.1016/j.intermet.2023.107906,Al-Cu-Zr,"Tailoring the glass forming ability, mechanical properties and corrosion resistance of Cu–Zr–Al bulk metallic glasses by yttrium addition",matching excluded name,False
+8839,10.1016/j.jallcom.2023.171875,B-Co-Fe-Gd-Nb,Effects and mechanisms of Nb and Fe additions on glass-forming ability and magnetic properties of a Co71.5Gd3.5B25 metallic glass,4+ labels,False
+8844,10.4028/www.scientific.net/msf.350-351.123,Al-Cu-Mg-Ni-Y-Zn,"Influence of Ni, Cu, Zn and Al Additions on Glass-Forming Ability and Mechanical Properties of Mg-Y-Mm (Mm=Mischmetal) Alloys",4+ labels,False
+8847,10.1016/j.intermet.2008.08.011,Cu-Mg-Tb,Effects of alloy addition on the improvement of glass forming ability and plasticity of Mg–Cu–Tb bulk metallic glass,matching excluded name,False
+8848,10.1016/s1875-5372(13)60019-3,Cu-Gd,"Influence of Addition of Gd on Glass Forming Ability, Thermal Stability and Compression Performance of Cu-Based Bulk Metallic Glass",check,False
+8849,10.1002/adem.201500354,Al-La-Ni-Si,Glass‐Forming Ability and Crystallization Behavior of Al86Ni9La5 Metallic Glass with Si Addition,4+ labels,False
+8850,10.4028/www.scientific.net/jmnm.24-25.379,,Effect of Carbon Addition on the Thermal Stability and Glass Forming Ability of Misch Metal-Based Bulk Metallic Glass Matrix Composites,check,False
+8855,10.1016/j.msea.2003.10.302,Ag-Cu-Mg-Y,Effect of Ag addition on the glass-forming ability and thermal stability of Mg–Cu–Y alloys,4+ labels,False
+8865,10.1088/0256-307x/26/5/057503,Al-B-Fe-Nd-Zr,Effect of Zr Addition on Glass-Forming Ability and Magnetic Properties of Fe–Nd–Al–B Alloys Prepared by Suction Casting,4+ labels,False
+8866,10.2320/matertrans.47.450,Al-Cu-Ni-Zr,Effects of Yttrium and Erbium Additions on Glass-Forming Ability and Mechanical Properties of Bulk Glassy Zr&ndash;Al&ndash;Ni&ndash;Cu Alloys,4+ labels,False
+8875,10.1016/j.jallcom.2015.05.113,Er-Nb-Ni-Y-Zr,Y and Er minor addition effect on glass forming ability of a Ni–Nb–Zr alloy,4+ labels,False
+8876,10.1021/acs.inorgchem.0c01567,B-O,Structural Origin of Additional Infrared Transparency and Enhanced Glass-Forming Ability in Rare-Earth-Rich Borate Glasses without B–O Networks,check,False
+8883,10.1063/1.3540666,Al-Fe-Gd-Si,"The influence of Si addition on the glass forming ability, magnetic and magnetocaloric properties of the Gd-Fe-Al glassy ribbons",4+ labels,False
+8885,10.1016/j.jallcom.2005.08.076,Al-Fe-Nd-Ni,Effect of Ni addition on glass forming ability and thermal stability of Nd–Fe–Al–Ni bulk metallic glasses,4+ labels,False
+8886,10.1016/j.jallcom.2012.09.087,B-Fe-Nb-Si-Tb,"Effect of Tb addition on the thermal stability, glass-forming ability and magnetic properties of Fe–B–Si–Nb bulk metallic glass",4+ labels,False
+8889,10.1016/j.scriptamat.2006.03.052,Al-Cu-Gd-Zr,The effect of Gd addition on the glass-forming ability of Cu–Zr–Al alloy,4+ labels,False
+8891,10.1016/j.physb.2021.413416,Al-Cu-Dy-Fe-Zr,Thermodynamic model to predict bulk metallic glass forming composition in Zr-Cu-Fe-Al system and understanding the role of Dy addition,4+ labels,False
+8898,10.1016/j.jnoncrysol.2008.09.032,Cu-Mg-Tb-Zn,Effects of Zn addition on the improvement of glass forming ability and plasticity of Mg–Cu–Tb bulk metallic glasses,4+ labels,False
+8899,10.1557/jmr.2005.0314,Ag-Cu-Gd-Mg,Effect of Ag Addition on the Improvement of Glass-forming Ability and Plasticity of Mg–Cu–Gd Bulk Metallic Glass,4+ labels,False
+8905,10.1016/j.jnoncrysol.2019.119681,B-Dy-Er-Fe-Ho-Nb-Tm,"Effects of heavy rare-earth addition on glass-forming ability, thermal, magnetic, and mechanical properties of Fe-RE-B-Nb (RE = Dy, Ho, Er or Tm) bulk metallic glass",4+ labels,True
+8907,10.2320/matertrans.45.2770,B-Fe-Mn-Mo-Ni,"Effect of Yttrium Addition on Thermal Stability and Glass Forming Ability in Fe-TM (Mn, Mo, Ni)-B Ternary Alloys",4+ labels,False
+8911,10.1142/s0217984910024511,Al-B-C-Cu-F-H-I-N-O-S-Y-Zr,EFFECT OF MINOR Al ADDITION ON GLASS-FORMING ABILITY AND THERMAL STABILITY OF Zr–Cu BINARY ALLOY,4+ labels,False
+8914,10.1016/j.jallcom.2013.11.036,Cu-Gd-Mg-Zn,Effects of Zn addition on the glass forming ability and mechanical properties of Mg–Cu–Gd bulk metallic glasses,4+ labels,False
+8919,10.7567/jjap.53.053001,B-Fe-Nb-Nd,Effects of Nb addition on glass-forming ability and magnetization behaviors of nanocomposite Nd–Fe–B–Nb strip flakes,4+ labels,False
+8920,10.1016/j.jmrt.2023.08.296,B-Co,Role of rare earth elements addition in enhancing glass-forming ability and magnetic softness of a Co75B25 metallic glass: Theoretical prediction and experimental verification,check,False
+8921,10.1016/s1002-0721(07)60574-2,Al-Co-Fe-Nd,"Effect of Aluminium Addition on Glass Forming Ability of Nd55-x Al10+x Fe15 Co20 (x = 0, 5, 10) Alloys",4+ labels,False
+8931,10.1016/j.jnoncrysol.2016.10.024,Al-Ce-Fe-Nd,Effect of Ce addition on the glass-forming ability and hard-magnetic properties of the Nd-Fe-Al bulk metallic glasses,4+ labels,False
+8935,10.3390/met5031127,B-Co-Fe-Nb-Si,Effect of Yttrium Addition on Glass-Forming Ability and Magnetic Properties of Fe–Co–B–Si–Nb Bulk Metallic Glass,4+ labels,False
+8936,10.1080/02670836.2017.1337298,Ce-Co-Cu-Zr,Effect of addition of elements on two-glass-forming ability of Zr–Ce–Co–Cu immiscible alloys,4+ labels,False
+8943,10.1016/j.jallcom.2010.06.121,La-Sm,Enhanced glass-forming ability of a Sm-based alloy with the addition of La,check,False
+8944,10.1016/j.jnoncrysol.2016.08.007,Al-Er-La-Ni,Enhancement of La addition on glass forming ability and thermal stability of Al85Ni7Er8−La (x= 0–4) glassy alloys,4+ labels,False
+8946,10.1016/j.msea.2010.03.012,Al-Cu-Zr,Corrigendum to “Influence of yttrium addition on the glass forming ability in Cu–Zr–Al alloys” [Mater. Sci. Eng. A 483–484 (2008) 235–238],matching excluded name,False
+8956,,Al-Cu-Ni-Zr,Effects of Yttrium and Erbium Additions on Glass-Forming Ability and Mechanical Properties of Bulk Glassy Zr–Al–Ni–Cu Alloys,4+ labels,False
+8978,10.36106/ijar/4106834,C-F-H-I-N-O-S-U-Y,DIFFERENTIAL SCANNING CALORIMETERY: A SUMMARY OF THIS TECHNIQUE FOR GLASSY ALLOYS,4+ labels,False
+8998,10.1080/095008300176344,Al-Ni-Y,Microstructure dependence of nanometre corrosion in Al-Ni-Y glassy alloys,matching excluded name,False
+9013,10.2320/matertrans1989.41.1679,B-Co-Dy-Fe-Nd,Formation and Magnetic Properties of Bulk Glassy Fe&ndash;Co&ndash;Nd&ndash;Dy&ndash;B Alloys with High Boron Concentrations,4+ labels,False
+9128,10.1016/j.intermet.2010.03.039,Al-Co-Cu-Gd-Zr,Network structure composite in phase separating Gd30Zr25Al25(Co/Cu)20 metallic glassy alloys,4+ labels,False
+9139,10.1017/s1431927602100614,Fe-Nd,Determination of Disordered Magnetic Structures in High-Coercivity Nd-Fe-Based Glassy Alloys,check,False
+9144,10.1002/pssa.2210750208,Co-Er-Gd-Sm,"Magnetic properties of bulk amorphous alloys Gd4Co3, Er4Co3, and Sm4Co3",4+ labels,False
+9155,10.1142/s0219581x04002577,B-C-F-H-I-K-N-O-S-U-V-Y,CHARACTERIZATION OF NANOSTRUCTURES IN BULK ALLOYS BY ELECTRICAL RESISTIVITY MEASUREMENTS,4+ labels,False
+9161,10.1016/0304-8853(92)90024-i,Gd-Tb-Zr,"Bulk magnetic behaviour of amorphous RE0.67Zr0.33 (RE = Tb, Gd) alloys",check,False
+9190,10.37358/rc.19.1.6892,B-Co-Fe-Y,The Structure and Magnetic Properties of Bulk Amorphous FeCoYB Alloys,4+ labels,False
+9227,10.1016/j.matpr.2021.05.632,,Role of rare earth on the spectral properties of chalcogenide glassy alloys: A review,check,False
+9274,10.1557/jmr.1996.0302,Cu-Mg-Y,Precipitation of bcc nanocrystals in bulk Mg–Cu–Y amorphous alloys,matching excluded name,False
+9407,10.1016/j.jallcom.2012.05.020,Al-Dy-Fe-Nd,Atom probe analysis of the bulk amorphous Nd58Fe30Al10Dy2 ferromagnet,4+ labels,False
+9417,10.1016/j.actamat.2003.12.038,Cu-Mg-Y,The effect of partial crystallization on elevated temperature flow stress and room temperature hardness of a bulk amorphous Mg60Cu30Y10 alloy,matching excluded name,False
+9595,10.1016/j.physb.2004.03.085,Al-Co-Fe-N-Nd-O-P-S,Hard magnetic properties of bulk amorphous Nd60Fe20Co10Al10 investigated by SANSPOL,4+ labels,False
+9635,10.1016/j.scriptamat.2007.02.016,B-Fe-Nd,Fe–Nd–B-based hard magnets from bulk amorphous precursor,matching excluded name,False
+9637,10.1016/j.ijplas.2015.09.004,Al-O-Y-Zr,Enhanced plasticity by nanocrystallite in bulk amorphous Al2O3–ZrO2–Y2O3,4+ labels,False
+9663,10.1142/s0217979208047742,B-C-H-I-K-N-O-P-S-U-Y,BULK AMORPHOUS AND NANOSTRUCTURED MATERIALS BY HIGH ENERGY BALL MILLING,4+ labels,False
+9692,10.1016/j.ijhydene.2014.03.214,Ag-Cu-Mg-Y,High glass forming ability correlated with microstructure and hydrogen storage properties of a Mg–Cu–Ag–Y glass,4+ labels,False
+9694,10.1016/j.jallcom.2020.158211,B-C-Co-Cr-Fe-Mo-Tm,Effects of C/B ratio on glass-forming ability and low-temperature magnetic behavior of FeCoCrMoCBTm metallic glass,4+ labels,False
+9701,10.1016/j.matdes.2012.12.002,Al-La-Ni,Influences of melt superheat treatment on glass forming ability and properties of Al84Ni10La6 alloy,matching excluded name,False
+9708,10.1016/j.physleta.2003.10.060,Al-La-Ni,Relationship between intermetallic compound formation and glass forming ability of Al–Ni–La alloy,matching excluded name,False
+9713,10.1007/s11433-010-0142-x,Al-Ni-Yb,The relationship between viscosity and glass forming ability of Al-(Ni)-Yb alloy systems,check,False
+9723,10.1063/1.3622510,B-C-Co-Cr-Fe-Mo-Y,The electronic structure origin for ultrahigh glass-forming ability of the FeCoCrMoCBY alloy system,4+ labels,False
+9726,10.1016/j.intermet.2012.03.014,B-C-Co-Cr-Fe-Mo-Y,Close correlation between transport properties and glass-forming ability of an FeCoCrMoCBY alloy system,4+ labels,False
+9734,10.1016/j.jnoncrysol.2019.03.005,B-Er-Fe-Nb,"Thermal, magnetic and magnetocaloric properties of FeErNbB metallic glasses with high glass-forming ability",4+ labels,False
+9743,10.1016/j.mtcomm.2025.113540,B-Co-Fe-Ni-Y,Structural origins of Fe/Ni substitution for Co on glass-forming ability and magnetic properties of Co71.5Y3.5B25 metallic glass,4+ labels,False
+9751,10.1016/j.jmst.2023.12.002,Al-O-Y,Deciphering the glass-forming ability of Al2O3-Y2O3 system from temperature susceptibility of melt structure,check,False
+9768,10.2139/ssrn.3997682,Cu-Mg-Y,Effect of Topologically Close-Packed Clusters on Glass-Forming Ability of Rapidly Suprcooled MgCuY Alloy,matching excluded name,False
+9770,10.1016/j.jmrt.2022.05.004,Cu-Mg-Y,Effect of topologically close-packed clusters on glass-forming ability of rapidly supercooled MgCuY alloy,matching excluded name,False
+9774,10.1142/s2010194513010301,B-C-F-I-Mg-N-Ni-O-P-Pr-S-U-Y,STUDY OF GLASS FORMING ABILITY PARAMETERS OF Mg-Ni-Pr-BASED METALLIC GLASSES,4+ labels,False
+9780,10.1016/s1002-0721(14)60514-7,Al-Co-Cu-La,Glass forming ability and thermodynamic properties in novel La-Al-Cu-Co bulk metallic glasses,4+ labels,False
+9791,10.1557/jmr.2009.0255,Gd-Mg-Nd-Ni,"Mg–Ni–(Gd,Nd) bulk metallic glasses with improved glass-forming ability and mechanical properties",4+ labels,False
+9792,10.4028/www.scientific.net/amr.577.27,B-Fe-Nb-Y-Zr,Magnetic Properties and Glass Forming Ability of Fe-B-Y-Nb-Zr Bulk Metallic Glasses,4+ labels,False
+9793,10.1016/j.msea.2008.10.008,Ag-Cu-Er-Mg,Mg–Cu–Ag–Er bulk metallic glasses with high glass forming ability and compressive strength,4+ labels,False
+9805,10.1016/j.jallcom.2016.11.423,Al-Er-Ni,Effect of substituting elements on thermal stability and glass-forming ability of an Al-based Al Ni Er metallic glass,previous reference,False
+9815,10.1016/j.jallcom.2014.08.226,,Enhancement of glass-forming ability and mechanical behavior of zirconium–lanthanide two-phase bulk metallic glasses,check,False
+9818,10.1016/j.ssc.2023.115158,Al-Co-Gd,Glass forming ability in Gd–Co–Al system: Is vitrification triggered by competing multiple frustrated phases?,previous reference,False
+9821,10.1016/j.jnoncrysol.2015.07.020,Al-Ce-Cu,"Glass forming ability, thermal stability and indentation characteristics of Ce60Cu25Al15−xGax (0 ≤ x ≤ 4) metallic glasses",matching excluded name,False
+9822,10.1016/j.intermet.2017.11.007,Fe-Gd,Effect of Fe substitution on magnetocaloric effects and glass-forming ability in Gd-based metallic glasses,check,False
+9827,10.1016/j.intermet.2009.04.012,La-Mg-Ni,Effect of mischmetal substitution on the glass-forming ability of Mg–Ni–La bulk metallic glasses,previous reference,False
+9830,10.3390/met4040519,Al-Cu-Y,Predicting Composition Dependence of Glass Forming Ability in Ternary Al-Cu-Y System by Thermodynamic Calculation,matching excluded name,False
+9832,10.1016/j.jnoncrysol.2018.01.019,Al-Co-Sm,Experimental investigation and thermodynamic analysis of glass forming ability of the Al–Co–Sm ternary system,previous reference,False
+9836,10.1016/j.jallcom.2020.156670,Al-Na-O-P-Sc-Si,"Influence of Al3+ on glass-forming ability, structural and electrical properties of the Na3.4Sc2Si0.4P2.6O12 superionic conductor",4+ labels,False
+9839,10.1016/j.calphad.2015.11.002,Al-Co-Gd,Thermodynamic evaluation of the phase equilibria and glass-forming ability of the Al–Co–Gd system,matching excluded name,False
+9849,10.1016/j.jnoncrysol.2011.02.043,Cu-Gd-Li-Mg-Y,"New MgLi based Mg–Li–Cu–(Y, Gd) BMGs: Preparation, glass forming ability and mechanical properties",4+ labels,False
+9850,10.1088/1674-1056/ad3dd4,B-C-Fe-Y,"Effect of Y element on atomic structure, glass forming ability, and magnetic properties of FeBC alloy",4+ labels,False
+9853,10.1016/j.jallcom.2020.157170,Al-Co-Gd-Ni-Sc,"Glass-forming ability, structure and magnetocaloric effect in Gd-Sc-Co-Ni-Al bulk metallic glasses",4+ labels,False
+9886,10.1063/1.2713179,Al-Co-Nd,Evaluation of the thermal stability of Nd60Al20Co20 bulk metallic glass,matching excluded name,False
+9893,10.1016/j.msea.2006.06.118,Cu-Nd-Ni-Ti-Y-Zr,Phase evolution in Cu54Ni6Zr22Ti18 bulk metallic glass Nd:YAG laser weld,4+ labels,False
+9897,10.1080/09500830310001628194,La,Synthesis of a La-based bulk metallic glass matrix composite,check,False
+9903,10.1016/j.tca.2024.179836,Al-Cu-Y-Zr,Kinetics study and fragility of (Cu50Zr43Al7)98Y2 bulk metallic glass,4+ labels,False
+9941,10.1179/174328408x374658,Cu-Mg-Y,Bulk metallic glass formation in the Mg–Cu–Y system,matching excluded name,False
+9945,10.1016/j.ssc.2008.01.031,Al-Co-Dy-Ho,A novel Ho36Dy20Al24Co20 bulk metallic glass with large magnetocaloric effect,4+ labels,False
+9950,10.1016/j.jmmm.2009.06.021,Al-Co-Gd,Large relative cooling power of Gd52.5Co16.5Al31 magnetic bulk metallic glass,matching excluded name,False
+9954,10.1016/s0140-6701(03)92047-9,Co-Fe-I-Nd,03/01931 Glass transition and thermal stability of hard magnetic bulk NdAIFeCo metallic glass,4+ labels,False
+9964,10.1007/s11661-010-0500-3,B-C-Co-Cr-Fe-Mo-Y,Corrosion Behavior of Fe41Co7Cr15Mo14C15B6Y2 Bulk Metallic Glass in Sulfuric Acid Solutions,4+ labels,False
+9976,10.1016/j.msea.2004.03.089,Cu-Mg-Y,Thermal stability and instrumented indentation in a Mg60Cu30Y10 bulk metallic glass,matching excluded name,False
+10016,10.17073/0021-3438-2013-6-23-27,B-C-F-I-K-N-O-P-S-U-V-Y,INVESTIGATION AND MODELING OF ZR-BASED BULK METALLIC GLASS CRYSTALLIZATION PROCESSES,4+ labels,False
+10018,10.2320/matertrans.46.1857,Ce,Ultra-Low Glass Transition Temperatures in Ce-Based Bulk Metallic Glasses,check,False
+10025,10.1016/j.jallcom.2009.10.155,La-Mg-Ni,Thermodynamic analysis of the La–Mg–Ni bulk metallic glass system,previous reference,False
+10035,10.1016/s1359-6462(02)00055-6,Cu-Mg-Y-Zn,Bulk metallic glass formation in the Mg–Cu–Zn–Y system,4+ labels,False
+10038,10.1016/j.jallcom.2019.06.042,Al-Cu-Er-Ni-Zr,Surface hardening by gaseous oxidizing of (Zr55Cu30Al10Ni5)98Er2 bulk-metallic glass,4+ labels,False
+10044,10.1016/j.jnoncrysol.2009.02.008,Cu-Mg-Tb,"Elasticity, thermal expansion and compressive behavior of Mg65Cu25Tb10 bulk metallic glass",matching excluded name,False
+10057,10.1016/s1359-6462(03)00368-3,Cu-Mg-Y,Effect of pressure on thermal stability of Mg65Cu25Y10 bulk metallic glass,matching excluded name,False
+10059,10.1016/s1359-6454(02)00272-0,Al-Co-Fe-Nd,Anomalous thermal stability of Nd–Fe–Co–Al bulk metallic glass,4+ labels,False
+10091,10.1016/s0966-9795(02)00148-6,La,Synthesis of La-based in-situ bulk metallic glass matrix composite,check,False
+10129,10.1007/s11434-005-0934-y,Cu-In-Mg-Y-Zn,In-situ Mg77Cu12Zn5Y6 bulk metallic glass matrix composite with extraordinary plasticity,4+ labels,False
+10137,10.1016/j.intermet.2011.12.021,Al-Gd-Ni-Zr,Phase separation in bulk-type Gd–Zr–Al–Ni metallic glass,4+ labels,False
+10158,10.1016/j.jmmm.2017.09.026,Co,Near room-temperature magnetocaloric effect of Co-based bulk metallic glass,check,True
+10171,10.1016/j.jnoncrysol.2006.06.024,Cu-Mg-Y,Static and dynamic crystallization in Mg–Cu–Y bulk metallic glass,matching excluded name,False
+10195,10.1016/j.ijimpeng.2013.04.004,La,La-based bulk metallic glass failure analysis under static and dynamic loading,check,False
+10197,10.1016/j.intermet.2005.01.012,Nd,Strain rate-dependent compressive deformation behavior of Nd-based bulk metallic glass,check,False
+10206,10.3390/ma13245828,Al-Cu-Dy-Zr,Compressive Behavior of (Cu0.47Zr0.45Al0.08)98Dy2 Bulk Metallic Glass at Different Strain Rates,4+ labels,False
+10211,10.1016/j.jnoncrysol.2013.03.036,La,Annealing effect on beta-relaxation in a La-based bulk metallic glass,check,False
+10240,10.15407/fm22.03.350,Al-Cu-Ni-Zr,Low-temperature elastic properties of Zr55Al10Ni5Cu30 bulk metallic glass doped with yttrium,4+ labels,False
+10260,10.1016/j.nimb.2012.12.070,Al-Cu-Y-Zr,Anti-irradiation performance against helium bombardment in bulk metallic glass (Cu47Zr45Al8)98.5Y1.5,4+ labels,False
+10261,10.1016/j.intermet.2006.10.012,Ce-La,Synthesis of LaCe-based bulk metallic glasses with low glass transition temperature,check,False
+10264,10.18323/2073-5073-2018-1-90-97,Ag-Al-B-C-Cu-F-H-I-K-N-O-P-S-U-V-Y-Zr,THE STUDY OF INFLUENCE OF MILLISECOND LASER IRRADIATION ON THE MORPHOLOGY AND CRYSTALLIZATION OF A THERMO-ACTIVATION ZONE FOR Zr-Cu-Ag-Al BULK AMORPHOUS ALLOY,4+ labels,False
+10266,10.1016/j.msea.2006.02.418,B-C-Cl-Cr-Fe-H-Mo-N-Y,Corrosion mechanism of N-containing Fe–Cr–Mo–Y–C–B bulk amorphous alloys in highly concentrated HCl solution,4+ labels,False
+10267,10.1016/j.jallcom.2010.12.075,B-Co-Fe-Hf-Mo-Nb-Ni-Ti-W-Y-Zr,"Investigation of the thermal and magnetic properties of Fe61Co10Zr2 Fe61Co10Zr2.5Hf2.5Me2W2B20 (Me=Y, Nb, W, Ti, Mo, Ni) bulk amorphous alloys obtained by an induction suction method",4+ labels,False
+10269,10.18323/2073-5073-2019-4-29-34,B-C-F-H-I-K-N-O-P-S-U-Y-Zr,THE INTERRELATION OF THE SIZES AND PHASE COMPOSITION OF Zr-BASED BULK AMORPHOUS ALLOYS,4+ labels,False
+10271,10.1515/9783112500927-009,Co-Er-Gd-Sm,"Magnetic Properties of Bulk Amorphous Alloys Gd4Co3, Er4Co3, and Sm4Co3",4+ labels,False

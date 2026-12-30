@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-28T12:54:25+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " B[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Co[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Er[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 3 AND 3 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1510992","3.545","","3.545","","9.161","","90","","90","","90","","115.127","","","","","","","","","","","","","3","I 4/m m m","-I 4 2","139","","Co2 Er B2","","- B2 Co2 Er -","- B2 Co2 Er -","- B4 Co4 Er2 -","2","0.0625","","Rogl, P.; Rupp, B.; Hulliger, F.","Magnetism and structural chemistry of ternary borides RE Co2 B2: (RE= Y, La, Pr, Nd, Sm, Gd, Tb, Dy, Ho or Er) and boron substitution in (Y, Ce) Co2 Si2-x Bx","Journal of the Less-Common Metals","1987","135","","113","125","10.1016/0022-5088(87)90344-4","","","","","","","","","","","","","","","","","","","","","has coordinates","176435","2020-10-21","18:00:00",""
+"1511011","5.006","","5.006","","3.024","","90","","90","","120","","65.629","","","","","","","","","","","","","3","P 6/m m m","-P 6 2","191","","Er Co3 B2","","- B2 Co3 Er -","- B2 Co3 Er -","- B2 Co3 Er -","1","0.0416667","","Niihara, K.; Yajima, S.","The preparation and crystal structure of ternary rare earth borides, R Co3 B2","Bulletin of the Chemical Society of Japan","1973","46","","770","774","10.1246/bcsj.46.770","","","","","","","","","","","","","","","","","","","","","has coordinates","176435","2020-10-21","18:00:00",""

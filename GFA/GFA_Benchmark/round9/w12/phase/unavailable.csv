@@ -1,0 +1,41 @@
+﻿name,status,URL
+Gall_Nrat.html,HTTP Error 429: Too Many Requests,https://nrat.ukrintei.ua/searchdoc/0507U000191/
+Nak20.pdf,The read operation timed out,https://dir.ukrintei.ua/view/okd/6ef8878a9493e9e39d19c2ec2dbd003b
+SprIng_Ce.html,HTTP Error 503: Backend is unhealthy,https://materials.springer.com/isp/phase-diagram/docs/defi_index.html
+GaHf_COD.csv,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://www.crystallography.net/cod/result.php?el1=Cu&el2=Ga&el3=Hf&strictmin=3&strictmax=3&format=csv
+GaZr_COD.csv,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://www.crystallography.net/cod/result.php?el1=Cu&el2=Ga&el3=Zr&strictmin=3&strictmax=3&format=csv
+GaCe_COD.csv,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://www.crystallography.net/cod/result.php?el1=Cu&el2=Ga&el3=Ce&strictmin=3&strictmax=3&format=csv
+Cho09si_c.json,HTTP Error 404: Not Found,https://api.crossref.org/works/10.1021/cm803297q.s001
+Cho09s2_c.json,HTTP Error 404: Not Found,https://api.crossref.org/works/10.1021/cm803297q.s002
+GaHfCOD.csv,Remote end closed connection without response,https://www.crystallography.net/cod/result.php?el1=Hf&el2=Cu&el3=Ga&strictmin=3&strictmax=3&format=csv
+HF_cu_o.json,HTTP Error 429: Too Many Requests,https://api.openalex.org/works?filter=title.search:Hf-Cu-Ga%20Hf-Ni-Ga&per_page=8
+Cho2008.pdf,HTTP Error 403: Forbidden,https://repository.lsu.edu/cgi/viewcontent.cgi?article=2801&context=gradschool_dissertations
+Bely_Ni.pdf,HTTP Error 403: Forbidden,https://www.researchgate.net/publication/258642283_Electrical_properties_of_the_ternary_compounds_on_the_M-M%27-T_MTi_Zr_Hf_M%27Cu_Ag_TAl_Ga_systems
+GaHy_jrn.csv,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://www.crystallography.net/cod/result.php?journal=Izvestiya+Akademii+Nauk+SSSR%2C+Metally&format=csv
+RUmetally.html,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://www.imet.ac.ru/structure/journals/metally/
+Cho_alt.pdf,HTTP Error 403: Forbidden,https://digitalcommons.lsu.edu/cgi/viewcontent.cgi?article=2801&context=gradschool_dissertations
+Met79.html,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://old.imet.ac.ru/metally/podpiska.htm
+od_CeGa.csv,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://crystallography.net/cod/result.php?el1=Cu&el2=Ga&el3=Ce&strictmin=3&strictmax=3&format=csv
+od_GaZr.csv,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://crystallography.net/cod/result.php?el1=Cu&el2=Ga&el3=Zr&strictmin=3&strictmax=3&format=csv
+COD_B-Pt-Si.csv,Remote end closed connection without response,https://crystallography.net/cod/result.php?el1=B&el2=Pt&el3=Si&strictmin=3&strictmax=3&format=csv
+COD_Cr-Pt-P.csv,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://crystallography.net/cod/result.php?el1=Cr&el2=Pt&el3=P&strictmin=3&strictmax=3&format=csv
+COD_B-P-Pt.csv,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://crystallography.net/cod/result.php?el1=B&el2=P&el3=Pt&strictmin=3&strictmax=3&format=csv
+NiPt_m.json,HTTP Error 429: Too Many Requests,https://api.openalex.org/works?filter=title.search:Monosilicide-disilicide-silicon&per_page=4
+NiB_oa.pdf,HTTP Error 403: Forbidden,https://europepmc.org/articles/PMC11815825?pdf=render
+NiBacs.pdf,HTTP Error 403: Forbidden,https://pubs.acs.org/doi/pdf/10.1021/acs.inorgchem.4c04399?ref=article_openPDF
+NiB_pubmed.pdf,HTTP Error 403: Forbidden,https://europepmc.org/articles/PMC11815825/bin/ic4c04399_si_001.pdf
+MSU_lnuc.html,HTTP Error 403: Forbidden,https://catalog.hathitrust.org/Record/000496807
+MSU1973.html,HTTP Error 403: Forbidden,https://babel.hathitrust.org/cgi/pt?id=uiug.30112063580655
+MSU1988.html,HTTP Error 403: Forbidden,https://babel.hathitrust.org/cgi/pt?id=uc1.%24b220449
+RU1979.html,HTTP Error 403: Forbidden,https://babel.hathitrust.org/cgi/pt?id=uc1.b4312026
+Ce1987.html,HTTP Error 403: Forbidden,https://babel.hathitrust.org/cgi/pt?id=uc1.b4251197
+Bely_NDL.xml,HTTP Error 503: Service Temporarily Unavailable,https://ndlsearch.ndl.go.jp/api/opensearch?cnt=10&isbn=0372607X&title=Vestnik&from=1987&until=1987
+MSU_NDL.xml,HTTP Error 503: Service Temporarily Unavailable,https://ndlsearch.ndl.go.jp/api/opensearch?cnt=10&issn=05799384&from=1988&until=1988
+Hf_NDL.xml,HTTP Error 503: Service Temporarily Unavailable,https://ndlsearch.ndl.go.jp/api/opensearch?cnt=10&issn=05685303&from=1979&until=1979
+Ce14_2l.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0022369714001590-gr2_lrg.jpg
+Ce14.html,HTTP Error 403: Forbidden,https://www.sciencedirect.com/science/article/abs/pii/S0022369714001590
+Grin90_1.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-002250889090352K-gr1.jpg
+Grin90_2.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-002250889090352K-gr2.jpg
+Grin90_3.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-002250889090352K-gr3.jpg
+Ce03_1.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0925838802012239-gr1.jpg
+Ce03_2.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0925838802012239-gr2.jpg

@@ -1,0 +1,25 @@
+﻿index,doi,title,url,metadata,linked_papers,refs,cites
+0,10.1016/j.msea.2005.11.073,Cu–Zr–Ag bulk metallic glasses based on Cu8Zr5 icosahedron,https://doi.org/10.1016/j.msea.2005.11.073,cr_0.json,s2_0.json,0,20
+1,10.1088/0022-3727/40/15/r01,From clusters to phase diagrams: composition rules of quasicrystals and bulk metallic glasses,https://doi.org/10.1088/0022-3727/40/15/r01,cr_1.json,s2_1.json,0,209
+2,10.1016/s1005-8850(07)60096-6,Cluster-based composition rules for ternary alloy systems,https://doi.org/10.1016/s1005-8850(07)60096-6,cr_2.json,s2_2.json,0,3
+3,10.1016/j.pmatsci.2006.07.003,Roles of minor additions in formation and properties of bulk metallic glasses,https://doi.org/10.1016/j.pmatsci.2006.07.003,cr_3.json,s2_3.json,0,872
+4,10.1016/j.intermet.2006.10.025,Cu–Zr–Al (Ti) bulk metallic glasses: Cluster selection rules and glass formation,https://doi.org/10.1016/j.intermet.2006.10.025,cr_4.json,s2_4.json,0,28
+5,10.1088/1742-6596/144/1/012045,Cluster packed structures in bulk metallic glasses created from BCC derivative compounds,https://doi.org/10.1088/1742-6596/144/1/012045,cr_5.json,s2_5.json,16,5
+6,10.7498/aps.55.378,Formation and composition optimization of Cu-based bulk metallic glasses in Cu-Zr-Ti ternary system,https://doi.org/10.7498/aps.55.378,cr_6.json,s2_6.json,0,4
+7,10.1016/j.poly.2017.05.001,"Microalloying effects in ternary Cu-Zr-X (X = Be, Mg, Al, Si, P, Nb, Ag) icosahedral clusters and super-clusters from Density Functional Theory computations",https://doi.org/10.1016/j.poly.2017.05.001,cr_7.json,s2_7.json,0,6
+8,10.1016/j.actamat.2011.05.065,The e/a values of ideal metallic glasses in relation to cluster formulae,https://doi.org/10.1016/j.actamat.2011.05.065,cr_8.json,s2_8.json,0,72
+9,10.1016/j.actamat.2014.04.052,Determining characteristic principal clusters in the “cluster-plus-glue-atom” model,https://doi.org/10.1016/j.actamat.2014.04.052,cr_9.json,s2_9.json,0,32
+10,10.1016/j.jallcom.2017.02.255,Composition range of semiconducting amorphous Fe-Si thin films interpreted using a cluster-based short-range-order model,https://doi.org/10.1016/j.jallcom.2017.02.255,cr_10.json,s2_10.json,0,8
+11,10.1038/srep33672,Hidden electronic rule in the “cluster-plus-glue-atom” model,https://doi.org/10.1038/srep33672,cr_11.json,s2_11.json,127,14
+12,10.1016/j.jnoncrysol.2007.05.093,Bulk metallic glass formation in Cu–Zr–Ti ternary system,https://doi.org/10.1016/j.jnoncrysol.2007.05.093,cr_12.json,s2_12.json,0,23
+13,10.1016/j.actamat.2015.08.077,Alloy design strategies for sustained ductility in Mg-based amorphous alloys – Tackling structural relaxation,https://doi.org/10.1016/j.actamat.2015.08.077,cr_13.json,s2_13.json,0,44
+14,10.1016/j.jnoncrysol.2005.03.012,Excellent glass-forming ability in simple Cu50Zr50-based alloys,https://doi.org/10.1016/j.jnoncrysol.2005.03.012,cr_14.json,s2_14.json,0,199
+15,10.1016/j.msea.2006.02.271,Cluster line criterion and Cu–Zr–Al bulk metallic glass formation,https://doi.org/10.1016/j.msea.2006.02.271,cr_15.json,s2_15.json,0,63
+16,10.7498/aps.63.066101,"Local atomic short-range-order features of NiZr, AlZr and BCr crystalline phases",https://doi.org/10.7498/aps.63.066101,cr_16.json,,0,0
+17,10.1016/j.intermet.2010.01.023,Understanding the Ni–Nb–Zr BMG composition from a binary eutectic Ni–Nb icosahedral cluster,https://doi.org/10.1016/j.intermet.2010.01.023,cr_17.json,s2_17.json,0,17
+18,10.1016/j.jmrt.2025.09.140,Effect of phase separation induced by Nb microalloying on the glass formation and crystallization of CuZr-based bulk metallic glasses,https://doi.org/10.1016/j.jmrt.2025.09.140,cr_18.json,s2_18.json,66,3
+19,10.1063/5.0205058,Impact of sulfur addition on the structure and dynamics of Ni–Nb alloy melts,https://doi.org/10.1063/5.0205058,cr_19.json,s2_19.json,50,3
+20,10.1063/5.0192705,Viscosity and surface tension of the Zr56.5Ti13.3Ni13.6Cu9.6S7 bulk metallic glass-forming liquid,https://doi.org/10.1063/5.0192705,cr_20.json,s2_20.json,43,2
+21,10.1016/s0168-1273(97)24006-7,"Chapter 161 Amorphous, quasicrystalline and nanocrystalline alloys in Al- and Mg-based systems",https://doi.org/10.1016/s0168-1273(97)24006-7,cr_21.json,s2_21.json,0,10
+22,10.1016/j.jallcom.2023.169479,Exploring a general convolutional neural network-based prediction model for critical casting diameter of metallic glasses,https://doi.org/10.1016/j.jallcom.2023.169479,cr_22.json,s2_22.json,0,16
+23,10.1016/j.msec.2016.06.022,In vitro responses of bone-forming MC3T3-E1 pre-osteoblasts to biodegradable Mg-based bulk metallic glasses,https://doi.org/10.1016/j.msec.2016.06.022,cr_23.json,s2_23.json,0,32

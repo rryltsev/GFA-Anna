@@ -1,0 +1,59 @@
+{
+  "raw": 8415,
+  "kept": 4341,
+  "classes": {
+    "Ribbon": 3422,
+    "None": 836,
+    "BMG": 83
+  },
+  "groups": 17,
+  "systems": 308,
+  "elements_complete": 69,
+  "multi_source_keys": 139,
+  "class_conflict_keys": 105,
+  "exact_matches": {
+    "labels": 30,
+    "training_blocked": 6
+  },
+  "drop_flags": {
+    "class_conflict": 465,
+    "phase_mixed_or_inconsistent": 916,
+    "method_ambiguous": 120,
+    "zero_or_repeated_element": 1079,
+    "nonternary_handbook": 1076,
+    "multi_source_key": 549,
+    "duplicate_key": 639,
+    "arity": 65,
+    "training_blocked_system": 89,
+    "sum": 211,
+    "training_blocked_reference": 15,
+    "training_blocked_exact": 12,
+    "no_handbook_correspondence": 1,
+    "aggregate": 1212,
+    "training_blocked_superset": 66,
+    "no_joint_Dmax_ge1": 22,
+    "nonhandbook_negative": 3,
+    "repeated_BMG": 26,
+    "syntax": 6,
+    "labels_superset": 28,
+    "labels_system": 39,
+    "labels_exact": 37,
+    "columns_or_spaces": 2,
+    "unverified": 164,
+    "related": 47,
+    "missing_properties": 1,
+    "wrong_source": 7,
+    "inconsistent_source_series": 13
+  },
+  "sha256": {
+    "Ward2018.zip": "bcd1d73cc4c771340d0f730b13e413743a6ae129691bdc3fa2c48d7b04aa7299",
+    "glass_ternary_landolt.json.gz": "748efd0bd85da497ebcb894b2681bc7c16aed52295344432ca501216832aa260",
+    "elements.csv": "8d8f521ff8dae678e0544762a3cf99840bf72dff768a91f8aa260ce84f8157bd",
+    "metadata.csv": "adff6114725665404cdcb6f9bdfae33eb3828fa27c24138147c0d065bc56bbce",
+    "sources.csv": "8b9551bedba2be36d5d15a74d8a126bf02b6f537647a9deb8ef5d71bfc9201ab",
+    "prepare.py": "ec022b8066c10576a2d5b2d2226154bed366c3e6124c146d1eecbac0829a349b",
+    "labels.csv": "88cb95c6cd6d7e1d689e5ac30363486177b77a5760580037039b3174d7f5cdf6",
+    "training_blocked.csv": "d755f6b052e6a937a65ffbcc5a45d25e9068fc4c4c8a3eacd7b1a0fe12b3d2ee",
+    "pool.csv": "5f66dd8a540a20b9921a56af33c9b717bedf304934c0c5c29d52df125dd2c3eb"
+  }
+}

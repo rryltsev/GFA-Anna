@@ -1,0 +1,25 @@
+source	file	doi	page	location	method	formula	Dmm	Tg	Tx	Tl	temperature_unit	Fig1_mm	basis	corroboration
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.01	rod_map_XRD_3mm	La55Al35C10	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.02	rod_map_XRD_3mm	La57.5Al35C7.5	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.03	rod_map_XRD_3mm	La60Al35C5	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.04	rod_map_XRD_3mm	La55Al32.5C12.5	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.05	rod_map_XRD_3mm	La57.5Al32.5C10	3					3	abstract+Fig.2	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.06	rod_map_XRD_3mm	La60Al32.5C7.5	>=2					2	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.07	rod_map_XRD_3mm	La62.5Al32.5C5	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.08	rod_map_XRD_3mm	La55Al30C15	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.09	rod_map_XRD_3mm	La57.5Al30C12.5	>=2					2	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.10	rod_map_XRD_3mm	La60Al30C10	3					3	abstract+Fig.2	10.1016/j.jnoncrysol.2014.05.002
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.11	rod_map_XRD_3mm	La62.5Al30C7.5	>=2					2	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.12	rod_map_XRD_3mm	La60Al27.5C12.5	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.13	rod_map_XRD_3mm	La62.5Al27.5C10	3					3	abstract+Fig.2	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.14	rod_map_XRD_3mm	La65Al27.5C7.5	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.15	rod_map_XRD_3mm	La60Al25C15	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.16	rod_map_XRD_3mm	La62.5Al25C12.5	>=2					2	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.17	rod_map_XRD_3mm	La65Al25C10	2					2	Fig.1+dc_in_JNCS	10.1016/j.jnoncrysol.2014.05.002
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.18	rod_map_XRD_3mm	La67.5Al25C7.5	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.19	rod_map_XRD_3mm	La65Al22.5C12.5	>=2					2	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.20	rod_map_XRD_3mm	La67.5Al22.5C10	>=2					2	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.21	rod_map_XRD_3mm	La70Al22.5C7.5	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.22	rod_map_XRD_3mm	La65Al20C15	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.23	rod_map_XRD_3mm	La67.5Al20C12.5	>=1					1	Fig.1_lower_bound	
+Zhang14LaC	LaCgr1.jpg	10.1016/j.intermet.2014.03.020	92-96	Fig.1.24	rod_map_XRD_3mm	La70Al20C10	>=1					1	Fig.1_lower_bound	

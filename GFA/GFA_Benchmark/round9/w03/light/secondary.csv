@@ -1,0 +1,4 @@
+﻿system,formula,rod_mm_as_reviewed,source,locator,primary_doi,note,exact_Dmax
+Ca-Mg-Ni,Mg85.35Ni9.09Ca5.56,1.2,https://doi.org/10.26190/unsworks/3985,"p. 62, Table 2.12, ref. 211",10.1016/j.scriptamat.2014.06.002,"Rod size verified by original Fig. 4b, one count in reserve.csv",0
+Ca-Mg-Ni,Mg86Ni9Ca5,1.1,https://doi.org/10.26190/unsworks/3985,"p. 62, Table 2.12, ref. 211",10.1016/j.scriptamat.2014.06.002,"1.1 mm mold absent from Jilani p.70, no primary rod size verified",0
+Ca-Mg-Ni,Mg86Ni8Ca6,1,https://doi.org/10.26190/unsworks/3985,"p. 62, Table 2.12, ref. 211",10.1016/j.scriptamat.2014.06.002,"Only DSC identified by formula in original Fig. 2, no primary rod size verified",0

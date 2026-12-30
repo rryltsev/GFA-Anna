@@ -1,0 +1,22 @@
+index,system_or_type,reason
+0,Cu-base,4 XRD panels in Figs. 1 and 2 do not establish five compositions. Formulae require captions.
+14,atomic packing,Combined work on ternaries and quaternaries. No numeric series established in metadata.
+19,Ce-Cu-Ga,Xu13 strict source
+24,B-Co-Nb,mask
+26,B-Co-W,strict system
+29,Al-Fe-Zr,mask
+30,Cu-Hf-Ti|Cu-Ti-Zr,mask
+31,B-Co-Ta,explicit exclusion. Publisher abstract.
+35,Al-Cu-Hf,mask
+38,Nb-Ni-Zr,mask
+42,Ag-Cu-Zr|Al-Cu-Zr|Cu-Ti-Zr|Cu-Ga-Zr,mask
+44,Ni-Pd-S,mask
+46,Al-Cu-Zr,mask or four components
+135,Al-Co-Ho,strict system
+137,Cu-Mg-Y,mask
+139,Cu-Ti-Zr,mask
+251,comparison,No single unmasked ternary protocol confirmed by metadata
+298,B-Co-Mo,mask
+299,Cu-Mg-Y,pseudo-ternary or mask
+305,Ag-Cu-Zr,mask
+340,database,secondary

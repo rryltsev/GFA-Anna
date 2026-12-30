@@ -1,0 +1,16 @@
+﻿formula,set,xB,xCo,xW,COD,groups,status
+Co23B6,extended,0.206896551724,0.793103448276,0.0,1511591,F m -3 m,nominal_match_not_T
+Co2B,core,0.333333333333,0.666666666667,0.0,1511063,I 4/m c m,nominal_match_not_T
+Co3B,core,0.25,0.75,0.0,1511066,P b n m,nominal_match_not_T
+CoB,core,0.5,0.5,0.0,1010478,P b n m,nominal_match_not_T
+W2B,core,0.333333333333,0.0,0.666666666667,1511333,I 4/m c m,nominal_match_not_T
+W2B5,core,0.714285714286,0.0,0.285714285714,1511558,R -3 m :H,nominal_match_not_T
+W2Co21B6,core,0.206896551724,0.724137931034,0.068965517241,1511587,F m -3 m,nominal_match_not_T
+W2CoB2,core,0.4,0.2,0.4,1510989,I m m m,nominal_match_not_T
+W3CoB6,core,0.6,0.1,0.3,,,no_match_in_COD_query
+W6Co7,core,0.0,0.538461538462,0.461538461538,1524837,R -3 m :H,nominal_match_not_T
+WB,core,0.5,0.0,0.5,9008954,I 41/a m d :1,nominal_match_not_T
+WB2,extended,0.666666666667,0.0,0.333333333333,1510851|1510852,P 6/m m m|P 63/m m c,nominal_match_not_T
+WB4,extended,0.8,0.0,0.2,2310108,P 63/m m c,nominal_match_not_T
+WCo3,core,0.0,0.75,0.25,1524836,P 63/m m c,nominal_match_not_T
+WCoB,core,0.333333333333,0.333333333333,0.333333333333,1511056,P n m a,nominal_match_not_T

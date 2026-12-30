@@ -1,0 +1,979 @@
+﻿track,system,series,temperature_input,method,C,pairs
+D06_proxy,Ag-Ca-Mg,D06|unverified|10.1016/j.jallcom.2011.10.097|Ag-Ca-Mg,Trg,Trg,0.0,4
+D06_proxy,Ag-Ca-Mg,D06|unverified|10.1016/j.jallcom.2011.10.097|Ag-Ca-Mg,Trg,W,0.0,4
+D06_proxy,Ag-Ca-Mg,D06|unverified|10.1016/j.jallcom.2011.10.097|Ag-Ca-Mg,Trg,negP,0.0,4
+D06_proxy,Ag-Ca-Mg,D06|unverified|10.1016/j.jallcom.2011.10.097|Ag-Ca-Mg,gamma,gamma,0.0,4
+D06_proxy,Ag-Ca-Mg,D06|unverified|10.1016/j.jallcom.2011.10.097|Ag-Ca-Mg,gamma,W,0.0,4
+D06_proxy,Ag-Ca-Mg,D06|unverified|10.1016/j.jallcom.2011.10.097|Ag-Ca-Mg,gamma,negP,0.0,4
+D06_proxy,Ag-Ca-Mg,D06|unverified|10.1016/j.jallcom.2011.10.097|Ag-Ca-Mg,DeltaTx,DeltaTx,0.25,4
+D06_proxy,Ag-Ca-Mg,D06|unverified|10.1016/j.jallcom.2011.10.097|Ag-Ca-Mg,DeltaTx,W,0.0,4
+D06_proxy,Ag-Ca-Mg,D06|unverified|10.1016/j.jallcom.2011.10.097|Ag-Ca-Mg,DeltaTx,negP,0.0,4
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,Trg,Trg,1.0,5
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,Trg,W,0.6,5
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,Trg,negP,0.8,5
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,gamma,gamma,1.0,5
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,gamma,W,0.6,5
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,gamma,negP,0.8,5
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,DeltaTx,DeltaTx,0.6,5
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,DeltaTx,W,0.6,5
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,DeltaTx,negP,0.8,5
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,Trg,Trg,0.8,15
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,Trg,W,0.16666666666666666,15
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,Trg,negP,0.6,15
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,gamma,gamma,0.9333333333333333,15
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,gamma,W,0.16666666666666666,15
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,gamma,negP,0.6,15
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,DeltaTx,DeltaTx,0.4666666666666667,15
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,DeltaTx,W,0.16666666666666666,15
+D06_proxy,Ag-Cu-Zr,D06|unverified|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,DeltaTx,negP,0.6,15
+D06_proxy,Al-Ce-Cu,D06|unverified|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,Trg,Trg,0.2,5
+D06_proxy,Al-Ce-Cu,D06|unverified|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,Trg,W,0.4,5
+D06_proxy,Al-Ce-Cu,D06|unverified|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,Trg,negP,0.4,5
+D06_proxy,Al-Ce-Cu,D06|unverified|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,gamma,gamma,0.2,5
+D06_proxy,Al-Ce-Cu,D06|unverified|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,gamma,W,0.4,5
+D06_proxy,Al-Ce-Cu,D06|unverified|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,gamma,negP,0.4,5
+D06_proxy,Al-Ce-Cu,D06|unverified|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,DeltaTx,DeltaTx,0.8,5
+D06_proxy,Al-Ce-Cu,D06|unverified|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,DeltaTx,W,0.4,5
+D06_proxy,Al-Ce-Cu,D06|unverified|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,DeltaTx,negP,0.4,5
+D06_proxy,Al-Ce-Cu,D06|unverified|10.2320/matertrans.46.1857|Al-Ce-Cu,Trg,Trg,1.0,1
+D06_proxy,Al-Ce-Cu,D06|unverified|10.2320/matertrans.46.1857|Al-Ce-Cu,Trg,W,1.0,1
+D06_proxy,Al-Ce-Cu,D06|unverified|10.2320/matertrans.46.1857|Al-Ce-Cu,Trg,negP,1.0,1
+D06_proxy,Al-Ce-Cu,D06|unverified|10.2320/matertrans.46.1857|Al-Ce-Cu,gamma,gamma,1.0,1
+D06_proxy,Al-Ce-Cu,D06|unverified|10.2320/matertrans.46.1857|Al-Ce-Cu,gamma,W,1.0,1
+D06_proxy,Al-Ce-Cu,D06|unverified|10.2320/matertrans.46.1857|Al-Ce-Cu,gamma,negP,1.0,1
+D06_proxy,Al-Ce-Cu,D06|unverified|10.2320/matertrans.46.1857|Al-Ce-Cu,DeltaTx,DeltaTx,1.0,1
+D06_proxy,Al-Ce-Cu,D06|unverified|10.2320/matertrans.46.1857|Al-Ce-Cu,DeltaTx,W,1.0,1
+D06_proxy,Al-Ce-Cu,D06|unverified|10.2320/matertrans.46.1857|Al-Ce-Cu,DeltaTx,negP,1.0,1
+D06_proxy,Al-Co-Zr,D06|unverified|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,Trg,Trg,0.36,25
+D06_proxy,Al-Co-Zr,D06|unverified|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,Trg,W,0.88,25
+D06_proxy,Al-Co-Zr,D06|unverified|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,Trg,negP,0.36,25
+D06_proxy,Al-Co-Zr,D06|unverified|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,gamma,gamma,0.36,25
+D06_proxy,Al-Co-Zr,D06|unverified|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,gamma,W,0.88,25
+D06_proxy,Al-Co-Zr,D06|unverified|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,gamma,negP,0.36,25
+D06_proxy,Al-Co-Zr,D06|unverified|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,DeltaTx,DeltaTx,0.22,25
+D06_proxy,Al-Co-Zr,D06|unverified|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,DeltaTx,W,0.88,25
+D06_proxy,Al-Co-Zr,D06|unverified|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,DeltaTx,negP,0.36,25
+D06_proxy,Al-Cu-La,D06|unverified|10.2320/matertrans.48.68|Al-Cu-La,Trg,Trg,1.0,2
+D06_proxy,Al-Cu-La,D06|unverified|10.2320/matertrans.48.68|Al-Cu-La,Trg,W,0.0,2
+D06_proxy,Al-Cu-La,D06|unverified|10.2320/matertrans.48.68|Al-Cu-La,Trg,negP,0.0,2
+D06_proxy,Al-Cu-La,D06|unverified|10.2320/matertrans.48.68|Al-Cu-La,gamma,gamma,1.0,2
+D06_proxy,Al-Cu-La,D06|unverified|10.2320/matertrans.48.68|Al-Cu-La,gamma,W,0.0,2
+D06_proxy,Al-Cu-La,D06|unverified|10.2320/matertrans.48.68|Al-Cu-La,gamma,negP,0.0,2
+D06_proxy,Al-Cu-La,D06|unverified|10.2320/matertrans.48.68|Al-Cu-La,DeltaTx,DeltaTx,1.0,2
+D06_proxy,Al-Cu-La,D06|unverified|10.2320/matertrans.48.68|Al-Cu-La,DeltaTx,W,0.0,2
+D06_proxy,Al-Cu-La,D06|unverified|10.2320/matertrans.48.68|Al-Cu-La,DeltaTx,negP,0.0,2
+D06_proxy,Al-Cu-Zr,D06|unverified|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,Trg,Trg,0.0,2
+D06_proxy,Al-Cu-Zr,D06|unverified|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,Trg,W,1.0,2
+D06_proxy,Al-Cu-Zr,D06|unverified|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,Trg,negP,0.0,2
+D06_proxy,Al-Cu-Zr,D06|unverified|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,gamma,gamma,0.0,2
+D06_proxy,Al-Cu-Zr,D06|unverified|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,gamma,W,1.0,2
+D06_proxy,Al-Cu-Zr,D06|unverified|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,gamma,negP,0.0,2
+D06_proxy,Al-Cu-Zr,D06|unverified|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,DeltaTx,DeltaTx,0.0,2
+D06_proxy,Al-Cu-Zr,D06|unverified|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,DeltaTx,W,1.0,2
+D06_proxy,Al-Cu-Zr,D06|unverified|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,DeltaTx,negP,0.0,2
+D06_proxy,Ca-Cu-Mg,D06|unverified|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,Trg,Trg,0.8620689655172413,174
+D06_proxy,Ca-Cu-Mg,D06|unverified|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,Trg,W,0.5603448275862069,174
+D06_proxy,Ca-Cu-Mg,D06|unverified|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,Trg,negP,0.5804597701149425,174
+D06_proxy,Ca-Cu-Mg,D06|unverified|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,gamma,gamma,0.8448275862068966,174
+D06_proxy,Ca-Cu-Mg,D06|unverified|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,gamma,W,0.5603448275862069,174
+D06_proxy,Ca-Cu-Mg,D06|unverified|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,gamma,negP,0.5804597701149425,174
+D06_proxy,Ca-Cu-Mg,D06|unverified|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,DeltaTx,DeltaTx,0.5977011494252874,174
+D06_proxy,Ca-Cu-Mg,D06|unverified|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,DeltaTx,W,0.5603448275862069,174
+D06_proxy,Ca-Cu-Mg,D06|unverified|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,DeltaTx,negP,0.5804597701149425,174
+D06_proxy,Ca-Mg-Zn,D06|unverified|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,Trg,Trg,0.8888888888888888,9
+D06_proxy,Ca-Mg-Zn,D06|unverified|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,Trg,W,0.7222222222222222,9
+D06_proxy,Ca-Mg-Zn,D06|unverified|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,Trg,negP,0.7777777777777778,9
+D06_proxy,Ca-Mg-Zn,D06|unverified|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,gamma,gamma,0.8888888888888888,9
+D06_proxy,Ca-Mg-Zn,D06|unverified|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,gamma,W,0.7222222222222222,9
+D06_proxy,Ca-Mg-Zn,D06|unverified|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,gamma,negP,0.7777777777777778,9
+D06_proxy,Ca-Mg-Zn,D06|unverified|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,DeltaTx,DeltaTx,0.6666666666666666,9
+D06_proxy,Ca-Mg-Zn,D06|unverified|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,DeltaTx,W,0.7222222222222222,9
+D06_proxy,Ca-Mg-Zn,D06|unverified|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,DeltaTx,negP,0.7777777777777778,9
+D06_proxy,Cu-Ga-Zr,D06|unverified|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,Trg,Trg,1.0,8
+D06_proxy,Cu-Ga-Zr,D06|unverified|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,Trg,W,0.8125,8
+D06_proxy,Cu-Ga-Zr,D06|unverified|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,Trg,negP,0.75,8
+D06_proxy,Cu-Ga-Zr,D06|unverified|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,gamma,gamma,0.875,8
+D06_proxy,Cu-Ga-Zr,D06|unverified|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,gamma,W,0.8125,8
+D06_proxy,Cu-Ga-Zr,D06|unverified|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,gamma,negP,0.75,8
+D06_proxy,Cu-Ga-Zr,D06|unverified|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,DeltaTx,DeltaTx,0.5,8
+D06_proxy,Cu-Ga-Zr,D06|unverified|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,DeltaTx,W,0.8125,8
+D06_proxy,Cu-Ga-Zr,D06|unverified|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,DeltaTx,negP,0.75,8
+D06_proxy,Cu-Hf-Ti,D06|unverified|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,Trg,Trg,1.0,1
+D06_proxy,Cu-Hf-Ti,D06|unverified|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,Trg,W,1.0,1
+D06_proxy,Cu-Hf-Ti,D06|unverified|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,Trg,negP,1.0,1
+D06_proxy,Cu-Hf-Ti,D06|unverified|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,gamma,gamma,1.0,1
+D06_proxy,Cu-Hf-Ti,D06|unverified|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,gamma,W,1.0,1
+D06_proxy,Cu-Hf-Ti,D06|unverified|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,gamma,negP,1.0,1
+D06_proxy,Cu-Hf-Ti,D06|unverified|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,DeltaTx,DeltaTx,1.0,1
+D06_proxy,Cu-Hf-Ti,D06|unverified|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,DeltaTx,W,1.0,1
+D06_proxy,Cu-Hf-Ti,D06|unverified|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,DeltaTx,negP,1.0,1
+D06_proxy,Cu-Mg-Y,D06|unverified|10.1557/jmr.2006.0294|Cu-Mg-Y,Trg,Trg,0.5555555555555556,9
+D06_proxy,Cu-Mg-Y,D06|unverified|10.1557/jmr.2006.0294|Cu-Mg-Y,Trg,W,0.9444444444444444,9
+D06_proxy,Cu-Mg-Y,D06|unverified|10.1557/jmr.2006.0294|Cu-Mg-Y,Trg,negP,1.0,9
+D06_proxy,Cu-Mg-Y,D06|unverified|10.1557/jmr.2006.0294|Cu-Mg-Y,gamma,gamma,0.7777777777777778,9
+D06_proxy,Cu-Mg-Y,D06|unverified|10.1557/jmr.2006.0294|Cu-Mg-Y,gamma,W,0.9444444444444444,9
+D06_proxy,Cu-Mg-Y,D06|unverified|10.1557/jmr.2006.0294|Cu-Mg-Y,gamma,negP,1.0,9
+D06_proxy,Cu-Mg-Y,D06|unverified|10.1557/jmr.2006.0294|Cu-Mg-Y,DeltaTx,DeltaTx,0.8333333333333334,9
+D06_proxy,Cu-Mg-Y,D06|unverified|10.1557/jmr.2006.0294|Cu-Mg-Y,DeltaTx,W,0.9444444444444444,9
+D06_proxy,Cu-Mg-Y,D06|unverified|10.1557/jmr.2006.0294|Cu-Mg-Y,DeltaTx,negP,1.0,9
+D06_proxy,La-Mg-Ni,D06|unverified|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,Trg,Trg,0.3333333333333333,24
+D06_proxy,La-Mg-Ni,D06|unverified|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,Trg,W,0.7708333333333334,24
+D06_proxy,La-Mg-Ni,D06|unverified|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,Trg,negP,0.7916666666666666,24
+D06_proxy,La-Mg-Ni,D06|unverified|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,gamma,gamma,0.6666666666666666,24
+D06_proxy,La-Mg-Ni,D06|unverified|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,gamma,W,0.7708333333333334,24
+D06_proxy,La-Mg-Ni,D06|unverified|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,gamma,negP,0.7916666666666666,24
+D06_proxy,La-Mg-Ni,D06|unverified|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,DeltaTx,DeltaTx,0.6875,24
+D06_proxy,La-Mg-Ni,D06|unverified|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,DeltaTx,W,0.7708333333333334,24
+D06_proxy,La-Mg-Ni,D06|unverified|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,DeltaTx,negP,0.7916666666666666,24
+D06_proxy,Mg-Nd-Ni,D06|unverified|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,Trg,Trg,1.0,1
+D06_proxy,Mg-Nd-Ni,D06|unverified|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,Trg,W,1.0,1
+D06_proxy,Mg-Nd-Ni,D06|unverified|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,Trg,negP,1.0,1
+D06_proxy,Mg-Nd-Ni,D06|unverified|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,gamma,gamma,1.0,1
+D06_proxy,Mg-Nd-Ni,D06|unverified|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,gamma,W,1.0,1
+D06_proxy,Mg-Nd-Ni,D06|unverified|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,gamma,negP,1.0,1
+D06_proxy,Mg-Nd-Ni,D06|unverified|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,DeltaTx,DeltaTx,1.0,1
+D06_proxy,Mg-Nd-Ni,D06|unverified|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,DeltaTx,W,1.0,1
+D06_proxy,Mg-Nd-Ni,D06|unverified|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,DeltaTx,negP,1.0,1
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,Trg,Trg,0.8888888888888888,9
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,Trg,W,0.1111111111111111,9
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,Trg,negP,0.1111111111111111,9
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,gamma,gamma,0.4444444444444444,9
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,gamma,W,0.1111111111111111,9
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,gamma,negP,0.1111111111111111,9
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,DeltaTx,DeltaTx,0.2777777777777778,9
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,DeltaTx,W,0.1111111111111111,9
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,DeltaTx,negP,0.1111111111111111,9
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,Trg,Trg,0.35714285714285715,14
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,Trg,W,0.7142857142857143,14
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,Trg,negP,0.2857142857142857,14
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,gamma,gamma,0.14285714285714285,14
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,gamma,W,0.7142857142857143,14
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,gamma,negP,0.2857142857142857,14
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,DeltaTx,DeltaTx,0.35714285714285715,14
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,DeltaTx,W,0.7142857142857143,14
+D06_proxy,Nb-Ni-Zr,D06|unverified|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,DeltaTx,negP,0.2857142857142857,14
+D06_proxy,Ni-Pd-S,D06|unverified|10.1016/j.actamat.2018.07.039|Ni-Pd-S,Trg,Trg,0.4,5
+D06_proxy,Ni-Pd-S,D06|unverified|10.1016/j.actamat.2018.07.039|Ni-Pd-S,gamma,gamma,0.6,5
+D06_proxy,Ni-Pd-S,D06|unverified|10.1016/j.actamat.2018.07.039|Ni-Pd-S,DeltaTx,DeltaTx,0.8,5
+D07_proxy,Ag-Cu-Zr,D07|unverified|[3]|Ag-Cu-Zr,Trg,Trg,0.6666666666666666,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[3]|Ag-Cu-Zr,Trg,W,0.0,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[3]|Ag-Cu-Zr,Trg,negP,0.7777777777777778,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[3]|Ag-Cu-Zr,gamma,gamma,0.8888888888888888,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[3]|Ag-Cu-Zr,gamma,W,0.0,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[3]|Ag-Cu-Zr,gamma,negP,0.7777777777777778,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[3]|Ag-Cu-Zr,DeltaTx,DeltaTx,0.7777777777777778,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[3]|Ag-Cu-Zr,DeltaTx,W,0.0,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[3]|Ag-Cu-Zr,DeltaTx,negP,0.7777777777777778,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[7]|Ag-Cu-Zr,Trg,Trg,1.0,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[7]|Ag-Cu-Zr,Trg,W,0.5555555555555556,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[7]|Ag-Cu-Zr,Trg,negP,0.8888888888888888,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[7]|Ag-Cu-Zr,gamma,gamma,0.8888888888888888,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[7]|Ag-Cu-Zr,gamma,W,0.5555555555555556,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[7]|Ag-Cu-Zr,gamma,negP,0.8888888888888888,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[7]|Ag-Cu-Zr,DeltaTx,DeltaTx,0.6666666666666666,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[7]|Ag-Cu-Zr,DeltaTx,W,0.5555555555555556,9
+D07_proxy,Ag-Cu-Zr,D07|unverified|[7]|Ag-Cu-Zr,DeltaTx,negP,0.8888888888888888,9
+D07_proxy,Al-Ce-Cu,D07|unverified|[10]|Al-Ce-Cu,Trg,Trg,0.2,5
+D07_proxy,Al-Ce-Cu,D07|unverified|[10]|Al-Ce-Cu,Trg,W,0.4,5
+D07_proxy,Al-Ce-Cu,D07|unverified|[10]|Al-Ce-Cu,Trg,negP,0.4,5
+D07_proxy,Al-Ce-Cu,D07|unverified|[10]|Al-Ce-Cu,gamma,gamma,0.2,5
+D07_proxy,Al-Ce-Cu,D07|unverified|[10]|Al-Ce-Cu,gamma,W,0.4,5
+D07_proxy,Al-Ce-Cu,D07|unverified|[10]|Al-Ce-Cu,gamma,negP,0.4,5
+D07_proxy,Al-Ce-Cu,D07|unverified|[10]|Al-Ce-Cu,DeltaTx,DeltaTx,0.8,5
+D07_proxy,Al-Ce-Cu,D07|unverified|[10]|Al-Ce-Cu,DeltaTx,W,0.4,5
+D07_proxy,Al-Ce-Cu,D07|unverified|[10]|Al-Ce-Cu,DeltaTx,negP,0.4,5
+D07_proxy,Al-Co-Zr,D07|unverified|[35]|Al-Co-Zr,Trg,Trg,0.0,14
+D07_proxy,Al-Co-Zr,D07|unverified|[35]|Al-Co-Zr,Trg,W,1.0,14
+D07_proxy,Al-Co-Zr,D07|unverified|[35]|Al-Co-Zr,Trg,negP,0.0,14
+D07_proxy,Al-Co-Zr,D07|unverified|[35]|Al-Co-Zr,gamma,gamma,0.0,14
+D07_proxy,Al-Co-Zr,D07|unverified|[35]|Al-Co-Zr,gamma,W,1.0,14
+D07_proxy,Al-Co-Zr,D07|unverified|[35]|Al-Co-Zr,gamma,negP,0.0,14
+D07_proxy,Al-Co-Zr,D07|unverified|[35]|Al-Co-Zr,DeltaTx,DeltaTx,0.25,14
+D07_proxy,Al-Co-Zr,D07|unverified|[35]|Al-Co-Zr,DeltaTx,W,1.0,14
+D07_proxy,Al-Co-Zr,D07|unverified|[35]|Al-Co-Zr,DeltaTx,negP,0.0,14
+D07_proxy,Al-Cu-Hf,D07|unverified|[9]|Al-Cu-Hf,Trg,Trg,0.0,1
+D07_proxy,Al-Cu-Hf,D07|unverified|[9]|Al-Cu-Hf,Trg,W,0.0,1
+D07_proxy,Al-Cu-Hf,D07|unverified|[9]|Al-Cu-Hf,Trg,negP,1.0,1
+D07_proxy,Al-Cu-Hf,D07|unverified|[9]|Al-Cu-Hf,gamma,gamma,0.0,1
+D07_proxy,Al-Cu-Hf,D07|unverified|[9]|Al-Cu-Hf,gamma,W,0.0,1
+D07_proxy,Al-Cu-Hf,D07|unverified|[9]|Al-Cu-Hf,gamma,negP,1.0,1
+D07_proxy,Al-Cu-Hf,D07|unverified|[9]|Al-Cu-Hf,DeltaTx,DeltaTx,1.0,1
+D07_proxy,Al-Cu-Hf,D07|unverified|[9]|Al-Cu-Hf,DeltaTx,W,0.0,1
+D07_proxy,Al-Cu-Hf,D07|unverified|[9]|Al-Cu-Hf,DeltaTx,negP,1.0,1
+D07_proxy,Al-Cu-La,D07|unverified|[3]|Al-Cu-La,Trg,Trg,1.0,1
+D07_proxy,Al-Cu-La,D07|unverified|[3]|Al-Cu-La,Trg,W,1.0,1
+D07_proxy,Al-Cu-La,D07|unverified|[3]|Al-Cu-La,Trg,negP,1.0,1
+D07_proxy,Al-Cu-La,D07|unverified|[3]|Al-Cu-La,gamma,gamma,0.0,1
+D07_proxy,Al-Cu-La,D07|unverified|[3]|Al-Cu-La,gamma,W,1.0,1
+D07_proxy,Al-Cu-La,D07|unverified|[3]|Al-Cu-La,gamma,negP,1.0,1
+D07_proxy,Al-Cu-La,D07|unverified|[3]|Al-Cu-La,DeltaTx,DeltaTx,0.0,1
+D07_proxy,Al-Cu-La,D07|unverified|[3]|Al-Cu-La,DeltaTx,W,1.0,1
+D07_proxy,Al-Cu-La,D07|unverified|[3]|Al-Cu-La,DeltaTx,negP,1.0,1
+D07_proxy,Al-Cu-Zr,D07|unverified|[3]|Al-Cu-Zr,Trg,Trg,0.0,1
+D07_proxy,Al-Cu-Zr,D07|unverified|[3]|Al-Cu-Zr,Trg,W,0.0,1
+D07_proxy,Al-Cu-Zr,D07|unverified|[3]|Al-Cu-Zr,Trg,negP,0.0,1
+D07_proxy,Al-Cu-Zr,D07|unverified|[3]|Al-Cu-Zr,gamma,gamma,0.0,1
+D07_proxy,Al-Cu-Zr,D07|unverified|[3]|Al-Cu-Zr,gamma,W,0.0,1
+D07_proxy,Al-Cu-Zr,D07|unverified|[3]|Al-Cu-Zr,gamma,negP,0.0,1
+D07_proxy,Al-Cu-Zr,D07|unverified|[3]|Al-Cu-Zr,DeltaTx,DeltaTx,0.0,1
+D07_proxy,Al-Cu-Zr,D07|unverified|[3]|Al-Cu-Zr,DeltaTx,W,0.0,1
+D07_proxy,Al-Cu-Zr,D07|unverified|[3]|Al-Cu-Zr,DeltaTx,negP,0.0,1
+D07_proxy,Al-Ni-Zr,D07|unverified|[15]|Al-Ni-Zr,Trg,Trg,1.0,1
+D07_proxy,Al-Ni-Zr,D07|unverified|[15]|Al-Ni-Zr,Trg,W,1.0,1
+D07_proxy,Al-Ni-Zr,D07|unverified|[15]|Al-Ni-Zr,Trg,negP,1.0,1
+D07_proxy,Al-Ni-Zr,D07|unverified|[15]|Al-Ni-Zr,gamma,gamma,1.0,1
+D07_proxy,Al-Ni-Zr,D07|unverified|[15]|Al-Ni-Zr,gamma,W,1.0,1
+D07_proxy,Al-Ni-Zr,D07|unverified|[15]|Al-Ni-Zr,gamma,negP,1.0,1
+D07_proxy,Al-Ni-Zr,D07|unverified|[15]|Al-Ni-Zr,DeltaTx,DeltaTx,1.0,1
+D07_proxy,Al-Ni-Zr,D07|unverified|[15]|Al-Ni-Zr,DeltaTx,W,1.0,1
+D07_proxy,Al-Ni-Zr,D07|unverified|[15]|Al-Ni-Zr,DeltaTx,negP,1.0,1
+D07_proxy,Ca-Cu-Mg,D07|unverified|[19]|Ca-Cu-Mg,Trg,Trg,0.8581560283687943,141
+D07_proxy,Ca-Cu-Mg,D07|unverified|[19]|Ca-Cu-Mg,Trg,W,0.5460992907801419,141
+D07_proxy,Ca-Cu-Mg,D07|unverified|[19]|Ca-Cu-Mg,Trg,negP,0.5319148936170213,141
+D07_proxy,Ca-Cu-Mg,D07|unverified|[19]|Ca-Cu-Mg,gamma,gamma,0.8297872340425532,141
+D07_proxy,Ca-Cu-Mg,D07|unverified|[19]|Ca-Cu-Mg,gamma,W,0.5460992907801419,141
+D07_proxy,Ca-Cu-Mg,D07|unverified|[19]|Ca-Cu-Mg,gamma,negP,0.5319148936170213,141
+D07_proxy,Ca-Cu-Mg,D07|unverified|[19]|Ca-Cu-Mg,DeltaTx,DeltaTx,0.5851063829787234,141
+D07_proxy,Ca-Cu-Mg,D07|unverified|[19]|Ca-Cu-Mg,DeltaTx,W,0.5460992907801419,141
+D07_proxy,Ca-Cu-Mg,D07|unverified|[19]|Ca-Cu-Mg,DeltaTx,negP,0.5319148936170213,141
+D07_proxy,Ce-Cu-Ga,D07|unverified|[29]|Ce-Cu-Ga,Trg,Trg,0.375,8
+D07_proxy,Ce-Cu-Ga,D07|unverified|[29]|Ce-Cu-Ga,Trg,W,0.5625,8
+D07_proxy,Ce-Cu-Ga,D07|unverified|[29]|Ce-Cu-Ga,Trg,negP,0.375,8
+D07_proxy,Ce-Cu-Ga,D07|unverified|[29]|Ce-Cu-Ga,gamma,gamma,0.75,8
+D07_proxy,Ce-Cu-Ga,D07|unverified|[29]|Ce-Cu-Ga,gamma,W,0.5625,8
+D07_proxy,Ce-Cu-Ga,D07|unverified|[29]|Ce-Cu-Ga,gamma,negP,0.375,8
+D07_proxy,Ce-Cu-Ga,D07|unverified|[29]|Ce-Cu-Ga,DeltaTx,DeltaTx,1.0,8
+D07_proxy,Ce-Cu-Ga,D07|unverified|[29]|Ce-Cu-Ga,DeltaTx,W,0.5625,8
+D07_proxy,Ce-Cu-Ga,D07|unverified|[29]|Ce-Cu-Ga,DeltaTx,negP,0.375,8
+D07_proxy,Cu-Gd-Mg,D07|unverified|[3]|Cu-Gd-Mg,Trg,Trg,1.0,34
+D07_proxy,Cu-Gd-Mg,D07|unverified|[3]|Cu-Gd-Mg,Trg,W,0.5735294117647058,34
+D07_proxy,Cu-Gd-Mg,D07|unverified|[3]|Cu-Gd-Mg,Trg,negP,0.6470588235294118,34
+D07_proxy,Cu-Gd-Mg,D07|unverified|[3]|Cu-Gd-Mg,gamma,gamma,0.9411764705882353,34
+D07_proxy,Cu-Gd-Mg,D07|unverified|[3]|Cu-Gd-Mg,gamma,W,0.5735294117647058,34
+D07_proxy,Cu-Gd-Mg,D07|unverified|[3]|Cu-Gd-Mg,gamma,negP,0.6470588235294118,34
+D07_proxy,Cu-Gd-Mg,D07|unverified|[3]|Cu-Gd-Mg,DeltaTx,DeltaTx,0.6470588235294118,34
+D07_proxy,Cu-Gd-Mg,D07|unverified|[3]|Cu-Gd-Mg,DeltaTx,W,0.5735294117647058,34
+D07_proxy,Cu-Gd-Mg,D07|unverified|[3]|Cu-Gd-Mg,DeltaTx,negP,0.6470588235294118,34
+D07_proxy,Cu-Hf-Ti,D07|unverified|[3]|Cu-Hf-Ti,Trg,Trg,1.0,1
+D07_proxy,Cu-Hf-Ti,D07|unverified|[3]|Cu-Hf-Ti,Trg,W,1.0,1
+D07_proxy,Cu-Hf-Ti,D07|unverified|[3]|Cu-Hf-Ti,Trg,negP,1.0,1
+D07_proxy,Cu-Hf-Ti,D07|unverified|[3]|Cu-Hf-Ti,gamma,gamma,1.0,1
+D07_proxy,Cu-Hf-Ti,D07|unverified|[3]|Cu-Hf-Ti,gamma,W,1.0,1
+D07_proxy,Cu-Hf-Ti,D07|unverified|[3]|Cu-Hf-Ti,gamma,negP,1.0,1
+D07_proxy,Cu-Hf-Ti,D07|unverified|[3]|Cu-Hf-Ti,DeltaTx,DeltaTx,1.0,1
+D07_proxy,Cu-Hf-Ti,D07|unverified|[3]|Cu-Hf-Ti,DeltaTx,W,1.0,1
+D07_proxy,Cu-Hf-Ti,D07|unverified|[3]|Cu-Hf-Ti,DeltaTx,negP,1.0,1
+D07_proxy,Cu-Mg-Y,D07|unverified|[3]|Cu-Mg-Y,Trg,Trg,1.0,1
+D07_proxy,Cu-Mg-Y,D07|unverified|[3]|Cu-Mg-Y,Trg,W,1.0,1
+D07_proxy,Cu-Mg-Y,D07|unverified|[3]|Cu-Mg-Y,Trg,negP,1.0,1
+D07_proxy,Cu-Mg-Y,D07|unverified|[3]|Cu-Mg-Y,gamma,gamma,1.0,1
+D07_proxy,Cu-Mg-Y,D07|unverified|[3]|Cu-Mg-Y,gamma,W,1.0,1
+D07_proxy,Cu-Mg-Y,D07|unverified|[3]|Cu-Mg-Y,gamma,negP,1.0,1
+D07_proxy,Cu-Mg-Y,D07|unverified|[3]|Cu-Mg-Y,DeltaTx,DeltaTx,1.0,1
+D07_proxy,Cu-Mg-Y,D07|unverified|[3]|Cu-Mg-Y,DeltaTx,W,1.0,1
+D07_proxy,Cu-Mg-Y,D07|unverified|[3]|Cu-Mg-Y,DeltaTx,negP,1.0,1
+D07_proxy,Cu-Pd-Si,D07|unverified|[3]|Cu-Pd-Si,Trg,Trg,0.0,3
+D07_proxy,Cu-Pd-Si,D07|unverified|[3]|Cu-Pd-Si,Trg,W,0.6666666666666666,3
+D07_proxy,Cu-Pd-Si,D07|unverified|[3]|Cu-Pd-Si,Trg,negP,1.0,3
+D07_proxy,Cu-Pd-Si,D07|unverified|[3]|Cu-Pd-Si,gamma,gamma,0.0,3
+D07_proxy,Cu-Pd-Si,D07|unverified|[3]|Cu-Pd-Si,gamma,W,0.6666666666666666,3
+D07_proxy,Cu-Pd-Si,D07|unverified|[3]|Cu-Pd-Si,gamma,negP,1.0,3
+D07_proxy,Cu-Pd-Si,D07|unverified|[3]|Cu-Pd-Si,DeltaTx,DeltaTx,0.3333333333333333,3
+D07_proxy,Cu-Pd-Si,D07|unverified|[3]|Cu-Pd-Si,DeltaTx,W,0.6666666666666666,3
+D07_proxy,Cu-Pd-Si,D07|unverified|[3]|Cu-Pd-Si,DeltaTx,negP,1.0,3
+D07_proxy,La-Mg-Ni,D07|unverified|[19]|La-Mg-Ni,Trg,Trg,0.6,5
+D07_proxy,La-Mg-Ni,D07|unverified|[19]|La-Mg-Ni,Trg,W,0.4,5
+D07_proxy,La-Mg-Ni,D07|unverified|[19]|La-Mg-Ni,Trg,negP,0.4,5
+D07_proxy,La-Mg-Ni,D07|unverified|[19]|La-Mg-Ni,gamma,gamma,0.4,5
+D07_proxy,La-Mg-Ni,D07|unverified|[19]|La-Mg-Ni,gamma,W,0.4,5
+D07_proxy,La-Mg-Ni,D07|unverified|[19]|La-Mg-Ni,gamma,negP,0.4,5
+D07_proxy,La-Mg-Ni,D07|unverified|[19]|La-Mg-Ni,DeltaTx,DeltaTx,0.4,5
+D07_proxy,La-Mg-Ni,D07|unverified|[19]|La-Mg-Ni,DeltaTx,W,0.4,5
+D07_proxy,La-Mg-Ni,D07|unverified|[19]|La-Mg-Ni,DeltaTx,negP,0.4,5
+D07_proxy,Mg-Nd-Ni,D07|unverified|[3]|Mg-Nd-Ni,Trg,Trg,1.0,6
+D07_proxy,Mg-Nd-Ni,D07|unverified|[3]|Mg-Nd-Ni,Trg,W,0.8333333333333334,6
+D07_proxy,Mg-Nd-Ni,D07|unverified|[3]|Mg-Nd-Ni,Trg,negP,0.8333333333333334,6
+D07_proxy,Mg-Nd-Ni,D07|unverified|[3]|Mg-Nd-Ni,gamma,gamma,1.0,6
+D07_proxy,Mg-Nd-Ni,D07|unverified|[3]|Mg-Nd-Ni,gamma,W,0.8333333333333334,6
+D07_proxy,Mg-Nd-Ni,D07|unverified|[3]|Mg-Nd-Ni,gamma,negP,0.8333333333333334,6
+D07_proxy,Mg-Nd-Ni,D07|unverified|[3]|Mg-Nd-Ni,DeltaTx,DeltaTx,0.8333333333333334,6
+D07_proxy,Mg-Nd-Ni,D07|unverified|[3]|Mg-Nd-Ni,DeltaTx,W,0.8333333333333334,6
+D07_proxy,Mg-Nd-Ni,D07|unverified|[3]|Mg-Nd-Ni,DeltaTx,negP,0.8333333333333334,6
+D07_proxy,Nb-Ni-Zr,D07|unverified|[3]|Nb-Ni-Zr,Trg,Trg,0.8,5
+D07_proxy,Nb-Ni-Zr,D07|unverified|[3]|Nb-Ni-Zr,Trg,W,0.2,5
+D07_proxy,Nb-Ni-Zr,D07|unverified|[3]|Nb-Ni-Zr,Trg,negP,0.2,5
+D07_proxy,Nb-Ni-Zr,D07|unverified|[3]|Nb-Ni-Zr,gamma,gamma,0.2,5
+D07_proxy,Nb-Ni-Zr,D07|unverified|[3]|Nb-Ni-Zr,gamma,W,0.2,5
+D07_proxy,Nb-Ni-Zr,D07|unverified|[3]|Nb-Ni-Zr,gamma,negP,0.2,5
+D07_proxy,Nb-Ni-Zr,D07|unverified|[3]|Nb-Ni-Zr,DeltaTx,DeltaTx,0.2,5
+D07_proxy,Nb-Ni-Zr,D07|unverified|[3]|Nb-Ni-Zr,DeltaTx,W,0.2,5
+D07_proxy,Nb-Ni-Zr,D07|unverified|[3]|Nb-Ni-Zr,DeltaTx,negP,0.2,5
+D08_proxy,Ag-Ca-Mg,D08|unverified||Ag-Ca-Mg,Trg,Trg,0.6666666666666666,21
+D08_proxy,Ag-Ca-Mg,D08|unverified||Ag-Ca-Mg,Trg,W,0.38095238095238093,21
+D08_proxy,Ag-Ca-Mg,D08|unverified||Ag-Ca-Mg,Trg,negP,0.3333333333333333,21
+D08_proxy,Ag-Ca-Mg,D08|unverified||Ag-Ca-Mg,gamma,gamma,0.6666666666666666,21
+D08_proxy,Ag-Ca-Mg,D08|unverified||Ag-Ca-Mg,gamma,W,0.38095238095238093,21
+D08_proxy,Ag-Ca-Mg,D08|unverified||Ag-Ca-Mg,gamma,negP,0.3333333333333333,21
+D08_proxy,Ag-Ca-Mg,D08|unverified||Ag-Ca-Mg,DeltaTx,DeltaTx,0.5476190476190477,21
+D08_proxy,Ag-Ca-Mg,D08|unverified||Ag-Ca-Mg,DeltaTx,W,0.38095238095238093,21
+D08_proxy,Ag-Ca-Mg,D08|unverified||Ag-Ca-Mg,DeltaTx,negP,0.3333333333333333,21
+D08_proxy,Ag-Cu-Zr,D08|unverified||Ag-Cu-Zr,Trg,Trg,0.7959183673469388,49
+D08_proxy,Ag-Cu-Zr,D08|unverified||Ag-Cu-Zr,Trg,W,0.3979591836734694,49
+D08_proxy,Ag-Cu-Zr,D08|unverified||Ag-Cu-Zr,Trg,negP,0.5510204081632653,49
+D08_proxy,Ag-Cu-Zr,D08|unverified||Ag-Cu-Zr,gamma,gamma,0.8367346938775511,49
+D08_proxy,Ag-Cu-Zr,D08|unverified||Ag-Cu-Zr,gamma,W,0.3979591836734694,49
+D08_proxy,Ag-Cu-Zr,D08|unverified||Ag-Cu-Zr,gamma,negP,0.5510204081632653,49
+D08_proxy,Ag-Cu-Zr,D08|unverified||Ag-Cu-Zr,DeltaTx,DeltaTx,0.4897959183673469,49
+D08_proxy,Ag-Cu-Zr,D08|unverified||Ag-Cu-Zr,DeltaTx,W,0.3979591836734694,49
+D08_proxy,Ag-Cu-Zr,D08|unverified||Ag-Cu-Zr,DeltaTx,negP,0.5510204081632653,49
+D08_proxy,Al-Ce-Cu,D08|unverified||Al-Ce-Cu,Trg,Trg,0.42857142857142855,7
+D08_proxy,Al-Ce-Cu,D08|unverified||Al-Ce-Cu,Trg,W,0.42857142857142855,7
+D08_proxy,Al-Ce-Cu,D08|unverified||Al-Ce-Cu,Trg,negP,0.42857142857142855,7
+D08_proxy,Al-Ce-Cu,D08|unverified||Al-Ce-Cu,gamma,gamma,0.2857142857142857,7
+D08_proxy,Al-Ce-Cu,D08|unverified||Al-Ce-Cu,gamma,W,0.42857142857142855,7
+D08_proxy,Al-Ce-Cu,D08|unverified||Al-Ce-Cu,gamma,negP,0.42857142857142855,7
+D08_proxy,Al-Ce-Cu,D08|unverified||Al-Ce-Cu,DeltaTx,DeltaTx,0.7142857142857143,7
+D08_proxy,Al-Ce-Cu,D08|unverified||Al-Ce-Cu,DeltaTx,W,0.42857142857142855,7
+D08_proxy,Al-Ce-Cu,D08|unverified||Al-Ce-Cu,DeltaTx,negP,0.42857142857142855,7
+D08_proxy,Al-Co-Gd,D08|unverified||Al-Co-Gd,Trg,Trg,0.0,1
+D08_proxy,Al-Co-Gd,D08|unverified||Al-Co-Gd,Trg,W,0.0,1
+D08_proxy,Al-Co-Gd,D08|unverified||Al-Co-Gd,Trg,negP,0.0,1
+D08_proxy,Al-Co-Gd,D08|unverified||Al-Co-Gd,gamma,gamma,0.0,1
+D08_proxy,Al-Co-Gd,D08|unverified||Al-Co-Gd,gamma,W,0.0,1
+D08_proxy,Al-Co-Gd,D08|unverified||Al-Co-Gd,gamma,negP,0.0,1
+D08_proxy,Al-Co-Gd,D08|unverified||Al-Co-Gd,DeltaTx,DeltaTx,0.0,1
+D08_proxy,Al-Co-Gd,D08|unverified||Al-Co-Gd,DeltaTx,W,0.0,1
+D08_proxy,Al-Co-Gd,D08|unverified||Al-Co-Gd,DeltaTx,negP,0.0,1
+D08_proxy,Al-Co-Y,D08|unverified||Al-Co-Y,Trg,Trg,1.0,1
+D08_proxy,Al-Co-Y,D08|unverified||Al-Co-Y,Trg,W,0.5,1
+D08_proxy,Al-Co-Y,D08|unverified||Al-Co-Y,Trg,negP,1.0,1
+D08_proxy,Al-Co-Y,D08|unverified||Al-Co-Y,gamma,gamma,1.0,1
+D08_proxy,Al-Co-Y,D08|unverified||Al-Co-Y,gamma,W,0.5,1
+D08_proxy,Al-Co-Y,D08|unverified||Al-Co-Y,gamma,negP,1.0,1
+D08_proxy,Al-Co-Y,D08|unverified||Al-Co-Y,DeltaTx,DeltaTx,1.0,1
+D08_proxy,Al-Co-Y,D08|unverified||Al-Co-Y,DeltaTx,W,0.5,1
+D08_proxy,Al-Co-Y,D08|unverified||Al-Co-Y,DeltaTx,negP,1.0,1
+D08_proxy,Al-Cu-Hf,D08|unverified||Al-Cu-Hf,Trg,Trg,0.0,1
+D08_proxy,Al-Cu-Hf,D08|unverified||Al-Cu-Hf,Trg,W,1.0,1
+D08_proxy,Al-Cu-Hf,D08|unverified||Al-Cu-Hf,Trg,negP,1.0,1
+D08_proxy,Al-Cu-Hf,D08|unverified||Al-Cu-Hf,gamma,gamma,1.0,1
+D08_proxy,Al-Cu-Hf,D08|unverified||Al-Cu-Hf,gamma,W,1.0,1
+D08_proxy,Al-Cu-Hf,D08|unverified||Al-Cu-Hf,gamma,negP,1.0,1
+D08_proxy,Al-Cu-Hf,D08|unverified||Al-Cu-Hf,DeltaTx,DeltaTx,1.0,1
+D08_proxy,Al-Cu-Hf,D08|unverified||Al-Cu-Hf,DeltaTx,W,1.0,1
+D08_proxy,Al-Cu-Hf,D08|unverified||Al-Cu-Hf,DeltaTx,negP,1.0,1
+D08_proxy,Al-Cu-La,D08|unverified||Al-Cu-La,Trg,Trg,0.6666666666666666,3
+D08_proxy,Al-Cu-La,D08|unverified||Al-Cu-La,Trg,W,0.6666666666666666,3
+D08_proxy,Al-Cu-La,D08|unverified||Al-Cu-La,Trg,negP,0.6666666666666666,3
+D08_proxy,Al-Cu-La,D08|unverified||Al-Cu-La,gamma,gamma,0.3333333333333333,3
+D08_proxy,Al-Cu-La,D08|unverified||Al-Cu-La,gamma,W,0.6666666666666666,3
+D08_proxy,Al-Cu-La,D08|unverified||Al-Cu-La,gamma,negP,0.6666666666666666,3
+D08_proxy,Al-Cu-La,D08|unverified||Al-Cu-La,DeltaTx,DeltaTx,0.3333333333333333,3
+D08_proxy,Al-Cu-La,D08|unverified||Al-Cu-La,DeltaTx,W,0.6666666666666666,3
+D08_proxy,Al-Cu-La,D08|unverified||Al-Cu-La,DeltaTx,negP,0.6666666666666666,3
+D08_proxy,Al-Cu-Zr,D08|unverified||Al-Cu-Zr,Trg,Trg,0.0,3
+D08_proxy,Al-Cu-Zr,D08|unverified||Al-Cu-Zr,Trg,W,0.6666666666666666,3
+D08_proxy,Al-Cu-Zr,D08|unverified||Al-Cu-Zr,Trg,negP,0.0,3
+D08_proxy,Al-Cu-Zr,D08|unverified||Al-Cu-Zr,gamma,gamma,0.3333333333333333,3
+D08_proxy,Al-Cu-Zr,D08|unverified||Al-Cu-Zr,gamma,W,0.6666666666666666,3
+D08_proxy,Al-Cu-Zr,D08|unverified||Al-Cu-Zr,gamma,negP,0.0,3
+D08_proxy,Al-Cu-Zr,D08|unverified||Al-Cu-Zr,DeltaTx,DeltaTx,0.3333333333333333,3
+D08_proxy,Al-Cu-Zr,D08|unverified||Al-Cu-Zr,DeltaTx,W,0.6666666666666666,3
+D08_proxy,Al-Cu-Zr,D08|unverified||Al-Cu-Zr,DeltaTx,negP,0.0,3
+D08_proxy,Al-Gd-Ni,D08|unverified||Al-Gd-Ni,Trg,Trg,0.0,1
+D08_proxy,Al-Gd-Ni,D08|unverified||Al-Gd-Ni,Trg,W,0.0,1
+D08_proxy,Al-Gd-Ni,D08|unverified||Al-Gd-Ni,Trg,negP,0.0,1
+D08_proxy,Al-Gd-Ni,D08|unverified||Al-Gd-Ni,gamma,gamma,0.0,1
+D08_proxy,Al-Gd-Ni,D08|unverified||Al-Gd-Ni,gamma,W,0.0,1
+D08_proxy,Al-Gd-Ni,D08|unverified||Al-Gd-Ni,gamma,negP,0.0,1
+D08_proxy,Al-Gd-Ni,D08|unverified||Al-Gd-Ni,DeltaTx,DeltaTx,0.0,1
+D08_proxy,Al-Gd-Ni,D08|unverified||Al-Gd-Ni,DeltaTx,W,0.0,1
+D08_proxy,Al-Gd-Ni,D08|unverified||Al-Gd-Ni,DeltaTx,negP,0.0,1
+D08_proxy,Ca-Cu-Mg,D08|unverified||Ca-Cu-Mg,Trg,Trg,0.6781970649895178,954
+D08_proxy,Ca-Cu-Mg,D08|unverified||Ca-Cu-Mg,Trg,W,0.5429769392033543,954
+D08_proxy,Ca-Cu-Mg,D08|unverified||Ca-Cu-Mg,Trg,negP,0.5618448637316562,954
+D08_proxy,Ca-Cu-Mg,D08|unverified||Ca-Cu-Mg,gamma,gamma,0.6761006289308176,954
+D08_proxy,Ca-Cu-Mg,D08|unverified||Ca-Cu-Mg,gamma,W,0.5429769392033543,954
+D08_proxy,Ca-Cu-Mg,D08|unverified||Ca-Cu-Mg,gamma,negP,0.5618448637316562,954
+D08_proxy,Ca-Cu-Mg,D08|unverified||Ca-Cu-Mg,DeltaTx,DeltaTx,0.6457023060796646,954
+D08_proxy,Ca-Cu-Mg,D08|unverified||Ca-Cu-Mg,DeltaTx,W,0.5429769392033543,954
+D08_proxy,Ca-Cu-Mg,D08|unverified||Ca-Cu-Mg,DeltaTx,negP,0.5618448637316562,954
+D08_proxy,Ca-Mg-Zn,D08|unverified||Ca-Mg-Zn,Trg,Trg,0.7623762376237624,101
+D08_proxy,Ca-Mg-Zn,D08|unverified||Ca-Mg-Zn,Trg,W,0.5247524752475248,101
+D08_proxy,Ca-Mg-Zn,D08|unverified||Ca-Mg-Zn,Trg,negP,0.48514851485148514,101
+D08_proxy,Ca-Mg-Zn,D08|unverified||Ca-Mg-Zn,gamma,gamma,0.801980198019802,101
+D08_proxy,Ca-Mg-Zn,D08|unverified||Ca-Mg-Zn,gamma,W,0.5247524752475248,101
+D08_proxy,Ca-Mg-Zn,D08|unverified||Ca-Mg-Zn,gamma,negP,0.48514851485148514,101
+D08_proxy,Ca-Mg-Zn,D08|unverified||Ca-Mg-Zn,DeltaTx,DeltaTx,0.7673267326732673,101
+D08_proxy,Ca-Mg-Zn,D08|unverified||Ca-Mg-Zn,DeltaTx,W,0.5247524752475248,101
+D08_proxy,Ca-Mg-Zn,D08|unverified||Ca-Mg-Zn,DeltaTx,negP,0.48514851485148514,101
+D08_proxy,Cu-Ga-Zr,D08|unverified||Cu-Ga-Zr,Trg,Trg,1.0,8
+D08_proxy,Cu-Ga-Zr,D08|unverified||Cu-Ga-Zr,Trg,W,0.8125,8
+D08_proxy,Cu-Ga-Zr,D08|unverified||Cu-Ga-Zr,Trg,negP,0.75,8
+D08_proxy,Cu-Ga-Zr,D08|unverified||Cu-Ga-Zr,gamma,gamma,0.875,8
+D08_proxy,Cu-Ga-Zr,D08|unverified||Cu-Ga-Zr,gamma,W,0.8125,8
+D08_proxy,Cu-Ga-Zr,D08|unverified||Cu-Ga-Zr,gamma,negP,0.75,8
+D08_proxy,Cu-Ga-Zr,D08|unverified||Cu-Ga-Zr,DeltaTx,DeltaTx,0.5,8
+D08_proxy,Cu-Ga-Zr,D08|unverified||Cu-Ga-Zr,DeltaTx,W,0.8125,8
+D08_proxy,Cu-Ga-Zr,D08|unverified||Cu-Ga-Zr,DeltaTx,negP,0.75,8
+D08_proxy,Cu-Gd-Mg,D08|unverified||Cu-Gd-Mg,Trg,Trg,0.9807692307692307,52
+D08_proxy,Cu-Gd-Mg,D08|unverified||Cu-Gd-Mg,Trg,W,0.5096153846153846,52
+D08_proxy,Cu-Gd-Mg,D08|unverified||Cu-Gd-Mg,Trg,negP,0.5576923076923077,52
+D08_proxy,Cu-Gd-Mg,D08|unverified||Cu-Gd-Mg,gamma,gamma,0.8846153846153846,52
+D08_proxy,Cu-Gd-Mg,D08|unverified||Cu-Gd-Mg,gamma,W,0.5096153846153846,52
+D08_proxy,Cu-Gd-Mg,D08|unverified||Cu-Gd-Mg,gamma,negP,0.5576923076923077,52
+D08_proxy,Cu-Gd-Mg,D08|unverified||Cu-Gd-Mg,DeltaTx,DeltaTx,0.6634615384615384,52
+D08_proxy,Cu-Gd-Mg,D08|unverified||Cu-Gd-Mg,DeltaTx,W,0.5096153846153846,52
+D08_proxy,Cu-Gd-Mg,D08|unverified||Cu-Gd-Mg,DeltaTx,negP,0.5576923076923077,52
+D08_proxy,Cu-Hf-Ti,D08|unverified||Cu-Hf-Ti,Trg,Trg,1.0,2
+D08_proxy,Cu-Hf-Ti,D08|unverified||Cu-Hf-Ti,Trg,W,1.0,2
+D08_proxy,Cu-Hf-Ti,D08|unverified||Cu-Hf-Ti,Trg,negP,1.0,2
+D08_proxy,Cu-Hf-Ti,D08|unverified||Cu-Hf-Ti,gamma,gamma,1.0,2
+D08_proxy,Cu-Hf-Ti,D08|unverified||Cu-Hf-Ti,gamma,W,1.0,2
+D08_proxy,Cu-Hf-Ti,D08|unverified||Cu-Hf-Ti,gamma,negP,1.0,2
+D08_proxy,Cu-Hf-Ti,D08|unverified||Cu-Hf-Ti,DeltaTx,DeltaTx,1.0,2
+D08_proxy,Cu-Hf-Ti,D08|unverified||Cu-Hf-Ti,DeltaTx,W,1.0,2
+D08_proxy,Cu-Hf-Ti,D08|unverified||Cu-Hf-Ti,DeltaTx,negP,1.0,2
+D08_proxy,Cu-Mg-Y,D08|unverified||Cu-Mg-Y,Trg,Trg,1.0,1
+D08_proxy,Cu-Mg-Y,D08|unverified||Cu-Mg-Y,Trg,W,1.0,1
+D08_proxy,Cu-Mg-Y,D08|unverified||Cu-Mg-Y,Trg,negP,1.0,1
+D08_proxy,Cu-Mg-Y,D08|unverified||Cu-Mg-Y,gamma,gamma,1.0,1
+D08_proxy,Cu-Mg-Y,D08|unverified||Cu-Mg-Y,gamma,W,1.0,1
+D08_proxy,Cu-Mg-Y,D08|unverified||Cu-Mg-Y,gamma,negP,1.0,1
+D08_proxy,Cu-Mg-Y,D08|unverified||Cu-Mg-Y,DeltaTx,DeltaTx,1.0,1
+D08_proxy,Cu-Mg-Y,D08|unverified||Cu-Mg-Y,DeltaTx,W,1.0,1
+D08_proxy,Cu-Mg-Y,D08|unverified||Cu-Mg-Y,DeltaTx,negP,1.0,1
+D08_proxy,Cu-Pd-Si,D08|unverified||Cu-Pd-Si,Trg,Trg,0.1111111111111111,9
+D08_proxy,Cu-Pd-Si,D08|unverified||Cu-Pd-Si,Trg,W,0.5,9
+D08_proxy,Cu-Pd-Si,D08|unverified||Cu-Pd-Si,Trg,negP,0.7777777777777778,9
+D08_proxy,Cu-Pd-Si,D08|unverified||Cu-Pd-Si,gamma,gamma,0.1111111111111111,9
+D08_proxy,Cu-Pd-Si,D08|unverified||Cu-Pd-Si,gamma,W,0.5,9
+D08_proxy,Cu-Pd-Si,D08|unverified||Cu-Pd-Si,gamma,negP,0.7777777777777778,9
+D08_proxy,Cu-Pd-Si,D08|unverified||Cu-Pd-Si,DeltaTx,DeltaTx,0.3888888888888889,9
+D08_proxy,Cu-Pd-Si,D08|unverified||Cu-Pd-Si,DeltaTx,W,0.5,9
+D08_proxy,Cu-Pd-Si,D08|unverified||Cu-Pd-Si,DeltaTx,negP,0.7777777777777778,9
+D08_proxy,Cu-Ti-Zr,D08|unverified||Cu-Ti-Zr,Trg,Trg,0.0,3
+D08_proxy,Cu-Ti-Zr,D08|unverified||Cu-Ti-Zr,Trg,W,1.0,3
+D08_proxy,Cu-Ti-Zr,D08|unverified||Cu-Ti-Zr,Trg,negP,0.6666666666666666,3
+D08_proxy,Cu-Ti-Zr,D08|unverified||Cu-Ti-Zr,gamma,gamma,0.3333333333333333,3
+D08_proxy,Cu-Ti-Zr,D08|unverified||Cu-Ti-Zr,gamma,W,1.0,3
+D08_proxy,Cu-Ti-Zr,D08|unverified||Cu-Ti-Zr,gamma,negP,0.6666666666666666,3
+D08_proxy,Cu-Ti-Zr,D08|unverified||Cu-Ti-Zr,DeltaTx,DeltaTx,1.0,3
+D08_proxy,Cu-Ti-Zr,D08|unverified||Cu-Ti-Zr,DeltaTx,W,1.0,3
+D08_proxy,Cu-Ti-Zr,D08|unverified||Cu-Ti-Zr,DeltaTx,negP,0.6666666666666666,3
+D08_proxy,La-Mg-Ni,D08|unverified||La-Mg-Ni,Trg,Trg,0.2222222222222222,18
+D08_proxy,La-Mg-Ni,D08|unverified||La-Mg-Ni,Trg,W,0.7777777777777778,18
+D08_proxy,La-Mg-Ni,D08|unverified||La-Mg-Ni,Trg,negP,0.7777777777777778,18
+D08_proxy,La-Mg-Ni,D08|unverified||La-Mg-Ni,gamma,gamma,0.7222222222222222,18
+D08_proxy,La-Mg-Ni,D08|unverified||La-Mg-Ni,gamma,W,0.7777777777777778,18
+D08_proxy,La-Mg-Ni,D08|unverified||La-Mg-Ni,gamma,negP,0.7777777777777778,18
+D08_proxy,La-Mg-Ni,D08|unverified||La-Mg-Ni,DeltaTx,DeltaTx,0.8055555555555556,18
+D08_proxy,La-Mg-Ni,D08|unverified||La-Mg-Ni,DeltaTx,W,0.7777777777777778,18
+D08_proxy,La-Mg-Ni,D08|unverified||La-Mg-Ni,DeltaTx,negP,0.7777777777777778,18
+D08_proxy,Mg-Nd-Ni,D08|unverified||Mg-Nd-Ni,Trg,Trg,1.0,6
+D08_proxy,Mg-Nd-Ni,D08|unverified||Mg-Nd-Ni,Trg,W,0.8333333333333334,6
+D08_proxy,Mg-Nd-Ni,D08|unverified||Mg-Nd-Ni,Trg,negP,0.8333333333333334,6
+D08_proxy,Mg-Nd-Ni,D08|unverified||Mg-Nd-Ni,gamma,gamma,1.0,6
+D08_proxy,Mg-Nd-Ni,D08|unverified||Mg-Nd-Ni,gamma,W,0.8333333333333334,6
+D08_proxy,Mg-Nd-Ni,D08|unverified||Mg-Nd-Ni,gamma,negP,0.8333333333333334,6
+D08_proxy,Mg-Nd-Ni,D08|unverified||Mg-Nd-Ni,DeltaTx,DeltaTx,0.8333333333333334,6
+D08_proxy,Mg-Nd-Ni,D08|unverified||Mg-Nd-Ni,DeltaTx,W,0.8333333333333334,6
+D08_proxy,Mg-Nd-Ni,D08|unverified||Mg-Nd-Ni,DeltaTx,negP,0.8333333333333334,6
+D08_proxy,Nb-Ni-Zr,D08|unverified||Nb-Ni-Zr,Trg,Trg,0.8,5
+D08_proxy,Nb-Ni-Zr,D08|unverified||Nb-Ni-Zr,Trg,W,0.2,5
+D08_proxy,Nb-Ni-Zr,D08|unverified||Nb-Ni-Zr,Trg,negP,0.2,5
+D08_proxy,Nb-Ni-Zr,D08|unverified||Nb-Ni-Zr,gamma,gamma,0.2,5
+D08_proxy,Nb-Ni-Zr,D08|unverified||Nb-Ni-Zr,gamma,W,0.2,5
+D08_proxy,Nb-Ni-Zr,D08|unverified||Nb-Ni-Zr,gamma,negP,0.2,5
+D08_proxy,Nb-Ni-Zr,D08|unverified||Nb-Ni-Zr,DeltaTx,DeltaTx,0.2,5
+D08_proxy,Nb-Ni-Zr,D08|unverified||Nb-Ni-Zr,DeltaTx,W,0.2,5
+D08_proxy,Nb-Ni-Zr,D08|unverified||Nb-Ni-Zr,DeltaTx,negP,0.2,5
+D12B_proxy,Ag-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ag-Cu-Zr,Trg,Trg,0.7959183673469388,49
+D12B_proxy,Ag-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ag-Cu-Zr,Trg,W,0.3979591836734694,49
+D12B_proxy,Ag-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ag-Cu-Zr,Trg,negP,0.5510204081632653,49
+D12B_proxy,Ag-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ag-Cu-Zr,gamma,gamma,0.8367346938775511,49
+D12B_proxy,Ag-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ag-Cu-Zr,gamma,W,0.3979591836734694,49
+D12B_proxy,Ag-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ag-Cu-Zr,gamma,negP,0.5510204081632653,49
+D12B_proxy,Ag-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ag-Cu-Zr,DeltaTx,DeltaTx,0.4897959183673469,49
+D12B_proxy,Ag-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ag-Cu-Zr,DeltaTx,W,0.3979591836734694,49
+D12B_proxy,Ag-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ag-Cu-Zr,DeltaTx,negP,0.5510204081632653,49
+D12B_proxy,Al-Cu-Hf,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Hf,Trg,Trg,0.0,1
+D12B_proxy,Al-Cu-Hf,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Hf,Trg,W,1.0,1
+D12B_proxy,Al-Cu-Hf,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Hf,Trg,negP,1.0,1
+D12B_proxy,Al-Cu-Hf,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Hf,gamma,gamma,1.0,1
+D12B_proxy,Al-Cu-Hf,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Hf,gamma,W,1.0,1
+D12B_proxy,Al-Cu-Hf,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Hf,gamma,negP,1.0,1
+D12B_proxy,Al-Cu-Hf,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Hf,DeltaTx,DeltaTx,1.0,1
+D12B_proxy,Al-Cu-Hf,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Hf,DeltaTx,W,1.0,1
+D12B_proxy,Al-Cu-Hf,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Hf,DeltaTx,negP,1.0,1
+D12B_proxy,Al-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Zr,Trg,Trg,0.3333333333333333,3
+D12B_proxy,Al-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Zr,Trg,W,0.3333333333333333,3
+D12B_proxy,Al-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Zr,Trg,negP,0.3333333333333333,3
+D12B_proxy,Al-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Zr,gamma,gamma,0.0,3
+D12B_proxy,Al-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Zr,gamma,W,0.3333333333333333,3
+D12B_proxy,Al-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Zr,gamma,negP,0.3333333333333333,3
+D12B_proxy,Al-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Zr,DeltaTx,DeltaTx,0.0,3
+D12B_proxy,Al-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Zr,DeltaTx,W,0.3333333333333333,3
+D12B_proxy,Al-Cu-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Al-Cu-Zr,DeltaTx,negP,0.3333333333333333,3
+D12B_proxy,Ca-Cu-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Cu-Mg,Trg,Trg,0.8178913738019169,313
+D12B_proxy,Ca-Cu-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Cu-Mg,Trg,W,0.5734824281150159,313
+D12B_proxy,Ca-Cu-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Cu-Mg,Trg,negP,0.5718849840255591,313
+D12B_proxy,Ca-Cu-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Cu-Mg,gamma,gamma,0.8083067092651757,313
+D12B_proxy,Ca-Cu-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Cu-Mg,gamma,W,0.5734824281150159,313
+D12B_proxy,Ca-Cu-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Cu-Mg,gamma,negP,0.5718849840255591,313
+D12B_proxy,Ca-Cu-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Cu-Mg,DeltaTx,DeltaTx,0.7396166134185304,313
+D12B_proxy,Ca-Cu-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Cu-Mg,DeltaTx,W,0.5734824281150159,313
+D12B_proxy,Ca-Cu-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Cu-Mg,DeltaTx,negP,0.5718849840255591,313
+D12B_proxy,Ca-Mg-Zn,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Mg-Zn,Trg,Trg,0.7471264367816092,87
+D12B_proxy,Ca-Mg-Zn,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Mg-Zn,Trg,W,0.5172413793103449,87
+D12B_proxy,Ca-Mg-Zn,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Mg-Zn,Trg,negP,0.4827586206896552,87
+D12B_proxy,Ca-Mg-Zn,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Mg-Zn,gamma,gamma,0.7816091954022989,87
+D12B_proxy,Ca-Mg-Zn,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Mg-Zn,gamma,W,0.5172413793103449,87
+D12B_proxy,Ca-Mg-Zn,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Mg-Zn,gamma,negP,0.4827586206896552,87
+D12B_proxy,Ca-Mg-Zn,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Mg-Zn,DeltaTx,DeltaTx,0.7758620689655172,87
+D12B_proxy,Ca-Mg-Zn,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Mg-Zn,DeltaTx,W,0.5172413793103449,87
+D12B_proxy,Ca-Mg-Zn,D12B|unverified|10.1016/j.jallcom.2008.07.087|Ca-Mg-Zn,DeltaTx,negP,0.4827586206896552,87
+D12B_proxy,Cu-Ga-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ga-Zr,Trg,Trg,1.0,8
+D12B_proxy,Cu-Ga-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ga-Zr,Trg,W,0.8125,8
+D12B_proxy,Cu-Ga-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ga-Zr,Trg,negP,0.75,8
+D12B_proxy,Cu-Ga-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ga-Zr,gamma,gamma,0.875,8
+D12B_proxy,Cu-Ga-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ga-Zr,gamma,W,0.8125,8
+D12B_proxy,Cu-Ga-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ga-Zr,gamma,negP,0.75,8
+D12B_proxy,Cu-Ga-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ga-Zr,DeltaTx,DeltaTx,0.5,8
+D12B_proxy,Cu-Ga-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ga-Zr,DeltaTx,W,0.8125,8
+D12B_proxy,Cu-Ga-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ga-Zr,DeltaTx,negP,0.75,8
+D12B_proxy,Cu-Gd-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Gd-Mg,Trg,Trg,1.0,34
+D12B_proxy,Cu-Gd-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Gd-Mg,Trg,W,0.5735294117647058,34
+D12B_proxy,Cu-Gd-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Gd-Mg,Trg,negP,0.6470588235294118,34
+D12B_proxy,Cu-Gd-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Gd-Mg,gamma,gamma,0.9411764705882353,34
+D12B_proxy,Cu-Gd-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Gd-Mg,gamma,W,0.5735294117647058,34
+D12B_proxy,Cu-Gd-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Gd-Mg,gamma,negP,0.6470588235294118,34
+D12B_proxy,Cu-Gd-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Gd-Mg,DeltaTx,DeltaTx,0.6470588235294118,34
+D12B_proxy,Cu-Gd-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Gd-Mg,DeltaTx,W,0.5735294117647058,34
+D12B_proxy,Cu-Gd-Mg,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Gd-Mg,DeltaTx,negP,0.6470588235294118,34
+D12B_proxy,Cu-Hf-Ti,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Hf-Ti,Trg,Trg,1.0,2
+D12B_proxy,Cu-Hf-Ti,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Hf-Ti,Trg,W,1.0,2
+D12B_proxy,Cu-Hf-Ti,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Hf-Ti,Trg,negP,1.0,2
+D12B_proxy,Cu-Hf-Ti,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Hf-Ti,gamma,gamma,1.0,2
+D12B_proxy,Cu-Hf-Ti,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Hf-Ti,gamma,W,1.0,2
+D12B_proxy,Cu-Hf-Ti,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Hf-Ti,gamma,negP,1.0,2
+D12B_proxy,Cu-Hf-Ti,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Hf-Ti,DeltaTx,DeltaTx,1.0,2
+D12B_proxy,Cu-Hf-Ti,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Hf-Ti,DeltaTx,W,1.0,2
+D12B_proxy,Cu-Hf-Ti,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Hf-Ti,DeltaTx,negP,1.0,2
+D12B_proxy,Cu-Ti-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ti-Zr,Trg,Trg,0.3333333333333333,3
+D12B_proxy,Cu-Ti-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ti-Zr,Trg,W,0.6666666666666666,3
+D12B_proxy,Cu-Ti-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ti-Zr,Trg,negP,1.0,3
+D12B_proxy,Cu-Ti-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ti-Zr,gamma,gamma,0.3333333333333333,3
+D12B_proxy,Cu-Ti-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ti-Zr,gamma,W,0.6666666666666666,3
+D12B_proxy,Cu-Ti-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ti-Zr,gamma,negP,1.0,3
+D12B_proxy,Cu-Ti-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ti-Zr,DeltaTx,DeltaTx,1.0,3
+D12B_proxy,Cu-Ti-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ti-Zr,DeltaTx,W,0.6666666666666666,3
+D12B_proxy,Cu-Ti-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Cu-Ti-Zr,DeltaTx,negP,1.0,3
+D12B_proxy,Nb-Ni-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Nb-Ni-Zr,Trg,Trg,0.8,5
+D12B_proxy,Nb-Ni-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Nb-Ni-Zr,Trg,W,0.2,5
+D12B_proxy,Nb-Ni-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Nb-Ni-Zr,Trg,negP,0.2,5
+D12B_proxy,Nb-Ni-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Nb-Ni-Zr,gamma,gamma,0.2,5
+D12B_proxy,Nb-Ni-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Nb-Ni-Zr,gamma,W,0.2,5
+D12B_proxy,Nb-Ni-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Nb-Ni-Zr,gamma,negP,0.2,5
+D12B_proxy,Nb-Ni-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Nb-Ni-Zr,DeltaTx,DeltaTx,0.2,5
+D12B_proxy,Nb-Ni-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Nb-Ni-Zr,DeltaTx,W,0.2,5
+D12B_proxy,Nb-Ni-Zr,D12B|unverified|10.1016/j.jallcom.2008.07.087|Nb-Ni-Zr,DeltaTx,negP,0.2,5
+D20_proxy,Ag-Ca-Mg,D20|unverified||Ag-Ca-Mg,Trg,Trg,0.7692307692307693,39
+D20_proxy,Ag-Ca-Mg,D20|unverified||Ag-Ca-Mg,Trg,W,0.5641025641025641,39
+D20_proxy,Ag-Ca-Mg,D20|unverified||Ag-Ca-Mg,Trg,negP,0.5384615384615384,39
+D20_proxy,Ag-Ca-Mg,D20|unverified||Ag-Ca-Mg,gamma,gamma,0.7692307692307693,39
+D20_proxy,Ag-Ca-Mg,D20|unverified||Ag-Ca-Mg,gamma,W,0.5641025641025641,39
+D20_proxy,Ag-Ca-Mg,D20|unverified||Ag-Ca-Mg,gamma,negP,0.5384615384615384,39
+D20_proxy,Ag-Ca-Mg,D20|unverified||Ag-Ca-Mg,DeltaTx,DeltaTx,0.6538461538461539,39
+D20_proxy,Ag-Ca-Mg,D20|unverified||Ag-Ca-Mg,DeltaTx,W,0.5641025641025641,39
+D20_proxy,Ag-Ca-Mg,D20|unverified||Ag-Ca-Mg,DeltaTx,negP,0.5384615384615384,39
+D20_proxy,Ag-Cu-Zr,D20|unverified||Ag-Cu-Zr,Trg,Trg,0.7959183673469388,49
+D20_proxy,Ag-Cu-Zr,D20|unverified||Ag-Cu-Zr,Trg,W,0.3979591836734694,49
+D20_proxy,Ag-Cu-Zr,D20|unverified||Ag-Cu-Zr,Trg,negP,0.5510204081632653,49
+D20_proxy,Ag-Cu-Zr,D20|unverified||Ag-Cu-Zr,gamma,gamma,0.8367346938775511,49
+D20_proxy,Ag-Cu-Zr,D20|unverified||Ag-Cu-Zr,gamma,W,0.3979591836734694,49
+D20_proxy,Ag-Cu-Zr,D20|unverified||Ag-Cu-Zr,gamma,negP,0.5510204081632653,49
+D20_proxy,Ag-Cu-Zr,D20|unverified||Ag-Cu-Zr,DeltaTx,DeltaTx,0.4897959183673469,49
+D20_proxy,Ag-Cu-Zr,D20|unverified||Ag-Cu-Zr,DeltaTx,W,0.3979591836734694,49
+D20_proxy,Ag-Cu-Zr,D20|unverified||Ag-Cu-Zr,DeltaTx,negP,0.5510204081632653,49
+D20_proxy,Al-Ce-Cu,D20|unverified||Al-Ce-Cu,Trg,Trg,0.42857142857142855,7
+D20_proxy,Al-Ce-Cu,D20|unverified||Al-Ce-Cu,Trg,W,0.42857142857142855,7
+D20_proxy,Al-Ce-Cu,D20|unverified||Al-Ce-Cu,Trg,negP,0.42857142857142855,7
+D20_proxy,Al-Ce-Cu,D20|unverified||Al-Ce-Cu,gamma,gamma,0.2857142857142857,7
+D20_proxy,Al-Ce-Cu,D20|unverified||Al-Ce-Cu,gamma,W,0.42857142857142855,7
+D20_proxy,Al-Ce-Cu,D20|unverified||Al-Ce-Cu,gamma,negP,0.42857142857142855,7
+D20_proxy,Al-Ce-Cu,D20|unverified||Al-Ce-Cu,DeltaTx,DeltaTx,0.7142857142857143,7
+D20_proxy,Al-Ce-Cu,D20|unverified||Al-Ce-Cu,DeltaTx,W,0.42857142857142855,7
+D20_proxy,Al-Ce-Cu,D20|unverified||Al-Ce-Cu,DeltaTx,negP,0.42857142857142855,7
+D20_proxy,Al-Co-Gd,D20|unverified||Al-Co-Gd,Trg,Trg,0.0,1
+D20_proxy,Al-Co-Gd,D20|unverified||Al-Co-Gd,Trg,W,0.0,1
+D20_proxy,Al-Co-Gd,D20|unverified||Al-Co-Gd,Trg,negP,0.0,1
+D20_proxy,Al-Co-Gd,D20|unverified||Al-Co-Gd,gamma,gamma,0.0,1
+D20_proxy,Al-Co-Gd,D20|unverified||Al-Co-Gd,gamma,W,0.0,1
+D20_proxy,Al-Co-Gd,D20|unverified||Al-Co-Gd,gamma,negP,0.0,1
+D20_proxy,Al-Co-Gd,D20|unverified||Al-Co-Gd,DeltaTx,DeltaTx,0.0,1
+D20_proxy,Al-Co-Gd,D20|unverified||Al-Co-Gd,DeltaTx,W,0.0,1
+D20_proxy,Al-Co-Gd,D20|unverified||Al-Co-Gd,DeltaTx,negP,0.0,1
+D20_proxy,Al-Co-Y,D20|unverified||Al-Co-Y,Trg,Trg,1.0,1
+D20_proxy,Al-Co-Y,D20|unverified||Al-Co-Y,Trg,W,0.5,1
+D20_proxy,Al-Co-Y,D20|unverified||Al-Co-Y,Trg,negP,1.0,1
+D20_proxy,Al-Co-Y,D20|unverified||Al-Co-Y,gamma,gamma,1.0,1
+D20_proxy,Al-Co-Y,D20|unverified||Al-Co-Y,gamma,W,0.5,1
+D20_proxy,Al-Co-Y,D20|unverified||Al-Co-Y,gamma,negP,1.0,1
+D20_proxy,Al-Co-Y,D20|unverified||Al-Co-Y,DeltaTx,DeltaTx,1.0,1
+D20_proxy,Al-Co-Y,D20|unverified||Al-Co-Y,DeltaTx,W,0.5,1
+D20_proxy,Al-Co-Y,D20|unverified||Al-Co-Y,DeltaTx,negP,1.0,1
+D20_proxy,Al-Co-Zr,D20|unverified||Al-Co-Zr,Trg,Trg,0.4,40
+D20_proxy,Al-Co-Zr,D20|unverified||Al-Co-Zr,Trg,W,0.875,40
+D20_proxy,Al-Co-Zr,D20|unverified||Al-Co-Zr,Trg,negP,0.475,40
+D20_proxy,Al-Co-Zr,D20|unverified||Al-Co-Zr,gamma,gamma,0.35,40
+D20_proxy,Al-Co-Zr,D20|unverified||Al-Co-Zr,gamma,W,0.875,40
+D20_proxy,Al-Co-Zr,D20|unverified||Al-Co-Zr,gamma,negP,0.475,40
+D20_proxy,Al-Co-Zr,D20|unverified||Al-Co-Zr,DeltaTx,DeltaTx,0.2125,40
+D20_proxy,Al-Co-Zr,D20|unverified||Al-Co-Zr,DeltaTx,W,0.875,40
+D20_proxy,Al-Co-Zr,D20|unverified||Al-Co-Zr,DeltaTx,negP,0.475,40
+D20_proxy,Al-Cu-Hf,D20|unverified||Al-Cu-Hf,Trg,Trg,0.0,1
+D20_proxy,Al-Cu-Hf,D20|unverified||Al-Cu-Hf,Trg,W,1.0,1
+D20_proxy,Al-Cu-Hf,D20|unverified||Al-Cu-Hf,Trg,negP,1.0,1
+D20_proxy,Al-Cu-Hf,D20|unverified||Al-Cu-Hf,gamma,gamma,1.0,1
+D20_proxy,Al-Cu-Hf,D20|unverified||Al-Cu-Hf,gamma,W,1.0,1
+D20_proxy,Al-Cu-Hf,D20|unverified||Al-Cu-Hf,gamma,negP,1.0,1
+D20_proxy,Al-Cu-Hf,D20|unverified||Al-Cu-Hf,DeltaTx,DeltaTx,1.0,1
+D20_proxy,Al-Cu-Hf,D20|unverified||Al-Cu-Hf,DeltaTx,W,1.0,1
+D20_proxy,Al-Cu-Hf,D20|unverified||Al-Cu-Hf,DeltaTx,negP,1.0,1
+D20_proxy,Al-Cu-La,D20|unverified||Al-Cu-La,Trg,Trg,0.6666666666666666,3
+D20_proxy,Al-Cu-La,D20|unverified||Al-Cu-La,Trg,W,0.6666666666666666,3
+D20_proxy,Al-Cu-La,D20|unverified||Al-Cu-La,Trg,negP,0.6666666666666666,3
+D20_proxy,Al-Cu-La,D20|unverified||Al-Cu-La,gamma,gamma,0.3333333333333333,3
+D20_proxy,Al-Cu-La,D20|unverified||Al-Cu-La,gamma,W,0.6666666666666666,3
+D20_proxy,Al-Cu-La,D20|unverified||Al-Cu-La,gamma,negP,0.6666666666666666,3
+D20_proxy,Al-Cu-La,D20|unverified||Al-Cu-La,DeltaTx,DeltaTx,0.3333333333333333,3
+D20_proxy,Al-Cu-La,D20|unverified||Al-Cu-La,DeltaTx,W,0.6666666666666666,3
+D20_proxy,Al-Cu-La,D20|unverified||Al-Cu-La,DeltaTx,negP,0.6666666666666666,3
+D20_proxy,Al-Cu-Zr,D20|unverified||Al-Cu-Zr,Trg,Trg,0.5,14
+D20_proxy,Al-Cu-Zr,D20|unverified||Al-Cu-Zr,Trg,W,0.6785714285714286,14
+D20_proxy,Al-Cu-Zr,D20|unverified||Al-Cu-Zr,Trg,negP,0.5,14
+D20_proxy,Al-Cu-Zr,D20|unverified||Al-Cu-Zr,gamma,gamma,0.5714285714285714,14
+D20_proxy,Al-Cu-Zr,D20|unverified||Al-Cu-Zr,gamma,W,0.6785714285714286,14
+D20_proxy,Al-Cu-Zr,D20|unverified||Al-Cu-Zr,gamma,negP,0.5,14
+D20_proxy,Al-Cu-Zr,D20|unverified||Al-Cu-Zr,DeltaTx,DeltaTx,0.5714285714285714,14
+D20_proxy,Al-Cu-Zr,D20|unverified||Al-Cu-Zr,DeltaTx,W,0.6785714285714286,14
+D20_proxy,Al-Cu-Zr,D20|unverified||Al-Cu-Zr,DeltaTx,negP,0.5,14
+D20_proxy,Al-Gd-Ni,D20|unverified||Al-Gd-Ni,Trg,Trg,0.0,1
+D20_proxy,Al-Gd-Ni,D20|unverified||Al-Gd-Ni,Trg,W,0.0,1
+D20_proxy,Al-Gd-Ni,D20|unverified||Al-Gd-Ni,Trg,negP,0.0,1
+D20_proxy,Al-Gd-Ni,D20|unverified||Al-Gd-Ni,gamma,gamma,0.0,1
+D20_proxy,Al-Gd-Ni,D20|unverified||Al-Gd-Ni,gamma,W,0.0,1
+D20_proxy,Al-Gd-Ni,D20|unverified||Al-Gd-Ni,gamma,negP,0.0,1
+D20_proxy,Al-Gd-Ni,D20|unverified||Al-Gd-Ni,DeltaTx,DeltaTx,1.0,1
+D20_proxy,Al-Gd-Ni,D20|unverified||Al-Gd-Ni,DeltaTx,W,0.0,1
+D20_proxy,Al-Gd-Ni,D20|unverified||Al-Gd-Ni,DeltaTx,negP,0.0,1
+D20_proxy,Al-La-Ni,D20|unverified||Al-La-Ni,Trg,Trg,1.0,1
+D20_proxy,Al-La-Ni,D20|unverified||Al-La-Ni,Trg,W,1.0,1
+D20_proxy,Al-La-Ni,D20|unverified||Al-La-Ni,Trg,negP,1.0,1
+D20_proxy,Al-La-Ni,D20|unverified||Al-La-Ni,gamma,gamma,1.0,1
+D20_proxy,Al-La-Ni,D20|unverified||Al-La-Ni,gamma,W,1.0,1
+D20_proxy,Al-La-Ni,D20|unverified||Al-La-Ni,gamma,negP,1.0,1
+D20_proxy,Al-La-Ni,D20|unverified||Al-La-Ni,DeltaTx,DeltaTx,1.0,1
+D20_proxy,Al-La-Ni,D20|unverified||Al-La-Ni,DeltaTx,W,1.0,1
+D20_proxy,Al-La-Ni,D20|unverified||Al-La-Ni,DeltaTx,negP,1.0,1
+D20_proxy,Ca-Cu-Mg,D20|unverified||Ca-Cu-Mg,Trg,Trg,0.6781970649895178,954
+D20_proxy,Ca-Cu-Mg,D20|unverified||Ca-Cu-Mg,Trg,W,0.5429769392033543,954
+D20_proxy,Ca-Cu-Mg,D20|unverified||Ca-Cu-Mg,Trg,negP,0.5618448637316562,954
+D20_proxy,Ca-Cu-Mg,D20|unverified||Ca-Cu-Mg,gamma,gamma,0.6761006289308176,954
+D20_proxy,Ca-Cu-Mg,D20|unverified||Ca-Cu-Mg,gamma,W,0.5429769392033543,954
+D20_proxy,Ca-Cu-Mg,D20|unverified||Ca-Cu-Mg,gamma,negP,0.5618448637316562,954
+D20_proxy,Ca-Cu-Mg,D20|unverified||Ca-Cu-Mg,DeltaTx,DeltaTx,0.6457023060796646,954
+D20_proxy,Ca-Cu-Mg,D20|unverified||Ca-Cu-Mg,DeltaTx,W,0.5429769392033543,954
+D20_proxy,Ca-Cu-Mg,D20|unverified||Ca-Cu-Mg,DeltaTx,negP,0.5618448637316562,954
+D20_proxy,Ca-Mg-Zn,D20|unverified||Ca-Mg-Zn,Trg,Trg,0.7623762376237624,101
+D20_proxy,Ca-Mg-Zn,D20|unverified||Ca-Mg-Zn,Trg,W,0.5247524752475248,101
+D20_proxy,Ca-Mg-Zn,D20|unverified||Ca-Mg-Zn,Trg,negP,0.48514851485148514,101
+D20_proxy,Ca-Mg-Zn,D20|unverified||Ca-Mg-Zn,gamma,gamma,0.801980198019802,101
+D20_proxy,Ca-Mg-Zn,D20|unverified||Ca-Mg-Zn,gamma,W,0.5247524752475248,101
+D20_proxy,Ca-Mg-Zn,D20|unverified||Ca-Mg-Zn,gamma,negP,0.48514851485148514,101
+D20_proxy,Ca-Mg-Zn,D20|unverified||Ca-Mg-Zn,DeltaTx,DeltaTx,0.7673267326732673,101
+D20_proxy,Ca-Mg-Zn,D20|unverified||Ca-Mg-Zn,DeltaTx,W,0.5247524752475248,101
+D20_proxy,Ca-Mg-Zn,D20|unverified||Ca-Mg-Zn,DeltaTx,negP,0.48514851485148514,101
+D20_proxy,Cu-Ga-Zr,D20|unverified||Cu-Ga-Zr,Trg,Trg,1.0,8
+D20_proxy,Cu-Ga-Zr,D20|unverified||Cu-Ga-Zr,Trg,W,0.8125,8
+D20_proxy,Cu-Ga-Zr,D20|unverified||Cu-Ga-Zr,Trg,negP,0.75,8
+D20_proxy,Cu-Ga-Zr,D20|unverified||Cu-Ga-Zr,gamma,gamma,0.875,8
+D20_proxy,Cu-Ga-Zr,D20|unverified||Cu-Ga-Zr,gamma,W,0.8125,8
+D20_proxy,Cu-Ga-Zr,D20|unverified||Cu-Ga-Zr,gamma,negP,0.75,8
+D20_proxy,Cu-Ga-Zr,D20|unverified||Cu-Ga-Zr,DeltaTx,DeltaTx,0.5,8
+D20_proxy,Cu-Ga-Zr,D20|unverified||Cu-Ga-Zr,DeltaTx,W,0.8125,8
+D20_proxy,Cu-Ga-Zr,D20|unverified||Cu-Ga-Zr,DeltaTx,negP,0.75,8
+D20_proxy,Cu-Gd-Mg,D20|unverified||Cu-Gd-Mg,Trg,Trg,0.9807692307692307,52
+D20_proxy,Cu-Gd-Mg,D20|unverified||Cu-Gd-Mg,Trg,W,0.5096153846153846,52
+D20_proxy,Cu-Gd-Mg,D20|unverified||Cu-Gd-Mg,Trg,negP,0.5576923076923077,52
+D20_proxy,Cu-Gd-Mg,D20|unverified||Cu-Gd-Mg,gamma,gamma,0.8846153846153846,52
+D20_proxy,Cu-Gd-Mg,D20|unverified||Cu-Gd-Mg,gamma,W,0.5096153846153846,52
+D20_proxy,Cu-Gd-Mg,D20|unverified||Cu-Gd-Mg,gamma,negP,0.5576923076923077,52
+D20_proxy,Cu-Gd-Mg,D20|unverified||Cu-Gd-Mg,DeltaTx,DeltaTx,0.6634615384615384,52
+D20_proxy,Cu-Gd-Mg,D20|unverified||Cu-Gd-Mg,DeltaTx,W,0.5096153846153846,52
+D20_proxy,Cu-Gd-Mg,D20|unverified||Cu-Gd-Mg,DeltaTx,negP,0.5576923076923077,52
+D20_proxy,Cu-Hf-Ti,D20|unverified||Cu-Hf-Ti,Trg,Trg,1.0,2
+D20_proxy,Cu-Hf-Ti,D20|unverified||Cu-Hf-Ti,Trg,W,1.0,2
+D20_proxy,Cu-Hf-Ti,D20|unverified||Cu-Hf-Ti,Trg,negP,1.0,2
+D20_proxy,Cu-Hf-Ti,D20|unverified||Cu-Hf-Ti,gamma,gamma,1.0,2
+D20_proxy,Cu-Hf-Ti,D20|unverified||Cu-Hf-Ti,gamma,W,1.0,2
+D20_proxy,Cu-Hf-Ti,D20|unverified||Cu-Hf-Ti,gamma,negP,1.0,2
+D20_proxy,Cu-Hf-Ti,D20|unverified||Cu-Hf-Ti,DeltaTx,DeltaTx,1.0,2
+D20_proxy,Cu-Hf-Ti,D20|unverified||Cu-Hf-Ti,DeltaTx,W,1.0,2
+D20_proxy,Cu-Hf-Ti,D20|unverified||Cu-Hf-Ti,DeltaTx,negP,1.0,2
+D20_proxy,Cu-Mg-Y,D20|unverified||Cu-Mg-Y,Trg,Trg,1.0,1
+D20_proxy,Cu-Mg-Y,D20|unverified||Cu-Mg-Y,Trg,W,1.0,1
+D20_proxy,Cu-Mg-Y,D20|unverified||Cu-Mg-Y,Trg,negP,1.0,1
+D20_proxy,Cu-Mg-Y,D20|unverified||Cu-Mg-Y,gamma,gamma,1.0,1
+D20_proxy,Cu-Mg-Y,D20|unverified||Cu-Mg-Y,gamma,W,1.0,1
+D20_proxy,Cu-Mg-Y,D20|unverified||Cu-Mg-Y,gamma,negP,1.0,1
+D20_proxy,Cu-Mg-Y,D20|unverified||Cu-Mg-Y,DeltaTx,DeltaTx,1.0,1
+D20_proxy,Cu-Mg-Y,D20|unverified||Cu-Mg-Y,DeltaTx,W,1.0,1
+D20_proxy,Cu-Mg-Y,D20|unverified||Cu-Mg-Y,DeltaTx,negP,1.0,1
+D20_proxy,Cu-Pd-Si,D20|unverified||Cu-Pd-Si,Trg,Trg,0.1111111111111111,9
+D20_proxy,Cu-Pd-Si,D20|unverified||Cu-Pd-Si,Trg,W,0.5,9
+D20_proxy,Cu-Pd-Si,D20|unverified||Cu-Pd-Si,Trg,negP,0.7777777777777778,9
+D20_proxy,Cu-Pd-Si,D20|unverified||Cu-Pd-Si,gamma,gamma,0.1111111111111111,9
+D20_proxy,Cu-Pd-Si,D20|unverified||Cu-Pd-Si,gamma,W,0.5,9
+D20_proxy,Cu-Pd-Si,D20|unverified||Cu-Pd-Si,gamma,negP,0.7777777777777778,9
+D20_proxy,Cu-Pd-Si,D20|unverified||Cu-Pd-Si,DeltaTx,DeltaTx,0.3888888888888889,9
+D20_proxy,Cu-Pd-Si,D20|unverified||Cu-Pd-Si,DeltaTx,W,0.5,9
+D20_proxy,Cu-Pd-Si,D20|unverified||Cu-Pd-Si,DeltaTx,negP,0.7777777777777778,9
+D20_proxy,Cu-Ti-Zr,D20|unverified||Cu-Ti-Zr,Trg,Trg,0.0,3
+D20_proxy,Cu-Ti-Zr,D20|unverified||Cu-Ti-Zr,Trg,W,1.0,3
+D20_proxy,Cu-Ti-Zr,D20|unverified||Cu-Ti-Zr,Trg,negP,0.6666666666666666,3
+D20_proxy,Cu-Ti-Zr,D20|unverified||Cu-Ti-Zr,gamma,gamma,0.3333333333333333,3
+D20_proxy,Cu-Ti-Zr,D20|unverified||Cu-Ti-Zr,gamma,W,1.0,3
+D20_proxy,Cu-Ti-Zr,D20|unverified||Cu-Ti-Zr,gamma,negP,0.6666666666666666,3
+D20_proxy,Cu-Ti-Zr,D20|unverified||Cu-Ti-Zr,DeltaTx,DeltaTx,1.0,3
+D20_proxy,Cu-Ti-Zr,D20|unverified||Cu-Ti-Zr,DeltaTx,W,1.0,3
+D20_proxy,Cu-Ti-Zr,D20|unverified||Cu-Ti-Zr,DeltaTx,negP,0.6666666666666666,3
+D20_proxy,La-Mg-Ni,D20|unverified||La-Mg-Ni,Trg,Trg,0.5,32
+D20_proxy,La-Mg-Ni,D20|unverified||La-Mg-Ni,Trg,W,0.65625,32
+D20_proxy,La-Mg-Ni,D20|unverified||La-Mg-Ni,Trg,negP,0.65625,32
+D20_proxy,La-Mg-Ni,D20|unverified||La-Mg-Ni,gamma,gamma,0.75,32
+D20_proxy,La-Mg-Ni,D20|unverified||La-Mg-Ni,gamma,W,0.65625,32
+D20_proxy,La-Mg-Ni,D20|unverified||La-Mg-Ni,gamma,negP,0.65625,32
+D20_proxy,La-Mg-Ni,D20|unverified||La-Mg-Ni,DeltaTx,DeltaTx,0.734375,32
+D20_proxy,La-Mg-Ni,D20|unverified||La-Mg-Ni,DeltaTx,W,0.65625,32
+D20_proxy,La-Mg-Ni,D20|unverified||La-Mg-Ni,DeltaTx,negP,0.65625,32
+D20_proxy,Mg-Nd-Ni,D20|unverified||Mg-Nd-Ni,Trg,Trg,1.0,6
+D20_proxy,Mg-Nd-Ni,D20|unverified||Mg-Nd-Ni,Trg,W,0.8333333333333334,6
+D20_proxy,Mg-Nd-Ni,D20|unverified||Mg-Nd-Ni,Trg,negP,0.8333333333333334,6
+D20_proxy,Mg-Nd-Ni,D20|unverified||Mg-Nd-Ni,gamma,gamma,1.0,6
+D20_proxy,Mg-Nd-Ni,D20|unverified||Mg-Nd-Ni,gamma,W,0.8333333333333334,6
+D20_proxy,Mg-Nd-Ni,D20|unverified||Mg-Nd-Ni,gamma,negP,0.8333333333333334,6
+D20_proxy,Mg-Nd-Ni,D20|unverified||Mg-Nd-Ni,DeltaTx,DeltaTx,0.8333333333333334,6
+D20_proxy,Mg-Nd-Ni,D20|unverified||Mg-Nd-Ni,DeltaTx,W,0.8333333333333334,6
+D20_proxy,Mg-Nd-Ni,D20|unverified||Mg-Nd-Ni,DeltaTx,negP,0.8333333333333334,6
+D20_proxy,Nb-Ni-Zr,D20|unverified||Nb-Ni-Zr,Trg,Trg,0.8,5
+D20_proxy,Nb-Ni-Zr,D20|unverified||Nb-Ni-Zr,Trg,W,0.2,5
+D20_proxy,Nb-Ni-Zr,D20|unverified||Nb-Ni-Zr,Trg,negP,0.2,5
+D20_proxy,Nb-Ni-Zr,D20|unverified||Nb-Ni-Zr,gamma,gamma,0.2,5
+D20_proxy,Nb-Ni-Zr,D20|unverified||Nb-Ni-Zr,gamma,W,0.2,5
+D20_proxy,Nb-Ni-Zr,D20|unverified||Nb-Ni-Zr,gamma,negP,0.2,5
+D20_proxy,Nb-Ni-Zr,D20|unverified||Nb-Ni-Zr,DeltaTx,DeltaTx,0.2,5
+D20_proxy,Nb-Ni-Zr,D20|unverified||Nb-Ni-Zr,DeltaTx,W,0.2,5
+D20_proxy,Nb-Ni-Zr,D20|unverified||Nb-Ni-Zr,DeltaTx,negP,0.2,5
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,Trg,Trg,1.0,5
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,Trg,W,0.6,5
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,Trg,negP,0.8,5
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,gamma,gamma,1.0,5
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,gamma,W,0.6,5
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,gamma,negP,0.8,5
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,DeltaTx,DeltaTx,0.6,5
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,DeltaTx,W,0.6,5
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.msea.2007.02.001|Ag-Cu-Zr,DeltaTx,negP,0.8,5
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,Trg,Trg,0.8,15
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,Trg,W,0.16666666666666666,15
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,Trg,negP,0.6,15
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,gamma,gamma,0.9333333333333333,15
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,gamma,W,0.16666666666666666,15
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,gamma,negP,0.6,15
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,DeltaTx,DeltaTx,0.4666666666666667,15
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,DeltaTx,W,0.16666666666666666,15
+M07_proxy,Ag-Cu-Zr,M07|Melt Casting|10.1016/j.scriptamat.2007.10.001|Ag-Cu-Zr,DeltaTx,negP,0.6,15
+M07_proxy,Al-Ce-Cu,M07|Melt Casting|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,Trg,Trg,0.2857142857142857,7
+M07_proxy,Al-Ce-Cu,M07|Melt Casting|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,Trg,W,0.42857142857142855,7
+M07_proxy,Al-Ce-Cu,M07|Melt Casting|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,Trg,negP,0.42857142857142855,7
+M07_proxy,Al-Ce-Cu,M07|Melt Casting|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,gamma,gamma,0.2857142857142857,7
+M07_proxy,Al-Ce-Cu,M07|Melt Casting|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,gamma,W,0.42857142857142855,7
+M07_proxy,Al-Ce-Cu,M07|Melt Casting|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,gamma,negP,0.42857142857142855,7
+M07_proxy,Al-Ce-Cu,M07|Melt Casting|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,DeltaTx,DeltaTx,0.7142857142857143,7
+M07_proxy,Al-Ce-Cu,M07|Melt Casting|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,DeltaTx,W,0.42857142857142855,7
+M07_proxy,Al-Ce-Cu,M07|Melt Casting|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,DeltaTx,negP,0.42857142857142855,7
+M07_proxy,Al-Co-Zr,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,Trg,Trg,0.36,25
+M07_proxy,Al-Co-Zr,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,Trg,W,0.88,25
+M07_proxy,Al-Co-Zr,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,Trg,negP,0.36,25
+M07_proxy,Al-Co-Zr,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,gamma,gamma,0.36,25
+M07_proxy,Al-Co-Zr,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,gamma,W,0.88,25
+M07_proxy,Al-Co-Zr,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,gamma,negP,0.36,25
+M07_proxy,Al-Co-Zr,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,DeltaTx,DeltaTx,0.22,25
+M07_proxy,Al-Co-Zr,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,DeltaTx,W,0.88,25
+M07_proxy,Al-Co-Zr,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Al-Co-Zr,DeltaTx,negP,0.36,25
+M07_proxy,Al-Cu-La,M07|Melt Casting|10.2320/matertrans.48.68|Al-Cu-La,Trg,Trg,1.0,1
+M07_proxy,Al-Cu-La,M07|Melt Casting|10.2320/matertrans.48.68|Al-Cu-La,Trg,W,0.0,1
+M07_proxy,Al-Cu-La,M07|Melt Casting|10.2320/matertrans.48.68|Al-Cu-La,Trg,negP,0.0,1
+M07_proxy,Al-Cu-La,M07|Melt Casting|10.2320/matertrans.48.68|Al-Cu-La,gamma,gamma,1.0,1
+M07_proxy,Al-Cu-La,M07|Melt Casting|10.2320/matertrans.48.68|Al-Cu-La,gamma,W,0.0,1
+M07_proxy,Al-Cu-La,M07|Melt Casting|10.2320/matertrans.48.68|Al-Cu-La,gamma,negP,0.0,1
+M07_proxy,Al-Cu-La,M07|Melt Casting|10.2320/matertrans.48.68|Al-Cu-La,DeltaTx,DeltaTx,1.0,1
+M07_proxy,Al-Cu-La,M07|Melt Casting|10.2320/matertrans.48.68|Al-Cu-La,DeltaTx,W,0.0,1
+M07_proxy,Al-Cu-La,M07|Melt Casting|10.2320/matertrans.48.68|Al-Cu-La,DeltaTx,negP,0.0,1
+M07_proxy,Al-Cu-Zr,M07|Melt Casting|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,Trg,Trg,0.0,2
+M07_proxy,Al-Cu-Zr,M07|Melt Casting|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,Trg,W,1.0,2
+M07_proxy,Al-Cu-Zr,M07|Melt Casting|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,Trg,negP,0.0,2
+M07_proxy,Al-Cu-Zr,M07|Melt Casting|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,gamma,gamma,0.0,2
+M07_proxy,Al-Cu-Zr,M07|Melt Casting|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,gamma,W,1.0,2
+M07_proxy,Al-Cu-Zr,M07|Melt Casting|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,gamma,negP,0.0,2
+M07_proxy,Al-Cu-Zr,M07|Melt Casting|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,DeltaTx,DeltaTx,0.0,2
+M07_proxy,Al-Cu-Zr,M07|Melt Casting|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,DeltaTx,W,1.0,2
+M07_proxy,Al-Cu-Zr,M07|Melt Casting|10.1016/j.jnoncrysol.2005.03.012|Al-Cu-Zr,DeltaTx,negP,0.0,2
+M07_proxy,Ca-Cu-Mg,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,Trg,Trg,0.8620689655172413,174
+M07_proxy,Ca-Cu-Mg,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,Trg,W,0.5603448275862069,174
+M07_proxy,Ca-Cu-Mg,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,Trg,negP,0.5804597701149425,174
+M07_proxy,Ca-Cu-Mg,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,gamma,gamma,0.8448275862068966,174
+M07_proxy,Ca-Cu-Mg,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,gamma,W,0.5603448275862069,174
+M07_proxy,Ca-Cu-Mg,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,gamma,negP,0.5804597701149425,174
+M07_proxy,Ca-Cu-Mg,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,DeltaTx,DeltaTx,0.5977011494252874,174
+M07_proxy,Ca-Cu-Mg,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,DeltaTx,W,0.5603448275862069,174
+M07_proxy,Ca-Cu-Mg,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|Ca-Cu-Mg,DeltaTx,negP,0.5804597701149425,174
+M07_proxy,Ca-Mg-Zn,M07|Melt Casting|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,Trg,Trg,1.0,1
+M07_proxy,Ca-Mg-Zn,M07|Melt Casting|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,Trg,W,0.5,1
+M07_proxy,Ca-Mg-Zn,M07|Melt Casting|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,Trg,negP,1.0,1
+M07_proxy,Ca-Mg-Zn,M07|Melt Casting|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,gamma,gamma,1.0,1
+M07_proxy,Ca-Mg-Zn,M07|Melt Casting|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,gamma,W,0.5,1
+M07_proxy,Ca-Mg-Zn,M07|Melt Casting|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,gamma,negP,1.0,1
+M07_proxy,Ca-Mg-Zn,M07|Melt Casting|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,DeltaTx,DeltaTx,0.0,1
+M07_proxy,Ca-Mg-Zn,M07|Melt Casting|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,DeltaTx,W,0.5,1
+M07_proxy,Ca-Mg-Zn,M07|Melt Casting|10.1016/j.intermet.2006.01.024|Ca-Mg-Zn,DeltaTx,negP,1.0,1
+M07_proxy,Cu-Ga-Zr,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,Trg,Trg,1.0,8
+M07_proxy,Cu-Ga-Zr,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,Trg,W,0.8125,8
+M07_proxy,Cu-Ga-Zr,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,Trg,negP,0.75,8
+M07_proxy,Cu-Ga-Zr,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,gamma,gamma,0.875,8
+M07_proxy,Cu-Ga-Zr,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,gamma,W,0.8125,8
+M07_proxy,Cu-Ga-Zr,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,gamma,negP,0.75,8
+M07_proxy,Cu-Ga-Zr,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,DeltaTx,DeltaTx,0.5,8
+M07_proxy,Cu-Ga-Zr,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,DeltaTx,W,0.8125,8
+M07_proxy,Cu-Ga-Zr,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Ga-Zr,DeltaTx,negP,0.75,8
+M07_proxy,Cu-Hf-Ti,M07|Melt Casting|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,Trg,Trg,1.0,1
+M07_proxy,Cu-Hf-Ti,M07|Melt Casting|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,Trg,W,1.0,1
+M07_proxy,Cu-Hf-Ti,M07|Melt Casting|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,Trg,negP,1.0,1
+M07_proxy,Cu-Hf-Ti,M07|Melt Casting|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,gamma,gamma,1.0,1
+M07_proxy,Cu-Hf-Ti,M07|Melt Casting|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,gamma,W,1.0,1
+M07_proxy,Cu-Hf-Ti,M07|Melt Casting|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,gamma,negP,1.0,1
+M07_proxy,Cu-Hf-Ti,M07|Melt Casting|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,DeltaTx,DeltaTx,1.0,1
+M07_proxy,Cu-Hf-Ti,M07|Melt Casting|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,DeltaTx,W,1.0,1
+M07_proxy,Cu-Hf-Ti,M07|Melt Casting|10.1016/j.jnoncrysol.2006.12.068|Cu-Hf-Ti,DeltaTx,negP,1.0,1
+M07_proxy,Cu-Mg-Y,M07|Melt Casting|10.1557/jmr.2006.0294|Cu-Mg-Y,Trg,Trg,0.23076923076923078,13
+M07_proxy,Cu-Mg-Y,M07|Melt Casting|10.1557/jmr.2006.0294|Cu-Mg-Y,Trg,W,0.8846153846153846,13
+M07_proxy,Cu-Mg-Y,M07|Melt Casting|10.1557/jmr.2006.0294|Cu-Mg-Y,Trg,negP,0.9230769230769231,13
+M07_proxy,Cu-Mg-Y,M07|Melt Casting|10.1557/jmr.2006.0294|Cu-Mg-Y,gamma,gamma,0.7692307692307693,13
+M07_proxy,Cu-Mg-Y,M07|Melt Casting|10.1557/jmr.2006.0294|Cu-Mg-Y,gamma,W,0.8846153846153846,13
+M07_proxy,Cu-Mg-Y,M07|Melt Casting|10.1557/jmr.2006.0294|Cu-Mg-Y,gamma,negP,0.9230769230769231,13
+M07_proxy,Cu-Mg-Y,M07|Melt Casting|10.1557/jmr.2006.0294|Cu-Mg-Y,DeltaTx,DeltaTx,0.8846153846153846,13
+M07_proxy,Cu-Mg-Y,M07|Melt Casting|10.1557/jmr.2006.0294|Cu-Mg-Y,DeltaTx,W,0.8846153846153846,13
+M07_proxy,Cu-Mg-Y,M07|Melt Casting|10.1557/jmr.2006.0294|Cu-Mg-Y,DeltaTx,negP,0.9230769230769231,13
+M07_proxy,Cu-Pd-Si,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Pd-Si,Trg,Trg,0.09090909090909091,11
+M07_proxy,Cu-Pd-Si,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Pd-Si,Trg,W,0.4090909090909091,11
+M07_proxy,Cu-Pd-Si,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Pd-Si,Trg,negP,0.6363636363636364,11
+M07_proxy,Cu-Pd-Si,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Pd-Si,gamma,gamma,0.09090909090909091,11
+M07_proxy,Cu-Pd-Si,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Pd-Si,gamma,W,0.4090909090909091,11
+M07_proxy,Cu-Pd-Si,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Pd-Si,gamma,negP,0.6363636363636364,11
+M07_proxy,Cu-Pd-Si,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Pd-Si,DeltaTx,DeltaTx,0.3181818181818182,11
+M07_proxy,Cu-Pd-Si,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Pd-Si,DeltaTx,W,0.4090909090909091,11
+M07_proxy,Cu-Pd-Si,M07|Melt Casting|10.1016/j.msea.2006.06.053|Cu-Pd-Si,DeltaTx,negP,0.6363636363636364,11
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,Trg,Trg,0.3684210526315789,19
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,Trg,W,0.7631578947368421,19
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,Trg,negP,0.7894736842105263,19
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,gamma,gamma,0.631578947368421,19
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,gamma,W,0.7631578947368421,19
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,gamma,negP,0.7894736842105263,19
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,DeltaTx,DeltaTx,0.6578947368421053,19
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,DeltaTx,W,0.7631578947368421,19
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.commatsci.2016.02.037|La-Mg-Ni,DeltaTx,negP,0.7894736842105263,19
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.intermet.2009.04.012|La-Mg-Ni,Trg,Trg,0.2857142857142857,14
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.intermet.2009.04.012|La-Mg-Ni,Trg,W,0.7142857142857143,14
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.intermet.2009.04.012|La-Mg-Ni,Trg,negP,0.7142857142857143,14
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.intermet.2009.04.012|La-Mg-Ni,gamma,gamma,0.7142857142857143,14
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.intermet.2009.04.012|La-Mg-Ni,gamma,W,0.7142857142857143,14
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.intermet.2009.04.012|La-Mg-Ni,gamma,negP,0.7142857142857143,14
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.intermet.2009.04.012|La-Mg-Ni,DeltaTx,DeltaTx,0.75,14
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.intermet.2009.04.012|La-Mg-Ni,DeltaTx,W,0.7142857142857143,14
+M07_proxy,La-Mg-Ni,M07|Melt Casting|10.1016/j.intermet.2009.04.012|La-Mg-Ni,DeltaTx,negP,0.7142857142857143,14
+M07_proxy,Mg-Nd-Ni,M07|Melt Casting|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,Trg,Trg,1.0,6
+M07_proxy,Mg-Nd-Ni,M07|Melt Casting|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,Trg,W,0.8333333333333334,6
+M07_proxy,Mg-Nd-Ni,M07|Melt Casting|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,Trg,negP,0.8333333333333334,6
+M07_proxy,Mg-Nd-Ni,M07|Melt Casting|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,gamma,gamma,1.0,6
+M07_proxy,Mg-Nd-Ni,M07|Melt Casting|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,gamma,W,0.8333333333333334,6
+M07_proxy,Mg-Nd-Ni,M07|Melt Casting|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,gamma,negP,0.8333333333333334,6
+M07_proxy,Mg-Nd-Ni,M07|Melt Casting|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,DeltaTx,DeltaTx,0.8333333333333334,6
+M07_proxy,Mg-Nd-Ni,M07|Melt Casting|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,DeltaTx,W,0.8333333333333334,6
+M07_proxy,Mg-Nd-Ni,M07|Melt Casting|10.1016/j.msea.2006.06.053|Mg-Nd-Ni,DeltaTx,negP,0.8333333333333334,6
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,Trg,Trg,0.8888888888888888,9
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,Trg,W,0.1111111111111111,9
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,Trg,negP,0.1111111111111111,9
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,gamma,gamma,0.4444444444444444,9
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,gamma,W,0.1111111111111111,9
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,gamma,negP,0.1111111111111111,9
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,DeltaTx,DeltaTx,0.2777777777777778,9
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,DeltaTx,W,0.1111111111111111,9
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.jallcom.2006.08.292|Nb-Ni-Zr,DeltaTx,negP,0.1111111111111111,9
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,Trg,Trg,0.45,20
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,Trg,W,0.65,20
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,Trg,negP,0.35,20
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,gamma,gamma,0.1,20
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,gamma,W,0.65,20
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,gamma,negP,0.35,20
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,DeltaTx,DeltaTx,0.325,20
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,DeltaTx,W,0.65,20
+M07_proxy,Nb-Ni-Zr,M07|Melt Casting|10.1016/j.msea.2006.12.028|Nb-Ni-Zr,DeltaTx,negP,0.35,20
+M07_proxy,Ni-Pd-S,M07|Melt Casting|10.1016/j.actamat.2018.07.039|Ni-Pd-S,Trg,Trg,0.6666666666666666,3
+M07_proxy,Ni-Pd-S,M07|Melt Casting|10.1016/j.actamat.2018.07.039|Ni-Pd-S,gamma,gamma,1.0,3
+M07_proxy,Ni-Pd-S,M07|Melt Casting|10.1016/j.actamat.2018.07.039|Ni-Pd-S,DeltaTx,DeltaTx,0.6666666666666666,3
+Zhang04Fig_proxy,Cu-Ga-Zr,Zhang04Fig|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,Trg,Trg,1.0,12
+Zhang04Fig_proxy,Cu-Ga-Zr,Zhang04Fig|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,Trg,W,0.75,12
+Zhang04Fig_proxy,Cu-Ga-Zr,Zhang04Fig|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,Trg,negP,0.6666666666666666,12
+Zhang04Fig_proxy,Cu-Ga-Zr,Zhang04Fig|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,gamma,gamma,0.8333333333333334,12
+Zhang04Fig_proxy,Cu-Ga-Zr,Zhang04Fig|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,gamma,W,0.75,12
+Zhang04Fig_proxy,Cu-Ga-Zr,Zhang04Fig|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,gamma,negP,0.6666666666666666,12
+Zhang04Fig_proxy,Cu-Ga-Zr,Zhang04Fig|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,DeltaTx,DeltaTx,0.4583333333333333,12
+Zhang04Fig_proxy,Cu-Ga-Zr,Zhang04Fig|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,DeltaTx,W,0.75,12
+Zhang04Fig_proxy,Cu-Ga-Zr,Zhang04Fig|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,DeltaTx,negP,0.6666666666666666,12
+cone,Ca-Mg-Zn,Park05|air_Cu_cone|10.4028/www.scientific.net/MSF.475-479.3415|Ca-Mg-Zn,Trg,Trg,0.9,10
+cone,Ca-Mg-Zn,Park05|air_Cu_cone|10.4028/www.scientific.net/MSF.475-479.3415|Ca-Mg-Zn,Trg,W,0.65,10
+cone,Ca-Mg-Zn,Park05|air_Cu_cone|10.4028/www.scientific.net/MSF.475-479.3415|Ca-Mg-Zn,Trg,negP,0.7,10
+cone,Ca-Mg-Zn,Park05|air_Cu_cone|10.4028/www.scientific.net/MSF.475-479.3415|Ca-Mg-Zn,gamma,gamma,0.9,10
+cone,Ca-Mg-Zn,Park05|air_Cu_cone|10.4028/www.scientific.net/MSF.475-479.3415|Ca-Mg-Zn,gamma,W,0.65,10
+cone,Ca-Mg-Zn,Park05|air_Cu_cone|10.4028/www.scientific.net/MSF.475-479.3415|Ca-Mg-Zn,gamma,negP,0.7,10
+cone,Ca-Mg-Zn,Park05|air_Cu_cone|10.4028/www.scientific.net/MSF.475-479.3415|Ca-Mg-Zn,DeltaTx,DeltaTx,0.7,10
+cone,Ca-Mg-Zn,Park05|air_Cu_cone|10.4028/www.scientific.net/MSF.475-479.3415|Ca-Mg-Zn,DeltaTx,W,0.65,10
+cone,Ca-Mg-Zn,Park05|air_Cu_cone|10.4028/www.scientific.net/MSF.475-479.3415|Ca-Mg-Zn,DeltaTx,negP,0.7,10
+rod,Al-Ce-Cu,Zhang06|suction_Cu|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,Trg,Trg,0.2857142857142857,7
+rod,Al-Ce-Cu,Zhang06|suction_Cu|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,Trg,W,0.42857142857142855,7
+rod,Al-Ce-Cu,Zhang06|suction_Cu|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,Trg,negP,0.42857142857142855,7
+rod,Al-Ce-Cu,Zhang06|suction_Cu|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,gamma,gamma,0.2857142857142857,7
+rod,Al-Ce-Cu,Zhang06|suction_Cu|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,gamma,W,0.42857142857142855,7
+rod,Al-Ce-Cu,Zhang06|suction_Cu|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,gamma,negP,0.42857142857142855,7
+rod,Al-Ce-Cu,Zhang06|suction_Cu|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,DeltaTx,DeltaTx,0.7142857142857143,7
+rod,Al-Ce-Cu,Zhang06|suction_Cu|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,DeltaTx,W,0.42857142857142855,7
+rod,Al-Ce-Cu,Zhang06|suction_Cu|10.1016/j.actamat.2006.02.044|Al-Ce-Cu,DeltaTx,negP,0.42857142857142855,7
+rod,Ca-Cu-Mg,Jiao12|injection_Cu|10.1016/j.jnoncrysol.2011.10.033|Ca-Cu-Mg,Trg,Trg,0.9047619047619048,21
+rod,Ca-Cu-Mg,Jiao12|injection_Cu|10.1016/j.jnoncrysol.2011.10.033|Ca-Cu-Mg,Trg,W,0.8333333333333334,21
+rod,Ca-Cu-Mg,Jiao12|injection_Cu|10.1016/j.jnoncrysol.2011.10.033|Ca-Cu-Mg,Trg,negP,0.38095238095238093,21
+rod,Ca-Cu-Mg,Jiao12|injection_Cu|10.1016/j.jnoncrysol.2011.10.033|Ca-Cu-Mg,gamma,gamma,0.8095238095238095,21
+rod,Ca-Cu-Mg,Jiao12|injection_Cu|10.1016/j.jnoncrysol.2011.10.033|Ca-Cu-Mg,gamma,W,0.8333333333333334,21
+rod,Ca-Cu-Mg,Jiao12|injection_Cu|10.1016/j.jnoncrysol.2011.10.033|Ca-Cu-Mg,gamma,negP,0.38095238095238093,21
+rod,Ca-Cu-Mg,Jiao12|injection_Cu|10.1016/j.jnoncrysol.2011.10.033|Ca-Cu-Mg,DeltaTx,DeltaTx,0.5,21
+rod,Ca-Cu-Mg,Jiao12|injection_Cu|10.1016/j.jnoncrysol.2011.10.033|Ca-Cu-Mg,DeltaTx,W,0.8333333333333334,21
+rod,Ca-Cu-Mg,Jiao12|injection_Cu|10.1016/j.jnoncrysol.2011.10.033|Ca-Cu-Mg,DeltaTx,negP,0.38095238095238093,21
+rod,Cu-Ga-Zr,Zhang04|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,Trg,Trg,1.0,8
+rod,Cu-Ga-Zr,Zhang04|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,Trg,W,0.75,8
+rod,Cu-Ga-Zr,Zhang04|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,Trg,negP,0.75,8
+rod,Cu-Ga-Zr,Zhang04|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,gamma,gamma,0.875,8
+rod,Cu-Ga-Zr,Zhang04|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,gamma,W,0.75,8
+rod,Cu-Ga-Zr,Zhang04|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,gamma,negP,0.75,8
+rod,Cu-Ga-Zr,Zhang04|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,DeltaTx,DeltaTx,0.4375,8
+rod,Cu-Ga-Zr,Zhang04|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,DeltaTx,W,0.75,8
+rod,Cu-Ga-Zr,Zhang04|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr,DeltaTx,negP,0.75,8

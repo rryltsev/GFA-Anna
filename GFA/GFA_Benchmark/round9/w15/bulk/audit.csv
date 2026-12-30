@@ -1,0 +1,65 @@
+﻿target,system,formula,masked762,strict9,old_ag_p_pt,n_day_system,n_night_system,old_day,old_night,old_raw,earlier_proxy,status
+9,Ca-Mg-Ni,Mg84Ni9Ca7,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg84Ni10Ca6,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg85Ni5Ca10,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg85Ni7.5Ca7.5,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg85.35Ni9.09Ca5.56,0,0,0,0,1,0,1,1,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg86Ni4Ca10,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg86Ni6Ca8,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg86Ni8Ca6,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg86Ni9Ca5,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg86Ni10Ca4,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg88Ni5Ca7,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg88Ni7Ca5,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+9,Ca-Mg-Ni,Mg88Ni8Ca4,0,0,0,0,1,0,0,0,,"Xu S1 [117], no proven rod Dmax"
+7,Nb-Ni-Sb,Ni61.41538462Nb38.38461538Sb0.2,0,0,0,0,0,0,0,0,,threshold 3 mm
+7,Nb-Ni-Sb,Ni61.23076923Nb38.26923077Sb0.5,0,0,0,0,0,0,0,0,,threshold 3 mm
+7,Nb-Ni-Sb,Ni60.92307692Nb38.07692308Sb1,0,0,0,0,0,0,0,0,,threshold 3 mm
+7,Nb-Ni-Sb,Ni60.30769231Nb37.69230769Sb2,0,0,0,0,0,0,0,0,,threshold 3 mm
+7,Nb-Ni-Sb,Ni59.69230769Nb37.30769231Sb3,0,0,0,0,0,0,0,0,,threshold 3 mm
+7,Nb-Ni-Sb,Ni58.46153846Nb36.53846154Sb5,0,0,0,0,0,0,0,0,,threshold 3 mm
+7,Nb-Ni-Sb,Ni56.80000000Nb35.50000000Sb7.7,0,0,0,0,0,0,0,0,,threshold 3 mm
+7,Nb-Ni-Sb,Ni61.38Nb37.62Sb1,0,0,0,0,0,0,0,0,,"Fig. 1 upper traces, basis and x visible, diameter to check"
+7,Nb-Ni-Sb,Ni58.905Nb40.095Sb1,0,0,0,0,0,0,0,0,,"Fig. 1 upper traces, basis and x visible, diameter to check"
+10,Cu-S-Zr,Cu49.75Zr49.75S0.5,0,0,0,0,7,0,1,1,,"DSC, without one-to-one Dmax"
+10,Cu-S-Zr,Cu49.5Zr49.5S1,0,0,0,0,7,0,1,1,,"DSC, without one-to-one Dmax"
+10,Cu-S-Zr,Cu49.25Zr49.25S1.5,0,0,0,0,7,0,1,1,,"DSC, without one-to-one Dmax"
+10,Cu-S-Zr,Cu49Zr49S2,0,0,0,0,7,0,1,1,,"DSC, without one-to-one Dmax"
+10,Cu-S-Zr,Cu48.75Zr48.75S2.5,0,0,0,0,7,0,1,1,,"DSC, without one-to-one Dmax"
+10,Cu-S-Zr,Cu48.5Zr48.5S3,0,0,0,0,7,0,1,1,,"DSC, without one-to-one Dmax"
+10,Cu-S-Zr,Cu48Zr48S4,0,0,0,0,7,0,1,1,,"DSC, without one-to-one Dmax"
+56,Cu-Se-Zr,Cu49.75Zr49.75Se0.5,0,0,0,0,5,0,1,1,,"prior Se study and patent, check identity"
+56,Cu-Se-Zr,Cu49.5Zr49.5Se1,0,0,0,0,5,0,1,1,,"prior Se study and patent, check identity"
+56,Cu-Se-Zr,Cu49Zr49Se2,0,0,0,0,5,0,1,1,,"prior Se study and patent, check identity"
+56,Cu-Se-Zr,Cu48.5Zr48.5Se3,0,0,0,0,5,0,1,1,,"prior Se study and patent, check identity"
+56,Cu-Se-Zr,Cu48Zr48Se4,0,0,0,0,5,0,1,1,,"prior Se study and patent, check identity"
+50,Cu-Zn-Zr,Cu49.25Zr49.25Zn1.5,0,0,0,6,0,1,0,0,,"Wu nominal controls only, attribution to check"
+50,Cu-Zn-Zr,Cu48.75Zr48.75Zn2.5,0,0,0,6,0,1,0,0,,"Wu nominal controls only, attribution to check"
+50,Cu-Zn-Zr,Cu47.75Zr47.75Zn4.5,0,0,0,6,0,1,0,0,,"Wu nominal controls only, attribution to check"
+50,Cu-Zn-Zr,Cu46.5Zr46.5Zn7,0,0,0,6,0,1,0,0,,"Wu nominal controls only, attribution to check"
+50,Cu-Zn-Zr,Cu45Zr45Zn10,0,0,0,6,0,1,0,0,,"Wu nominal controls only, attribution to check"
+50,Cu-Zn-Zr,Cu43Zr43Zn14,0,0,0,6,0,1,0,0,,"Wu nominal controls only, attribution to check"
+67,Ca-Mg-Ni,Ca60Mg25Ni15,0,0,0,0,1,0,0,0,,check geometry
+70,Al-Co-Hf,Hf55Co25Al20,0,0,0,0,0,0,0,0,,Han review
+71,Ni-P-Ta,Ni57Ta38P5,0,0,0,0,2,0,1,1,,Fig. 2 central peaks
+72,Nb-Ni-S,Ni60.14Nb36.86S3,0,0,0,0,0,0,0,0,,"DSC, no numerical Dmax attached"
+72 contrast,Nb-Ni-P,Ni62Nb36P2,1,0,0,0,0,0,0,0,,"different solute! Bochtler p. 182, Fig. 7.1b"
+91,Al-Fe-Hf,Al70Fe20Hf10,0,0,0,0,0,0,0,0,,five distinct systems
+91,Al-Co-Hf,Al70Co20Hf10,0,0,0,0,0,0,0,0,,five distinct systems
+91,Al-Ni-V,Al70Ni20V10,0,0,0,0,0,0,0,0,,five distinct systems
+91,Al-Co-Ti,Al70Co20Ti10,0,0,0,0,0,0,0,0,,five distinct systems
+91,Al-Cu-Mo,Al70Cu20Mo10,0,0,0,0,0,0,0,0,,five distinct systems
+8,B-Fe-P,Fe80B4P16,1,0,0,0,0,0,0,0,D20 2810|M07 5619|D12W 3628,excluded B-Fe-P
+8,B-Fe-P,Fe80B8P12,1,0,0,0,0,0,0,0,D20 2764|M07 5937|M07 5938|D12W 3577|D12W 3631,excluded B-Fe-P
+8,B-Fe-P,Fe80B12P8,1,0,0,0,0,0,0,0,D20 2779|M07 3922|M07 3923|D12W 3593|D12W 3633,excluded B-Fe-P
+8,B-Fe-P,Fe80B13P7,1,0,0,0,0,0,0,0,D20 2785|M07 4005|D12W 3599,excluded B-Fe-P
+8,B-Fe-P,Fe80B16P4,1,0,0,0,0,0,0,0,D20 2814|M07 4348|D12W 3635,excluded B-Fe-P
+47 contrast,Cu-Ta-Zr,Cu57Zr38Ta5,0,0,0,0,1,0,1,1,,"prior patent CN100445413C, threshold for glass fraction, other basis"
+58 contrast,Al-Cu-Zr,Cu50Zr41.7Al8.3,1,0,0,0,0,0,0,0,,"Li 2008, different addition, two different bases"
+58 contrast,Al-Cu-Zr,Cu39.7Zr47.1Al13.2,1,0,0,0,0,0,0,0,,"Li 2008, different addition, two different bases"
+47 contrast,Cu-Nb-Zr,Cu63.36Zr35.64Nb1,1,0,0,0,0,0,0,0,,"Nb 2005, not Mo/Ta. Nb masked"
+47 contrast,Cu-Nb-Zr,Cu62.72Zr35.28Nb2,1,0,0,0,0,0,0,0,,"Nb 2005, not Mo/Ta. Nb masked"
+47 contrast,Cu-Nb-Zr,Cu62.4Zr35.1Nb2.5,1,0,0,0,0,0,0,0,,"Nb 2005, not Mo/Ta. Nb masked"
+47 contrast,Cu-Nb-Zr,Cu60.873Zr37.627Nb1.5,1,0,0,0,0,0,0,0,,"Nb 2005, not Mo/Ta. Nb masked"
+47 contrast,Cu-Nb-Zr,Cu60.255Zr37.245Nb2.5,1,0,0,0,0,0,0,0,,"Nb 2005, not Mo/Ta. Nb masked"
+47 contrast,Cu-Nb-Zr,Cu59.946Zr37.054Nb3,1,0,0,0,0,0,0,0,,"Nb 2005, not Mo/Ta. Nb masked"

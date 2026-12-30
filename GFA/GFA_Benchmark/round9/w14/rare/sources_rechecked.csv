@@ -1,0 +1,35 @@
+﻿system,formula,source_code,doi_supplement,sheet_or_table,row,D_secondary,Tg,Tx,Tl,D_primary,same_mm,w12_provenance,reference_readback,numeric_correspondence
+Al-Co-Ho,Ho55Al25Co20,2247,10.1016/j.chemphys.2020.110898,mmc1 T1,167,3,649,707,1055,5,0,unspecified,,"Li08 Table 2: D,Tg,Tx,Tl"
+Al-Co-Ho,Ho55Al25Co20,2299,10.1016/j.commatsci.2021.110362,mmc1 T1,244,3,,,,5,0,unspecified,,
+Ce-Cu-Ga,Ce70Ga4Cu26,4691,10.1016/j.matdes.2023.112129,mmc1 Data set,39,3,360,396,709,3,1,different reference,XLSX B39:B50 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga6Cu24,4691,10.1016/j.matdes.2023.112129,mmc1 Data set,40,10,362,418,696,10,1,different reference,XLSX B39:B50 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga10Cu20,4691,10.1016/j.matdes.2023.112129,mmc1 Data set,41,10,365,441,681,10,1,different reference,XLSX B39:B50 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga12Cu18,4691,10.1016/j.matdes.2023.112129,mmc1 Data set,42,8,387,428,664,8,1,different reference,XLSX B39:B50 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga15Cu15,4691,10.1016/j.matdes.2023.112129,mmc1 Data set,43,3,394,428,664,2,0,different reference,XLSX B39:B50 = 10.1063/1.4996269,
+Al-C-La,La60Al30C10,4691,10.1016/j.matdes.2023.112129,mmc1 Data set,1668,3,562,621,952,3,1,different reference,10.1016/j.jnoncrysol.2014.05.002,"Zhang14 Table 1, both papers"
+Al-Co-Ho,Ho55Al25Co20,4691,10.1016/j.matdes.2023.112129,mmc1 Data set,1727,3,649,707,1055,5,0,different reference,XLSX B1709:B1733 = 10.1016/j.commatsci.2021.110480,"Li08 Table 2: D,Tg,Tx,Tl"
+Al-Co-Ho,Ho55Al25Co20,4445,10.1016/j.jnoncrysol.2023.122693,mmc1 Sheet1,5673,3.000000001,,,,5,0,unspecified,,
+Al-Co-Ho,Ho55Al25Co20,4703,10.1016/j.matdes.2026.116466,mmc2 Appendix A,390,3,649,707,1055,5,0,unspecified,,"Li08 Table 2: D,Tg,Tx,Tl"
+Al-Co-Ho,Ho55Al25Co20,4703,10.1016/j.matdes.2026.116466,mmc2 Dataset S1,355,3,649,707,1055,5,0,unspecified,,"Li08 Table 2: D,Tg,Tx,Tl"
+Al-Co-Ho,Ho55Al25Co20,4703,10.1016/j.matdes.2026.116466,mmc2 Dataset S2,168,3,649,707,1055,5,0,unspecified,,"Li08 Table 2: D,Tg,Tx,Tl"
+Al-Co-Ho,Ho55Al25Co20,4703,10.1016/j.matdes.2026.116466,mmc2 Table S2,390,3,649,707,1055,5,0,different reference,Deng and Xiong,"Li08 Table 2: D,Tg,Tx,Tl"
+Ce-Cu-Ga,Ce70Ga4Cu26,6736,10.1038/s41598-022-15981-2,6736aws T1,618,3.0,360.0,396.0,709.0,3,1,unspecified,DOCX vMerge Ref 29 rows 618..629 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga6Cu24,6736,10.1038/s41598-022-15981-2,6736aws T1,619,10.0,362.0,418.0,696.0,10,1,unspecified,DOCX vMerge Ref 29 rows 618..629 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga10Cu20,6736,10.1038/s41598-022-15981-2,6736aws T1,620,10.0,365.0,441.0,681.0,10,1,unspecified,DOCX vMerge Ref 29 rows 618..629 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga12Cu18,6736,10.1038/s41598-022-15981-2,6736aws T1,621,8.0,387.0,428.0,664.0,8,1,unspecified,DOCX vMerge Ref 29 rows 618..629 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga15Cu15,6736,10.1038/s41598-022-15981-2,6736aws T1,622,3.0,394.0,428.0,664.0,2,0,unspecified,DOCX vMerge Ref 29 rows 618..629 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga4Cu26,6736,10.1038/s41598-022-15981-2,6736aws Sheet1,619,3,360,396,709,3,1,unspecified,"numeric duplicate of DOCX, no direct reference in this sheet",
+Ce-Cu-Ga,Ce70Ga6Cu24,6736,10.1038/s41598-022-15981-2,6736aws Sheet1,620,10,362,418,696,10,1,unspecified,"numeric duplicate of DOCX, no direct reference in this sheet",
+Ce-Cu-Ga,Ce70Ga10Cu20,6736,10.1038/s41598-022-15981-2,6736aws Sheet1,621,10,365,441,681,10,1,unspecified,"numeric duplicate of DOCX, no direct reference in this sheet",
+Ce-Cu-Ga,Ce70Ga12Cu18,6736,10.1038/s41598-022-15981-2,6736aws Sheet1,622,8,387,428,664,8,1,unspecified,"numeric duplicate of DOCX, no direct reference in this sheet",
+Ce-Cu-Ga,Ce70Ga15Cu15,6736,10.1038/s41598-022-15981-2,6736aws Sheet1,623,3,394,428,664,2,0,unspecified,"numeric duplicate of DOCX, no direct reference in this sheet",
+Ce-Cu-Ga,Ce70Ga4Cu26,6736,10.1038/s41598-022-15981-2,6736g T1,618,3.0,360.0,396.0,709.0,3,1,unspecified,DOCX vMerge Ref 29 rows 618..629 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga6Cu24,6736,10.1038/s41598-022-15981-2,6736g T1,619,10.0,362.0,418.0,696.0,10,1,unspecified,DOCX vMerge Ref 29 rows 618..629 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga10Cu20,6736,10.1038/s41598-022-15981-2,6736g T1,620,10.0,365.0,441.0,681.0,10,1,unspecified,DOCX vMerge Ref 29 rows 618..629 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga12Cu18,6736,10.1038/s41598-022-15981-2,6736g T1,621,8.0,387.0,428.0,664.0,8,1,unspecified,DOCX vMerge Ref 29 rows 618..629 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga15Cu15,6736,10.1038/s41598-022-15981-2,6736g T1,622,3.0,394.0,428.0,664.0,2,0,unspecified,DOCX vMerge Ref 29 rows 618..629 = 10.1063/1.4996269,
+Ce-Cu-Ga,Ce70Ga4Cu26,6736,10.1038/s41598-022-15981-2,6736g Sheet1,619,3,360,396,709,3,1,unspecified,"numeric duplicate of DOCX, no direct reference in this sheet",
+Ce-Cu-Ga,Ce70Ga6Cu24,6736,10.1038/s41598-022-15981-2,6736g Sheet1,620,10,362,418,696,10,1,unspecified,"numeric duplicate of DOCX, no direct reference in this sheet",
+Ce-Cu-Ga,Ce70Ga10Cu20,6736,10.1038/s41598-022-15981-2,6736g Sheet1,621,10,365,441,681,10,1,unspecified,"numeric duplicate of DOCX, no direct reference in this sheet",
+Ce-Cu-Ga,Ce70Ga12Cu18,6736,10.1038/s41598-022-15981-2,6736g Sheet1,622,8,387,428,664,8,1,unspecified,"numeric duplicate of DOCX, no direct reference in this sheet",
+Ce-Cu-Ga,Ce70Ga15Cu15,6736,10.1038/s41598-022-15981-2,6736g Sheet1,623,3,394,428,664,2,0,unspecified,"numeric duplicate of DOCX, no direct reference in this sheet",

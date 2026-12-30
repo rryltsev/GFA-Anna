@@ -1,0 +1,2 @@
+model_id,seed,simplex,train,validation,R2,RMSE,MAE
+M10_RF,0,unspecified,792,198,0.832985,2.486247,1.642049

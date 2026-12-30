@@ -1,0 +1,16 @@
+﻿system,tier,source,origin,n,exact,pairs,old_superset,target_group
+Ag-Mg-Yb,kept,Laws17,10.1038/s41598-017-03643-7,7,7,12,False,True
+Ag-P-Pt,kept,PtUS18b,us10161018b2,6,4,11,False,True
+Al-C-La,new,Zhang14LaC,10.1016/j.intermet.2014.03.020,24,4,3,False,True
+Al-Co-Ho,kept,Zhang12Ho,10.1016/j.jmmm.2012.07.018,18,17,125,False,True
+B-Co-Er,kept,Lu24,10.1007/s40195-024-01722-z,14,5,45,True,True
+B-Co-Mo,kept,CoMoB,10.1016/j.jnoncrysol.2019.119657,18,15,72,True,True
+B-Co-Nb,kept,Dun12,10.1016/j.jnoncrysol.2012.08.007,5,5,6,True,True
+B-Co-W,kept,CoWB,10.1016/j.jnoncrysol.2020.120194,25,17,218,False,True
+Ca-Mg-Pd,kept,Laws17,10.1038/s41598-017-03643-7,9,9,29,False,True
+Ce-Cu-Ga,kept,Xu13,10.1016/j.intermet.2012.09.015,8,8,23,False,True
+Cu-Mg-Yb,kept,Shamlaye17,10.1016/j.actamat.2017.02.013,28,28,310,False,True
+Cu-P-Pt,kept,PtUS18,us10036087b2,6,6,14,True,True
+La-Mg-Ni,kept,Gonzalez09,10.1016/j.intermet.2009.04.012,5,5,7,True,True
+Mg-Pd-Yb,kept,Laws17,10.1038/s41598-017-03643-7,14,13,45,False,True
+Mg-Yb-Zn,kept,CN101736209B,cn101736209b,16,16,39,False,True

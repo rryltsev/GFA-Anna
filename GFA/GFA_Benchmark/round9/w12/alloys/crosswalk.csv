@@ -1,0 +1,99 @@
+﻿system,formula,masked762,strict9,old_ag_p_pt,n_day_system,n_night_system,old_day,old_night,old_raw,earlier_proxy,old_D_mm,source,locator,unit,n_elements,diameter_mm,kind,reason
+Al-Ce-Cu,Ce70Al10Cu20,1,0,0,0,0,0,0,0,Zhang06 T1.3|D06 223|D07 368|D07 629|D08 183|D20 6149|M07 692|M07 693|M07 694|D12B 126|D12W 7447|D12W 7899|D12W 8386,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 1",at.%,3,2,D critical size,"masked762, rods or plates"
+Al-Ce-Cu,Ce70Al15Cu15,1,0,0,0,0,0,0,0,Zhang06 T1.4|D06 280|D07 369|D08 185|D20 6294|M07 996|M07 997|D12B 127|D12W 8387,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 2",at.%,3,2,D critical size,"masked762, rods or plates"
+Al-Ce-Cu,Ce65Al15Cu20,1,0,0,0,0,0,0,0,Zhang06 T1.5|D06 279|D07 370|D08 166|D20 6296|M07 994|M07 995|D12B 124,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 3",at.%,3,2,D critical size,"masked762, rods or plates"
+Al-Ce-Cu,Ce60Al20Cu20,1,0,0,0,0,0,0,0,Zhang06 T1.7|D06 326|D07 371|D08 162|D20 6303|M07 1204|M07 1205|D12B 123|D12W 7448,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 4",at.%,3,3,D critical size,"masked762, rods or plates"
+Al-Ce-Cu,Ce55Al25Cu20,1,0,0,0,0,0,0,0,Zhang06 T1.8|D06 343|D07 372|D08 157|D20 6384|M07 1371|M07 1372|D12B 121,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 5",at.%,3,1,D critical size,"masked762, rods or plates"
+Al-Ce-Co-Cu,Ce69.8Al10Cu20Co0.2,0,0,0,0,0,0,0,0,D06 219|D07 377|D08 176|D20 6341|M07 682|D12W 7451,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 6",at.%,4,8,D critical size,>=4 elements
+Al-Ce-Co-Cu,Ce69.5Al10Cu20Co0.5,0,0,0,0,0,0,0,0,D06 218|D07 378|D08 175|D20 6345|M07 681|D12W 7452,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 7",at.%,4,10,D critical size,>=4 elements
+Al-Ce-Co-Cu,Ce69Al10Cu20Co1,0,0,0,0,0,0,0,0,D06 216|D07 379|D08 177|D20 6346|M07 683|D12W 7453,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 8",at.%,4,10,D critical size,>=4 elements
+Al-Ce-Co-Cu,Ce68Al10Cu20Co2,0,0,0,0,0,0,0,0,D06 211|D07 380|D08 170|D20 6404|M07 672|D12W 7443|D12W 7518|D12W 7520|D12W 7830|D12W 7832|D12W 7898|D12W 7973,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 9",at.%,4,10,D critical size,>=4 elements
+Al-Ce-Co-Cu,Ce65Al10Cu20Co5,0,0,0,0,0,0,0,0,D06 209|D07 381|D08 163|D20 6343|M07 670,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 10",at.%,4,8,D critical size,>=4 elements
+Al-Ce-Co-Cu-La,Ce61.2La6.8Al10Cu20Co2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 11",at.%,5,,blank,>=4 elements
+Al-Ce-Co-Cu-La,Ce47.6La20.4Al10Cu20Co2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 12",at.%,5,,blank,>=4 elements
+Al-Ce-Co-Cu-La,Ce34La34Al10Cu20Co2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 13",at.%,5,,blank,>=4 elements
+Al-Ce-Co-Cu-La,Ce20.4La47.6Al10Cu20Co2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 14",at.%,5,,blank,>=4 elements
+Al-Ce-Co-Cu-La,Ce6.8La61.2Al10Cu20Co2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 15",at.%,5,,blank,>=4 elements
+Al-Co-Cu-La,La68Al10Cu20Co2,0,0,0,0,0,0,0,0,D20 5852|D12W 7493,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 16",at.%,4,,blank,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li6.46Mg5.54Zn23,0,0,0,0,0,0,0,0,D08 139|D20 6400,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 17",at.%,4,2,D critical size,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li7.54Mg6.46Zn21,0,0,0,0,0,0,0,0,D08 140|D20 6399,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 18",at.%,4,2,D critical size,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li8.62Mg7.38Zn19,0,0,0,0,0,0,0,0,D08 141,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 19",at.%,4,2,D critical size,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li9.69Mg8.31Zn17,0,0,0,0,0,0,0,0,D08 142|D20 5824|D12W 7427|D12W 7512|D12W 7824,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 20",at.%,4,3,D critical size,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li9.96Mg8.54Zn16.5,0,0,0,0,0,0,0,0,D08 143|D20 6324|D12W 7426|D12W 7511|D12W 7665|D12W 7727|D12W 7783|D12W 7823|D12W 7897,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 21",at.%,4,5,D critical size,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li14.54Mg12.46Zn8,0,0,0,0,0,0,0,0,D08 138|D20 6398,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 22",at.%,4,2,D critical size,>=4 elements
+Mg-Yb-Zn,Yb70Zn20Mg10,0,1,0,0,0,0,0,0,R21 815,1,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 23",at.%,3,1,D critical size,"strict9, same formula and diameter"
+Mg-Yb-Zn,Yb65Zn20Mg15,0,1,0,0,0,0,0,0,,1,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 24",at.%,3,1,D critical size,"strict9, same formula and diameter"
+Mg-Yb-Zn,Yb62.5Zn20Mg17.5,0,1,0,0,0,0,0,0,R21 662,2,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 25",at.%,3,2,D critical size,"strict9, same formula and diameter"
+Cu-Mg-Yb-Zn,Yb64Zn20Mg15Cu1,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 26",at.%,4,2,D critical size,>=4 elements
+Cu-Mg-Yb-Zn,Yb69Zn20Mg10Cu1,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 27",at.%,4,2,D critical size,>=4 elements
+Cu-Mg-Yb-Zn,Yb65Zn20Mg10Cu5,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 28",at.%,4,2,D critical size,>=4 elements
+Cu-Mg-Yb-Zn,Yb58Zn20Mg15Cu7,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 29",at.%,4,2,D critical size,>=4 elements
+Cu-Mg-Yb-Zn,Yb62.5Zn15Mg17.5Cu5,0,0,0,0,0,0,0,0,D08 636|D20 6318|D12W 7503|D12W 7513|D12W 7677|D12W 7734|D12W 7774|D12W 7808|D12W 7825|D12W 7932|D12W 7975,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 30",at.%,4,4,D critical size,>=4 elements
+Mg-Sr-Zn,Sr60Mg18Zn22,0,0,0,1,0,1,0,0,R21 510|D20 5825|D12W 7431,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 31",at.%,3,,blank,"prior reserve, blank D"
+Li-Mg-Sr-Zn,Sr60Li11Mg9Zn20,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 32",at.%,4,,blank,>=4 elements
+Cu-Mg-Sr-Zn,Sr60Mg20Zn15Cu5,0,0,0,0,0,0,0,0,D20 5828|D12W 7434,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 33",at.%,4,,blank,>=4 elements
+Cu-Mg-Sr-Yb-Zn,Sr40Yb20Mg20Zn15Cu5,0,0,0,0,0,0,0,0,D20 5829|D12W 7435,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 34",at.%,5,,blank,>=4 elements
+Ga-La-Ni,La55Ni25Ga20,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 1",at.%,3,,,melt-spun ribbon
+Ga-La-Ni,La55Ni20Ga25,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 2",at.%,3,,,melt-spun ribbon
+Ga-La-Ni,La55Ni15Ga30,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 3",at.%,3,,,melt-spun ribbon
+Co-Ga-La,La55Co25Ga20,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 4",at.%,3,,,melt-spun ribbon
+Co-Ga-La,La55Co20Ga25,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 5",at.%,3,,,melt-spun ribbon
+Co-Ga-La,La55Co15Ga30,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 6",at.%,3,,,melt-spun ribbon
+Ga-La-Ni,La60Ni20Ga20,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 7",at.%,3,,,melt-spun ribbon
+Ga-La-Ni,La60Ni15Ga25,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 8",at.%,3,,,melt-spun ribbon
+Ga-La-Ni,La60Ni10Ga30,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 9",at.%,3,,,melt-spun ribbon
+Ga-La-Ni,La74Ni20Ga6,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 10",at.%,3,,,melt-spun ribbon
+Ga-La-Ni,La74Ni18Ga8,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 11",at.%,3,,,melt-spun ribbon
+Ga-La-Ni,La74Ni16Ga10,0,0,0,0,0,0,0,0,,,https://doi.org/10.1063/1.4937458,"241902-2, Table I row 12",at.%,3,,,melt-spun ribbon
+Al-Ce-Ni,Ce60Ni25Al15,1,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jallcom.2024.176070,"sec. 2, Fig 1, x=0",at.%,3,,,"melt-spun ribbon, nozzle size is not D"
+Al-Ce-Ga-Ni,Ce60Ni25Al11Ga4,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jallcom.2024.176070,"sec. 2, Fig 1, x=4",at.%,4,,,"melt-spun ribbon, nozzle size is not D"
+Al-Ce-Ga-Ni,Ce60Ni25Al7Ga8,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jallcom.2024.176070,"sec. 2, Fig 1, x=8",at.%,4,,,"melt-spun ribbon, nozzle size is not D"
+Ce-Ga-Ni,Ce60Ni25Ga15,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jallcom.2024.176070,"sec. 2, Fig 1, x=15",at.%,3,,,"melt-spun ribbon, nozzle size is not D"
+Au-Ca-Mg,Mg85Ca8Au7,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2017.11.024,"abstract, Fig. 1–2, x=0",at.%,3,,,ribbon
+Au-Ca-Mg,Mg83Ca10Au7,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2017.11.024,"abstract, Fig. 1–2, x=2",at.%,3,,,ribbon
+Au-Ca-Mg,Mg81Ca12Au7,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2017.11.024,"abstract, Fig. 1–2, x=4",at.%,3,,,ribbon
+Ca-Mg-Zn,Mg62.9Zn32.3Ca4.8,1,0,0,0,0,0,0,0,,,https://doi.org/10.3390/met8100856,"PDF p. 3, Table 1 row 1",at.%,3,,,masked762
+Ag-Ca-Mg-Zn,Mg63Zn30.2Ca4.5Ag2.3,0,0,0,0,0,0,0,0,,,https://doi.org/10.3390/met8100856,"PDF p. 3, Table 1 row 2",at.%,4,,,>=4 elements
+Ca-Mg-Nd-Zn,Mg59.8Zn33.1Ca4.7Nd2.4,0,0,0,0,0,0,0,0,,,https://doi.org/10.3390/met8100856,"PDF p. 3, Table 1 row 3",at.%,4,,,>=4 elements
+Ca-Mg-Yb-Zn,Mg59.3Zn32.4Ca4.8Yb3.5,0,0,0,0,0,0,0,0,,,https://doi.org/10.3390/met8100856,"PDF p. 3, Table 1 row 4",at.%,4,,,>=4 elements
+Ca-Mg-Zn,Ca63Mg20Zn17,1,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2025.123677,"Experiment and Fig.1, Sr0",at.%,3,3,"test bar, possible crystallinity",masked762
+Ca-Mg-Sr-Zn,Ca62.685Mg19.900Zn16.915Sr0.5,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2025.123677,"Experiment and Fig.1, Sr0.5",at.%,4,3,"test bar, possible crystallinity",>=4 elements
+Ca-Mg-Sr-Zn,Ca62.37Mg19.80Zn16.83Sr1,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2025.123677,"Experiment and Fig.1, Sr1",at.%,4,3,"test bar, possible crystallinity",>=4 elements
+Ca-Mg-Sr-Zn,Ca62.055Mg19.700Zn16.745Sr1.5,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2025.123677,"Experiment and Fig.1, Sr1.5",at.%,4,3,"test bar, possible crystallinity",>=4 elements
+Ca-Mg-Sr-Zn,Ca61.74Mg19.60Zn16.66Sr2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2025.123677,"Experiment and Fig.1, Sr2",at.%,4,3,"test bar, possible crystallinity",>=4 elements
+Ca-Cu-Mg-Zn,Ca62.37Mg19.80Zn16.83Cu1,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2025.123677,"Experiment and Fig.1, Cu1",at.%,4,3,"test bar, possible crystallinity",>=4 elements
+Ca-Cu-Mg-Zn,Ca61.74Mg19.60Zn16.66Cu2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2025.123677,"Experiment and Fig.1, Cu2",at.%,4,3,"test bar, possible crystallinity",>=4 elements
+Ca-Cu-Mg-Zn,Ca61.11Mg19.40Zn16.49Cu3,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2025.123677,"Experiment and Fig.1, Cu3",at.%,4,3,"test bar, possible crystallinity",>=4 elements
+Ca-Mg-Zn,Mg66Zn30Ca4,1,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.matchemphys.2020.123555,"abstract and Fig.1, Ga0",at.%,3,,,masked762
+Ca-Ga-Mg-Zn,Mg65.8350Zn29.9250Ca3.9900Ga0.25,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.matchemphys.2020.123555,"abstract and Fig.1, Ga0.25",at.%,4,,,>=4 elements
+Ca-Ga-Mg-Zn,Mg65.670Zn29.850Ca3.980Ga0.5,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.matchemphys.2020.123555,"abstract and Fig.1, Ga0.5",at.%,4,,,>=4 elements
+Ca-Ga-Mg-Zn,Mg65.5050Zn29.7750Ca3.9700Ga0.75,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.matchemphys.2020.123555,"abstract and Fig.1, Ga0.75",at.%,4,,,>=4 elements
+Ca-Ga-Mg-Zn,Mg65.34Zn29.70Ca3.96Ga1,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.matchemphys.2020.123555,"abstract and Fig.1, Ga1",at.%,4,,,>=4 elements
+Ca-Ga-Mg-Zn,Mg65.1750Zn29.6250Ca3.9500Ga1.25,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.matchemphys.2020.123555,"abstract and Fig.1, Ga1.25",at.%,4,,,>=4 elements
+Ca-Li-Mg-Sr-Yb-Zn,Zn20Ca20Sr20Yb20Li11Mg9,0,0,0,0,0,0,0,0,D20 5832|D12W 7438|D12W 7722,,https://doi.org/10.1063/1.3575562,"141913-1, right column",at.%,6,>=3,bound,6 elements incl. Li and Mg
+Cu-Li-Mg-Y,Mg62Li3Cu25Y10,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2011.02.043,"Figs.1–2, x=3, Y",at.%,4,2,test specimen,4 elements
+Cu-Li-Mg-Y,Mg60Li5Cu25Y10,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2011.02.043,"Figs.1–2, x=5, Y",at.%,4,2,test specimen,4 elements
+Cu-Li-Mg-Y,Mg57Li8Cu25Y10,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2011.02.043,"Figs.1–2, x=8, Y",at.%,4,2,test specimen,4 elements
+Cu-Gd-Li-Mg,Mg62Li3Cu25Gd10,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2011.02.043,"Figs.1–2, x=3, Gd",at.%,4,2,test specimen,4 elements
+Cu-Gd-Li-Mg,Mg60Li5Cu25Gd10,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2011.02.043,"Figs.1–2, x=5, Gd",at.%,4,2,test specimen,4 elements
+Cu-Gd-Li-Mg,Mg57Li8Cu25Gd10,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.jnoncrysol.2011.02.043,"Figs.1–2, x=8, Gd",at.%,4,2,test specimen,4 elements
+Cu-Li-Mg-Ni-Y,Mg65Li2Cu18Ni5Y10,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.msea.2011.06.012,Fig. 1c,at.%,5,2,test specimen,5 elements
+Mg-Pt-Zn,Mg72Zn27Pt1,0,0,0,0,0,0,0,0,,,https://doi.org/10.3390/ma17020408,"PDF p. 3, section 2",at.%,3,,,"melt-spun ribbon, 150 microns"
+Ag-Mg-Zn,Mg72Zn27Ag1,1,0,0,0,0,0,0,0,,,https://doi.org/10.3390/ma17020408,"PDF p. 3, section 2",at.%,3,,,"ribbon, Ag segregates, masked762"
+Mg-Pt-Zn,Mg72Zn27Pt1,0,0,0,0,0,0,0,0,,,https://doi.org/10.3390/ma18030694,"PDF p. 2, section 2",at.%,3,,,"ribbon, cylindrical ingot crystalline"
+Cu-Mg-Zn,Mg72Zn27Cu1,1,0,0,0,0,0,0,0,,,https://doi.org/10.3390/ma18030694,"PDF p. 2, section 2",at.%,3,,,"ribbon, cylindrical ingot crystalline, masked762"
+Au-Ca-Mg,Mg65Ca28Au7,0,0,0,0,0,0,0,0,,,https://doi.org/10.3390/ma19214654,"PDF p. 3, section 2.1",at.%,3,,,"ribbon, Mg64Ca27Au9 is the rounded EDX result, not a new nominal"
+Mg-Pt-Zn,Mg72Zn27Pt1,0,0,0,0,0,0,0,0,,,https://doi.org/10.1038/s41529-025-00601-x,"Methods, synthesis",at.%,3,,,"melt spun, ribbon"
+Al-Cu-La,La70Cu15Al15,1,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.intermet.2018.04.020,"Fig. 1, U",at.%,3,,,"masked762, no D in figure"
+Al-Co-La,La70Co15Al15,1,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.intermet.2018.04.020,"Fig. 1, O",at.%,3,,,"masked762, no D in figure"
+Al-La-Ni,La70Ni15Al15,1,0,0,0,0,0,0,0,D20 1082|M07 1040|M07 1041|D12W 1381|D12W 1509,,https://doi.org/10.1016/j.intermet.2018.04.020,"Fig. 1, N",at.%,3,,,"masked762, no D in figure"
+Ca-Mg-Zn,Mg66Zn30Ca4,1,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.intermet.2025.108791,"Experimental, glass powder",at.%,3,,,"powder, Sn91Zn9 wt.% solder is a separate phase, masked762"
+Ag-Cu-Mg-Y,Mg54Cu28Ag7Y11,0,0,0,0,0,0,0,0,D06 125|M07 512|M07 513,,https://doi.org/10.1016/j.jnoncrysol.2013.07.026,"Fig.1, M",at.%,4,,,"4 elements, triangle Ag-M-Mg is a section of the tetrahedron"
+Cu-Mg-Yb-Zn,Yb62.5Zn15Mg17.5Cu5,0,0,0,0,0,0,0,0,D08 636|D20 6318|D12W 7503|D12W 7513|D12W 7677|D12W 7734|D12W 7774|D12W 7808|D12W 7825|D12W 7932|D12W 7975,,https://doi.org/10.1016/j.scriptamat.2009.04.044,Fig.1a,at.%,4,,,4 elements
+Ca-Mg-Yb-Zn,Yb60Ca2.5Zn20Mg17.5,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.matlet.2013.07.091,Fig.1,at.%,4,,,4 elements
+Ce-Cu-Ga-Ni,Ce70Ga8.5Cu20Ni1.5,0,0,0,0,0,0,0,0,D07 624,,https://doi.org/10.1016/j.intermet.2019.106603,"Figs. 3-4, x=1.5",at.% assumed,4,,,4 elements
+Ce-Cu-Ga-Ni,Ce70Ga8.5Cu18.5Ni3,0,0,0,0,0,0,0,0,D07 625,,https://doi.org/10.1016/j.intermet.2019.106603,"Figs. 3-4, x=3",at.% assumed,4,,,4 elements
+Ce-Cu-Ga-Ni,Ce70Ga8.5Cu16.5Ni5,0,0,0,0,0,0,0,0,D07 626,,https://doi.org/10.1016/j.intermet.2019.106603,"Figs. 3-4, x=5",at.% assumed,4,,,4 elements
+Ce-Cu-Ga-Ni,Ce70Ga8.5Cu13Ni8.5,0,0,0,0,0,0,0,0,D07 627,,https://doi.org/10.1016/j.intermet.2019.106603,"Figs. 3-4, x=8.5",at.% assumed,4,,,4 elements
+Ce-Cu-Ga-Ni,Ce70Ga8.5Cu11Ni10.5,0,0,0,0,0,0,0,0,D07 628,,https://doi.org/10.1016/j.intermet.2019.106603,"Figs. 3-4, x=10.5",at.% assumed,4,,,4 elements
+Ce-Ga-Ni,Ce70Ga8.5Ni21.5,0,0,0,0,0,0,0,0,,,https://doi.org/10.1016/j.intermet.2019.106603,"Figs. 3-4, x=21.5",at.% assumed,3,,,"graphical zero, no interpretation as a direct or censored numerical Dmax"

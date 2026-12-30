@@ -1,0 +1,20 @@
+{
+  "system": "Ni_P2",
+  "stage": "observe1300",
+  "mode": "NVT",
+  "write": true,
+  "dt_fs": 1.0,
+  "duration_ps": 13.75,
+  "steps": 13750,
+  "mean_T_K": 1298.2684589195683,
+  "mean_p_GPa": -0.06309041590463656,
+  "mean_v_A3": 17.464539294352896,
+  "v_tail_A3": 17.464539294352896,
+  "T_target": 1300,
+  "seconds": 2244.7361845699998,
+  "rate": 6.125441419136718,
+  "warm_rate": 6.125593907426488,
+  "buffer_io_s": 2.864770120024332,
+  "trajectory_bytes": 370480640,
+  "completed": "2026-12-26T09:40:32+05:00"
+}

@@ -1,0 +1,13 @@
+﻿system,formula,threshold,low,high,open_low,open_high,doi,location,XRD,status,target
+Nb-Ni-Sb,Ni61.41538462Nb38.38461538Sb0.2,>=3,3.0,inf,0,0,10.1016/j.jallcom.2009.10.259,Fig1.Sb0.2,halo,bounds only,Dmax_mm
+Nb-Ni-Sb,Ni61.23076923Nb38.26923077Sb0.5,>=3,3.0,inf,0,0,10.1016/j.jallcom.2009.10.259,Fig1.Sb0.5,halo,bounds only,Dmax_mm
+Nb-Ni-Sb,Ni60.92307692Nb38.07692308Sb1,>=3,3.0,inf,0,0,10.1016/j.jallcom.2009.10.259,Fig1.Sb1,halo,bounds only,Dmax_mm
+Nb-Ni-Sb,Ni60.30769231Nb37.69230769Sb2,<3,0.0,3.0,0,1,10.1016/j.jallcom.2009.10.259,Fig1.Sb2,crystalline peaks,bounds only,Dmax_mm
+Nb-Ni-Sb,Ni59.69230769Nb37.30769231Sb3,<3,0.0,3.0,0,1,10.1016/j.jallcom.2009.10.259,Fig1.Sb3,crystalline peaks,bounds only,Dmax_mm
+Nb-Ni-Sb,Ni58.46153846Nb36.53846154Sb5,<3,0.0,3.0,0,1,10.1016/j.jallcom.2009.10.259,Fig1.Sb5,crystalline peaks,bounds only,Dmax_mm
+Nb-Ni-Sb,Ni56.80000000Nb35.50000000Sb7.7,<3,0.0,3.0,0,1,10.1016/j.jallcom.2009.10.259,Fig1.Sb7.7,crystalline peaks,bounds only,Dmax_mm
+B-Fe-P,Fe80P16B4,<1,0.0,1.0,0,1,10.1016/j.jnoncrysol.2026.124153,FigS1.x4,crystalline peaks,bounds only,Dmax_mm
+B-Fe-P,Fe80P12B8,<1,0.0,1.0,0,1,10.1016/j.jnoncrysol.2026.124153,FigS1.x8,weak peaks,bounds only,Dmax_mm
+B-Fe-P,Fe80P8B12,<1,0.0,1.0,0,1,10.1016/j.jnoncrysol.2026.124153,FigS1.x12,weak peaks,bounds only,Dmax_mm
+B-Fe-P,Fe80P7B13,>=1.10,1.1,inf,0,0,10.1016/j.jnoncrysol.2026.124153,Fig8a.XRD_Rod,halo,bounds only,Dmax_mm
+B-Fe-P,Fe80P4B16,<1,0.0,1.0,0,1,10.1016/j.jnoncrysol.2026.124153,FigS1.x16,crystalline peaks,bounds only,Dmax_mm

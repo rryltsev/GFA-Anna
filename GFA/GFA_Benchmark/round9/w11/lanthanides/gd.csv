@@ -1,0 +1,4 @@
+﻿Система,"Состав, ат.%","Численный Dmax, мм","Граница, мм","Только размер образца, мм",Была в обучении или исключена,Причина недопуска,Ссылка,Локатор,independent_new_composition,theory_2009_metadata
+Al-Fe-Gd,Gd65Fe20Al15,2,,,нет,В одном протоколе только три численных предела,https://www.sciencedirect.com/science/article/abs/pii/S0925838806014721,"Results, Fig. 1a, Conclusions (XRD maxima)",no,https://openalex.org/W2381886097
+Al-Fe-Gd,Gd65Fe15Al20,1,,,нет,В одном протоколе только три численных предела,https://www.sciencedirect.com/science/article/abs/pii/S0925838806014721,"Results, Fig. 1b, Conclusions (XRD maxima)",no,https://openalex.org/W2381886097
+Al-Fe-Gd,Gd70Fe15Al15,1,,,нет,В одном протоколе только три численных предела,https://www.sciencedirect.com/science/article/abs/pii/S0925838806014721,"Results, Fig. 1c, Conclusions (XRD maxima)",no,https://openalex.org/W2381886097

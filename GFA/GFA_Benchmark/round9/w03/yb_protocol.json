@@ -1,0 +1,23 @@
+{
+ "utc": "2026-12-28T18:01:34.415711+00:00",
+ "design": "Retrospective. 28 strict rods, same H centres and f=0.15, start with R8 combined. Enumerate both binary additions YbCu4.25 and YbCu4.4, and swap Cu5Yb for YbCu6.5. Compare 7 to 0 before other variants. Cross with both choices for tau3 and tau6 in partial, in structural cross instead with Mg0.01Cu0.99Yb replacing Mg0.02Cu0.98Yb per SI. 32 partial and 16 structural variants. Keep tau1 stoichiometric. No admission as a complete phase section, no composite registry update. Check material balance and verify active products by an independent exact support calculation. Report numerical sensitivity of ties.",
+ "sha256": {
+  "round9/w03/yb.py": "752a9e1a3960fbf2ff0fd492adc6788489fe066369b2ba05377e906113c3fde8",
+  "round9/w03/phase/ybcu_preprint.pdf": "41abd2dedee17af4ef645a9424bb9784f659ffbee8a3e03b81c7dcb6c671d2fd",
+  "round9/w03/phase/den1_CuYb.png": "7a20a39e459f9a3d79b5d43ee62b3c4d549b430b11c2464718892b46613142a9",
+  "round9/w03/phase/giv1.jpg": "880387ed596713c9f94b850684206326ff8f59881c06449ee5b746a07bde89ac",
+  "round9/w03/phase/ca4.jpg": "c2085f600aa337e01930d4cd63938b08d485882cab49045f91e4fe905468b0c7",
+  "round9/w03/phase/si2.png": "97f3f4164023c4d6e0673342ea5218097208f255c53a6b35689aabd67b19c012",
+  "round9/w03/phase/ic6b01315_si_001.cif": "018dffdab9a56c74459f1cfa71eb02ed466688ff38d7cf63e539ff9ab0e5076e",
+  "round8/phase_points.csv": "3ee0484e22071576726ba9c5e11a7e57a2b3c0c4d6f87d988ffb3356a92bc6ef",
+  "round8/phase_scores.csv": "1d6a50345b2ef5d1828d6672187fb580decfd9a448d9aff66a087167ae426921",
+  "round8/phase_centres.csv": "aac24070872b136bb2bc34e2f36050ee0d788df361fabf58cc88a85c55e88024",
+  "round8/phase_search/amendments.csv": "29a6c3fac681fed9a8233d858edb089a1707bc1ec99f02d2d77f58c4c4959330",
+  "round8/predictions.csv": "da76e20413fe21499a73e6704fdd8a48bacb209a0b77a7e54f8ec8f79c442d67",
+  "round8/observations.csv": "301703effbae93ee1248f277876aef9df74481ccdbbb8bdb4cc9aca1f69bdcf1",
+  "round7/partial/models.json": "ba0803f1cc46cb6b5ebbb6c92dd01cb3a2f06a94eed146d5ae0f6876b059d5dd",
+  "round7/structural/models.json": "976d194ca9e4cb3ff959f859f04299c0af368ea8c5e496e3da9168147c12d92a",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "gfa_bench/metrics.py": "52720750ca2414bd7f61e7c1754220c6cd530e22a9b068f8d7acfc1710f3571a"
+ }
+}

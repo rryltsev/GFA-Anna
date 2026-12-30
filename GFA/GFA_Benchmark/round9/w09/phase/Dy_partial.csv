@@ -1,0 +1,11 @@
+﻿system,formula,xAl,xCo,xDy,evidence,annealed,DOI,locator,limit
+Al-Co-Dy,Dy3Co4.26Al11.74,0.6178947368,0.2242105263,0.1578947368,single_crystal_refined,973 K 2 weeks,10.1016/j.intermet.2017.07.005,Dy3Co4Al12_archive.cif / COD 1548777,x=0.260(11) on 2b. 293(2) K structure. Dataset 10.17632/pjk3gshszy.2
+Al-Co-Dy,Dy2Co3Al9,0.6428571429,0.2142857143,0.1428571429,single_crystal_nominal,,10.1103/PhysRevMaterials.2.084406,Dy239.pdf p.2 Section II and Fig.1,Czochralski. Room-temperature XRD. Stoichiometric charge.
+Al-Co-Dy,DyCoAl,0.3333333333,0.3333333333,0.3333333333,powder_nominal,1123 K 10 days,10.1016/j.jmmm.2025.173290,Dy111.jpg Fig.1 and Experimental,Powder XRD. Compare neutron results 10.1063/1.3335815.
+Al-Co-Dy,DyCo4Al,0.1666666667,0.6666666667,0.1666666667,substitution_model,,10.1063/1.344838,1523889.cif sites 2c and 3g,CaCu5 type. Co/Al 0.8/0.2 at both sites in COD record.
+Al-Co-Dy,Dy6Co2Al,0.1111111111,0.2222222222,0.6666666667,family_nominal,,10.1515/znb-2018-0153,Dy6_o.json abstract,RE subset Gd-Tm. No Dy-specific occupancy or limit claimed.
+Al-Co-Dy,DyCo1.96Al0.04,0.0133333333,0.6533333333,0.3333333333,substitution_nominal,,10.1016/S0925-8388(02)00848-4,Liu et al. abstract Dy(Co1-xAlx)2,"x=0.02. Laves sample, not a solubility limit."
+Al-Co-Dy,DyCo1.92Al0.08,0.0266666667,0.64,0.3333333333,substitution_nominal,,10.1016/S0925-8388(02)00848-4,Liu et al. abstract Dy(Co1-xAlx)2,"x=0.04. Laves sample, not a solubility limit."
+Al-Co-Dy,DyCo1.88Al0.12,0.04,0.6266666667,0.3333333333,substitution_nominal,,10.1016/S0925-8388(02)00848-4,Liu et al. abstract Dy(Co1-xAlx)2,"x=0.06. Laves sample, not a solubility limit."
+Al-Co-Dy,DyCo1.84Al0.16,0.0533333333,0.6133333333,0.3333333333,substitution_nominal,,10.1016/S0925-8388(02)00848-4,Liu et al. abstract Dy(Co1-xAlx)2,"x=0.08. Laves sample, not a solubility limit."
+Al-Co-Dy,DyCo1.8Al0.2,0.0666666667,0.6,0.3333333333,substitution_nominal,,10.1016/S0925-8388(02)00848-4,Liu et al. abstract Dy(Co1-xAlx)2,"x=0.1. Laves sample, not a solubility limit."

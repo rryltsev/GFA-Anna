@@ -1,0 +1,14 @@
+﻿source,system,formula
+../../../round8/Резерв.csv,Mg-Sr-Zn,Sr60Mg18Zn22
+../../../round8/Резерв.csv,Cu-Zn-Zr,Cu49.25Zr49.25Zn1.5
+../../../round8/Резерв.csv,Cu-Zn-Zr,Cu48.75Zr48.75Zn2.5
+../../../round8/Резерв.csv,Cu-Zn-Zr,Cu47.75Zr47.75Zn4.5
+../../../round8/Резерв.csv,Cu-Zn-Zr,Cu46.5Zr46.5Zn7
+../../../round8/Резерв.csv,Cu-Zn-Zr,Cu45Zr45Zn10
+../../../round8/Резерв.csv,Cu-Zn-Zr,Cu43Zr43Zn14
+../../Резерв_01.csv,Fe-Nd-Zn,Nd67Fe30Zn3
+../../Резерв_01.csv,Fe-Nd-Zn,Nd64Fe30Zn6
+../../Резерв_01.csv,Fe-Nd-Zn,Nd61Fe30Zn9
+../../w02/Резерв_02.csv,Cu-Mg-Sm,Mg65Cu25Sm10
+../../w03/Резерв_03.csv,Ca-Mg-Ni,Mg85.35Ni9.09Ca5.56
+../../w03/Резерв_03.csv,Ca-Sn-Zn,Ca60Sn10Zn30

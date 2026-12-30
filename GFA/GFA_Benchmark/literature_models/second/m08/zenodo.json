@@ -1,0 +1,27 @@
+{
+  "url": "https://zenodo.org/api/records/4633866",
+  "id": 4633866,
+  "title": "Trained network weights for the paper \"Compositionally restricted attention-based network for materials property predictions (CrabNet)\"",
+  "files": [
+    {
+      "key": "trained_models_2021-02-24 0125h onehot (bsz_auto).7z",
+      "size": 4121144158,
+      "checksum": "md5:cd830d8a8a810ed76d987dfd6383d768"
+    },
+    {
+      "key": "trained_models_2020-12-04 1138h mat2vec (bsz_auto).7z",
+      "size": 4171448523,
+      "checksum": "md5:d2c8ddc8deef6120622d8144b1f916a8"
+    },
+    {
+      "key": "trained_models_2020-12-07 0650h onehot (bsz_auto).7z",
+      "size": 4143415545,
+      "checksum": "md5:6a36c9d7d4429758b8648e3bc828c17b"
+    },
+    {
+      "key": "trained_models_2021-02-23 0230h mat2vec (bsz_auto).7z",
+      "size": 4182314850,
+      "checksum": "md5:5712e395b9c71e1341101a3390f3b5a3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+R9 maximum absolute discrepancy X20_RF, X21_C, gamma1, gamma2, gamma3 [9.09494702e-13 3.55271368e-15 4.77048956e-18 3.05311332e-16
+ 6.66133815e-16]
+Appendix I classes 695 376 319
+Appendix I superset and exact overlaps {'Ag-Mg-Yb': [0, []], 'Al-C-La': [0, []], 'Al-Co-Ho': [2, [(243, '3000d8d117419cbbd4')]], 'B-Co-W': [0, []], 'Ca-Mg-Pd': [0, []], 'Ce-Cu-Ga': [0, []], 'Cu-Mg-Yb': [1, []], 'Mg-Pd-Yb': [0, []], 'Mg-Yb-Zn': [1, []]}
+Appendix I Hmix, S(R=8.314), S(R=8.31446...) count within 0.001; max abs [639 695 695] [4.71750000e+00 4.95578913e-05 8.40623501e-04]
+X21_C finite 695 of 695
+X21_C OOF diagnostic (split seed, score) 0 0.8258992805755395
+X21_C OOF diagnostic (split seed, score) 1 0.8215827338129497
+X21_C OOF diagnostic (split seed, score) 2 0.8244604316546763
+X21_R finite 319 of 319
+X21_R OOF diagnostic (split seed, score) 0 0.5743318175012845
+X21_R OOF diagnostic (split seed, score) 1 0.5404463768142895
+X21_R OOF diagnostic (split seed, score) 2 0.5147996923890954
+DU22 rows and most common labels 5906 [('0.2', 3752), ('0.0', 1569), ('2.0', 83)]
+DU22 superset and exact overlaps {'Ag-Mg-Yb': [0, []], 'Al-C-La': [0, []], 'Al-Co-Ho': [2, [(4114, '3000d8d117419cbbd4')]], 'B-Co-W': [0, []], 'Ca-Mg-Pd': [0, []], 'Ce-Cu-Ga': [0, []], 'Cu-Mg-Yb': [1, []], 'Mg-Pd-Yb': [0, []], 'Mg-Yb-Zn': [1, []]}
+compVec n,d,imputations, max |error| centroids k=2 [5549, 118, 0, 5.551115123125783e-16]
+magpie n,d,imputations, max |error| centroids k=2 [5549, 88, 440, 6.28642737865448e-09]
+oliynyk n,d,imputations, max |error| centroids k=2 [5549, 176, 880, 1.4202669262886047e-08]

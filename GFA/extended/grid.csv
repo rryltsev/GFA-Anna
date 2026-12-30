@@ -1,0 +1,22 @@
+﻿system,run,total,isBMG,columns
+AlNi,base,4851,0,a b c H P_HS P_HSS Rc RFclass isBMG
+AlNi,takeuchi,4851,0,a b c H P_HS P_HSS Rc RFclass isBMG
+AlNi,fine,19701,0,a b c H P_HS P_HSS Rc RFclass isBMG
+AlMn,base,4851,0,a b c H P_HS P_HSS Rc RFclass isBMG
+AlMn,takeuchi,4851,0,a b c H P_HS P_HSS Rc RFclass isBMG
+AlMn,fine,19701,0,a b c H P_HS P_HSS Rc RFclass isBMG
+Zr,base,4851,0,a b c H P_HS P_HSS Rc RFclass isBMG
+Zr,takeuchi,4851,43,a b c H P_HS P_HSS Rc RFclass isBMG
+Zr,fine,19701,0,a b c H P_HS P_HSS Rc RFclass isBMG
+P,base,4851,0,a b c H P_HS P_HSS Rc RF RFstrict isBMG
+P,takeuchi,4851,0,a b c H P_HS P_HSS Rc RF RFstrict isBMG
+P,fine,19701,0,a b c H P_HS P_HSS Rc RF RFstrict isBMG
+Ag,base,4851,0,a b c H P_HS P_HSS Rc isBMG
+Ag,takeuchi,4851,0,a b c H P_HS P_HSS Rc isBMG
+Ag,fine,19701,0,a b c H P_HS P_HSS Rc isBMG
+Fe,base,4851,0,a b c H P_HS P_HSS Rc isBMG
+Fe,takeuchi,4851,0,a b c H P_HS P_HSS Rc isBMG
+Fe,fine,19701,0,a b c H P_HS P_HSS Rc isBMG
+Co,base,4851,1366,a b c H P_HS P_HSS Rc isBMG
+Co,takeuchi,4851,1257,a b c H P_HS P_HSS Rc isBMG
+Co,fine,19701,5438,a b c H P_HS P_HSS Rc isBMG

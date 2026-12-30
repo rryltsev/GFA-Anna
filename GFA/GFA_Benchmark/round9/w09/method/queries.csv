@@ -1,0 +1,61 @@
+number,query,status,hits
+0,"""critical casting diameter"" ""ternary"" ""metallic glasses""",200,3
+1,"""critical rod diameter"" ""glass forming""",200,4
+2,"""maximum diameter"" ""ternary"" ""bulk glassy alloys""",200,4
+3,"""critical thickness"" ""ternary"" ""amorphous rods""",<HTTPError 429: ''>,
+4,"""critical diameter"" ""glass-forming ability"" ""ternary""",200,38
+5,"""maximum thickness"" ""glassy rods"" ternary",<HTTPError 429: ''>,
+6,"""critical casting thickness"" ""metallic glass""",200,31
+7,"""critical cooling diameter"" ""bulk metallic glass""",AssertionError(),
+8,"""maximum amorphous diameter"" ""alloy""",<HTTPError 429: ''>,
+9,"""critical sample diameter"" ""glass"" alloys",200,9
+10,"""critical glassy diameter"" ""metallic glasses""",200,2
+11,"""critical glass forming size"" ""alloys""",AssertionError(),
+12,"""critical size"" ""critical diameter"" ""glassy rods""",<HTTPError 429: ''>,
+13,"""critical diameters"" ""metallic glasses"" ""rods""",200,42
+14,"""diameter for glass formation"" ""rods""",<HTTPError 429: ''>,
+15,"""amorphous rods"" ""critical diameter"" alloys ternary",AssertionError(),
+16,"""大块非晶"" ""临界直径"" 三元",AssertionError(),
+17,"""非晶合金"" ""临界尺寸"" 三元",<HTTPError 429: ''>,
+18,"""非晶合金"" ""最大直径"" 三元",200,0
+19,"""критический диаметр"" ""стеклообразующей"" сплавов",200,0
+20,"""glass-forming ability"" ""critical rod"" ""ternary""",200,1
+21,"""critical casting diameter"" ""metallic glass"" ""diameters""",200,10
+22,"""complete glass formation"" ""ternary"" ""diameter""",200,0
+23,"""critical diameter"" ""ternary"" ""metallic glass"" ""composition dependence""",<HTTPError 429: ''>,
+24,"""fully glassy rods"" ""ternary"" ""diameters""",200,6
+25,"""diameter of the fully"" ""metallic glass"" ""ternary""",200,1
+26,"""critical diameter"" ""glass formation"" ""rods"" ""mm""",200,28
+27,"""critical diameter"" ""metallic glass""",200,98
+28,"""critical diameters"" ""bulk metallic"" alloy",200,165
+29,"""critical thickness"" ""glassy alloy"" ""glass-forming ability""",200,11
+30,"""maximum diameter"" ""glassy alloy"" ""copper mold""",<HTTPError 429: ''>,
+31,"""critical size"" ""ternary"" ""glass forming"" ""alloy""",<HTTPError 429: ''>,
+32,"""glass-forming ability"" ""critical size"" ""rod""",<HTTPError 429: ''>,
+33,"""diameter"" ""ternary"" ""copper mold casting"" ""glassy""",200,28
+34,"""diameter"" ""ternary"" ""copper mould casting"" ""glassy""",200,1
+35,"""bulk metallic glasses"" ""ternary"" ""maximum diameter""",<HTTPError 429: ''>,
+36,"""bulk metallic glass"" ""maximum glassy"" ""diameter""",<HTTPError 429: ''>,
+37,"""glassy rods"" ""ternary"" ""critical""",<HTTPError 429: ''>,
+38,"""formation of bulk"" ""ternary metal"" ""mm"" glass",<HTTPError 429: ''>,
+39,"""critical cooling rate"" ""ternary"" ""amorphous rod""",<HTTPError 429: ''>,
+40,"""critical diameter"" ""rare earth"" amorphous alloy",200,1
+41,"""copper mold casting"" ""ternary"" ""metallic glasses""",<HTTPError 429: ''>,
+42,"""copper mould casting"" ""ternary"" ""metallic glasses""",<HTTPError 429: ''>,
+43,"""composition dependence"" ""glass forming ability"" ""rods""",<HTTPError 429: ''>,
+44,"""critical casting diameter"" ""metallic"" alloy",<HTTPError 429: ''>,
+45,"""critical glassy"" ""amorphous"" ""casting""",<HTTPError 429: ''>,
+46,"""ternary"" ""bulk glassy"" ""rods"" alloy",<HTTPError 429: ''>,
+47,"""glass-forming ability"" ""critical diameter"" glassy",<HTTPError 429: ''>,
+48,"""metallic glasses"" ""glass forming ability"" ""critical diameters""",200,162
+49,"""composition dependence"" ""critical diameter"" ""metallic glass""",200,3
+50,"""bulk amorphous"" ""ternary"" ""maximum diameter"" alloy",200,0
+51,"""glass-forming"" ""critical glassy rod"" alloy",<HTTPError 429: ''>,
+52,"""maximum rod diameter"" ""metallic glass""",<HTTPError 429: ''>,
+53,"""amorphous-forming"" ""critical diameter"" alloy",<HTTPError 429: ''>,
+54,"""casting diameter"" ""glass forming ability"" alloy",200,24
+55,"""initial crystallization"" ""critical diameter"" bulk metal glass",<HTTPError 429: ''>,
+56,"""critical rod"" metallic glass",<HTTPError 429: ''>,
+57,"""critical casting size"" ""amorphous alloys""",<HTTPError 429: ''>,
+58,"""maximum fully glassy"" alloys",200,0
+59,"""bulk metallic glass"" ""critical diameter"" -predicting",<HTTPError 429: ''>,

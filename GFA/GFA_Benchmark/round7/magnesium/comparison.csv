@@ -1,0 +1,11 @@
+code,formula,Dc_mm,kind,round6_obs_id,round6_Dmm,matched_round6,Tg_K,Tx_K,Tm_K,Tl_K
+1,Mg65Ni20La15,0.5,rod,624d0fc236009693e5,0.5,yes,451,480,778,812
+2,Mg70Ni20La10,0.4,ribbon_estimate,,,new,447,475,778,791
+3,Mg70Ni13La17,<0.35,ribbon_estimate,,,new,474,474,777,803
+4,Mg71Ni18La11,0.5,rod,67eda7f76f01e8973d,0.5,yes,451,479,777,796
+E2,Mg69Ni18La13,0.5,rod,b8d770d7e4f28ea5b1,0.5,yes,449,478,776,797
+5,Mg60Ni23.6La16.4,2.5,rod,328163935d09845368,2.5,yes,450,490,776,819
+6,Mg69Ni15La16,<1,upper_bound_only,,,new,455,481,777,800
+7,Mg60Ni20La20,<0.2,ribbon_estimate,,,new,458,485,777,851
+8,Mg57Ni26La17,2,rod,,,new,454,499,778,831
+9,Mg50Ni30La20,1,rod,ed4176950881d0b8c4,1,yes,453,510,803,841

@@ -1,0 +1,52 @@
+﻿name,url,http,status,sha256
+CeReview_doi.json,https://api.crossref.org/works/10.7498/aps.66.176411,200,retrieved,e1dc9dbcd8c357c056f7427eaef77ca1367ed5b9af75ef6abd8c50b5efd21451
+CeReview_oa.json,https://api.openalex.org/works/https://doi.org/10.7498/aps.66.176411,200,retrieved,430a315803bd58293c30f7458aa75c7bca5c45192f2ccb29762f23f0533c783a
+CeReviewCN.pdf,https://wulixb.iphy.ac.cn/pdf-content/10.7498/aps.66.176411.pdf,200,not complete pdf,
+CeReviewCN2.pdf,https://wulixb.iphy.ac.cn/fileWLXB/journal/article/wlxb/2017/17/PDF/2017-17-176411.pdf,200,retrieved,b60ec83e6d5196546d22e907c4b6dfe4e13a27ab97d5e616f7b25b6070a3e64d
+CeReviewCN3.pdf,https://www.cpsjournals.cn/data/article/wlxb/preview/pdf/10.7498/aps.66.176411.pdf,200,not complete pdf,
+CN102534434A.pdf,https://patentimages.storage.googleapis.com/41/33/c1/c5e4aff9370129/CN102534434A.pdf,200,retrieved,7116ad9c75aadddb7a3909e444efaf02dd62f2f4e6439df95aa1a27f7bc6f6eb
+CN103668008A.html,https://patents.google.com/patent/CN103668008A/zh,,HTTP Error 503: Service Unavailable,
+CN103668008A.pdf,https://patentimages.storage.googleapis.com/9d/46/58/3c9afb11d27728/CN103668008A.pdf,200,retrieved,f2023b4bb892d2ba8a51c96a729145081e98070c17d776e908ceeb0f5bba0a46
+CN109609880B.html,https://patents.google.com/patent/CN109609880B/zh,,HTTP Error 503: Service Unavailable,
+CN109609880B.pdf,https://patentimages.storage.googleapis.com/14/45/47/0732c7dd8dd5c5/CN109609880B.pdf,200,retrieved,c4643d332387eed3974540992477476923be07fdea318faadbf44421394df72a
+CN1664155A.html,https://patents.google.com/patent/CN1664155A/zh,,HTTP Error 503: Service Unavailable,
+CN1664155A.pdf,https://patentimages.storage.googleapis.com/6f/56/55/47ec58d308a213/CN1664155A.pdf,200,retrieved,ae406688a63b6433f39f4c4ce1123ac45614232bc8fc4e2548bb434f4892b853
+Gamma.pdf,https://smse.seu.edu.cn/_upload/article/files/0c/11/652d864042a792ff183067f342e2/106f1b4a-0411-4753-94d7-b12f43fc3016.pdf,200,retrieved,c2fdb877c9d445b6d8231356c2c06a3ec8100acf6e00c19024f1209db74c3428
+Hfut11.json,https://api.crossref.org/works/10.1016/j.intermet.2011.04.008,200,retrieved,bc31b4731ada4baa3b6e131fe245a6aae0a6e19bcebb59afc43b0639689313f6
+Hfut16.json,https://api.crossref.org/works/10.1016/j.intermet.2016.12.017,200,retrieved,b5c41a3d09cecc2124fd4b56b96d39999960e0e5dea141a4013a8557c69ce80d
+Hfut17.json,https://api.crossref.org/works/10.1016/j.intermet.2017.04.017,200,retrieved,1b794a9a09552d51f10d2f22f5ea6a5652cf648a1317d125d04f1cc36b6f19f3
+LuoReview.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010012010524273499.pdf,200,retrieved,0c9513b4f1e7c2ed2da2736d4a056a6d4617e146be1d4afd034925119df4552b
+Mayer11.pdf,https://personal.us.es/vfranco/Papers/JAP110_2011_053920.pdf,200,retrieved,ce054258e0eff40010856816b8b204a4a6533f110256daa6b8e3879a02c0766d
+Pr.html,https://wulixb.iphy.ac.cn/article/doi/10.7498/aps.53.850,200,verification page only,cd33bff3452e55712374529acc0a53d11fbdca8fe74eba21d348bff17af9b5b8
+PrMMP.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010011715571673499.pdf,200,retrieved,ecb51dc6ceec45768463c15e93b875f5bb53d8bf9f896d7d0ac1003235c0145e
+ScMMP.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010011715535873499.pdf,200,retrieved,d3efaaea8fe8c6de4b82820e4da0bd6db018798c901d2ec2e86691d097ddcf2e
+Tb09.json,https://api.crossref.org/works/10.1016/j.jmmm.2008.09.034,200,retrieved,ffed20391a7c5480a99eac4b61a19ea079831090acbe7feb0608ebd45f65659e
+Tb09_oa.json,https://api.openalex.org/works/https://doi.org/10.1016/j.jmmm.2008.09.034,200,retrieved,d44c970576102cb03e9155577ac38f7a58dd058325f082955ed70ebf7c561e92
+Tb09gr1.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0304885308009773-gr1.gif,,HTTP Error 404: Not Found,
+Tb09gr1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0304885308009773-gr1.jpg,200,retrieved,e07eea7cb1e62ee5fd8a5ff6a050f7e91aa7474bdf14aae713fdb93ddc7563fd
+Tb09gr2.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0304885308009773-gr2.jpg,200,retrieved,ddd7df5992470c162f0fbfbf0aeafbc9131c67252df3f5afa56edbd03d5580a6
+Tb13.json,https://api.crossref.org/works/10.1063/1.4797619,200,retrieved,c522132c2013a1768bd239ee8680eb7549e3b79699159dc49cb42dc364064424
+Tb17.json,https://api.crossref.org/works/10.1016/j.jnoncrysol.2023.122151,200,retrieved,29889c83c09cc3572ffecc9e892a752767bd0ed7abfd1a7ef456a88e67f352db
+Tb24.pdf,https://non-crystal.nimte.ac.cn/uploadfiles/site51/202501/20250108032801-5380424467.pdf,,HTTP Error 404: Not Found,
+Tb24_doi.json,https://api.crossref.org/works/10.1016/j.jmrt.2024.09.026,200,retrieved,6e37dc6ebe5cee3c48d3f3e0280884933285d46cde71ce2014f1b42a7c4475b9
+Tb24_oa.json,https://api.openalex.org/works/https://doi.org/10.1016/j.jmrt.2024.09.026,200,retrieved,d01624070382643855f7c468e03d37de2ef92bf7b0920628d8977fe43870444f
+Tb24_sd.pdf,https://www.sciencedirect.com/science/article/pii/S2238785424020325/pdf,,HTTP Error 403: Forbidden,
+Tb24_supp.docx,https://ars.els-cdn.com/content/image/1-s2.0-S2238785424020325-mmc1.docx,200,retrieved,d223e8089122229ee02588f3e54a758ee9ddf5a8a76bf69509c40689d78a6ce7
+Tb24gr001.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S2238785424020325-gr001.jpg,,HTTP Error 404: Not Found,
+Tb24gr1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S2238785424020325-gr1.jpg,200,retrieved,681722727ddac50435cc358916b069bf7f37fc75dec244be1acfab500e678046
+Tb24gr1_lrg.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S2238785424020325-gr1_lrg.jpg,200,retrieved,bd260d6dbffe7dd81f22e2d3199340761304e758f127cca8afc5d6e627b3755d
+TbDu_nimte.html,https://english.nimte.cas.cn/news/news/202512/t20251205_1135279.html,,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)>,
+Xu16_gr1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0966979516305106-gr1.jpg,200,retrieved,bf95fa65efc8587cf5ed26797bef233787c819e04f7ed96e783c0085998598a7
+Xu16_gr2.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0966979516305106-gr2.jpg,200,retrieved,ffc24c723a0f49d9af525ea5d6e744556f6158f26004f3ed5eda12730357ba27
+Xu16_gr3.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0966979516305106-gr3.jpg,200,retrieved,f07c6fc93e868a9c43791c00073a8e937db774e9ea87c4a4f8263fa92f52ecca
+Xu16_gr4.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0966979516305106-gr4.jpg,,HTTP Error 404: Not Found,
+Xu17_gr1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301231-gr1.jpg,200,retrieved,f9cc60f1e53bc5aab93200b8f5ac4686526f54482be1ac822db617e0e59e4156
+Xu_doi.json,https://api.crossref.org/works/10.1016/j.intermet.2012.09.015,200,retrieved,a6a52430f0194ffeb182b3dd8e1423b101601cd6cafee4dfd293fe6c19338b60
+Xu_oa.json,https://api.openalex.org/works/https://doi.org/10.1016/j.intermet.2012.09.015,200,retrieved,559daf6eb971bc9a5baf6327877cca6bd89e03036a6ef2237716fa15d7e59868
+Yuan11.pdf,https://m03.iphy.ac.cn/Paper/2011/SSC151%282011%29112-M03.pdf,200,retrieved,c42c4c50196b006df9ba695e16809e9478a266c4d085bc4de1d4ade393defdaa
+Zhao181.pdf,https://www.jstage.jst.go.jp/article/jjapcp/7/0/7_011103/_pdf/-char/en,200,retrieved,4bd086a53d271b1c58b4a7e305ee6df5cb2b45362a61cc830f458f8a8a26dd5b
+Zhao2018.pdf,https://www.jstage.jst.go.jp/article/jjapcp/7/0/7_011103/_pdf,200,retrieved,4bd086a53d271b1c58b4a7e305ee6df5cb2b45362a61cc830f458f8a8a26dd5b
+Zhao_doi.json,https://api.crossref.org/works/10.1063/1.4996269,200,retrieved,cbbbe0e46e85d95233a11f0253117617ae83b5126e3665712ee567abba66a644
+Zhao_oa.json,https://api.openalex.org/works/https://doi.org/10.1063/1.4996269,200,retrieved,e1be02eca2b843dda26b984c4554ab73cab8b8dd29f1f297b4b85f69c4a07f50
+Zheng19.pdf,https://iopscience.iop.org/article/10.1088/2053-1591/ab2f18/pdf,200,not complete pdf,
+Zn.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010120709460373499.pdf,200,retrieved,3bf22670b000e3de84473200a37343d3a3380096fd44624379a07d1e75f21751

@@ -1,0 +1,1 @@
+sample_id,appendix_idx,source_doi,source_locator,series_id,system,component_order,mole_fractions,T_K,T_star_K,pressure_Pa,phase,source_kind,H_ref,uncertainty_H,status,exclusion_reason,cohort,section_id,d_inf,pair_sources,extrapolation,H_paper_binary,H_D2,H_C2,H_C2_star,H_C3,e_D2,e_C2,e_C3,triple_shift

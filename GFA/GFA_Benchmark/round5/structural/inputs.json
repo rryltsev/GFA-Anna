@@ -1,0 +1,15 @@
+{
+ "sha256": "cac2b61dea2b458d8f542be6fcb865bb1674ccb1910f42348f7192ee269f243a",
+ "systems": [
+  "Ag-Mg-Yb",
+  "Ag-P-Pt",
+  "Al-Co-Ho",
+  "B-Co-Er",
+  "Ca-Mg-Pd",
+  "Ce-Cu-Ga",
+  "Cu-Mg-Yb",
+  "Mg-Pd-Yb"
+ ],
+ "source": "round4\\phases\\structural.csv",
+ "eligibility": "round4\\phases\\structural_allowlist.csv"
+}

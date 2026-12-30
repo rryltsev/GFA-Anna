@@ -1,0 +1,25 @@
+﻿row,uid,match,title,decision
+207,10.1016/j.actamat.2018.11.052,Au-B-K,"The role of Ga addition on the thermodynamics, kinetics, and tarnishing properties of the Au-Ag-Pd-Cu-Si bulk metallic glass forming system",Сложный золотой сплав. Сочетание Au-B-K ложное.
+210,10.1016/j.addma.2020.101416,C-I-K,Fracture and fatigue behaviour of a laser additive manufactured Zr-based bulk metallic glass,Лазерное формирование. C-I-K ложное.
+218,10.1016/j.commatsci.2020.110025,B-C-N,Discovery of novel quaternary bulk metallic glasses using a developed correlation-based neural network approach,Четверные сплавы. B-C-N ложное.
+227,10.1016/j.electacta.2018.11.081,Ba-O-Ti,Non suitability of silver ion conducting polymer electrolytes based on chitosan mediated by barium titanate (BaTiO3) for electrochemical device applications,Полимерный электролит.
+350,10.1016/j.jallcom.2018.10.375,Ge-S-Tl,"Tl2S-GeS-GeS2 system: Glass formation, macroscopic properties, and charge transport","Халькогенидное стекло, нет ряда пределов металлического стекла."
+352,10.1016/j.jallcom.2019.01.339,F-K-P,Similar atom substitution effect on the glass forming ability in (La Ce) Al-(Ni Co) bulk metallic glasses using electron structure guiding,"Подстановки La и Ce, F-K-P ложное."
+362,10.1016/j.jfoodeng.2020.109966,I-P-W,Thermal gelation and hardening of whey protein beads for subsequent dehydration and encapsulation using vitrifying sugars,Сывороточный белок.
+441,10.1016/j.jnoncrysol.2019.01.013,N-P-S|S-Se-Te,An investigation of S-Se-Te semiconducting glassy alloys: Structural characterization and electrical conductivity,"Полупроводниковое халькогенидное стекло, нет ряда Dmax."
+476,10.1016/j.matdes.2022.110691,Al-Ti-V|C-F-V,ZA new toxic-free Ti40Zr10Co36Pd14 metallic glass with good biocompatibility and surface behaviour comparable to Ti-6Al-4V,"Ti40Zr10Co36Pd14, четыре элемента."
+540,10.1016/j.mtla.2019.100561,Co-Fe-Ni,Ductile Co-based bulk metallic glass with superhigh strength and excellent soft magnetic properties induced by modulation of structural heterogeneity,"Подгруппа (Co,Fe,Ni) в системе с B, Si, Nb и Cu."
+659,10.1038/s41467-026-73008-0,B-I-V,Attention-enhanced variational learning for physically informed discovery of exceptionally hard multicomponent bulk metallic glasses,"B-I-V ложное, статья по моделированию."
+776,10.1088/1742-6596/144/1/012052,Nb-Ni-O|Nb-Ni-Sb,Corrosion and oxidation properties of the refractory (Ni8Nb5)99.8Sb0.2 bulk metallic glass,"Один номинал с 0,2 ат.% Sb, проверен ранее. Нужна статья № 7."
+849,10.1177/09544089261445663,Co-Fe-Ni,"Effect of structural heterogeneity on thermal, mechanical, and tribological properties of (Ti <sub>50</sub> Zr <sub>50</sub> ) <i> <sub>x</sub> </i>","Подгруппа (Co,Fe,Ni) и другие компоненты."
+906,10.1557/mrs.2019.253,Co-Fe-Ni,Multicomponent bulk metallic glasses with elevated-temperature resistance,"Co, Fe, Ni как список модификаторов сложных сплавов."
+953,10.2298/pac1501061k,Ge-Se-Sn,I-V measurements of Ge-Se-Sn chalcogenide glassy alloys,Электротранспорт халькогенидных стекол.
+1038,10.2497/jjspm.51.211,Ge-Li-S,A Mechano-Chemical Synthesis of Lithium-Ion Conductive Amorphous Materials in the System Li2S-GeS2,Механохимический синтез твёрдого электролита.
+1054,10.3390/coatings10060515,Cu-Ta-Zr,Effect of Tantalum Addition on Properties of Cu-Zr-Based Thin Film Metallic Glasses (TFMGs),"Cu-Ta-Zr, плёнки."
+1093,10.4028/www.scientific.net/jmnm.22.11,I-N-S,"Formation, Nanostructure and Mechanical Properties of Cu-Based Nanocrystal-Dispersed Glassy Matrix Alloys","Cu-Hf-Ti и Cu-Ti-Zr исключены, I-N-S ложное."
+1124,10.4236/wjnse.2015.54013,F-I-N,Development of Nanostructure Formation of Fe73.5Cu1Nb3Si13.5B9 Alloy from Amorphous State on Heat Treatment,Аморфный Fe73.5Cu1Nb3Si13.5B9 при нагреве.
+1129,10.5772/22747,Mg-Pd-Zr,Thermodynamic approach for amorphous alloys from binary to multicomponent systems,"Перечень разных основ Pd, Zr, Mg."
+1130,10.5772/36304,Mg-Pd-Zr,Crystallization Behavior and Control of Amorphous Alloys,"Перечень разных основ Pd, Zr, Mg."
+1143,10.83906/s3034571526060037,Al-Gd-N|Co-Gd-N,Application of the cluster approach for predicting the amorphization region in the Co-Gd-Al system,N — координационное число. Al-Co-Gd в маске.
+1281,a86504434c91dfbafc444f93ea58e28e5977c92a,Cs-F-I,Ion transport study of mechanically-milled amorphous AgI-Ag2O-V2O5 fast ionic conductors,"Ионный проводник, механическое измельчение."
+1291,b82ef06a76d1c80162129c9cad40cf3b8e7134df,Ca-Mn-Zn,rocessing and characterization of amorphous agnesium based alloy for application in iomedical implants,"Mg65Zn30Ca5 в маске, Mn выделен ошибочно."

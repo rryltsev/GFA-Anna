@@ -1,0 +1,47 @@
+{
+  "method": "builtin_vlm",
+  "reason": "MINERU_API_TOKEN unavailable. Selected pages only for experimental input verification.",
+  "blocks": "blocks.jsonl",
+  "schema": "id, page (physical 1-based), order, type, content, doi",
+  "article_notes": "document.md",
+  "sources": [
+    {
+      "name": "1-s2.0-S1359645423002999-main.pdf",
+      "sha256": "e7ad667c245051217d69ffbddd2d185ff4933c081324793aca45573641b95c5b",
+      "pdf_pages": 12,
+      "requested": [
+        4,
+        6
+      ],
+      "checked": [
+        4,
+        6
+      ],
+      "scope": "Selected experimental results and labels. No full transcription."
+    },
+    {
+      "name": "34_1_85.pdf",
+      "sha256": "4e182be3db2f9f2a3b3bcc1274195704ff52619d959d2be054a39e1f0d241da5",
+      "pdf_pages": 4,
+      "requested": [
+        2
+      ],
+      "checked": [
+        2
+      ],
+      "scope": "Selected experimental results and labels. No full transcription."
+    },
+    {
+      "name": "P020251107348989159778.pdf",
+      "sha256": "53bda83f0df9b1ce475c9f58daccac49a69427f5a6023051b245d8e57299c550",
+      "pdf_pages": 6,
+      "requested": [
+        2
+      ],
+      "checked": [
+        2
+      ],
+      "scope": "Selected experimental results and labels. No full transcription."
+    }
+  ]
+}

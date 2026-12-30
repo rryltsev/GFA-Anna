@@ -1,0 +1,414 @@
+﻿doi,title,year,light,topic,in_round8_index,in_w03_citing,in_w06_index,prior_notes,refs
+10.1002/9781118801017.ch7.10,Bulk Metallic Glasses,2021,0,1,0,0,0,,CaLi08_OC
+10.1002/9783527342440.ch6,Development of Bulk Metallic Glasses for Biomedical Application,2017,0,1,0,0,0,,CaZn11_OC CaZn11_S2 Sr09_OC Sr09_S2 Sr12_OC Sr12_S2 Yb09_OC Yb09_S2 YbCa_OC YbCa_S2 Zn10_OC Zn10_S2
+10.1002/adem.200600105,Fabrication of Binary Ni‐Nb Bulk Metallic Glass with High Strength and Compressive Plasticity,2006,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1002/adem.200800313,Mechanical and Fatigue Behavior of Ca65Mg15Zn20 Bulk‐Metallic Glass,2009,1,1,0,1,0,,CaAl03_OC CaAl03_S2
+10.1002/adem.201400252,Low‐Density High‐Strength Bulk Metallic Glasses and Their Composites: A Review,2015,0,1,1,0,0,,CaAl03_OC CaAl03_S2 Zn10_OC Zn10_S2
+10.1002/adem.201800930,Al‐Based Amorphous Metallic Plastics,2019,0,1,0,0,0,,CaLi08_OC CaLi08_S2
+10.1002/adem.202101581,Investigation on the Mechanical and Corrosion Properties of ZnMnSr Alloys for Biodegradable Orthopedic Implants,2022,1,0,0,0,0,,MgSrCalc_OC
+10.1002/adfm.201203738,Ductile Biodegradable Mg‐Based Metallic Glasses with Excellent Biocompatibility,2013,1,1,1,0,0,,YbCa_OC YbCa_S2
+10.1002/adfm.201604261,"A Waterborne Coating System for Preparing Robust, Self‐healing, Superamphiphobic Surfaces",2017,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1002/adma.200901053,Bulk Metallic Glasses with Functional Physical Properties,2009,0,1,0,0,1,round9/w05/light/notes.md,CaLi08_OC CaLi08_S2 CaLi09_OC CaLi09_S2 Yb09_OC Yb09_S2
+10.1002/adma.200902776,Processing of Bulk Metallic Glass,2010,0,1,0,0,1,,CaLi08_OC CaLi08_S2
+10.1002/adma.201400883,Interfacial Material System Exhibiting Superwettability,2014,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1002/adma.201503643,Lithographic Design of Overhanging Microdisk Arrays Toward Omniphobic Surfaces,2016,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1002/adma.201505347,Bulk Metallic Glasses for Implantable Medical Devices and Surgical Tools,2016,0,1,0,0,0,,CaZn11_OC CaZn11_S2
+10.1002/admi.201600074,Moldable Superhydrophobic Surfaces,2016,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1002/jbm.a.34347,"On the biodegradability, mechanical behavior, and cytocompatibility of amorphous Mg72 Zn23 Ca5 and crystalline Mg70 Zn23 Ca5 Pd2 alloys as temporary implant materials.",2013,1,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1002/jbm.b.31958,Study on bio-corrosion and cytotoxicity of a sr-based bulk metallic glass as potential biodegradable metal.,2012,0,1,1,0,0,,Sr09_OC Sr09_S2
+10.1002/maco.202213602,Effect of different structures on corrosion resistance of Mg–Zn–Ca–Cu alloys,2023,1,0,0,0,0,,CaZn11_OC CaZn11_S2
+10.1002/pssa.200780136,Poisson ratio under compressive and tensile strain; effect on the mechanical response of the Cu46Zr54 metallic glass,2008,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1002/pssb.202000140,Effect of Minor Addition of Oxygen on Bulk Metallic Glass Formation of Binary Cu–Zr Alloys via Containerless Processing,2020,0,1,0,0,1,round9/w06/cu/notes.md,CaAl03_OC CaAl03_S2
+10.1007/978-0-387-48921-6_4,Evaluation Of Glass-Forming Ability,2008,0,1,0,1,0,,Xi05_OC Xi05_S2
+10.1007/978-3-319-26106-5_10,Bulk Metallic Glasses and Glassy/Crystalline Materials,2016,0,1,0,0,0,,CaZn11_OC CaZn11_S2 Zn10_OC Zn10_S2
+10.1007/978-3-319-45716-1_10,Bulk Metallic Glasses for Healthcare: State of the Art and Prospects for the Future,2017,0,1,0,0,0,,CaZn11_OC CaZn11_S2 Sr09_OC Sr09_S2
+10.1007/978-3-319-52689-8_14,Spray Forming of Novel Materials,2017,0,0,0,0,0,,CaAl03_OC CaAl03_S2
+10.1007/978-3-642-03481-7_23,Al-Ca-Cu (016),2011,1,0,0,0,0,,CaAl03_OC
+10.1007/978-3-642-03481-7_26,Al-Ca-Mg (019),2011,1,0,0,0,0,,CaAl03_OC
+10.1007/978-3-642-03481-7_28,Al-Ca-Zn (021),2011,1,0,0,0,0,,CaAl03_OC
+10.1007/978-3-642-03481-7_5,Ag-Al-Ca,2011,1,0,0,0,0,,CaAl03_OC
+10.1007/978-3-662-49514-8_19,Superhydrophobic and Superoleophobic Surfaces in Composite Materials,2017,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1007/978-981-10-6588-0_15-1,Laser Patterning of Metallic Glass,2018,0,1,0,0,0,,CaLi09_OC
+10.1007/978-981-10-6588-0_15-2,Laser Patterning of Metallic Glass,2018,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1007/978-981-13-0098-1_15,Laser Patterning of Metallic Glass,2018,0,1,0,0,0,,CaLi09_OC
+10.1007/978-981-13-6469-3_8,Multiscale Analysis of Bulk Metallic Glasses for Cardiovascular Applications,2019,0,1,0,0,0,,YbCa_OC YbCa_S2
+10.1007/978-981-13-7611-5_2,"Applications of Amorphous Alloy/Metallic Glass for Environmental and Energy Engineering, Electronics Engineering, and Biomedical Engineering Fields",2019,0,1,0,0,0,,CaLi08_OC CaLi08_S2 CaZn11_OC CaZn11_S2 Sr09_OC Sr09_S2 Zn10_OC Zn10_S2
+10.1007/978-981-13-8526-1_1,History of High-Entropy Materials,2019,0,0,0,0,0,,Sr12_OC Sr12_S2
+10.1007/978-981-13-8526-1_2,Materials Design of High-Entropy Materials,2019,0,0,0,0,0,,Sr12_OC Sr12_S2
+10.1007/s00339-014-8438-8,A facile way to fabricate a superamphiphobic surface,2014,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1007/s00339-026-10329-3,First-principles investigation of Agₓ(Ge₂₅Sb₁₀Se₆₅)₁₀₀₋ₓ chalcogenide glasses toward infrared photonic and memory applications,2026,0,0,0,0,0,,MgAg_S2
+10.1007/s10853-010-5245-2,Control of wetting on Ti-based bulk metallic glass surfaces by a hydrothermal method,2011,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1007/s10853-012-6306-5,Ab initio molecular dynamics simulation of binary Ni62.5Nb37.5 bulk metallic glass: validation of the cluster-plus-glue-atom model,2012,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1007/s10853-012-6946-5,Metallic glass formation in the binary Cu–Hf system,2013,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1007/s10853-014-8741-y,Role of different factors in the glass-forming ability of binary alloys,2015,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1007/s10853-016-9919-2,Formation of Al–Ca–Cu metallic glasses investigated by atomistic approach,2016,1,1,1,0,0,,CaAl03_OC CaAl03_S2
+10.1007/s10934-017-0450-x,A biomimetic mesoporous silica–polymer composite scaffold for bone tissue engineering,2018,0,0,0,0,0,,CaZn11_OC CaZn11_S2
+10.1007/s11015-024-01664-y,"The effect of replacing molybdenum with vanadium on the tendency to amorphisation, structure and thermal properties of high-entropy alloys of the Fe–Co–Ni–Cr–(Mo,V)–B system",2024,0,1,0,0,0,,Sr12_OC Sr12_S2
+10.1007/s11082-025-08615-0,Mechanically robust and optically active Mg80Ni10Nd10 metallic glass: first-principles evidence for next-generation optical coatings,2025,1,1,0,0,0,,MgAg_OC MgAg_S2
+10.1007/s11106-022-00307-8,Magnesium-Based Nanocomposites: An Overview of Applications and Challenges,2022,1,0,0,0,0,,CaZn11_OC CaZn11_S2
+10.1007/s11426-012-4707-6,Bio-inspired special wetting surfaces via self-assembly,2012,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1007/s11433-010-0138-6,Glassy metallic plastics,2010,0,1,0,0,0,,CaLi08_OC CaLi08_S2 CaLi09_OC CaLi09_S2 Sr09_OC Sr09_S2 Yb09_OC Yb09_S2
+10.1007/s11433-010-0143-9,Structural relaxation of metallic glass forming melts,2010,0,1,0,0,1,,Yb09_OC Yb09_S2
+10.1007/s11433-010-4136-5,A first-principle study of the structural and electronic properties of amorphous Cu-Zr alloys,2011,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1007/s11433-013-5342-8,Metallic glassy fibers,2013,0,1,0,0,0,,CaLi09_OC CaLi09_S2 Zn10_OC Zn10_S2
+10.1007/s11661-005-0316-8,High copper content bulk glass formation in bimetallic Cu-Hf system,2005,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1007/s11661-007-9255-x,Effect of Al Addition on Glass Forming Ability and Glass Stability of Ca-Mg-Zn-Cu Based Bulk Metallic Glasses,2008,1,1,1,0,1,,CaAl03_OC CaAl03_S2
+10.1007/s11661-007-9259-6,"Glass Formation, Phase Equilibria, and Thermodynamic Assessment of the Al-Ce-Co System Assisted by First-Principles Energy Calculations",2007,0,1,1,0,0,,CaAl03_OC CaAl03_S2
+10.1007/s11661-007-9334-z,Development and Characterization of Low-Density Ca-Based Bulk Metallic Glasses: An Overview,2008,1,1,1,0,0,,Ca2675_OC Ca2675_S2 CaAl03_OC CaAl03_S2
+10.1007/s11661-010-0533-7,The Duality of Fracture Behavior in a Ca-based Bulk-Metallic Glass,2011,1,1,1,0,1,,CaAl03_OC CaAl03_S2
+10.1007/s11661-017-4463-5,Effect of Destined High-Pressure Torsion on the Structure and Mechanical Properties of Rare Earth-Based Metallic Glasses,2018,0,1,0,0,0,,Yb09_OC Yb09_S2
+10.1007/s11661-018-4612-5,Kinetics of Glass Transition and Crystallization of a Zr40Hf10Ti4Y1Al10Cu25Ni7Co2Fe1 Bulk Metallic Glass with High Mixing Entropy,2018,0,1,0,0,0,,LawsYb_OC LawsYb_S2
+10.1007/s11668-024-01995-7,Biodegradable Mg–Zn–Ca–Y Glass-Forming Alloy with an Amendment in Mechanical Properties and Corrosion Resistance,,1,1,1,0,0,,Jilani21_OC
+10.1007/s11837-014-1002-3,High-Entropy Metallic Glasses,2014,0,1,0,0,1,,CaLi08_OC CaLi08_S2 Sr09_OC Sr09_S2
+10.1007/s12034-011-0351-6,Formation of ternary Mg-Cu-Dy bulk metallic glasses,2011,1,1,1,0,1,,Xi05_OC Xi05_S2
+10.1007/s12221-024-00510-x,Anti-fouling and Hydrophobic Polyurethane Fibrous Membrane for Air Purification Under High Humidity Conditions,2024,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1007/s12598-024-03036-6,Achieving ultrahigh-specific strength and enhanced GFA in Ti-based bulk metallic glasses via a two-step alloying strategy,2024,0,1,0,0,0,,CaLi08_OC CaLi08_S2
+10.1007/s13204-022-02716-y,Electronic structure and surface morphology of multicomponent iron-based metallic glasses,2022,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1007/s40843-023-2642-7,Developing novel amorphous alloys from the perspectives of entropy and shear bands,2023,0,1,0,0,0,,Xi05_OC Xi05_S2
+10.1007/s41918-024-00229-6,Li Alloy/Li Halide Mixed Layer: An Emerging Star for Electro-Chemo-Mechanically Stable Li/Electrolyte Interface,2024,0,0,0,0,0,,Sr12_OC Sr12_S2
+10.1007/s44251-024-00035-8,The wettability of metallic glasses: a review,2024,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/b978-0-08-102205-4.00012-x,Titanium based bulk metallic glasses for biomedical applications,2018,0,1,0,0,0,,CaZn11_OC
+10.1016/b978-0-12-818831-6.00005-7,Metallic glasses,2021,0,1,0,0,0,,CaZn11_OC CaZn11_S2
+10.1016/b978-0-443-22133-0.00013-8,Biodegradable bulk metallic glasses,2026,0,1,0,0,0,,CaZn11_OC
+10.1016/b978-0-444-53599-3.10023-x,The Frontier of Inorganic Synthesis and Preparative Chemistry (I)—Biomimetic Synthesis,2011,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/b978-0-444-63591-4.00024-0,Chapter 24 – Frontier of Inorganic Synthesis and Preparative Chemistry (I) Biomimetic Synthesis,2017,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.acme.2019.02.008,"Corrosion properties of Mg-Zn-Ca-(Cu,Au) metallic glasses in artificial physiological fluid",2019,1,1,1,0,0,,CaZn11_OC CaZn11_S2
+10.1016/j.actamat.2005.03.012,Multiple maxima of GFA in three adjacent eutectics in Zr–Cu–Al alloy system – A metallographic way to pinpoint the best glass forming alloys,2005,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.actamat.2006.06.002,The efficient cluster packing model : An atomic structural model for metallic glasses,2006,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.actamat.2007.04.026,A topological basis for bulk glass formation,2007,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.actamat.2008.04.002,Alloy compositions of metallic glasses and eutectics from an idealized structural model,2008,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.actamat.2015.08.077,Alloy design strategies for sustained ductility in Mg-based amorphous alloys – Tackling structural relaxation,2016,1,1,1,1,0,,CaLi08_OC CaLi08_S2
+10.1016/j.actamat.2017.02.013,Exceptionally broad bulk metallic glass formation in the Mg–Cu–Yb system,2017,1,1,1,1,0,expansion/rare/notes.md|round8/README.md,Xi05_OC Xi05_S2 Yb09_OC Yb09_S2
+10.1016/j.actamat.2019.07.008,Metallic glasses for biodegradable implants,2019,0,1,0,0,1,,CaAl03_OC CaAl03_S2 Laws17_OC Laws17_S2
+10.1016/j.actamat.2022.117834,Kinetically facilitated liquid-liquid transition in a metallic liquid,2022,0,1,0,0,0,,Yb09_S2 YbCa_OC YbCa_S2
+10.1016/j.actamat.2022.117861,Electrical Resistivity as a Descriptor for Classification of Amorphous versus Crystalline Phases of Alloys,2022,0,1,0,0,0,,Xi05_OC Xi05_S2
+10.1016/j.actamat.2025.120764,Thermally-driven structural inhomogeneity and serrated plastic flow in TaTiZr amorphous medium-entropy alloy,2025,0,1,0,0,0,,CaLi08_OC CaLi08_S2 CaZn11_OC CaZn11_S2
+10.1016/j.actbio.2013.01.029,In vitro and in vivo studies on biodegradable CaMgZnSrYb high-entropy bulk metallic glass.,2013,1,1,0,0,0,,CaZn11_OC CaZn11_S2 Zn10_OC Zn10_S2
+10.1016/j.actbio.2016.03.047,Recent advances in bulk metallic glasses for biomedical applications.,2016,0,1,0,0,1,,CaLi08_OC CaLi08_S2 CaZn11_OC CaZn11_S2 Sr09_OC Sr09_S2 Zn10_OC Zn10_S2
+10.1016/j.actbio.2025.07.011,Engineering Magnesium Metallic Glasses for Enhanced Performance in Biomedical Applications.,2025,1,1,1,0,0,,Laws17_OC Laws17_S2 LawsYb_OC LawsYb_S2 MgAg_OC MgAg_S2 Xi05_OC Xi05_S2
+10.1016/j.apcatb.2017.09.007,Ultrafast activation efficiency of three peroxides by Fe78Si9B13 metallic glass under photo-enhanced catalytic oxidation: A comparative study,2018,0,1,0,0,0,,YbCa_OC YbCa_S2
+10.1016/j.apsusc.2013.06.160,"Durable, superhydrophobic, superoleophobic and corrosion resistant coating on the stainless steel surface using a scalable method",2013,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.apsusc.2017.04.050,Modification of wetting property of Inconel 718 surface by nanosecond laser texturing,2017,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.apsusc.2018.03.205,Decoupling the effects of surface texture and chemistry on the wetting of metallic glasses,2018,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.apsusc.2024.160617,Metallic glasses for biological applications and opportunities opened by laser surface texturing: A review,2024,0,1,0,0,0,,CaZn11_OC CaZn11_S2 Sr09_OC Sr09_S2 Zn10_OC Zn10_S2
+10.1016/j.arabjc.2018.01.013,"Science and Engineering of Superhydrophobic Surfaces: Review of Corrosion Resistance, Chemical and Mechanical Stability",2018,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.calphad.2020.102237,Experimental investigation and thermodynamic modeling of the Mg–Sn–Sr ternary system,2021,1,0,0,0,0,,MgSrCalc_OC MgSrCalc_S2
+10.1016/j.calphad.2023.102530,Thermodynamic modeling of the Mg–Nd–Sr ternary system with key experimental investigation,2023,1,0,0,0,0,,MgSrCalc_OC MgSrCalc_S2
+10.1016/j.calphad.2023.102561,Experimental investigation and thermodynamic assessment of the Zn–Cu–Sr ternary system,2023,1,0,0,0,0,,MgSrCalc_OC MgSrCalc_S2
+10.1016/j.calphad.2024.102755,Thermodynamic study on the phase diagram of the Hg-Ca and Hg-Sr binary systems for dental amalgam restoration application,2024,1,0,0,0,0,,MgSrCalc_OC MgSrCalc_S2
+10.1016/j.cirp.2013.05.008,Bio-inspired functional surfaces for advanced applications,2013,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.colsurfa.2013.08.020,Fabrication of superhydrophobic magnesium alloy through the oxidation of hydrogen peroxide,2013,1,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.colsurfa.2014.02.016,Super-non-wettable surfaces: A review,2014,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.colsurfa.2014.11.017,One-step method for fabrication of biomimetic superhydrophobic surface on aluminum alloy,2015,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.colsurfa.2015.08.037,Super dewetting surfaces: Focusing on their design and fabrication methods,2015,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.commatsci.2012.06.040,Ab initio modeling of metallic Pd80Si20 glass,2012,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.commatsci.2015.05.010,Multivariate analysis and classification of bulk metallic glasses using principal component analysis,2015,0,1,0,0,0,,CaAl03_OC CaAl03_S2 Xi05_OC Xi05_S2
+10.1016/j.commatsci.2020.109709,Topological and chemical short-range order and their correlation with glass form ability of Mg-Zn metallic glasses: A molecular dynamics study,2020,1,1,1,0,0,,Laws17_OC Laws17_S2 LawsYb_OC LawsYb_S2
+10.1016/j.compositesb.2025.112263,Microstructure optimization of in-situ porous Ti particles reinforced Mg-Cu-Y metallic glass matrix composites via dealloying in metallic melt,2025,1,1,0,0,0,,Jilani21_OC MgAg_OC MgAg_S2
+10.1016/j.electacta.2011.05.020,Influence of the size of spraying powders on the microstructure and corrosion resistance of Fe-based amorphous coating,2011,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.ijhydene.2012.04.038,"Comparative investigations on the hydrogenation characteristics and hydrogen storage kinetics of melt-spun Mg10NiR (R = La, Nd and Sm) alloys",2012,1,0,0,0,0,,Xi05_OC Xi05_S2
+10.1016/j.intermet.2006.01.003,High strength ductile Cu-base metallic glass,2006,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.intermet.2006.01.024,Development and characterization of Ca–Mg–Zn–Cu bulk metallic glasses,2006,1,1,1,0,0,,Ca2675_OC Ca2675_S2 CaAl03_OC CaAl03_S2
+10.1016/j.intermet.2006.10.017,Recent progress in quantifying glass-forming ability of bulk metallic glasses,2007,0,1,0,1,1,,CaAl03_OC CaAl03_S2 Xi05_OC Xi05_S2
+10.1016/j.intermet.2007.10.008,Noncrystalline atomic arrangements computationally created from crystalline compound by treating groups of atoms as hypothetical clusters,2008,0,0,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.intermet.2008.02.013,Noncrystalline structure created through ensemble of clusters in metastable cubic Zr2Ni structure by their random rotations and subsequent annealing,2008,0,0,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.intermet.2008.03.004,Formation of Zr66.7Al11.1Ni22.2 noncrystalline alloys demonstrated by molecular dynamics simulations based on distorted plastic crystal model,2008,0,0,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.intermet.2009.11.006,Single and multi-step phase transformation in CuZr nanowire under compressive/tensile loading,2010,0,0,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.intermet.2011.04.008,"On calorimetric study of the fragility in bulk metallic glasses with low glass transition temperature: (Ce0.72Cu0.28)(90-x) Al10Fex (x=0, 5 or 10) and Zn38Mg12Ca32Yb18",2011,1,1,0,0,0,,Zn10_OC Zn10_S2
+10.1016/j.intermet.2012.05.009,The relationship between t-ZrO2 stability and the crystallization of a Zr-based bulk metallic glass during oxidation,2012,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.intermet.2012.11.009,Atomic and cluster level dense packing contributes to the high glass-forming ability in metallic glasses,2013,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.intermet.2012.11.017,Signature of properties in elastic constants of no-metalloid bulk metallic glasses,2013,0,1,0,0,1,,CaLi08_OC CaLi08_S2 Sr09_OC Sr09_S2 Yb09_OC Yb09_S2 Zn10_OC Zn10_S2
+10.1016/j.intermet.2014.09.003,Remarkable effect of Ce base element purity upon glass forming ability in Ce–Ga–Cu bulk metallic glasses,2015,0,1,1,0,0,,Sr12_OC Sr12_S2
+10.1016/j.intermet.2015.06.015,"Soft magnetic Fe25Co25Ni25(B, Si)25 high entropy bulk metallic glasses",2015,0,1,0,0,0,,Sr12_OC Sr12_S2
+10.1016/j.intermet.2019.106600,Glass forming ability and a novel method for evaluating the thermoplastic formability of Zr Ti65-Be27.5Cu7.5 alloys,2019,0,1,0,0,0,,CaLi08_OC CaLi08_S2
+10.1016/j.intermet.2022.107494,Exploration of crystal growth behavior in Au-based metallic glass by nanocalorimetry,2022,0,1,0,0,0,,Zn10_OC Zn10_S2
+10.1016/j.intermet.2022.107633,Mechanical properties and corrosion resistance of large-size biodegradable Ca–Mg–Zn bulk metallic glasses fabricated via powder metallurgy,,1,1,1,0,0,,CaZn11_OC
+10.1016/j.intermet.2024.108226,The rheological behavior and constitutive model of Zr35Ti30Be27·5Cu7.5 metallic glass under high strain rate tensile conditions within the supercooled liquid region,2024,0,1,0,0,1,,LawsYb_OC LawsYb_S2
+10.1016/j.jallcom.2006.01.104,Composition range and glass forming ability of ternary Ca–Mg–Cu bulk metallic glasses,2006,1,1,1,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.jallcom.2008.03.071,Evaluation of glass-forming ability in metals using multi-model techniques,2009,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.jallcom.2008.07.186,"Evaluation of glass-forming ability of binary metallic glasses with liquidus temperature, crystallographic data from binary phase diagrams and molecular dynamics simulations",2009,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.jallcom.2008.07.232,Atomistic aspects of the Cu46Zr54 metallic glass under compressive deformation by molecular dynamics simulations,2009,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.jallcom.2010.02.151,Study on crystallization kinetics of binary alloys through model colloidal mixtures,2010,0,0,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.jallcom.2010.03.102,Enhancement of the glass forming ability of La–Al–Cu glassy alloys by partial substitution of Al by Mg,2010,1,1,1,0,0,,Xi05_OC Xi05_S2
+10.1016/j.jallcom.2010.12.111,Predicting glass-forming compositions in the Al–La and Al–La–Ni systems,2011,0,1,1,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.jallcom.2012.12.158,Crystallization kinetics of Ca65Mg15Zn20 bulk metallic glass,2013,1,1,0,0,1,,CaAl03_OC CaAl03_S2 CaLi08_OC CaLi08_S2
+10.1016/j.jallcom.2015.03.005,Yield strength and yield strain of metallic glasses and their correlations with glass transition temperature,2015,0,1,0,0,0,,Yb09_OC Yb09_S2
+10.1016/j.jallcom.2015.08.244,Characteristics of cluster formulas for binary bulk metallic glasses,2016,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.jallcom.2016.06.094,In situ HEXRD study of a Ca61Al39 metallic glass,2016,1,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.jallcom.2016.09.144,"New soft magnetic Fe25Co25Ni25(P, C, B)25 high entropy bulk metallic glasses with large supercooled liquid region",2017,0,1,0,0,1,,Sr12_OC Sr12_S2
+10.1016/j.jallcom.2019.03.375,New ferromagnetic (Fe1/3Co1/3Ni1/3)80(P1/2B1/2)20 high entropy bulk metallic glass with superior magnetic and mechanical properties,2019,0,1,0,0,0,,Sr12_OC Sr12_S2
+10.1016/j.jallcom.2019.152313,"Structural and electrochemical study of resorbable Ca32Mg12Zn38Yb18-xBx (x=1, 2, 3) metallic glasses in Ringer's solution",2020,1,1,0,0,0,,CaZn11_OC CaZn11_S2 Sr09_OC Sr09_S2 Sr12_OC Sr12_S2
+10.1016/j.jallcom.2019.153263,Continuous and ordered surface microtexturing on Cu and Ni-based alloys by novel electrochemical dissolution,2020,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.jallcom.2020.156775,Short range order and crystallization of Cu–Hf metallic glasses,2021,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.jallcom.2020.157803,Synthesis and characterization of Mg-based bulk metallic glasses in the Mg–Ag–Y–(Cu) system,2020,1,1,1,1,0,round3/light/notes.md,Laws17_S2 LawsYb_OC LawsYb_S2
+10.1016/j.jallcom.2021.159132,The study of mechanical properties and corrosion behavior of the Fe-based amorphous alloy coatings using high velocity oxygen fuel spraying,2021,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.jallcom.2021.163247,Amorphous magnesium alloy with high corrosion resistance fabricated by laser powder bed fusion,2022,1,1,0,0,0,,Jilani21_OC
+10.1016/j.jallcom.2022.164732,Long-range-diffusion-assisted but interface-controlled crystallization of a Mg-Ni-Mm glass below its glass-transition temperature,2022,1,1,0,1,0,,MgAg_OC MgAg_S2
+10.1016/j.jallcom.2024.175080,Accelerated crystallization kinetics and grain refinement in Mg-Ni-Y metallic glass via multiple rare earth elements doping,2024,1,1,0,0,0,,Jilani21_OC
+10.1016/j.jallcom.2025.182063,Microstructure and Properties of Amorphous Fe-Ni Alloy Fabricated by Selective Jet Electrodeposition,2025,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.jallcom.2026.190412,Mg-based metallic glasses: From alloy design and processing windows to defect-controlled service performance and reliability,2026,1,1,0,0,0,,MgAg_S2
+10.1016/j.jma.2019.07.011,Effects of annealing treatment on microstructure and tensile behavior of the Mg-Zn-Y-Nd alloy,2020,1,0,0,0,0,,MgSrCalc_OC MgSrCalc_S2
+10.1016/j.jma.2019.09.012,Microstructure and texture evolution of fine-grained Mg-Zn-Y-Nd alloy micro-tubes for biodegradable vascular stents processed by hot extrusion and rapid cooling,2020,1,0,0,0,0,,Zn10_OC Zn10_S2
+10.1016/j.jma.2020.12.019,Experimental measurement on the phase equilibria of the Mg–Ag–Cu ternary system at 350 and 400 °C,2021,1,0,0,0,0,,MgSrCalc_OC MgSrCalc_S2
+10.1016/j.jma.2021.10.010,Mg-based bulk metallic glasses: A review of recent developments,2021,1,1,1,0,0,,MgAg_OC MgAg_S2
+10.1016/j.jma.2024.05.009,Formation mechanism of W phase and its effects on the mechanical properties of Mg−Dy−Zn alloys,2024,1,0,0,0,0,,MgAg_OC MgAg_S2
+10.1016/j.jmatprotec.2021.117465,Simultaneously enhancing wear and corrosion resistance of HVAF-sprayed Fe-based amorphous coating from Mo clad feedstock,2022,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.jmrt.2020.03.039,U-Fe-Al metallic glasses with superior glass forming ability and corrosion resistance,2020,0,1,0,0,0,,LawsYb_OC LawsYb_S2
+10.1016/j.jmrt.2021.06.074,Synthesis of Cr50Fe6Co7Mo14C15B6Y2 bulk metallic glass with integrated merits by high-content solvent element substitution and the structural origin,2021,0,1,0,0,0,,Sr09_OC Sr09_S2 Yb09_S2 Zn10_OC Zn10_S2
+10.1016/j.jmrt.2023.01.184,Laser-based Additive Manufacturing of Bulk Metallic Glasses: Recent Advances and Future Perspectives for Biomedical Applications,2023,0,1,0,0,0,,CaZn11_OC CaZn11_S2 Zn10_OC Zn10_S2
+10.1016/j.jmrt.2024.10.026,A review of the preparation and prospects of amorphous alloys by mechanical alloying,2024,0,1,0,0,0,,Jilani21_OC
+10.1016/j.jmst.2018.10.008,Recent advances in biodegradation controls over Mg alloys for bone fracture management: A review,2019,1,0,0,0,0,,CaZn11_OC CaZn11_S2
+10.1016/j.jmst.2020.01.020,"New FeNiCrMo(P, C, B) high-entropy bulk metallic glasses with unusual thermal stability and corrosion resistance",2020,0,1,0,0,0,,Sr12_OC Sr12_S2
+10.1016/j.jmst.2020.08.029,Structural homology of the strength for metallic glasses,2020,0,1,0,0,0,,CaLi08_S2 Sr09_OC Sr09_S2
+10.1016/j.jmst.2025.12.003,Fe–Co–Ni–Ta–B–Si high-entropy bulk metallic glasses with superior thermal stability and high-temperature strength,2025,0,1,0,0,0,,Sr12_OC Sr12_S2
+10.1016/j.jnoncrysol.2005.03.012,Excellent glass-forming ability in simple Cu50Zr50-based alloys,2005,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.jnoncrysol.2005.07.022,Glass forming ability and thermal stability of ternary Ca-Mg-Zn bulk metallic glasses,2005,1,1,1,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.jnoncrysol.2007.06.062,Effect of microstructures on the compressive deformation and fracture behaviors of Zr47Cu46Al7 bulk metallic glass composites,2007,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.jnoncrysol.2009.02.006,Rare earth based bulk metallic glasses,2009,0,1,1,0,1,round9/light/notes.md|round9/w05/light/notes.md,CaLi08_OC CaLi08_S2 Yb09_OC Yb09_S2
+10.1016/j.jnoncrysol.2010.04.024,Choose Gibbs free energy difference model for metallic glasses,2010,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.jnoncrysol.2010.07.017,Zinc-based bulk metallic glasses,2010,1,1,0,0,1,round9/w05/light/notes.md,CaLi08_OC CaLi08_S2 Sr09_OC Sr09_S2 Yb09_OC Yb09_S2
+10.1016/j.jnoncrysol.2010.09.015,Extended elastic model for flow in metallic glasses,2010,0,1,0,0,0,,Yb09_OC Yb09_S2
+10.1016/j.jnoncrysol.2010.09.041,Dissoluble and degradable CaLi-based metallic glasses,2011,1,1,0,0,0,,CaLi08_OC CaLi08_S2 CaLi09_OC CaLi09_S2 Sr09_OC Sr09_S2
+10.1016/j.jnoncrysol.2010.10.011,Distinguish bonding characteristic in metallic glasses by correlations,2011,0,1,0,0,0,,Yb09_OC Yb09_S2
+10.1016/j.jnoncrysol.2010.11.046,Bulk metallic glasses based on ytterbium and calcium,2011,1,1,1,0,1,,Yb09_OC Yb09_S2
+10.1016/j.jnoncrysol.2011.01.020,Tantalum based bulk metallic glasses,2011,0,1,0,0,1,round3/transition/notes.md|round4/transition/notes.md|round9/transition/notes.md|round9/w05/README.md|round9/w05/catalog/document.md|round9/w05/catalog/README.md,CaLi08_OC CaLi08_S2 Sr09_OC Sr09_S2 Zn10_OC Zn10_S2
+10.1016/j.jnoncrysol.2011.02.043,"New MgLi based Mg–Li–Cu–(Y, Gd) BMGs: Preparation, glass forming ability and mechanical properties",2011,1,1,1,0,1,,CaLi08_OC CaLi08_S2
+10.1016/j.jnoncrysol.2011.07.035,Effects of Zn on the glass forming ability and mechanical properties of MgLi-based bulk metallic glasses,2012,1,1,0,0,0,,Sr09_OC Sr09_S2
+10.1016/j.jnoncrysol.2011.08.003,Development of CaZn based glassy alloys as potential biodegradable bone graft substitute,2011,1,1,0,0,1,,Zn10_OC Zn10_S2
+10.1016/j.jnoncrysol.2012.03.015,Room temperature gaseous hydrogen storage properties of Mg-based metallic glasses with ultrahigh Mg contents,2012,1,1,1,0,0,,CaLi08_OC CaLi08_S2 Zn10_OC Zn10_S2
+10.1016/j.jnoncrysol.2012.11.018,Structure and hardness evolution of the scale of a Zr-based metallic glass during oxidation,2013,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.jnoncrysol.2014.05.002,Formation and mechanical properties of La–Al(–Ga)–C bulk metallic glasses with high content of carbon,2014,0,1,1,0,0,round4/light/notes.md|round6/audit/notes.md|round6/light/notes.md|round6/transition/LaC_read3.md|round7/zhang/notes.md|literature_request/Статьи_для_скачивания.md,YbCa_OC YbCa_S2
+10.1016/j.jnoncrysol.2015.07.043,In vitro investigation of Mg–Zn–Ca–Ag bulk metallic glasses for biomedical applications,2015,1,1,1,0,0,,CaZn11_OC CaZn11_S2
+10.1016/j.jnoncrysol.2016.05.037,Corrosion behavior of bioresorbable Ca-Mg-Zn bulk metallic glasses,2016,1,1,1,0,0,,YbCa_OC YbCa_S2
+10.1016/j.jnoncrysol.2017.01.021,Crystallization kinetics of Cu55Hf45 glassy alloy,2017,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.jnoncrysol.2017.07.006,Structural and electrochemical characterization of the Ca 50 Mg 20 Cu 25 Zn 5 amorphous alloy,2017,1,1,0,0,0,,YbCa_OC YbCa_S2
+10.1016/j.jnoncrysol.2017.12.033,Lindemann-type criterion on the glass transition temperature of metallic glasses,2018,0,1,0,0,0,,CaLi08_OC CaLi08_S2 Sr09_OC Sr09_S2 Sr12_OC Yb09_S2
+10.1016/j.jnoncrysol.2018.02.028,Corrosion resistance of resorbable Ca-Mg-Zn-Yb metallic glasses in Ringer's solution,2018,1,1,1,0,0,,CaLi08_OC CaLi08_S2 CaZn11_OC CaZn11_S2
+10.1016/j.jnoncrysol.2018.03.031,Preparation and characterization of crystallized and relaxed amorphous Mg-Zn-Ca alloy ribbons for nerve regeneration application,2018,1,1,1,0,0,,CaZn11_S2
+10.1016/j.jnoncrysol.2018.06.026,"A Ni-, Al-, Be-free Zr-based metallic glass for biomedical applications",2018,0,1,0,0,0,,LawsYb_OC LawsYb_S2
+10.1016/j.jnoncrysol.2018.09.044,Lindemann-like rule between average thermal expansion coefficient and glass transition temperature for metallic glasses,2019,0,1,0,0,0,,CaLi08_OC CaLi08_S2
+10.1016/j.jnoncrysol.2020.120001,Fabrication of a Zr-based bulk metallic glass surface with extreme wettability,2020,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.jnoncrysol.2022.121713,Effect of Zn on glass-forming capacity and corrosion resistance of Ca-based amorphous alloys,2022,1,1,1,0,1,,CaZn11_OC CaZn11_S2
+10.1016/j.jnoncrysol.2022.121771,The influence of laser surface texture parameters on the hydrophobic properties of Fe-based amorphous coatings,2022,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.jnoncrysol.2022.122095,Prediction of Vickers hardness of amorphous alloys based on interpretable machine learning,2023,0,1,0,0,0,,LawsYb_OC LawsYb_S2
+10.1016/j.jnoncrysol.2023.122409,"A simple, quantitative expression for understanding and evaluating the yield strength of amorphous alloys based on symbolic regression and dimensional calculation",2023,0,1,0,0,0,,CaZn11_OC CaZn11_S2
+10.1016/j.jnoncrysol.2024.122823,Crystallization of an undercooled Zn-based glass forming alloy,2024,1,1,0,0,0,,CaLi08_OC CaLi08_S2 Zn10_OC Zn10_S2
+10.1016/j.jnoncrysol.2024.123329,On the formation of metallic glass,2023,0,1,0,0,1,,CaAl03_OC CaAl03_S2 CaLi08_OC CaLi08_S2
+10.1016/j.jnoncrysol.2025.123397,"The Zr-doped Mg-Zn-Ca bulk metallic glasses with high compressive strength, distinct plasticity and good corrosion resistance",2025,1,1,1,0,0,,MgAg_OC MgAg_S2
+10.1016/j.jnoncrysol.2025.123615,In-depth investigation of the effect of cooling rate on structural and dynamic properties of Cu54Hf46 alloy by molecular dynamics simulations,2025,0,0,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.jnoncrysol.2025.123690,Effect of Nb on thermal stability of Ni-Co-W-B metallic glasses: A kinetic study,2025,0,1,0,0,0,,LawsYb_OC LawsYb_S2
+10.1016/j.jssc.2023.124353,"Architecture of new {Ca, Eu, Yb}4CuMg complex intermetallics based on polyicosahedral clusters",2023,1,1,0,0,0,round8/phase_search/notes.md|round9/w03/phase/notes.md,LawsYb_OC LawsYb_S2
+10.1016/j.matchemphys.2018.12.088,Effect of Au addition on the corrosion activity of Ca-Mg-Zn bulk metallic glasses in Ringer's solution,2019,1,1,1,0,1,,CaZn11_OC CaZn11_S2
+10.1016/j.matchemphys.2020.123555,"Impact of microalloying element Ga on the glass-forming ability (GFA), mechanical properties and corrosion behavior of Mg–Zn–Ca bulk metallic glass",2020,1,1,1,0,1,,LawsYb_OC LawsYb_S2 Zn10_OC Zn10_S2
+10.1016/j.matdes.2008.05.075,A thermodynamic criterion for predicting glass-forming ability in binary metallic glasses,2009,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.matdes.2014.04.021,Correlation between glass transition temperature and melting temperature in metallic glasses,2014,0,1,0,0,0,,Sr09_OC Sr09_S2
+10.1016/j.matdes.2014.07.057,"Thermostability and thermoplastic formability of (Zr65Cu17.5Ni10Al7.5)100−xREx (x = 0.25–3.25, RE: Y, Gd, Tb, Dy, Ho, Er, Tm, Yb, Lu) bulk metallic glasses",2014,1,1,1,0,0,,Yb09_OC Yb09_S2 YbCa_OC YbCa_S2
+10.1016/j.matdes.2014.10.085,Biodegradable Mg–Zn–Ca–Sr bulk metallic glasses with enhanced corrosion performance for biomedical applications,2015,1,1,1,0,0,,CaZn11_OC CaZn11_S2
+10.1016/j.matdes.2015.07.154,Role of partially amorphous structure and alloying elements on the corrosion behavior of Mg–Zn–Ca bulk metallic glass for biomedical applications,2015,1,1,1,0,0,,Sr09_OC Sr09_S2 Zn10_OC Zn10_S2
+10.1016/j.matdes.2016.02.020,Composition interpretation of binary bulk metallic glasses via principal cluster definition,2016,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.matdes.2017.03.043,Viscous flow and viscosity measurement of low-temperature imprintable AuCuSi thin film metallic glasses investigated by nanoindentation creep,2017,0,1,0,0,0,,Yb09_OC Yb09_S2
+10.1016/j.matdes.2019.108378,A machine-learning approach to predicting and understanding the properties of amorphous metallic alloys,2020,0,1,0,0,0,,Xi05_OC Xi05_S2
+10.1016/j.matdes.2021.110027,Ductile behavior and excellent corrosion resistance of Mg-Zn-Yb-Ag metallic glasses,2021,1,1,1,0,0,,LawsYb_OC LawsYb_S2
+10.1016/j.matdes.2021.110327,New resorbable Ca-Mg-Zn-Yb-B-Au alloys: structural and corrosion resistance characterization,2021,1,0,0,0,0,,CaZn11_OC CaZn11_S2
+10.1016/j.matdes.2022.110881,Machine learning driven rationally design of amorphous alloy with improved elastic models,2022,0,1,0,0,0,,CaLi08_OC Sr09_OC
+10.1016/j.matlet.2007.03.102,"Strengthening and toughening of Mg-Cu-(Y, Gd) bulk metallic glasses by minor addition of Be",2007,1,1,1,0,1,,Xi05_OC Xi05_S2
+10.1016/j.matlet.2010.03.060,Surface modification of Ca60Mg15Zn25 bulk metallic glass for slowing down its biodegradation rate in water solution,2010,1,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.matlet.2013.07.091,Pressure-induced polyamorphic transitions in ytterbium-based bulk metallic glasses,2013,1,1,0,0,1,,Yb09_OC Yb09_S2 YbCa_OC YbCa_S2
+10.1016/j.matlet.2019.03.118,Development of Fe-based bulk metallic glass composite as biodegradable metal,2019,0,1,0,0,1,,Sr09_OC Sr09_S2
+10.1016/j.msea.2006.02.429,Synthesis of new Mg-based bulk metallic glasses with high glass forming ability,2007,1,1,1,0,1,,Xi05_OC Xi05_S2
+10.1016/j.msea.2007.01.157,Elastic properties of Zr-based bulk metallic glasses studied by resonant ultrasound spectroscopy,2007,0,1,1,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.msea.2007.07.034,Mechanical stability of Ca65Mg15Zn20 bulk metallic glass during deformation in the supercooled liquid region,2008,1,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.msea.2009.03.025,Characteristics of near-eutectic and off-eutectic Zr―Al―Ni―Cu glass forming alloys,2009,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.msea.2009.11.062,Effects of changes in strain rate and test temperature on Mg85Ca5Cu10 metallic glass ribbons,2010,1,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.msea.2014.02.007,Pronounced tensile plasticity at room temperature in a Au65Cu10.5Ag7.5Si17 metallic glass,2014,0,1,0,0,0,,Sr12_OC Sr12_S2
+10.1016/j.msea.2014.12.048,"Tuning glass formation and brittle behaviors by similar solvent element substitution in (Mn,Fe)-based bulk metallic glasses",2015,0,1,0,0,0,,YbCa_OC YbCa_S2
+10.1016/j.msea.2026.150342,Synergistic effects of size constraint and structural heterogeneity on the serrated flow dynamics of amorphous medium-entropy alloy,2026,0,1,0,0,0,,CaLi08_S2
+10.1016/j.msec.2016.06.022,In vitro responses of bone-forming MC3T3-E1 pre-osteoblasts to biodegradable Mg-based bulk metallic glasses.,2016,1,1,1,0,0,,CaZn11_OC CaZn11_S2 Sr09_OC Sr09_S2
+10.1016/j.msec.2018.04.100,Biodegradable stents for coronary artery disease treatment: Recent advances and future perspectives.,2018,0,0,0,0,0,,Zn10_OC Zn10_S2
+10.1016/j.mser.2010.09.002,Atomistic theory for predicting the binary metallic glass formation,2011,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.mser.2014.01.001,Biodegradable metals,2014,0,0,0,0,0,,CaLi08_OC CaZn11_OC Sr09_OC Zn10_OC
+10.1016/j.mtadv.2021.100164,Water-repellent surfaces of metallic glasses: fabrication and application,2021,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.mtcomm.2021.102207,Ab initio molecular dynamics study on local structure and dynamic properties of liquid Ni62Nb38 alloy,2021,0,0,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.mtla.2018.06.006,"Improvement of mechanical, thermal, and corrosion properties of Ni- and Al-free Cu–Zr–Ti metallic glass with yttrium addition",2018,0,1,0,0,0,,Sr09_OC Sr09_S2
+10.1016/j.mtnano.2023.100394,The nature of the atomic-scale Invar effect in Fe-based bulk metallic glasses,2023,0,1,0,0,0,,Laws17_OC Laws17_S2
+10.1016/j.nantod.2011.02.002,Bio-inspired design of multiscale structures for function integration,2011,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.nantod.2025.102686,Advances in the durability of biomimetic superamphiphobic surfaces,2025,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.optlastec.2022.108321,Preparation of superamphiphobic stainless steel surface by laser and perfluorooctanoic acid treatment,2022,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.partic.2013.02.001,Nanoparticles assembly-induced special wettability for bio-inspired materials,2013,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.physb.2011.06.004,"First-principles study of structural, electronic and elastic properties of single crystal CuZr",2011,0,0,0,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.physleta.2016.06.035,Effect of the third element on the structure of liquid Mg 65 Cu 25 Y 10 alloy,2016,1,0,0,0,0,,Xi05_OC Xi05_S2
+10.1016/j.pmatsci.2006.07.003,Roles of minor additions in formation and properties of bulk metallic glasses,2007,0,1,0,0,1,round8/README.md,CaAl03_S2 Xi05_S2
+10.1016/j.pmatsci.2011.07.001,"The elastic properties, elastic models and elastic perspectives of metallic glasses",2012,0,1,0,0,0,round9/w05/light/notes.md,CaLi08_OC CaLi08_S2 CaLi09_OC CaLi09_S2 Sr09_OC Sr09_S2 Yb09_OC Yb09_S2
+10.1016/j.pmatsci.2012.11.001,"Bio-inspired superoleophobic and smart materials: Design, fabrication, and application",2013,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.pmatsci.2019.01.003,"Fe-based bulk metallic glasses: Glass formation, fabrication, properties and applications",2019,0,1,0,0,1,,Zn10_OC Zn10_S2
+10.1016/j.pmatsci.2019.03.006,Dynamic relaxations and relaxation-property relationships in metallic glasses,2019,0,1,0,0,0,,CaLi08_OC CaLi08_S2 Sr09_OC Sr09_S2
+10.1016/j.pnsc.2014.08.014,Progress of biodegradable metals,2014,0,0,0,0,0,,CaLi08_OC CaLi08_S2 CaZn11_OC CaZn11_S2 Sr09_OC Sr09_S2 Sr12_OC Sr12_S2 Zn10_OC Zn10_S2
+10.1016/j.pnsc.2017.08.011,Corrosion study of resorbable Ca60Mg15Zn25 bulk metallic glasses in physiological fluids,2017,1,1,1,0,0,,YbCa_OC YbCa_S2
+10.1016/j.porgcoat.2018.02.029,Fuzzy based models for estimating static contact angle and sliding angle of liquid drops,2018,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.porgcoat.2022.107301,Enhancing the corrodibility of biodegradable iron and zinc using poly(lactic) acid (PLA) coating for temporary medical implant applications,2023,1,0,0,0,0,,Zn10_OC Zn10_S2
+10.1016/j.scriptamat.2006.12.028,Low-density Mg-rich metallic glasses with bending ductility,2007,1,1,1,0,0,,CaAl03_OC CaAl03_S2
+10.1016/j.scriptamat.2009.04.044,High-pressure behaviors of Yb-based bulk metallic glass,2009,1,1,1,0,1,,Yb09_OC Yb09_S2
+10.1016/j.scriptamat.2009.06.020,New Au-based bulk glassy alloys with ultralow glass transition temperature,2009,0,1,0,0,1,,CaLi08_OC CaLi08_S2 Yb09_OC Yb09_S2
+10.1016/j.scriptamat.2009.08.042,Degradable Sr-based bulk metallic glasses,2009,1,1,1,0,1,,CaLi08_OC CaLi08_S2
+10.1016/j.scriptamat.2009.12.015,Correlation between onset of yielding and free volume in metallic glasses,2010,0,1,0,0,0,,CaLi08_OC CaLi08_S2
+10.1016/j.scriptamat.2010.06.044,Soft atoms in Zr70Pd30 metal―metal amorphous alloy,2010,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1016/j.scriptamat.2013.07.014,Fabrication of stable superhydrophobic surface with improved anticorrosion property on magnesium alloy,2013,1,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.scriptamat.2021.114120,Solvent-rich magnesium-based bulk metallic glasses in the Mg–Pd–Ca and Mg–Pd–Yb alloy systems,,1,1,1,1,0,round9/w03/light/notes.md|round9/w04/pd/notes.md,Laws17_OC
+10.1016/j.ssi.2016.12.029,Copper dynamics and structural-transformation in noble metal chalcogenides CuAgS probed by 63Cu NMR,2017,0,0,0,0,0,,Xi05_OC Xi05_S2
+10.1016/j.surfcoat.2018.05.076,Comparison of heuristic methods for developing optimized neural network based models to predict amphiphobic behavior of fluorosilica coated surfaces,2018,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.susc.2017.10.019,Predicting wettability behavior of fluorosilica coated metal surface using optimum neural network,2018,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1016/j.tca.2010.03.021,Enthalpy and entropy changes on structural relaxation of Mg65Cu25Tb10 glass,2010,1,1,0,0,0,,Xi05_OC Xi05_S2
+10.1016/s1003-6326(24)66578-7,Design and characterization of biodegradable Mg−Zn−Ag metallic glasses,2024,1,1,1,0,0,,MgSrCalc_OC MgSrCalc_S2
+10.1016/s1005-0302(10)60024-2,Influences of Similar Elements on Glass Forming Ability and Magnetic Properties in Al-Ni-La Amorphous Alloy,2010,0,1,1,1,1,,CaLi08_OC CaLi08_S2
+10.1016/s1006-706x(17)30056-0,Micro thermoplastic forming of a Pd-based metallic glass: theory and applications,2017,0,1,0,0,0,,Yb09_OC Yb09_S2
+10.1021/acs.iecr.7b04105,General Water-Based Strategy for the Preparation of Superhydrophobic Coatings on Smooth Substrates,2017,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1021/acsnano.7b01783,Flexible and Robust Superomniphobic Surfaces Created by Localized Photofluidization of Azopolymer Pillars.,2017,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1021/cr400083y,"Bioinspired Surfaces with Superwettability: New Insight on Theory, Design, and Applications.",2015,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1021/cr4006796,Bio-inspired titanium dioxide materials with special wettability and their applications.,2014,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1038/s41467-026-73008-0,Attention-enhanced variational learning for physically informed discovery of exceptionally hard multicomponent bulk metallic glasses,2026,0,1,0,0,0,,Yb09_S2
+10.1038/s41524-020-00488-z,A general and transferable deep learning framework for predicting phase formation in materials,2021,0,0,0,0,0,,LawsYb_OC LawsYb_S2
+10.1038/s41598-017-03643-7,Electron-band theory inspired design of magnesium–precious metal bulk metallic glasses with high thermal stability and extended ductility,2017,1,1,1,1,0,expansion/rare/notes.md|round4/README.md|round5/phases/README.md|round8/README.md|round9/phase/notes.md|round9/w04/README.md|round9/w04/Геометрия.md|round9/w02/acs/README.md|round9/w03/light/notes.md|round9/w04/pd/notes.md|round9/w04/phase/notes.md|literature_request/Очередь_09.md,LawsYb_OC LawsYb_S2
+10.1038/s41598-018-36224-3,Probabilistic Assessment of Glass Forming Ability Rules for Metallic Glasses Aided by Automated Analysis of Phase Diagrams,2019,0,1,0,0,0,,Laws17_OC Laws17_S2
+10.1038/s41598-019-38660-1,Peculiar elastic behavior of mechanical metamaterials with various minimal surfaces,2019,0,0,0,0,0,,Laws17_OC Laws17_S2
+10.1039/b917112f,Recent developments in bio-inspired special wettability.,2010,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1039/c0nr00642d,Metallic surfaces with special wettability.,2011,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1039/c0sm00837k,Superoleophobic behavior of fluorinated conductive polymer films combining electropolymerization and lithography,2011,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1039/c1nr11369k,Superhydrophobic gecko feet with high adhesive forces towards water and their bio-inspired materials.,2012,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1039/c3cs60415b,Superamphiphobic surfaces,2014,0,0,0,0,0,,CaLi09_OC
+10.1039/c4nr01368a,Hierarchically nanotextured surfaces maintaining superhydrophobicity under severely adverse conditions.,2014,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1039/c4ra00506f,Recent progress in fabrication and characterisation of hierarchical biomimetic superhydrophobic structures,2014,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1039/c5ce00053j,Growth of InN quantum dots to nanorods: A competition between nucleation and growth rates,2015,0,0,0,0,0,,CaLi08_S2
+10.1039/c5ra12956g,Atomistic approach to design favored compositions for the ternary Al–Mg–Ca metallic glass formation,2015,1,1,1,0,1,,CaAl03_OC CaAl03_S2
+10.1039/c5ra18168b,Local structural evolution of Fe54C18Cr16Mo12 bulk metallic glass during tensile deformation and a temperature elevation process: a molecular dynamics study,2015,0,1,0,0,0,,YbCa_OC YbCa_S2
+10.1039/c6ra17942h,The optimized composition of Mg–Al–Cu metallic glass investigated by thermodynamic calculations and an atomistic approach,2016,1,1,1,0,0,,CaAl03_OC CaAl03_S2
+10.1039/c6ta05441b,Roles of silanes and silicones in forming superhydrophobic and superoleophobic materials,2016,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1039/c8nr04873h,Superhydrophobic plasmonic nanoarchitectures based on aluminum hydroxide nanotemplates.,2018,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1039/c8ra06942e,Large-scale fabrication of waterborne superamphiphobic coatings for flexible applications,2018,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1039/c8tc04496a,Synthesis of a novel strontium-based wide-bandgap semiconductor via X-ray photochemistry under extreme conditions,2018,1,0,0,0,0,,Sr12_OC Sr12_S2
+10.1039/c9tb01302d,Accelerated discovery and mechanical property characterization of bioresorbable amorphous alloys in the Mg-Zn-Ca and the Fe-Mg-Zn systems using high-throughput methods.,2019,1,1,1,0,0,,Zn10_OC Zn10_S2
+10.1049/mnl.2016.0569,Fabrication of a super-amphiphobic aluminium alloy surface via wire electrical discharge machining and chemical etching technology,2017,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1049/mnl.2017.0505,Fabrication of superhydrophobic aluminium alloy surface by twice nanosecond laser scanning,2018,0,0,0,0,0,,CaLi09_OC
+10.1063/1.1751219,Bulk metallic glass formation in the binary Cu–Zr system,2004,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1063/1.1839221,Enhanced bulk metallic glass formability by combining chemical compatibility and atomic size effects,2005,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/1.1931832,Effect of atomic configuration and liquid stability on the glass-forming ability of Ca-based metallic glasses,2005,1,1,1,0,0,round9/w03/README.md|round9/w03/light/notes.md|literature_request/Очередь_09.md,CaAl03_OC CaAl03_S2
+10.1063/1.3081028,Correlation between average melting temperature and glass transition temperature in metallic glasses,2009,0,1,0,0,0,,CaLi08_OC CaLi08_S2
+10.1063/1.3081979,"Glass forming abilities of binary Cu100−xZrx (34, 35.5, and 38.2 at. %) metallic glasses: A LAMMPS study",2009,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/1.3086623,Simulation of reduced glass transition temperature of Cu–Zr alloys by molecular dynamics,2009,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/1.3106110,Correlations between elastic moduli and molar volume in metallic glasses,2009,0,1,0,0,0,,CaLi08_OC CaLi08_S2 Yb09_OC Yb09_S2
+10.1063/1.3273387,Effect of annealing on atomic ordering of amorphous ZrTaTiNbSi alloy,2009,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/1.3477191,Proposed truncated Cu–Hf tight-binding potential to study the crystal-to-amorphous phase transition,2010,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/1.3506687,"Comparative analysis of glass-formation in binary, ternary, and multicomponent alloys",2010,0,1,0,1,1,,CaAl03_OC CaAl03_S2
+10.1063/1.3563099,Prediction of good glass formers in the Al-Ni-La and Al-Ni-Gd systems using topological instability and electronegativity,2011,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/1.3575562,Room temperature homogeneous flow in a bulk metallic glass with low glass transition temperature,2011,0,1,0,0,1,,CaLi08_OC CaLi08_S2 Sr09_OC Sr09_S2 Yb09_OC Yb09_S2
+10.1063/1.3599882,Ab initio molecular dynamics simulation of binary Cu64Zr36 bulk metallic glass: Validation of the cluster-plus-glue-atom model,2011,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/1.3621862,73 mm-diameter bulk metallic glass rod by copper mould casting,2011,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1063/1.3632972,"Correlation between relaxations and plastic deformation, and elastic model of flow in metallic glasses and glass-forming liquids",2011,0,1,0,0,0,,CaLi08_OC CaLi08_S2
+10.1063/1.3672036,Facile creation of bio-inspired superhydrophobic Ce-based metallic glass surfaces,2011,0,1,1,0,0,,CaLi09_OC CaLi09_S2
+10.1063/1.3675910,Correlating the supercooled liquid region width with the fragility parameter in bulk metallic glasses,2012,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1063/1.4736581,Nanosize icosahedral quasicrystal in Mg90Ca10 glass: an ab initio molecular dynamics study.,2012,1,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/1.4742324,Exploiting metallic glasses for 19.6% efficient back contact solar cell,2012,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/1.4747327,Patterned superhydrophobic surface based on Pd-based metallic glass,2012,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1063/1.4754140,Robust hydrophobic Fe-based amorphous coating by thermal spraying,2012,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1063/1.4772753,"Effect of Ni-substitution on glass forming ability, mechanical, and magnetic properties of FeBNbY bulk metallic glasses",2013,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/1.4788811,High compressibility of rare earth-based bulk metallic glasses,2013,0,1,1,0,1,,Yb09_OC Yb09_S2
+10.1063/1.4795508,Micro mold filling kinetics of metallic glasses in supercooled liquid state,2013,0,1,0,0,0,,Yb09_OC Yb09_S2
+10.1063/1.4874275,Superhydrophobic metallic glass surface with superior mechanical stability and corrosion resistance,2014,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1063/1.4928172,A novel parameter to describe the glass-forming ability of alloys,2015,0,1,0,1,1,,CaAl03_OC CaAl03_S2 Yb09_OC Yb09_S2
+10.1063/1.4928257,The study of noncrystalline material under high pressure using high energy x-ray pair distribution function combined with synchrotron x-ray microtomography techniques,2015,0,0,0,0,0,,Yb09_OC Yb09_S2
+10.1063/1.4935126,Designing bioinspired superoleophobic surfaces,2016,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1063/1.4949266,Nanoporosity-induced superhydrophobicity and large antireflection in InSb,2016,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1063/1.4995006,Structural evolution and atomic dynamics in Ni-Nb metallic glasses: A molecular dynamics study.,2017,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/1.5055604,Preliminarily optimizing glass-forming compositions in metal-metal type ternary alloy systems with a large-sized solvent element,2018,0,1,0,0,1,,Xi05_OC Xi05_S2
+10.1063/1.5100912,Atomistic design favored compositions and atomic-level structure of Mg–Ca–Ag ternary metallic glasses,2019,1,1,1,0,0,,Laws17_OC Laws17_S2
+10.1063/5.0019507,Molecular dynamics study of short range order and viscosity to understand the glass forming ability in FeXZr100-X metallic glasses,2020,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/5.0052456,Amorphous structure of binary Ca61Al39 metallic glass close to transition temperature,2021,1,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/5.0213686,"Enhanced mechanical and thermophysical properties of Mg2Ca, Al2Ca, and Al4Ca bulk metallic glasses in comparison to crystalline alloys for bone grafting applications: A molecular dynamics investigation",2024,1,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1063/5.0293053,"Molecular dynamics simulation on glass formation, microstructural evolution, and transport properties of Cu54Hf46 alloy during rapid solidification.",2025,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1073/pnas.1717941115,Metastable quasicrystal-induced nucleation in a bulk glass-forming liquid,2018,0,1,0,0,1,round9/w06/Геометрия.md|round9/w06/phase/notes.md,LawsYb_OC LawsYb_S2
+10.1080/01932691003756787,Superoleophobicity of a Material Made from Fluorinated Titania Nanoparticles,2011,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1080/09500830802375622,Topological instability and electronegativity effects on the glass-forming ability of metallic alloys,2008,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1080/14786435.2014.920542,24 electron cluster formulas as the ‘molecular’ units of ideal metallic glasses,2014,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1080/15440478.2022.2129899,Production of Superhydrophobic Cotton Fabric by Layer-By-Layer Deposition of SiO2/TiO2-Polydimethylsiloxane,2022,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1088/0256-307x/22/6/051,Pd–Si Binary Bulk Metallic Glass Prepared at Low Cooling Rate,2005,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1088/0256-307x/31/6/066102,Correlation between Atomic Size Ratio and Poisson's Ratio in Metallic Glasses,2014,0,1,0,0,0,,Sr12_OC Sr12_S2 Yb09_OC Yb09_S2
+10.1088/0256-307x/39/11/119902,Reply to “Comment on ‘High Mixing Entropy Enhanced Energy States in Metallic Glasses’”,2022,0,1,0,0,0,,Jilani21_OC
+10.1088/1361-6439/aa71d5,Surface patterning of Zr-based metallic glass by laser irradiation induced selective thermoplastic extrusion in nitrogen gas,2017,0,1,0,0,0,,CaLi09_OC CaLi09_S2
+10.1088/1361-648x/aa72cb,Ultra-stiff metallic glasses through bond energy density design,2017,0,1,0,0,0,,Sr09_OC Sr09_S2
+10.1088/1361-648x/ab9913,Inverted core–shell potential energy landscape of icosahedral clusters in deeply undercooled metallic liquids and glasses and its effect on the glass forming ability of bcc and fcc metals,2020,0,1,0,0,0,,LawsYb_OC LawsYb_S2
+10.1088/1674-1056/26/1/018106,LaGa-based bulk metallic glasses*,2017,0,1,0,0,1,round5/README.md|round5/light/notes.md,CaLi09_OC CaLi09_S2 Sr09_OC Sr09_S2 Yb09_S2 Zn10_OC Zn10_S2
+10.1088/1674-1056/ac8cd9,Structural and mass transport properties of liquid ytterbium in the temperature range 1123 K–1473 K,2023,1,0,0,0,0,,Yb09_OC
+10.1088/1757-899x/1291/1/012026,Bulk metallic glass Al2Ca from a biomedical application viewpoint: A molecular dynamics study,2023,1,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1088/1757-899x/494/1/012080,The study of crystallization of Mg-based bulk metallic glass (BMG),2019,1,1,1,0,1,,Xi05_OC Xi05_S2
+10.1088/2053-1591/abf683,Synthesis of bulk nanostructured Mg-based alloy via spark plasma sintering through in situ crystallization of an amorphous precursor,2021,1,1,1,0,1,,Laws17_OC Laws17_S2
+10.1103/physrevb.103.l100203,Effect of high-temperature up-quenching on stabilizing off-eutectic metallic glasses,2021,0,1,0,0,0,,LawsYb_OC LawsYb_S2
+10.1103/physrevb.71.224208,Molecular dynamics study of the binary Cu_(46)Zr_(54) metallic glass motivated by experiments: Glass formation and atomic-level structure,2005,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.1103/physrevb.74.214110,Amorphization in iron nitride thin films prepared by reactive ion-beam sputtering,2006,0,1,0,0,0,,CaAl03_OC
+10.1103/physrevb.83.012201,Characterization of activation energy for flow in metallic glasses,2011,0,1,0,0,0,,Yb09_OC
+10.1103/physrevlett.98.235501,Nanoscale periodic morphologies on the fracture surface of brittle metallic glasses.,2007,0,1,0,0,0,,Xi05_OC Xi05_S2
+10.1109/3m-nano.2017.8286309,Fabrication of size-controlled microstructures of Al alloy surface based on nanosecond laser,2017,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1109/inec.2010.5425144,"Preparation, structure and properties of Mg-based bulk amorphous and nanocrystalline nano-materials",2010,1,1,0,0,0,,Xi05_OC Xi05_S2
+10.1111/jace.16732,Viscosity and liquidus‐based predictor of glass‐forming ability of oxide glasses,2019,0,1,0,0,1,,LawsYb_OC LawsYb_S2
+10.1115/1.4041532,Three-Dimensional Compatible Sacrificial Nanoimprint Lithography for Tuning the Wettability of Thermoplastic Materials,2018,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1140/epjb/s10051-022-00414-w,Thermoelastic properties and phase diagram for rare-earth ytterbium,2022,1,0,0,0,0,,Yb09_OC Yb09_S2
+10.1142/s0217984909020928,Mechanical properties of bulk metallic glasses at cryogenic temperatures,2009,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1146/annurev-matsci-070511-155046,Bio-Inspired Self-Cleaning Surfaces,2012,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1179/095066010x12646898728200,"An assessment of binary metallic glasses: correlations between structure, glass forming ability and stability",2010,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1179/1743280412y.0000000007,Iron-based bulk metallic glasses,2013,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1179/1743294414y.0000000301,Preparation and properties of biomimetic superhydrophobic composite coating,2016,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.1201/9781315121079-3,Bioactive Ceramics and Metals for Regenerative Engineering,2018,0,0,0,0,0,,CaZn11_S2
+10.1201/9781315151618-11,Skutterudites for Thermoelectric Applications,2017,0,0,0,0,0,,CaAl03_OC
+10.12693/aphyspola.133.228,Electrochemical Characterization of Ca<sub>65</sub>Mg<sub>15</sub>Zn<sub>20</sub> Amorphous Alloy in Selected Physiological Fluids,2018,1,1,0,0,0,,YbCa_OC
+10.1515/corrrev-2015-0007,Improvement of corrosion resistance of magnesium alloys for biomedical applications,2015,1,0,0,0,0,,CaZn11_OC CaZn11_S2
+10.1515/ijmr-2006-0039,Recent progress in the area of bulk metallic glasses,2006,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1557/jmr.2005.0245,Mg–Ca–Zn bulk metallic glasses with high strength and significant ductility,2005,1,1,1,0,0,,CaAl03_OC CaAl03_S2
+10.1557/jmr.2006.0067,Formation and properties of Pr-based bulk metallic glasses,2006,0,1,1,0,1,round6/light/notes.md,CaAl03_OC CaAl03_S2
+10.1557/jmr.2012.214,Formation and properties of strontium-based bulk metallic glasses with ultralow glass transition temperature,2012,1,1,1,0,0,round3/light/notes.md|round5/light/notes.md,CaLi08_OC CaLi08_S2 Sr09_OC Sr09_S2
+10.1557/mrs2007.123,Formation of Bulk Metallic Glasses and Their Composites,2007,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.1590/1980-5373-mr-2015-0537,"Composition, Elastic Property and Packing Efficiency Predictions for Bulk Metallic Glasses in Binary, Ternary and Quaternary Systems",2016,0,1,1,0,1,,CaAl03_OC CaAl03_S2
+10.16984/saufenbilder.331931,Mekanik alaşımlama ile üretilen nanokristal Mg50Cu50 tozları,2018,1,0,0,0,0,,Xi05_OC Xi05_S2
+10.17586/2220-8054-2015-6-5-650-660,Prediction of glass forming ability in Cu xzr 1-x alloys using molecular dynamics,2015,0,1,0,0,1,,CaAl03_S2
+10.20517/microstructures.2024.89,A review on Mg-based metallic glasses for biomedical scaffolds: experimental and computational modeling,2025,1,1,1,0,0,,Laws17_OC Laws17_S2
+10.20964/2021.10.50,Improving the Corrosion Resistance of 6061 Aluminum Alloy Using Anodization and Nickel-Cobalt based Sealing Treatment,2021,0,0,0,0,0,,CaLi09_OC
+10.21203/rs.3.rs-9020514/v1,Ultrafast Heating Unveils Hidden Liquid–Liquid Phase Separation,2026,0,0,0,0,0,,LawsYb_S2
+10.2139/ssrn.3873676,Solvent-Rich Magnesium-Based Bulk Metallic Glasses in the Mg–Pd–Ca and Mg–Pd–Yb Alloy Systems,2021,1,1,0,1,0,,Laws17_S2
+10.2139/ssrn.4086444,Mechanical Properties and Corrosion Resistance of Large-Size Biodegradable Ca-Mg-Zn Bulk Metallic Glasses Fabricated Via Powder Metallurgy,2022,1,1,0,0,0,,CaZn11_S2
+10.2139/ssrn.4607785,Nucleation Kinetics During Crystallization of a Zn-Based Metallic Glass,2023,1,1,0,0,0,,Zn10_OC
+10.2139/ssrn.4747811,On the Formation of Metallic Glass,2024,0,1,0,0,0,,CaAl03_OC
+10.2320/matertrans.m2012025,"Critically-Percolated, Cluster-Packed Structure in Cu–Zr Binary Bulk Metallic Glass Demonstrated by Molecular Dynamics Simulations Based on Plastic Crystal Model",2012,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.2320/matertrans.mf200604,Analysis of Bulk Metallic Glass Formation Using a Tetrahedron Composition Diagram that Consists of Constituent Classes Based on Blocks of Elements in the Periodic Table,2007,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.2320/matertrans.mj200731,Development of Low Density Ca-Mg-Al-Based Bulk Metallic Glasses,2007,1,1,1,0,0,,Ca2675_OC CaAl03_OC CaAl03_S2
+10.2320/matertrans.mj200732,Corrosion Properties of Ca Based Bulk Metallic Glasses (Preprint),2006,1,1,1,0,1,,Ca2675_OC CaAl03_OC CaAl03_S2
+10.24425/amm.2019.129492,"Corrosion Properties of Ca65–xMg17.5Zn17.5+x (x = 0, 2.5, 5) Alloys",2019,1,0,0,0,0,,CaZn11_OC Zn10_OC
+10.3139/146.101246,Recent progress in the area of bulk metallic glasses,2006,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.3389/fmats.2021.694920,Application of 3D Balanced Growth Theory to the Formation of Bulk Amorphous Alloys,2021,0,1,0,0,1,,Zn10_OC Zn10_S2
+10.3390/books978-3-03943-723-8,Electrochemical and Corrosion Behavior of Metallic Glasses,2021,0,1,0,0,0,,Sr09_S2 Sr12_S2 YbCa_S2
+10.3390/coatings13101689,Distinctive Features and Fabrication Routes of Metallic-Glass Systems Designed for Different Engineering Applications: A Review,2023,0,1,0,0,0,,Sr09_OC Sr09_S2 Zn10_OC Zn10_S2
+10.3390/coatings9060383,Degradation Behaviour of Mg0.6Ca and Mg0.6Ca2Ag Alloys with Bioactive Plasma Electrolytic Oxidation Coatings,2019,1,0,0,0,0,,Laws17_OC Laws17_S2
+10.3390/ijms19010024,"Bio-Functional Design, Application and Trends in Metallic Biomaterials",2017,0,1,0,0,0,,CaZn11_OC CaZn11_S2
+10.3390/ijms20092191,Biocompatibility and Osteogenic Capacity of Mg-Zn-Ca Bulk Metallic Glass for Rabbit Tendon-Bone Interference Fixation,2019,1,1,1,0,0,,CaZn11_OC CaZn11_S2
+10.3390/ma10101171,Nanocomposites for Machining Tools,2017,0,0,0,0,0,,LawsYb_OC LawsYb_S2
+10.3390/ma15248989,Development of Biocompatible Bulk MgZnCa Metallic Glass with Very High Corrosion Resistance in Simulated Body Fluid,2022,1,1,0,0,0,,MgAg_OC MgAg_S2
+10.3390/ma18112464,Relaxation and Devitrification of Mg66Zn30Ca4 Metallic Glass,2025,1,1,0,0,1,,MgAg_OC MgAg_S2
+10.3390/ma3125320,Role of Alloying Additions in Glass Formation and Properties of Bulk Metallic Glasses,2010,0,1,0,0,1,,CaAl03_OC CaAl03_S2
+10.3390/met10121690,A Compact Review of Laser Welding Technologies for Amorphous Alloys,2020,0,1,0,0,0,,Zn10_OC Zn10_S2
+10.3390/met11121933,Review of the Recent Development in Metallic Glass and Its Composites,2021,0,1,0,0,0,,Sr12_OC Sr12_S2
+10.3390/met12091401,"Critical Evaluation and Thermodynamic Optimization of the Cu-Zn, Cu-Se and Zn-Se Binary Systems",2022,1,0,0,0,0,,MgSrCalc_OC
+10.3390/met13081487,Enhancing Mechanical and Biocorrosion Response of a MgZnCa Bulk Metallic Glass through Variation in Spark Plasma Sintering Time,2023,1,1,0,0,0,,MgAg_OC MgAg_S2
+10.3390/met7070252,Mg and Its Alloys for Biomedical Applications: Exploring Corrosion and Its Interplay with Mechanical Failure,2017,1,0,0,0,0,,CaZn11_OC CaZn11_S2
+10.3390/met9101076,On Long-Term Stability of Metallic Glasses,2019,0,1,0,0,0,,Sr09_OC Sr09_S2
+10.3390/molecules29215005,Non-Equal Contributions of Different Elements and Atomic Bonds to the Strength and Deformability of a Multicomponent Metallic Glass Zr47Cu46Al7,2024,0,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.3390/nano12061022,Deformation Mechanism of Depositing Amorphous Cu-Ta Alloy Film via Nanoindentation Test,2022,0,1,0,0,0,,Sr12_OC Sr12_S2
+10.3901/jme.2013.05.182,Research on Electrochemical and Chemical Machining Technology of Superamphiphobic Surfaces on Al Substrates,2013,0,0,0,0,0,,CaLi09_S2
+10.4028/www.scientific.net/amm.697.80,Fabrication of Stable Superhydrophobic Surface with Low Adhesion on Aluminum Foil,2014,0,0,0,0,0,,CaLi09_OC CaLi09_S2
+10.4028/www.scientific.net/amr.487.525,Blow Molding Process Optimization of Amorphous Alloy Tube Blank Based on DEFORM Software,2012,0,1,0,0,0,,Zn10_OC Zn10_S2
+10.4028/www.scientific.net/msf.539-543.2018,Glass Formation Range of Mg-Based Bulk Metallic Alloys,2007,1,1,0,0,1,,Xi05_OC Xi05_S2
+10.4028/www.scientific.net/msf.561-565.1263,The Production and Elevated Temperature Properties of Ca65Mg15Zn20 Bulk Metallic Glass,2007,1,1,0,0,0,,CaAl03_OC CaAl03_S2
+10.4028/www.scientific.net/msf.745-746.754,Bio-Properties of Zr-Based BMGMC as Potential Hard Tissue Implants,2013,0,1,0,0,0,,CaZn11_OC CaZn11_S2
+10.4028/www.scientific.net/msf.849.71,Influence of Annealing Treatment on Microstructure and Mechanical Properties of Fe-Cu-Si-Al Amorphous Composites,2016,0,1,0,0,0,,CaZn11_S2
+10.48550/arxiv.2612.21314,Tungsten-based bulk metallic glasses,2026,0,1,0,0,0,,Sr09_S2 Zn10_S2
+10.5772/51333,Cooling – As a “Heat Treatment” for the Mechanical Behavior of the Bulk Metallic Glass Alloys,2012,0,1,0,0,0,,CaAl03_S2
+10.6023/a21050213,First-principles Study on Low Index Surface Structure Optimization and Surface Energy of LiMn<sub>2</sub>O<sub>4</sub> Spinel Oxides,2021,0,0,0,0,0,,MgSrCalc_OC
+10.7121/msi-eureka-10.36443.2.6,Cu-Mg-Y Ternary Phase Diagram Evaluation,2015,1,0,0,0,0,,Zn10_OC Zn10_S2
+10.7498/aps.66.176102,Extended elastic model for flow of metallic glasses,2017,0,1,0,0,0,,Yb09_OC
+10.7498/aps.66.176411,Research progress of metallic plastic,2017,0,1,0,0,0,,CaLi09_OC Sr09_OC Yb09_OC YbCa_OC Zn10_OC
+10.7498/aps.66.177101,Entropy and glass formation,,0,1,0,0,1,,Zn10_OC

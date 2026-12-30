@@ -1,0 +1,10 @@
+﻿train,test,macro_AUC,systems
+meltspin,meltspin,0.8331478066164393,108
+meltspin,D01_sputter,0.6023609077536147,10
+meltspin,sputter,0.5447388751351845,3
+D01_sputter,meltspin,0.5866637529748382,108
+D01_sputter,D01_sputter,0.7297176242021964,10
+D01_sputter,sputter,0.7641627208777537,3
+sputter,meltspin,0.5495822708905641,108
+sputter,D01_sputter,0.6253198064207882,10
+sputter,sputter,0.9032366459377253,3

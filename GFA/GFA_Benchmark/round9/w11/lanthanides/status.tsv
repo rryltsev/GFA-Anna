@@ -1,0 +1,43 @@
+branch	access	url	locator	reason
+GdFe	#48	https://doi.org/10.1016/j.jallcom.2006.09.064	Results; Fig. 1a–c, Conclusions	3 compositions, 2 unequal pairs. Reuse day register, no further casting series.
+GdFe	metadata	https://openalex.org/W2381886097	HNDX200902014, abstract (gdFe09.json)	Thermodynamic calculation against exactly the three Gd-rich compositions of #48.
+GdFe	research profile	https://yz.kaoyan.com/hnu/daoshi/28/421742/	2007 papers 2–4; 2009 thermodynamics; monographs	No second experimental Gd–Fe–Al source identified among works listed here.
+GdFe	dissertation	https://www.dissertationtopic.net/doc/1639592	indexed contents §3.5.1–3.5.3 pp. 68–78; abstract	Gd–Al–Ni with Fe, Gd–Al–Co–Fe, Gd–Al–Ni. No evidence for a 5-point ternary Fe series.
+GdFe	published abstract	https://doi.org/10.1016/j.intermet.2009.06.009	Abstract	Thermal stability criterion, no evidence of new cast diameters.
+GdFe	web-patent	https://patents.google.com/patent/CN105220082B	Procedure step 4, example with pressure difference 0.04 MPa	Roller 40 m/s, ribbons ~2 mm W and ~20 µm T, two-phase.
+GdFe	patent	https://patentimages.storage.googleapis.com/0c/0c/e0/96fe0ccd426e9b/CN1294289C.pdf#page=7	pp. 6–8 Table 1	Examples 1–19 all 4+ components. Fe additions to Gd–Al–Cu–Ni.
+GdFe	metadata	https://doi.org/10.1063/1.4945407	Title, abstract; PDF 403	High-Gd composite. No fully glassy cylinder series demonstrated.
+GdFe	abstract	https://doi.org/10.1016/J.SCRIPTAMAT.2016.11.041	Title	Gd95Fe2.8Al2.2 explicitly ribbon.
+GdFe	abstract	https://doi.org/10.1088/2053-1591/ab2f18	Abstract, Experimental	Single roller ribbons, x = 0,2,4,6,8,10, endpoint Gd70Al20Fe10.
+GdFe	methods	https://doi.org/10.1016/j.jallcom.2019.02.212	Experimental, citing [23]	Melt-spinning. XRD from [23], Gd71Fe3Al26 and Gd65Fe20Al15.
+GdFe	abstract	https://doi.org/10.1016/j.jmmm.2010.02.029	Abstract, x = 30	Gd60Fe30Al10, melt-spun ribbons.
+GdFe	abstract	https://doi.org/10.1063/1.3677780	Title	Gd55FexAl45-x ribbons.
+GdFe	figure	https://doi.org/10.1016/j.intermet.2017.11.007	Fig. 1 Sub_gr1.jpg	Every alloy contains at least Gd, Co, Al, Si.
+GdFe	abstract	https://doi.org/10.4028/www.scientific.net/KEM.538.270	Abstract, NdGd.html	Gd55-xNdxCo20Al25 ribbons.
+SmCo	primary	https://doi.org/10.1016/j.jnoncrysol.2007.08.022	Table 2, §3.1 pp. 1081–1083	Partial at 1 mm, text dc <=1, no fully glassy maximum here.
+SmCo	secondary	https://doi.org/10.1016/j.jnoncrysol.2023.122476	Supplement, T1 row 876, ref. 121	Sm 1 mm in table follows Li but loses the limit and explicit XRD exception.
+SmCo	patent	https://patentimages.storage.googleapis.com/e0/ae/26/41dcd72b8a5e7c/CN100398687C.pdf#page=7	Table 1 example 10 note 1; Fig. 1 p. 8	2 mm explicitly critical. No individual XRD for example 10. Existing composition.
+SmCo	abstract + figures	https://doi.org/10.1016/j.scriptamat.2006.08.021	Abstract, Figs. 1 and 2	Sm and Gd amorphous rods 2 mm, the other three fail at 2 mm. No further Sm nominal.
+SmCo	#15	https://doi.org/10.1016/j.jallcom.2006.05.072	Experimental and Results indexed by publisher, Figs. 1–2	3,4,5 mm across one nominal, authors at least 4. XRD signal similarities, see xrd_native.csv.
+SmCo	methods + figures	https://doi.org/10.1016/j.intermet.2006.11.003	Experimental and Results indexed by publisher, Figs. 1–2	Sm55Al25Co20 4 mm rod only, other curve quaternary. Possible overlap with #15.
+SmCo	dissertation	https://www.dissertationtopic.net/doc/1651061	Indexed abstract and contents §3.2–3.3, pp. 60–70	2 and 4 mm same Sm55, suction wording differs from article.
+SmCo	viscosity	https://doi.org/10.1016/j.jallcom.2010.04.015	Experimental indexed, Fig. 3 Corr10_gr3.jpg	Sm50Al30Co20 viscosity measured, 26×40 mm cylinders are feed for viscosity measurements.
+SmCo	preprint	https://www.paper.edu.cn/releasepaper/content/200611-15	Author list and abstract, Fang.html	Sm55Al25Co20 in viscosity study. No added confirmed diameter.
+SmCo	patent	https://patentimages.storage.googleapis.com/c3/67/d1/247083e059a214/CN100560774C.pdf#page=21	Fig. 1, legend No. 4	Sm54Al27.3Co18.2 only 99.5 at.%. No D map.
+SmCo	#16	https://doi.org/10.4028/www.scientific.net/MSF.561-565.1267	p. 1269 fragment and w07/rare	Overlaps patent family 37443050. No public full PDF confirmed.
+SmCo	#17	https://doi.org/10.1016/S1005-8850(07)60108-X	Abstract, pp. 50–53	Previous single size in abstract; public alternative GIF and gr003 not returned.
+SmCo	#81	https://doi.org/10.1016/j.jallcom.2013.11.077	Abstract and Experimental, w09/method	Sm56Al26Co18 2 mm twice for remelting. No new ternary in this series.
+SmCo	index	https://doi.org/10.1179/1743278213Y.0000000145	Title	Only Sm56Al26Co18 oxidation study, no additional composition indicated.
+SmCo	index	https://doi.org/10.1016/S1875-5372(17)30083-8	Title, metadata	Corrosion. Figure URL attempts failed. No demonstrated new rod series.
+SmCo	index	https://doi.org/10.4028/www.scientific.net/AMM.229-231.26	Title, metadata	No evidence of multiple direct critical casting diameters.
+SmCo	index	https://doi.org/10.1063/1.3073829	Title, metadata	Same experimental group as Lu 2010. No direct critical casting series in accessible metadata.
+SmCo	abstract	https://doi.org/10.1016/j.jallcom.2010.06.121	Abstract	Five and six elements.
+TbCo	patent	https://patentimages.storage.googleapis.com/pdfs/399d3ec95cf5a8779069/CN1900347A.pdf#page=5	Example 1, Table 1, Figs. 2–3	Only example 1 has a measured diameter. Almost amorphous, XRD narrow feature 33–34 degrees.
+NdCo	published abstract	https://doi.org/10.4028/www.scientific.net/AMR.583.82	p. 82 NdXu.html	Five compositions cast as sheets.
+NdCu	abstract	https://doi.org/10.1016/j.matdes.2008.06.013	Abstract	Nd60Fe20Cu10Al10 four elements. Ternary Nd–Al–Fe excluded.
+DyCo	figure	https://doi.org/10.1016/j.jallcom.2007.09.041	Fig. 2a Dy_gr2.jpg	Dy36Ho20Al24Co20 four elements.
+ErCo	figure	https://doi.org/10.1016/j.intermet.2007.09.005	Fig. 1 Er_gr1.jpg	Er36Ho20Al24Co20 four elements, 2 mm.
+ErCu	metadata	https://doi.org/10.1016/j.jmmm.2018.01.073	Title	Ribbon.
+RENi	metadata	https://doi.org/10.1063/1.5140765	Title and abstract	Ribbons, RE60Al20Ni20.
+RENi	metadata	https://doi.org/10.1016/j.jmmm.2019.166179	Title	Ribbons, RE60Co20Ni20.
+TbNi	abstract	https://doi.org/10.1063/1.3544450	Abstract	Ribbon Tb60Ni30Al10.

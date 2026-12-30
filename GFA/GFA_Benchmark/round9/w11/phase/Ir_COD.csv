@@ -1,0 +1,4 @@
+﻿site,element,multiplicity,u,v,w,occupancy,atoms_cell,atoms_per_Z,sha256
+Ni1,Ni,2,0,0,0,0.4,0.8,0.4,99635daa5be58f84a424d5be37ca5c142f4758b553d5395cb888af58fc89c7d1
+Ta1,Ta,6,0.25,0,0.5,1,6.0,3.0,99635daa5be58f84a424d5be37ca5c142f4758b553d5395cb888af58fc89c7d1
+Ir1,Ir,2,0,0,0,0.6,1.2,0.6,99635daa5be58f84a424d5be37ca5c142f4758b553d5395cb888af58fc89c7d1

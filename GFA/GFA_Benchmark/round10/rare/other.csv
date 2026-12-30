@@ -1,0 +1,35 @@
+﻿id;system;formula;kind;value;locator;reason;url
+15;Al-Co-Gd;Gd56Al24Co20;borrowed_Dc_mm;2;PDF 4 (170), табл. 4, строка 2 [28];Вторичное значение.;https://doi.org/10.1016/j.jallcom.2006.05.072
+15;Al-Gd-Ni;Gd55Al25Ni20;borrowed_Dc_mm;2;PDF 4 (170), табл. 4, строка 3 [29];Вторичное значение.;https://doi.org/10.1016/j.jallcom.2006.05.072
+15;Al-La-Ni;La55Al25Ni20;borrowed_Dc_mm;5;PDF 4 (170), табл. 4, строка 4 [30];Вторичное значение.;https://doi.org/10.1016/j.jallcom.2006.05.072
+15;Al-Co-Y;Y56Al24Co20;borrowed_Dc_mm;1.5;PDF 4 (170), табл. 4, строка 5 [17];Вторичное значение.;https://doi.org/10.1016/j.jallcom.2006.05.072
+15;Al-Co-Nd;Nd60Al10Co30;borrowed_Dc_mm;5;PDF 4 (170), табл. 4, строка 6 [21];Напечатана ссылка на Kissinger (1957). Сверять с №57, выводы дают ≈5 мм с оговорками по XRD.;https://doi.org/10.1016/j.jallcom.2006.05.072
+15;Al-Ce-Cu;Ce70Al10Cu20;borrowed_Dc_mm;2;PDF 4 (170), табл. 4, строка 7 [4];Вторичное значение.;https://doi.org/10.1016/j.jallcom.2006.05.072
+15;Al-Fe-Nd;Nd60Al10Fe30;borrowed_Dc_mm;15;PDF 4 (170), табл. 4, строка 8 [31];См. №57, выводы дают ≈15 мм.;https://doi.org/10.1016/j.jallcom.2006.05.072
+15;Al-Fe-Pr;Pr60Al10Fe30;borrowed_Dc_mm;6;PDF 4 (170), табл. 4, строка 9 [32];Вторичное значение.;https://doi.org/10.1016/j.jallcom.2006.05.072
+15;Al-Fe-Pr;Pr70Al10Fe20;borrowed_Dc_mm;1;PDF 4 (170), табл. 4, строка 10 [32];Вторичное значение.;https://doi.org/10.1016/j.jallcom.2006.05.072
+15;Al-Fe-Sm;Sm60Al10Fe30;ribbon;;PDF 4 (170), табл. 4, строка 11 [33];Указана только лента. В №106 описана также смешанная структура Ø1.;https://doi.org/10.1016/j.jallcom.2006.05.072
+15;Al-Fe-Tb;Tb65Fe25Al10;ribbon;;PDF 4 (170), табл. 4, строка 12 [34];Лента.;https://doi.org/10.1016/j.jallcom.2006.05.072
+49;Al-Co-Sm;Al85Co10Sm5;ribbon_um;34;PDF 4, табл. 3, A1, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al85.5Co10Sm4.5;ribbon_um;27;PDF 4, табл. 3, A2, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al84Co9.5Sm6.5;ribbon_um;33;PDF 4, табл. 3, A3, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al84.5Co9.5Sm6;ribbon_um;33;PDF 4, табл. 3, A4, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al85Co9.5Sm5.5;ribbon_um;31;PDF 4, табл. 3, A5, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al85.5Co9.5Sm5;ribbon_um;29;PDF 4, табл. 3, A6, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al86Co9.5Sm4.5;ribbon_um;66;PDF 4, табл. 3, A7, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al85.5Co9Sm5.5;ribbon_um;35;PDF 4, табл. 3, A8, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al86Co9Sm5;ribbon_um;38;PDF 4, табл. 3, A9, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al86.5Co8.5Sm5;ribbon_um;41;PDF 4, табл. 3, A10, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al87Co8Sm5;ribbon_um;33;PDF 4, табл. 3, A11, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al87.5Co7.5Sm5;ribbon_um;32;PDF 4, табл. 3, A12, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al88Co7Sm5;ribbon_um;31;PDF 4, табл. 3, A13, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+49;Al-Co-Sm;Al87.5Co8Sm4.5;ribbon_um;33;PDF 4, табл. 3, A14, PDF 5, рис. 2;Только толщина ленты, мкм;https://doi.org/10.1016/j.jnoncrysol.2018.01.019
+103;Ce-Cu-Ga;Ce70Ga10Cu20;borrowed_Dc_mm;10;PDF 2, табл. 1, строка 1 [16];Заимствование, контроль при Ga10;https://doi.org/10.1016/j.intermet.2019.106603
+103;Ce-Cu-Ga-Ni;Ce70Ga8.5Cu20Ni1.5;borrowed_Dc_mm;14;PDF 2, табл. 1, строка 2 [16];Заимствование, четыре элемента;https://doi.org/10.1016/j.intermet.2019.106603
+103;Ce-Cu-Ga-Ni;Ce70Ga8.5Cu18.5Ni3;borrowed_Dc_mm;10;PDF 2, табл. 1, строка 3 [16];Заимствование, четыре элемента;https://doi.org/10.1016/j.intermet.2019.106603
+103;Ce-Cu-Ga-Ni;Ce70Ga8.5Cu16.5Ni5;borrowed_Dc_mm;6;PDF 2, табл. 1, строка 4 [16];Заимствование, четыре элемента;https://doi.org/10.1016/j.intermet.2019.106603
+103;Ce-Cu-Ga-Ni;Ce70Ga8.5Cu13Ni8.5;borrowed_Dc_mm;3;PDF 2, табл. 1, строка 5 [16];Заимствование, четыре элемента;https://doi.org/10.1016/j.intermet.2019.106603
+103;Ce-Cu-Ga-Ni;Ce70Ga8.5Cu11Ni10.5;borrowed_Dc_mm;2;PDF 2, табл. 1, строка 6 [16];Заимствование, четыре элемента;https://doi.org/10.1016/j.intermet.2019.106603
+59;Al-Co-Nd;Nd60Co35Al5;model_Zc_mm;2.1;PDF 5, табл. 1, PDF 6, x=5;Рассчитано авторами по корреляции;https://doi.org/10.1142/S0217984904007220
+59;Al-Co-Nd;Nd60Co30Al10;model_Zc_mm;3.7;PDF 5, табл. 1, PDF 6, x=10;Рассчитано авторами по корреляции;https://doi.org/10.1142/S0217984904007220
+59;Al-Co-Nd;Nd60Co25Al15;model_Zc_mm;4.8;PDF 5, табл. 1, PDF 6, x=15;Рассчитано авторами по корреляции;https://doi.org/10.1142/S0217984904007220

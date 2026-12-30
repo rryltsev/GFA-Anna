@@ -1,0 +1,29 @@
+﻿system,series,at,D,source,kind,note
+Zr-Co-Al,Co_conflict,55/28/17,15,2.3.2 №10,ambiguous,[303]/[304]
+Zr-Co-Al,Co210,56/30/14,2,2.3.2 №26,table,
+Zr-Cu-Al,ZrCu_text,50/42/8,18,§2.3.1.2 [351],anchor,Разные публикации
+Zr-Cu-Al,ZrCu_text,45/47/8,15,"§2.3.1.2 [351,352]",anchor,Разные публикации
+Zr-Cu-Al,ZrCu_text,46/46/8,10,§2.3.1.2 [317],anchor,Разные публикации
+Hf-Cu-Ti,HfTi_strip,5/65/30,,2.3.11a,ribbon,
+Hf-Cu-Ti,HfTi_strip,10/65/25,,2.3.11a,ribbon,
+Hf-Cu-Ti,HfTi_strip,25/65/10,,2.3.11a,ribbon,
+Hf-Cu-Ti,HfTi_strip,5/55/40,,2.3.11a,ribbon,
+Hf-Cu-Ti,HfTi_strip,35/55/10,,2.3.11a,ribbon,
+Hf-Cu-Ti,HfTi_strip,40/55/5,,2.3.11a,ribbon,
+Hf-Cu-Ti,HfTi_strip,9.5/52.5/38,,2.3.11a,ribbon,приблизительно
+Hf-Cu-Ni,HfNi_strip,57/11/32,,2.3.11c и текст §2.3.1.3,ribbon,
+Hf-Cu-Ni,HfNi_strip,59/18/23,,2.3.11c и текст §2.3.1.3,ribbon,
+Hf-Cu-Ni,HfNi_strip,60/21/19,,2.3.11c и текст §2.3.1.3,ribbon,
+Hf-Cu-Ni,HfNi_strip,64/18/18,,2.3.11c и текст §2.3.1.3,ribbon,
+Gd-Ni-Al,DSC1,36/53/11,,§2.3.1.4 [367],ribbon,выше
+Gd-Ni-Al,DSC2,46/32/22,,§2.3.1.4 [367],ribbon,выше
+Gd-Ni-Al,DSC3,38/51/11,,§2.3.1.4 [367],ribbon,ниже
+Gd-Ni-Al,DSC4,40/45/15,,§2.3.1.4 [367],ribbon,ниже
+Gd-Ni-Al,DSC1,38/53/9,,§2.3.1.4 [367],ribbon,выше
+Gd-Ni-Al,DSC2,48/32/20,,§2.3.1.4 [367],ribbon,выше
+Gd-Ni-Al,DSC3,40/49/11,,§2.3.1.4 [367],ribbon,ниже
+Gd-Ni-Al,DSC4,42/45/13,,§2.3.1.4 [367],ribbon,ниже
+Gd-Ni-Al,DSC1,40/53/7,,§2.3.1.4 [367],ribbon,выше
+Gd-Ni-Al,DSC2,50/32/18,,§2.3.1.4 [367],ribbon,выше
+Gd-Ni-Al,DSC3,42/47/11,,§2.3.1.4 [367],ribbon,ниже
+Gd-Ni-Al,DSC4,44/45/11,,§2.3.1.4 [367],ribbon,ниже

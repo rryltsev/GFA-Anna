@@ -1,0 +1,9 @@
+﻿key,formula,pixel_x,pixel_y,xB,xCo,xW,L1_label_pp,L1_W3CoB3_pp,interpretation
+Tak,W3CoB6,590,413,0.5919689,0.1058387,0.3021924,1.60622,32.679496669133975,nominal_field_visual_centre
+Tak,W2CoB2,594,562,0.3989637,0.198025,0.4030113,0.60226,,nominal_field_visual_centre
+Tak,WCoB,505,613,0.3329016,0.332038,0.3350604,0.34542,,nominal_field_visual_centre
+Tak,W2Co21B6,216,706,0.2124352,0.7200721,0.0674926,1.10774,,label_area_only_liquidus_dashed
+Bar,W3CoB6,541,300,0.6029318,0.0975,0.2995682,0.58636,34.872070078254445,nominal_field_visual_centre
+Bar,W2CoB2,542,417,0.4010292,0.1958926,0.4030782,0.82148,,nominal_field_visual_centre
+Bar,WCoB,473,457,0.332182,0.3334032,0.3344148,0.23026,,nominal_field_visual_centre
+Bar,W2Co21B6,261,526,0.2136613,0.7098827,0.076456,2.85104,,label_area_only_liquidus_dashed

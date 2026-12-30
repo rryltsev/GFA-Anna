@@ -1,0 +1,43 @@
+{
+  "source": "Cu-Zr-Al.2023.pdf",
+  "sha256": "2ba0f9d783fd0abb4e172a6e32927e4da1b94ef328d49605cc21357cc2ce6e67",
+  "doi": "10.1016/j.intermet.2022.107773",
+  "method": "builtin_vlm",
+  "reason": "No MinerU token. Local visual verification only.",
+  "pages": 8,
+  "requested_pages": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "checked_pages": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "scope": "Selected cells of Table 1 p. 5. Checked rank discussion and Cu records p. 6 and refs 17 and 38 pp. 7–8. No other material transcribed.",
+  "files": [
+    "blocks.jsonl",
+    "document.md"
+  ],
+  "schema": "JSONL, one record per system, model and family. id, page (1-based), order (1-based), type, content. Nominal Zr/M_at/Al converted from atomic fractions to at.%, PHSS as printed. Calculated rank sorts PHSS ascending within system and model.",
+  "comparison_file": "data/published.csv",
+  "comparison_sha256": "719e3cd8f5a9d5e7a661989364d9847349696eaac27e9564f1368799642b01c9",
+  "comparison": {
+    "matched": 36,
+    "total": 36,
+    "checked": [
+      "M",
+      "method",
+      "family",
+      "Zr",
+      "M_at",
+      "Al",
+      "PHSS",
+      "rank"
+    ]
+  },
+  "gaps": "No gaps in selected Table 1 cells. No full text of Zhou et al. (2011) obtained."
+}

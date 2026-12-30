@@ -1,0 +1,5 @@
+﻿system,formula,source,locator,reason,used_for_H15
+Ce-Cu-Ga,CeCu5.68Ga7.32,https://nrat.ukrintei.ua/searchdoc/0413U005335/,"nrp9.jpg, с.7 табл. 1",Тип NaZn13. Не приведён перечень всех фаз этой системы.,False
+Ce-Cu-Ga,CeCu1.1Ga0.9,https://nrat.ukrintei.ua/searchdoc/0413U005335/,"nrp9.jpg, с.7 табл. 1",Тип AlB2. Не приведён перечень всех фаз этой системы.,False
+Cu-Mg-Yb,Yb2Cu1.83Mg,https://doi.org/10.1021/acs.inorgchem.6b01315,"abstract, 2016, x=0.17","Тип Mo2FeB2. Близка к τ3 из сечения 2008 г., нельзя считать независимой добавочной фазой.",False
+Cu-Mg-Yb,Yb9.034CuMg3.966,https://doi.org/10.1021/acs.inorgchem.6b01315,"abstract, 2016, x=0.034",κ-фаза близка к τ6 из частичного сечения 2008 г. Отдельная структура не расширяет покрытие сечения.,False

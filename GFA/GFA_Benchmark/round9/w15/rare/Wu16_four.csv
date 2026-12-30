@@ -1,0 +1,5 @@
+﻿Fig2_index,formula,sample_mm,in_BMG_list,Tg_K,Tx_K,Tm_K,Tl_K,Trg,gamma,activation_kJ_mol,patent_example,patent_cast,patent_table,matched_T_count,decision,index_url
+1,Sm48Al24Co28,3,0,,,,,,,,,,,,"Вне трёх составов, для которых авторы сообщают стеклование. При монотонности условно <3 мм.",https://citeseerx.ist.psu.edu/document?doi=6f9a34577bc02d717d68bd2b5233a0268238e3ee&repid=rep1&type=pdf#page=2
+2,Sm50Al25Co25,3,1,579,640,867,893,0.648,0.435,244,1,Sm50Al25Co25,Sm50Al25Co25,4,Пересечение с патентом. Отдельная отливка не доказана.,https://citeseerx.ist.psu.edu/document?doi=6f9a34577bc02d717d68bd2b5233a0268238e3ee&repid=rep1&type=pdf#page=2
+3,Sm52.2Al26.1Co21.7,3,1,574,636,868,896,0.641,0.433,238,5,Sm52Al26.2Co21.8,Sm52Al26.2Co21.8,4,Пересечение с патентом. Отдельная отливка не доказана.,https://citeseerx.ist.psu.edu/document?doi=6f9a34577bc02d717d68bd2b5233a0268238e3ee&repid=rep1&type=pdf#page=2
+4,Sm54.5Al27.3Co18.2,3,1,571,610,868,924,0.618,0.408,222,4,Sm54Al27.6Co18.4,Sm54.5Al27.3Co18.2,4,Пересечение с патентом. Отдельная отливка не доказана.,https://citeseerx.ist.psu.edu/document?doi=6f9a34577bc02d717d68bd2b5233a0268238e3ee&repid=rep1&type=pdf#page=2

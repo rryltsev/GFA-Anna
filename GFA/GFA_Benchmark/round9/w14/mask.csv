@@ -1,0 +1,763 @@
+﻿system,n,reasons
+Ag-Al-Au,3,D06 137 Ag-Al-Au-Cu-Zr | D06 138 Ag-Al-Au-Cu-Zr | D06 139 Ag-Al-Au-Cu-Zr
+Ag-Al-Be,1,D06 164 Ag-Al-Be-Cu-Zr
+Ag-Al-Ca,5,D06 7 | D06 92 | D06 89 Ag-Al-Ca-Mg | D06 90 Ag-Al-Ca-Mg | D06 91 Ag-Al-Ca-Mg
+Ag-Al-Co,15,D06 0 Ag-Al-Co-Cu-Zr | D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 48 Ag-Al-Co-Cu-Zr | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 77 Ag-Al-Co-Cu-La | D06 78 Ag-Al-Co-Cu-La-Ni | D06 79 Ag-Al-Co-Cu-La | D06 86 Ag-Al-Co-Cu-Zr | D06 121 Ag-Al-Co-Cu-Zr
+Ag-Al-Cu,87,D06 0 Ag-Al-Co-Cu-Zr | D06 1 Ag-Al-Cu-Fe-Zr | D06 4 Ag-Al-Co-Cu-La-Ni | D06 5 Ag-Al-Cu-Zr | D06 6 Ag-Al-Cu-La | D06 8 Ag-Al-Cu-Zr | D06 28 Ag-Al-Cu-Zr | D06 32 Ag-Al-Co-Cu-La-Ni | D06 33 Ag-Al-Cu-La | D06 34 Ag-Al-Cu-Zr | D06 35 Ag-Al-Cu-Zr | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 48 Ag-Al-Co-Cu-Zr | D06 49 Ag-Al-Cu-Zr | D06 50 Ag-Al-Cu-Zr | D06 51 Ag-Al-Cu-Zr | D06 52 Ag-Al-Cu-Zr | D06 53 Ag-Al-Cu-Fe-Zr | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 63 Ag-Al-Cu-La | D06 64 Ag-Al-Cu-Zr | D06 65 Ag-Al-Cu-Zr | D06 66 Ag-Al-Cu-Zr | D06 67 Ag-Al-Cu-Zr | D06 71 Ag-Al-Cu-Zr | D06 76 Ag-Al-Cu-La | D06 77 Ag-Al-Co-Cu-La | D06 78 Ag-Al-Co-Cu-La-Ni | D06 79 Ag-Al-Co-Cu-La | D06 80 Ag-Al-Cu-Fe-La | D06 81 Ag-Al-Cu-La-Ni | D06 82 Ag-Al-Cu-Fe-La | D06 83 Ag-Al-Cu-La | D06 84 Ag-Al-Cu-La | D06 85 Ag-Al-Cu-La | D06 86 Ag-Al-Co-Cu-Zr | D06 87 Ag-Al-Cu-La | D06 88 Ag-Al-Cu-La | D06 93 Ag-Al-Cu-Zr | D06 94 Ag-Al-Cu-Zr | D06 95 Ag-Al-Cu-Fe-Zr | D06 112 Ag-Al-Cu-La | D06 113 Ag-Al-Cu-Zr | D06 120 Ag-Al-Cu-La | D06 121 Ag-Al-Co-Cu-Zr | D06 122 Ag-Al-Cu-Zr | D06 123 Ag-Al-Cu-Zr | D06 124 Ag-Al-Cu-Fe-Zr | D06 132 Ag-Al-Cu-La | D06 134 Ag-Al-Cu-Zr | D06 135 Ag-Al-Cu-La | D06 136 Ag-Al-Cu-Zr | D06 137 Ag-Al-Au-Cu-Zr | D06 138 Ag-Al-Au-Cu-Zr | D06 139 Ag-Al-Au-Cu-Zr | D06 140 Ag-Al-Cu-Pd-Zr | D06 141 Ag-Al-Cu-Zr | D06 142 Ag-Al-Cu-Fe-Zr | D06 143 Ag-Al-Cu-Fe-Zr | D06 144 Ag-Al-Cu-Fe-Zr | D06 145 Ag-Al-Cu-Hf-Zr | D06 146 Ag-Al-Cu-Hf-Zr | D06 147 Ag-Al-Cu-Nb-Zr | D06 148 Ag-Al-Cu-Nb-Zr | D06 149 Ag-Al-Cu-Ni-Zr | D06 150 Ag-Al-Cu-Ni-Zr | D06 151 Ag-Al-Cu-Ni-Zr | D06 152 Ag-Al-Cu-Pd-Zr | D06 153 Ag-Al-Cu-Pd-Zr | D06 154 Ag-Al-Cu-Pd-Zr | D06 155 Ag-Al-Cu-Ti-Zr | D06 156 Ag-Al-Cu-Ti-Zr | D06 157 Ag-Al-Cu-Ti-Zr | D06 158 Ag-Al-Cu-Zr | D06 159 Ag-Al-Cu-Zr | D06 160 Ag-Al-Cu-Zr | D06 161 Ag-Al-Cu-Zr | D06 162 Ag-Al-Cu-Zr | D06 164 Ag-Al-Be-Cu-Zr | D06 165 Ag-Al-Cu-Zr | D06 166 Ag-Al-Cu-Zr | D06 168 Ag-Al-Cu-Zr | D06 169 Ag-Al-Cu-Zr
+Ag-Al-Fe,9,D06 1 Ag-Al-Cu-Fe-Zr | D06 53 Ag-Al-Cu-Fe-Zr | D06 80 Ag-Al-Cu-Fe-La | D06 82 Ag-Al-Cu-Fe-La | D06 95 Ag-Al-Cu-Fe-Zr | D06 124 Ag-Al-Cu-Fe-Zr | D06 142 Ag-Al-Cu-Fe-Zr | D06 143 Ag-Al-Cu-Fe-Zr | D06 144 Ag-Al-Cu-Fe-Zr
+Ag-Al-Hf,2,D06 145 Ag-Al-Cu-Hf-Zr | D06 146 Ag-Al-Cu-Hf-Zr
+Ag-Al-La,27,D06 4 Ag-Al-Co-Cu-La-Ni | D06 6 Ag-Al-Cu-La | D06 32 Ag-Al-Co-Cu-La-Ni | D06 33 Ag-Al-Cu-La | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 63 Ag-Al-Cu-La | D06 76 Ag-Al-Cu-La | D06 77 Ag-Al-Co-Cu-La | D06 78 Ag-Al-Co-Cu-La-Ni | D06 79 Ag-Al-Co-Cu-La | D06 80 Ag-Al-Cu-Fe-La | D06 81 Ag-Al-Cu-La-Ni | D06 82 Ag-Al-Cu-Fe-La | D06 83 Ag-Al-Cu-La | D06 84 Ag-Al-Cu-La | D06 85 Ag-Al-Cu-La | D06 87 Ag-Al-Cu-La | D06 88 Ag-Al-Cu-La | D06 112 Ag-Al-Cu-La | D06 120 Ag-Al-Cu-La | D06 132 Ag-Al-Cu-La | D06 135 Ag-Al-Cu-La
+Ag-Al-Mg,3,D06 89 Ag-Al-Ca-Mg | D06 90 Ag-Al-Ca-Mg | D06 91 Ag-Al-Ca-Mg
+Ag-Al-Nb,2,D06 147 Ag-Al-Cu-Nb-Zr | D06 148 Ag-Al-Cu-Nb-Zr
+Ag-Al-Ni,13,D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 78 Ag-Al-Co-Cu-La-Ni | D06 81 Ag-Al-Cu-La-Ni | D06 149 Ag-Al-Cu-Ni-Zr | D06 150 Ag-Al-Cu-Ni-Zr | D06 151 Ag-Al-Cu-Ni-Zr
+Ag-Al-Pd,4,D06 140 Ag-Al-Cu-Pd-Zr | D06 152 Ag-Al-Cu-Pd-Zr | D06 153 Ag-Al-Cu-Pd-Zr | D06 154 Ag-Al-Cu-Pd-Zr
+Ag-Al-Ti,3,D06 155 Ag-Al-Cu-Ti-Zr | D06 156 Ag-Al-Cu-Ti-Zr | D06 157 Ag-Al-Cu-Ti-Zr
+Ag-Al-Zr,60,D06 0 Ag-Al-Co-Cu-Zr | D06 1 Ag-Al-Cu-Fe-Zr | D06 5 Ag-Al-Cu-Zr | D06 8 Ag-Al-Cu-Zr | D06 28 Ag-Al-Cu-Zr | D06 34 Ag-Al-Cu-Zr | D06 35 Ag-Al-Cu-Zr | D06 48 Ag-Al-Co-Cu-Zr | D06 49 Ag-Al-Cu-Zr | D06 50 Ag-Al-Cu-Zr | D06 51 Ag-Al-Cu-Zr | D06 52 Ag-Al-Cu-Zr | D06 53 Ag-Al-Cu-Fe-Zr | D06 64 Ag-Al-Cu-Zr | D06 65 Ag-Al-Cu-Zr | D06 66 Ag-Al-Cu-Zr | D06 67 Ag-Al-Cu-Zr | D06 71 Ag-Al-Cu-Zr | D06 86 Ag-Al-Co-Cu-Zr | D06 93 Ag-Al-Cu-Zr | D06 94 Ag-Al-Cu-Zr | D06 95 Ag-Al-Cu-Fe-Zr | D06 113 Ag-Al-Cu-Zr | D06 121 Ag-Al-Co-Cu-Zr | D06 122 Ag-Al-Cu-Zr | D06 123 Ag-Al-Cu-Zr | D06 124 Ag-Al-Cu-Fe-Zr | D06 134 Ag-Al-Cu-Zr | D06 136 Ag-Al-Cu-Zr | D06 137 Ag-Al-Au-Cu-Zr | D06 138 Ag-Al-Au-Cu-Zr | D06 139 Ag-Al-Au-Cu-Zr | D06 140 Ag-Al-Cu-Pd-Zr | D06 141 Ag-Al-Cu-Zr | D06 142 Ag-Al-Cu-Fe-Zr | D06 143 Ag-Al-Cu-Fe-Zr | D06 144 Ag-Al-Cu-Fe-Zr | D06 145 Ag-Al-Cu-Hf-Zr | D06 146 Ag-Al-Cu-Hf-Zr | D06 147 Ag-Al-Cu-Nb-Zr | D06 148 Ag-Al-Cu-Nb-Zr | D06 149 Ag-Al-Cu-Ni-Zr | D06 150 Ag-Al-Cu-Ni-Zr | D06 151 Ag-Al-Cu-Ni-Zr | D06 152 Ag-Al-Cu-Pd-Zr | D06 153 Ag-Al-Cu-Pd-Zr | D06 154 Ag-Al-Cu-Pd-Zr | D06 155 Ag-Al-Cu-Ti-Zr | D06 156 Ag-Al-Cu-Ti-Zr | D06 157 Ag-Al-Cu-Ti-Zr | D06 158 Ag-Al-Cu-Zr | D06 159 Ag-Al-Cu-Zr | D06 160 Ag-Al-Cu-Zr | D06 161 Ag-Al-Cu-Zr | D06 162 Ag-Al-Cu-Zr | D06 164 Ag-Al-Be-Cu-Zr | D06 165 Ag-Al-Cu-Zr | D06 166 Ag-Al-Cu-Zr | D06 168 Ag-Al-Cu-Zr | D06 169 Ag-Al-Cu-Zr
+Ag-Au-Cu,5,D06 96 Ag-Au-Cu-Si | D06 108 Ag-Au-Cu-Pd-Si | D06 137 Ag-Al-Au-Cu-Zr | D06 138 Ag-Al-Au-Cu-Zr | D06 139 Ag-Al-Au-Cu-Zr
+Ag-Au-Pd,1,D06 108 Ag-Au-Cu-Pd-Si
+Ag-Au-Si,2,D06 96 Ag-Au-Cu-Si | D06 108 Ag-Au-Cu-Pd-Si
+Ag-Au-Zr,3,D06 137 Ag-Al-Au-Cu-Zr | D06 138 Ag-Al-Au-Cu-Zr | D06 139 Ag-Al-Au-Cu-Zr
+Ag-Be-Cu,3,D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 115 Ag-Be-Cu-Ti-Zr | D06 164 Ag-Al-Be-Cu-Zr
+Ag-Be-Ni,1,D06 114 Ag-Be-Cu-Ni-Ti-Zr
+Ag-Be-Ti,2,D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 115 Ag-Be-Cu-Ti-Zr
+Ag-Be-Zr,3,D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 115 Ag-Be-Cu-Ti-Zr | D06 164 Ag-Al-Be-Cu-Zr
+Ag-Ca-Cu,9,D06 9 Ag-Ca-Cu-Mg | D06 58 Ag-Ca-Cu-Mg | D06 59 Ag-Ca-Cu-Mg | D06 61 Ag-Ca-Cu-Mg | D06 62 Ag-Ca-Cu-Mg | D06 72 Ag-Ca-Cu-Mg | D06 74 Ag-Ca-Cu-Mg | D06 75 Ag-Ca-Cu-Mg | D06 109 Ag-Ca-Cu-Mg
+Ag-Ca-Mg,18,D06 44 | D06 60 | D06 73 | D06 110 | D06 111 | D06 119 | D06 9 Ag-Ca-Cu-Mg | D06 58 Ag-Ca-Cu-Mg | D06 59 Ag-Ca-Cu-Mg | D06 61 Ag-Ca-Cu-Mg | D06 62 Ag-Ca-Cu-Mg | D06 72 Ag-Ca-Cu-Mg | D06 74 Ag-Ca-Cu-Mg | D06 75 Ag-Ca-Cu-Mg | D06 89 Ag-Al-Ca-Mg | D06 90 Ag-Al-Ca-Mg | D06 91 Ag-Al-Ca-Mg | D06 109 Ag-Ca-Cu-Mg
+Ag-Co-Cr,1,excluded
+Ag-Co-Cu,15,D06 0 Ag-Al-Co-Cu-Zr | D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 48 Ag-Al-Co-Cu-Zr | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 77 Ag-Al-Co-Cu-La | D06 78 Ag-Al-Co-Cu-La-Ni | D06 79 Ag-Al-Co-Cu-La | D06 86 Ag-Al-Co-Cu-Zr | D06 121 Ag-Al-Co-Cu-Zr
+Ag-Co-La,11,D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 77 Ag-Al-Co-Cu-La | D06 78 Ag-Al-Co-Cu-La-Ni | D06 79 Ag-Al-Co-Cu-La
+Ag-Co-Ni,9,D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 78 Ag-Al-Co-Cu-La-Ni
+Ag-Co-Zr,4,D06 0 Ag-Al-Co-Cu-Zr | D06 48 Ag-Al-Co-Cu-Zr | D06 86 Ag-Al-Co-Cu-Zr | D06 121 Ag-Al-Co-Cu-Zr
+Ag-Cu-Er,3,D06 10 Ag-Cu-Er-Mg | D06 167 Ag-Cu-Er-Mg | D06 170 Ag-Cu-Er-Mg
+Ag-Cu-Fe,9,D06 1 Ag-Al-Cu-Fe-Zr | D06 53 Ag-Al-Cu-Fe-Zr | D06 80 Ag-Al-Cu-Fe-La | D06 82 Ag-Al-Cu-Fe-La | D06 95 Ag-Al-Cu-Fe-Zr | D06 124 Ag-Al-Cu-Fe-Zr | D06 142 Ag-Al-Cu-Fe-Zr | D06 143 Ag-Al-Cu-Fe-Zr | D06 144 Ag-Al-Cu-Fe-Zr
+Ag-Cu-Gd,12,D06 11 Ag-Cu-Gd-Mg | D06 12 Ag-Cu-Gd-Mg-Y | D06 13 Ag-Cu-Gd-Mg-Y | D06 29 Ag-Cu-Gd-Mg | D06 46 Ag-Cu-Gd-Mg | D06 97 Ag-Cu-Gd-Mg-Pd | D06 98 Ag-Cu-Gd-Mg | D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 118 Ag-Cu-Gd-Mg
+Ag-Cu-Hf,5,D06 16 Ag-Cu-Hf-Zr | D06 17 Ag-Cu-Hf-Zr | D06 18 Ag-Cu-Hf-Zr | D06 145 Ag-Al-Cu-Hf-Zr | D06 146 Ag-Al-Cu-Hf-Zr
+Ag-Cu-In,1,D06 126 Ag-Cu-In-Zr
+Ag-Cu-La,27,D06 4 Ag-Al-Co-Cu-La-Ni | D06 6 Ag-Al-Cu-La | D06 32 Ag-Al-Co-Cu-La-Ni | D06 33 Ag-Al-Cu-La | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 63 Ag-Al-Cu-La | D06 76 Ag-Al-Cu-La | D06 77 Ag-Al-Co-Cu-La | D06 78 Ag-Al-Co-Cu-La-Ni | D06 79 Ag-Al-Co-Cu-La | D06 80 Ag-Al-Cu-Fe-La | D06 81 Ag-Al-Cu-La-Ni | D06 82 Ag-Al-Cu-Fe-La | D06 83 Ag-Al-Cu-La | D06 84 Ag-Al-Cu-La | D06 85 Ag-Al-Cu-La | D06 87 Ag-Al-Cu-La | D06 88 Ag-Al-Cu-La | D06 112 Ag-Al-Cu-La | D06 120 Ag-Al-Cu-La | D06 132 Ag-Al-Cu-La | D06 135 Ag-Al-Cu-La
+Ag-Cu-Mg,32,D06 9 Ag-Ca-Cu-Mg | D06 10 Ag-Cu-Er-Mg | D06 11 Ag-Cu-Gd-Mg | D06 12 Ag-Cu-Gd-Mg-Y | D06 13 Ag-Cu-Gd-Mg-Y | D06 14 Ag-Cu-Mg-Tb | D06 24 Ag-Cu-Mg-Y | D06 29 Ag-Cu-Gd-Mg | D06 41 Ag-Cu-Mg-Tb | D06 46 Ag-Cu-Gd-Mg | D06 56 Ag-Cu-Mg-Y | D06 58 Ag-Ca-Cu-Mg | D06 59 Ag-Ca-Cu-Mg | D06 61 Ag-Ca-Cu-Mg | D06 62 Ag-Ca-Cu-Mg | D06 72 Ag-Ca-Cu-Mg | D06 74 Ag-Ca-Cu-Mg | D06 75 Ag-Ca-Cu-Mg | D06 97 Ag-Cu-Gd-Mg-Pd | D06 98 Ag-Cu-Gd-Mg | D06 99 Ag-Cu-Mg-Tb | D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn | D06 109 Ag-Ca-Cu-Mg | D06 118 Ag-Cu-Gd-Mg | D06 125 Ag-Cu-Mg-Y | D06 133 Ag-Cu-Mg-Tb | D06 167 Ag-Cu-Er-Mg | D06 170 Ag-Cu-Er-Mg
+Ag-Cu-Nb,2,D06 147 Ag-Al-Cu-Nb-Zr | D06 148 Ag-Al-Cu-Nb-Zr
+Ag-Cu-Ni,20,D06 4 Ag-Al-Co-Cu-La-Ni | D06 19 Ag-Cu-Ni-Ti-Zr | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 78 Ag-Al-Co-Cu-La-Ni | D06 81 Ag-Al-Cu-La-Ni | D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn | D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 149 Ag-Al-Cu-Ni-Zr | D06 150 Ag-Al-Cu-Ni-Zr | D06 151 Ag-Al-Cu-Ni-Zr
+Ag-Cu-P,5,landolt_previously_screened | D06 2 Ag-Cu-P-Pd-Si | D06 36 Ag-Cu-P-Pd-Si | D06 54 Ag-Cu-P-Pd-Si | D06 68 Ag-Cu-P-Pd-Si
+Ag-Cu-Pd,10,D06 2 Ag-Cu-P-Pd-Si | D06 36 Ag-Cu-P-Pd-Si | D06 54 Ag-Cu-P-Pd-Si | D06 68 Ag-Cu-P-Pd-Si | D06 97 Ag-Cu-Gd-Mg-Pd | D06 108 Ag-Au-Cu-Pd-Si | D06 140 Ag-Al-Cu-Pd-Zr | D06 152 Ag-Al-Cu-Pd-Zr | D06 153 Ag-Al-Cu-Pd-Zr | D06 154 Ag-Al-Cu-Pd-Zr
+Ag-Cu-Si,6,D06 2 Ag-Cu-P-Pd-Si | D06 36 Ag-Cu-P-Pd-Si | D06 54 Ag-Cu-P-Pd-Si | D06 68 Ag-Cu-P-Pd-Si | D06 96 Ag-Au-Cu-Si | D06 108 Ag-Au-Cu-Pd-Si
+Ag-Cu-Tb,4,D06 14 Ag-Cu-Mg-Tb | D06 41 Ag-Cu-Mg-Tb | D06 99 Ag-Cu-Mg-Tb | D06 133 Ag-Cu-Mg-Tb
+Ag-Cu-Ti,16,D06 19 Ag-Cu-Ni-Ti-Zr | D06 21 Ag-Cu-Ti-Zr | D06 22 Ag-Cu-Ti-Zr | D06 25 Ag-Cu-Ti-Zr | D06 30 Ag-Cu-Ti-Zr | D06 45 Ag-Cu-Ti-Zr | D06 47 Ag-Cu-Ti-Zr | D06 101 Ag-Cu-Ti-Zr | D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 115 Ag-Be-Cu-Ti-Zr | D06 116 Ag-Cu-Ti-Zr | D06 127 Ag-Cu-Ti-Zr | D06 128 Ag-Cu-Ti-Zr | D06 155 Ag-Al-Cu-Ti-Zr | D06 156 Ag-Al-Cu-Ti-Zr | D06 157 Ag-Al-Cu-Ti-Zr
+Ag-Cu-Y,9,D06 12 Ag-Cu-Gd-Mg-Y | D06 13 Ag-Cu-Gd-Mg-Y | D06 24 Ag-Cu-Mg-Y | D06 56 Ag-Cu-Mg-Y | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn | D06 125 Ag-Cu-Mg-Y
+Ag-Cu-Zn,5,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn
+Ag-Cu-Zr,89,D06 15 | D06 20 | D06 23 | D06 26 | D06 27 | D06 31 | D06 37 | D06 69 | D06 100 | D06 129 | D06 130 | D06 163 | D06 0 Ag-Al-Co-Cu-Zr | D06 1 Ag-Al-Cu-Fe-Zr | D06 5 Ag-Al-Cu-Zr | D06 8 Ag-Al-Cu-Zr | D06 16 Ag-Cu-Hf-Zr | D06 17 Ag-Cu-Hf-Zr | D06 18 Ag-Cu-Hf-Zr | D06 19 Ag-Cu-Ni-Ti-Zr | D06 21 Ag-Cu-Ti-Zr | D06 22 Ag-Cu-Ti-Zr | D06 25 Ag-Cu-Ti-Zr | D06 28 Ag-Al-Cu-Zr | D06 30 Ag-Cu-Ti-Zr | D06 34 Ag-Al-Cu-Zr | D06 35 Ag-Al-Cu-Zr | D06 45 Ag-Cu-Ti-Zr | D06 47 Ag-Cu-Ti-Zr | D06 48 Ag-Al-Co-Cu-Zr | D06 49 Ag-Al-Cu-Zr | D06 50 Ag-Al-Cu-Zr | D06 51 Ag-Al-Cu-Zr | D06 52 Ag-Al-Cu-Zr | D06 53 Ag-Al-Cu-Fe-Zr | D06 64 Ag-Al-Cu-Zr | D06 65 Ag-Al-Cu-Zr | D06 66 Ag-Al-Cu-Zr | D06 67 Ag-Al-Cu-Zr | D06 71 Ag-Al-Cu-Zr | D06 86 Ag-Al-Co-Cu-Zr | D06 93 Ag-Al-Cu-Zr | D06 94 Ag-Al-Cu-Zr | D06 95 Ag-Al-Cu-Fe-Zr | D06 101 Ag-Cu-Ti-Zr | D06 113 Ag-Al-Cu-Zr | D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 115 Ag-Be-Cu-Ti-Zr | D06 116 Ag-Cu-Ti-Zr | D06 121 Ag-Al-Co-Cu-Zr | D06 122 Ag-Al-Cu-Zr | D06 123 Ag-Al-Cu-Zr | D06 124 Ag-Al-Cu-Fe-Zr | D06 126 Ag-Cu-In-Zr | D06 127 Ag-Cu-Ti-Zr | D06 128 Ag-Cu-Ti-Zr | D06 134 Ag-Al-Cu-Zr | D06 136 Ag-Al-Cu-Zr | D06 137 Ag-Al-Au-Cu-Zr | D06 138 Ag-Al-Au-Cu-Zr | D06 139 Ag-Al-Au-Cu-Zr | D06 140 Ag-Al-Cu-Pd-Zr | D06 141 Ag-Al-Cu-Zr | D06 142 Ag-Al-Cu-Fe-Zr | D06 143 Ag-Al-Cu-Fe-Zr | D06 144 Ag-Al-Cu-Fe-Zr | D06 145 Ag-Al-Cu-Hf-Zr | D06 146 Ag-Al-Cu-Hf-Zr | D06 147 Ag-Al-Cu-Nb-Zr | D06 148 Ag-Al-Cu-Nb-Zr | D06 149 Ag-Al-Cu-Ni-Zr | D06 150 Ag-Al-Cu-Ni-Zr | D06 151 Ag-Al-Cu-Ni-Zr | D06 152 Ag-Al-Cu-Pd-Zr | D06 153 Ag-Al-Cu-Pd-Zr | D06 154 Ag-Al-Cu-Pd-Zr | D06 155 Ag-Al-Cu-Ti-Zr | D06 156 Ag-Al-Cu-Ti-Zr | D06 157 Ag-Al-Cu-Ti-Zr | D06 158 Ag-Al-Cu-Zr | D06 159 Ag-Al-Cu-Zr | D06 160 Ag-Al-Cu-Zr | D06 161 Ag-Al-Cu-Zr | D06 162 Ag-Al-Cu-Zr | D06 164 Ag-Al-Be-Cu-Zr | D06 165 Ag-Al-Cu-Zr | D06 166 Ag-Al-Cu-Zr | D06 168 Ag-Al-Cu-Zr | D06 169 Ag-Al-Cu-Zr
+Ag-Er-Mg,3,D06 10 Ag-Cu-Er-Mg | D06 167 Ag-Cu-Er-Mg | D06 170 Ag-Cu-Er-Mg
+Ag-Fe-La,2,D06 80 Ag-Al-Cu-Fe-La | D06 82 Ag-Al-Cu-Fe-La
+Ag-Fe-Zr,7,D06 1 Ag-Al-Cu-Fe-Zr | D06 53 Ag-Al-Cu-Fe-Zr | D06 95 Ag-Al-Cu-Fe-Zr | D06 124 Ag-Al-Cu-Fe-Zr | D06 142 Ag-Al-Cu-Fe-Zr | D06 143 Ag-Al-Cu-Fe-Zr | D06 144 Ag-Al-Cu-Fe-Zr
+Ag-Gd-Mg,18,D06 3 Ag-Gd-Mg-Ni | D06 11 Ag-Cu-Gd-Mg | D06 12 Ag-Cu-Gd-Mg-Y | D06 13 Ag-Cu-Gd-Mg-Y | D06 29 Ag-Cu-Gd-Mg | D06 38 Ag-Gd-Mg-Ni | D06 46 Ag-Cu-Gd-Mg | D06 70 Ag-Gd-Mg-Ni | D06 97 Ag-Cu-Gd-Mg-Pd | D06 98 Ag-Cu-Gd-Mg | D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 107 Ag-Gd-Mg-Ni | D06 117 Ag-Gd-Mg-Ni | D06 118 Ag-Cu-Gd-Mg | D06 131 Ag-Gd-Mg-Ni
+Ag-Gd-Ni,10,D06 3 Ag-Gd-Mg-Ni | D06 38 Ag-Gd-Mg-Ni | D06 70 Ag-Gd-Mg-Ni | D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 107 Ag-Gd-Mg-Ni | D06 117 Ag-Gd-Mg-Ni | D06 131 Ag-Gd-Mg-Ni
+Ag-Gd-Pd,1,D06 97 Ag-Cu-Gd-Mg-Pd
+Ag-Gd-Y,5,D06 12 Ag-Cu-Gd-Mg-Y | D06 13 Ag-Cu-Gd-Mg-Y | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn
+Ag-Gd-Zn,4,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn
+Ag-Hf-Zr,5,D06 16 Ag-Cu-Hf-Zr | D06 17 Ag-Cu-Hf-Zr | D06 18 Ag-Cu-Hf-Zr | D06 145 Ag-Al-Cu-Hf-Zr | D06 146 Ag-Al-Cu-Hf-Zr
+Ag-In-Zr,1,D06 126 Ag-Cu-In-Zr
+Ag-La-Ni,10,D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 78 Ag-Al-Co-Cu-La-Ni | D06 81 Ag-Al-Cu-La-Ni
+Ag-Mg-Ni,11,D06 3 Ag-Gd-Mg-Ni | D06 38 Ag-Gd-Mg-Ni | D06 70 Ag-Gd-Mg-Ni | D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn | D06 107 Ag-Gd-Mg-Ni | D06 117 Ag-Gd-Mg-Ni | D06 131 Ag-Gd-Mg-Ni
+Ag-Mg-Pd,1,D06 97 Ag-Cu-Gd-Mg-Pd
+Ag-Mg-Tb,4,D06 14 Ag-Cu-Mg-Tb | D06 41 Ag-Cu-Mg-Tb | D06 99 Ag-Cu-Mg-Tb | D06 133 Ag-Cu-Mg-Tb
+Ag-Mg-Y,10,landolt_previously_screened | D06 12 Ag-Cu-Gd-Mg-Y | D06 13 Ag-Cu-Gd-Mg-Y | D06 24 Ag-Cu-Mg-Y | D06 56 Ag-Cu-Mg-Y | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn | D06 125 Ag-Cu-Mg-Y
+Ag-Mg-Zn,5,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn
+Ag-Nb-Zr,2,D06 147 Ag-Al-Cu-Nb-Zr | D06 148 Ag-Al-Cu-Nb-Zr
+Ag-Ni-Ti,2,D06 19 Ag-Cu-Ni-Ti-Zr | D06 114 Ag-Be-Cu-Ni-Ti-Zr
+Ag-Ni-Y,4,D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn
+Ag-Ni-Zn,5,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn
+Ag-Ni-Zr,5,D06 19 Ag-Cu-Ni-Ti-Zr | D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 149 Ag-Al-Cu-Ni-Zr | D06 150 Ag-Al-Cu-Ni-Zr | D06 151 Ag-Al-Cu-Ni-Zr
+Ag-P-Pd,4,D06 2 Ag-Cu-P-Pd-Si | D06 36 Ag-Cu-P-Pd-Si | D06 54 Ag-Cu-P-Pd-Si | D06 68 Ag-Cu-P-Pd-Si
+Ag-P-Si,4,D06 2 Ag-Cu-P-Pd-Si | D06 36 Ag-Cu-P-Pd-Si | D06 54 Ag-Cu-P-Pd-Si | D06 68 Ag-Cu-P-Pd-Si
+Ag-Pd-Si,6,landolt_previously_screened | D06 2 Ag-Cu-P-Pd-Si | D06 36 Ag-Cu-P-Pd-Si | D06 54 Ag-Cu-P-Pd-Si | D06 68 Ag-Cu-P-Pd-Si | D06 108 Ag-Au-Cu-Pd-Si
+Ag-Pd-Zr,4,D06 140 Ag-Al-Cu-Pd-Zr | D06 152 Ag-Al-Cu-Pd-Zr | D06 153 Ag-Al-Cu-Pd-Zr | D06 154 Ag-Al-Cu-Pd-Zr
+Ag-Ti-Zr,16,D06 19 Ag-Cu-Ni-Ti-Zr | D06 21 Ag-Cu-Ti-Zr | D06 22 Ag-Cu-Ti-Zr | D06 25 Ag-Cu-Ti-Zr | D06 30 Ag-Cu-Ti-Zr | D06 45 Ag-Cu-Ti-Zr | D06 47 Ag-Cu-Ti-Zr | D06 101 Ag-Cu-Ti-Zr | D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 115 Ag-Be-Cu-Ti-Zr | D06 116 Ag-Cu-Ti-Zr | D06 127 Ag-Cu-Ti-Zr | D06 128 Ag-Cu-Ti-Zr | D06 155 Ag-Al-Cu-Ti-Zr | D06 156 Ag-Al-Cu-Ti-Zr | D06 157 Ag-Al-Cu-Ti-Zr
+Ag-Y-Zn,4,D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn
+Al-Au-Cu,3,D06 137 Ag-Al-Au-Cu-Zr | D06 138 Ag-Al-Au-Cu-Zr | D06 139 Ag-Al-Au-Cu-Zr
+Al-Au-Zr,3,D06 137 Ag-Al-Au-Cu-Zr | D06 138 Ag-Al-Au-Cu-Zr | D06 139 Ag-Al-Au-Cu-Zr
+Al-B-C,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-B-Ce,1,D06 173 Al-B-Ce-Cu
+Al-B-Co,2,landolt_previously_screened | D06 171 Al-B-Co-Fe-Mo-Y-Zr
+Al-B-Cr,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-B-Cu,3,D06 173 Al-B-Ce-Cu | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Al-B-Fe,3,landolt_previously_screened | D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-B-Hf,1,D06 400 Al-B-Cu-Hf-Ni-Si-Ti
+Al-B-Mo,2,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-B-Ni,3,landolt_previously_screened | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Al-B-P,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-B-Sc,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Al-B-Si,3,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Al-B-Ti,2,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Al-B-Y,1,D06 171 Al-B-Co-Fe-Mo-Y-Zr
+Al-B-Zr,1,D06 171 Al-B-Co-Fe-Mo-Y-Zr
+Al-Be-Cu,5,D06 164 Ag-Al-Be-Cu-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 396 Al-Be-Cu-Ti-Zr | D06 402 Al-Be-Cu-Zr | D06 403 Al-Be-Cu-Zr
+Al-Be-Ni,1,D06 395 Al-Be-Cu-Ni-Ti-Zr
+Al-Be-Ti,2,D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 396 Al-Be-Cu-Ti-Zr
+Al-Be-Zr,5,D06 164 Ag-Al-Be-Cu-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 396 Al-Be-Cu-Ti-Zr | D06 402 Al-Be-Cu-Zr | D06 403 Al-Be-Cu-Zr
+Al-Bi-Ce,1,D06 174 Al-Bi-Ce-Cu
+Al-Bi-Cu,1,D06 174 Al-Bi-Ce-Cu
+Al-C-Ce,1,D06 175 Al-C-Ce-Cu
+Al-C-Cr,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-C-Cu,1,D06 175 Al-C-Ce-Cu
+Al-C-Fe,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-C-Mo,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-C-P,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-C-Si,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-Ca-Cu,7,D06 359 | D06 365 | D06 176 Al-Ca-Cu-Mg | D06 178 Al-Ca-Cu-Mg | D06 249 Al-Ca-Cu-Mg | D06 352 Al-Ca-Cu-Mg | D06 383 Al-Ca-Cu-Mg
+Al-Ca-Mg,21,D06 180 | D06 268 | D06 317 | D06 353 | D06 358 | D06 360 | D06 364 | D06 89 Ag-Al-Ca-Mg | D06 90 Ag-Al-Ca-Mg | D06 91 Ag-Al-Ca-Mg | D06 176 Al-Ca-Cu-Mg | D06 177 Al-Ca-Mg-Zn | D06 178 Al-Ca-Cu-Mg | D06 179 Al-Ca-Mg-Zn | D06 249 Al-Ca-Cu-Mg | D06 266 Al-Ca-Mg-Zn | D06 267 Al-Ca-Mg-Zn | D06 313 Al-Ca-Mg-Zn | D06 316 Al-Ca-Mg-Zn | D06 352 Al-Ca-Cu-Mg | D06 383 Al-Ca-Cu-Mg
+Al-Ca-Ni,1,landolt_previously_screened
+Al-Ca-Zn,7,D06 361 | D06 177 Al-Ca-Mg-Zn | D06 179 Al-Ca-Mg-Zn | D06 266 Al-Ca-Mg-Zn | D06 267 Al-Ca-Mg-Zn | D06 313 Al-Ca-Mg-Zn | D06 316 Al-Ca-Mg-Zn
+Al-Ce-Co,39,landolt_previously_screened | D06 208 | D06 325 | D06 181 Al-Ce-Co-La | D06 182 Al-Ce-Co-La | D06 183 Al-Ce-Co-La | D06 184 Al-Ce-Co-La | D06 186 Al-Ce-Co-La | D06 188 Al-Ce-Co-La | D06 189 Al-Ce-Co-La | D06 191 Al-Ce-Co-La | D06 194 Al-Ce-Co-La | D06 195 Al-Ce-Co-La | D06 196 Al-Ce-Co-La | D06 199 Al-Ce-Co-La | D06 202 Al-Ce-Co-La | D06 209 Al-Ce-Co-Cu | D06 211 Al-Ce-Co-Cu | D06 216 Al-Ce-Co-Cu | D06 218 Al-Ce-Co-Cu | D06 219 Al-Ce-Co-Cu | D06 269 Al-Ce-Co-La | D06 271 Al-Ce-Co-La | D06 273 Al-Ce-Co-La | D06 275 Al-Ce-Co-La | D06 277 Al-Ce-Co-La | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 318 Al-Ce-Co-La | D06 320 Al-Ce-Co-La | D06 322 Al-Ce-Co-La | D06 324 Al-Ce-Co-La | D06 337 Al-Ce-Co-La | D06 339 Al-Ce-Co-La | D06 341 Al-Ce-Co-La | D06 342 Al-Ce-Co-La | D06 384 Al-Ce-Co-La
+Al-Ce-Cu,55,landolt_previously_screened | D06 207 | D06 223 | D06 279 | D06 280 | D06 326 | D06 343 | D06 386 | D06 173 Al-B-Ce-Cu | D06 174 Al-Bi-Ce-Cu | D06 175 Al-C-Ce-Cu | D06 185 Al-Ce-Cu-La | D06 187 Al-Ce-Cu-La | D06 190 Al-Ce-Cu-La | D06 192 Al-Ce-Cu-La | D06 193 Al-Ce-Cu-La | D06 197 Al-Ce-Cu-Fe | D06 198 Al-Ce-Cu-Zn | D06 200 Al-Ce-Cu-Fe | D06 201 Al-Ce-Cu-Zn | D06 203 Al-Ce-Cu-Ni | D06 204 Al-Ce-Cu-Fe | D06 205 Al-Ce-Cu-Zn | D06 206 Al-Ce-Cu-Zn | D06 209 Al-Ce-Co-Cu | D06 210 Al-Ce-Cu-Nb | D06 211 Al-Ce-Co-Cu | D06 212 Al-Ce-Cu-Fe | D06 213 Al-Ce-Cu-Nb | D06 214 Al-Ce-Cu-Ni | D06 215 Al-Ce-Cu-Si | D06 216 Al-Ce-Co-Cu | D06 217 Al-Ce-Cu-Nb | D06 218 Al-Ce-Co-Cu | D06 219 Al-Ce-Co-Cu | D06 220 Al-Ce-Cu-Zn | D06 221 Al-Ce-Cu-Zn | D06 222 Al-Ce-Cu-Zn | D06 270 Al-Ce-Cu-La | D06 272 Al-Ce-Cu-La | D06 274 Al-Ce-Cu-La | D06 276 Al-Ce-Cu-La | D06 278 Al-Ce-Cu-La | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 292 Al-Ce-Cu-La-Ni | D06 319 Al-Ce-Cu-La | D06 321 Al-Ce-Cu-La | D06 323 Al-Ce-Cu-La | D06 338 Al-Ce-Cu-La | D06 340 Al-Ce-Cu-La | D06 362 Al-Ce-Cu-La | D06 385 Al-Ce-Cu-La
+Al-Ce-Fe,5,landolt_previously_screened | D06 197 Al-Ce-Cu-Fe | D06 200 Al-Ce-Cu-Fe | D06 204 Al-Ce-Cu-Fe | D06 212 Al-Ce-Cu-Fe
+Al-Ce-La,50,D06 181 Al-Ce-Co-La | D06 182 Al-Ce-Co-La | D06 183 Al-Ce-Co-La | D06 184 Al-Ce-Co-La | D06 185 Al-Ce-Cu-La | D06 186 Al-Ce-Co-La | D06 187 Al-Ce-Cu-La | D06 188 Al-Ce-Co-La | D06 189 Al-Ce-Co-La | D06 190 Al-Ce-Cu-La | D06 191 Al-Ce-Co-La | D06 192 Al-Ce-Cu-La | D06 193 Al-Ce-Cu-La | D06 194 Al-Ce-Co-La | D06 195 Al-Ce-Co-La | D06 196 Al-Ce-Co-La | D06 199 Al-Ce-Co-La | D06 202 Al-Ce-Co-La | D06 269 Al-Ce-Co-La | D06 270 Al-Ce-Cu-La | D06 271 Al-Ce-Co-La | D06 272 Al-Ce-Cu-La | D06 273 Al-Ce-Co-La | D06 274 Al-Ce-Cu-La | D06 275 Al-Ce-Co-La | D06 276 Al-Ce-Cu-La | D06 277 Al-Ce-Co-La | D06 278 Al-Ce-Cu-La | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 292 Al-Ce-Cu-La-Ni | D06 318 Al-Ce-Co-La | D06 319 Al-Ce-Cu-La | D06 320 Al-Ce-Co-La | D06 321 Al-Ce-Cu-La | D06 322 Al-Ce-Co-La | D06 323 Al-Ce-Cu-La | D06 324 Al-Ce-Co-La | D06 337 Al-Ce-Co-La | D06 338 Al-Ce-Cu-La | D06 339 Al-Ce-Co-La | D06 340 Al-Ce-Cu-La | D06 341 Al-Ce-Co-La | D06 342 Al-Ce-Co-La | D06 362 Al-Ce-Cu-La | D06 367 Al-Ce-La-Ni | D06 384 Al-Ce-Co-La | D06 385 Al-Ce-Cu-La
+Al-Ce-Mn,1,landolt_previously_screened
+Al-Ce-Nb,4,landolt_previously_screened | D06 210 Al-Ce-Cu-Nb | D06 213 Al-Ce-Cu-Nb | D06 217 Al-Ce-Cu-Nb
+Al-Ce-Ni,11,landolt_previously_screened | D06 224 | D06 281 | D06 203 Al-Ce-Cu-Ni | D06 214 Al-Ce-Cu-Ni | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 292 Al-Ce-Cu-La-Ni | D06 367 Al-Ce-La-Ni
+Al-Ce-Si,1,D06 215 Al-Ce-Cu-Si
+Al-Ce-Zn,7,D06 198 Al-Ce-Cu-Zn | D06 201 Al-Ce-Cu-Zn | D06 205 Al-Ce-Cu-Zn | D06 206 Al-Ce-Cu-Zn | D06 220 Al-Ce-Cu-Zn | D06 221 Al-Ce-Cu-Zn | D06 222 Al-Ce-Cu-Zn
+Al-Co-Cu,26,D06 0 Ag-Al-Co-Cu-Zr | D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 48 Ag-Al-Co-Cu-Zr | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 77 Ag-Al-Co-Cu-La | D06 78 Ag-Al-Co-Cu-La-Ni | D06 79 Ag-Al-Co-Cu-La | D06 86 Ag-Al-Co-Cu-Zr | D06 121 Ag-Al-Co-Cu-Zr | D06 209 Al-Ce-Co-Cu | D06 211 Al-Ce-Co-Cu | D06 216 Al-Ce-Co-Cu | D06 218 Al-Ce-Co-Cu | D06 219 Al-Ce-Co-Cu | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 345 Al-Co-Cu-La-Ni | D06 371 Al-Co-Cu-Zr
+Al-Co-Er,1,D06 368 Al-Co-Er-Gd
+Al-Co-Fe,1,D06 171 Al-B-Co-Fe-Mo-Y-Zr
+Al-Co-Gd,9,expansion/thresholds | D06 225 | D06 282 | D06 327 | D06 344 | D06 351 | D06 354 | D06 368 Al-Co-Er-Gd | D06 369 Al-Co-Gd-La-Ni
+Al-Co-La,45,excluded | D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 77 Ag-Al-Co-Cu-La | D06 78 Ag-Al-Co-Cu-La-Ni | D06 79 Ag-Al-Co-Cu-La | D06 181 Al-Ce-Co-La | D06 182 Al-Ce-Co-La | D06 183 Al-Ce-Co-La | D06 184 Al-Ce-Co-La | D06 186 Al-Ce-Co-La | D06 188 Al-Ce-Co-La | D06 189 Al-Ce-Co-La | D06 191 Al-Ce-Co-La | D06 194 Al-Ce-Co-La | D06 195 Al-Ce-Co-La | D06 196 Al-Ce-Co-La | D06 199 Al-Ce-Co-La | D06 202 Al-Ce-Co-La | D06 269 Al-Ce-Co-La | D06 271 Al-Ce-Co-La | D06 273 Al-Ce-Co-La | D06 275 Al-Ce-Co-La | D06 277 Al-Ce-Co-La | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 318 Al-Ce-Co-La | D06 320 Al-Ce-Co-La | D06 322 Al-Ce-Co-La | D06 324 Al-Ce-Co-La | D06 337 Al-Ce-Co-La | D06 339 Al-Ce-Co-La | D06 341 Al-Ce-Co-La | D06 342 Al-Ce-Co-La | D06 345 Al-Co-Cu-La-Ni | D06 369 Al-Co-Gd-La-Ni | D06 384 Al-Ce-Co-La
+Al-Co-Mn,2,excluded | landolt_previously_screened
+Al-Co-Mo,1,D06 171 Al-B-Co-Fe-Mo-Y-Zr
+Al-Co-Ni,18,excluded | landolt_previously_screened | D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 78 Ag-Al-Co-Cu-La-Ni | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 333 Al-Co-Ni-Sc-Y | D06 345 Al-Co-Cu-La-Ni | D06 369 Al-Co-Gd-La-Ni
+Al-Co-Sc,4,excluded | D06 333 Al-Co-Ni-Sc-Y | D06 334 Al-Co-Sc-Y | D06 335 Al-Co-Sc-Y
+Al-Co-Y,7,excluded | D06 336 | D06 355 | D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 333 Al-Co-Ni-Sc-Y | D06 334 Al-Co-Sc-Y | D06 335 Al-Co-Sc-Y
+Al-Co-Zr,7,excluded | D06 0 Ag-Al-Co-Cu-Zr | D06 48 Ag-Al-Co-Cu-Zr | D06 86 Ag-Al-Co-Cu-Zr | D06 121 Ag-Al-Co-Cu-Zr | D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 371 Al-Co-Cu-Zr
+Al-Cr-Cu,1,D06 372 Al-Cr-Cu-Zr
+Al-Cr-Fe,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-Cr-Mo,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-Cr-P,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-Cr-Si,2,landolt_previously_screened | D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-Cr-Zr,1,D06 372 Al-Cr-Cu-Zr
+Al-Cu-Fe,19,D06 1 Ag-Al-Cu-Fe-Zr | D06 53 Ag-Al-Cu-Fe-Zr | D06 80 Ag-Al-Cu-Fe-La | D06 82 Ag-Al-Cu-Fe-La | D06 95 Ag-Al-Cu-Fe-Zr | D06 124 Ag-Al-Cu-Fe-Zr | D06 142 Ag-Al-Cu-Fe-Zr | D06 143 Ag-Al-Cu-Fe-Zr | D06 144 Ag-Al-Cu-Fe-Zr | D06 197 Al-Ce-Cu-Fe | D06 200 Al-Ce-Cu-Fe | D06 204 Al-Ce-Cu-Fe | D06 212 Al-Ce-Cu-Fe | D06 228 Al-Cu-Fe-Zr | D06 230 Al-Cu-Fe-Zr | D06 231 Al-Cu-Fe-Zr | D06 232 Al-Cu-Fe-Zr | D06 233 Al-Cu-Fe-Zr | D06 375 Al-Cu-Fe-Zr
+Al-Cu-Ga,1,D06 373 Al-Cu-Ga-Zr
+Al-Cu-Gd,4,D06 405 Al-Cu-Gd-Zr | D06 406 Al-Cu-Gd-Zr | D06 407 Al-Cu-Gd-Zr | D06 431 Al-Cu-Gd-Zr
+Al-Cu-Hf,12,excluded | D06 417 | D06 435 | D06 145 Ag-Al-Cu-Hf-Zr | D06 146 Ag-Al-Cu-Hf-Zr | D06 172 Al-Cu-Hf-Ti | D06 252 Al-Cu-Hf-Ni | D06 256 Al-Cu-Hf-Ni | D06 263 Al-Cu-Hf-Ni | D06 314 Al-Cu-Hf-Ti | D06 379 Al-Cu-Hf-Ti | D06 400 Al-B-Cu-Hf-Ni-Si-Ti
+Al-Cu-La,75,excluded | landolt_previously_screened | D06 261 | D06 262 | D06 310 | D06 330 | D06 347 | D06 348 | D06 4 Ag-Al-Co-Cu-La-Ni | D06 6 Ag-Al-Cu-La | D06 32 Ag-Al-Co-Cu-La-Ni | D06 33 Ag-Al-Cu-La | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 63 Ag-Al-Cu-La | D06 76 Ag-Al-Cu-La | D06 77 Ag-Al-Co-Cu-La | D06 78 Ag-Al-Co-Cu-La-Ni | D06 79 Ag-Al-Co-Cu-La | D06 80 Ag-Al-Cu-Fe-La | D06 81 Ag-Al-Cu-La-Ni | D06 82 Ag-Al-Cu-Fe-La | D06 83 Ag-Al-Cu-La | D06 84 Ag-Al-Cu-La | D06 85 Ag-Al-Cu-La | D06 87 Ag-Al-Cu-La | D06 88 Ag-Al-Cu-La | D06 112 Ag-Al-Cu-La | D06 120 Ag-Al-Cu-La | D06 132 Ag-Al-Cu-La | D06 135 Ag-Al-Cu-La | D06 185 Al-Ce-Cu-La | D06 187 Al-Ce-Cu-La | D06 190 Al-Ce-Cu-La | D06 192 Al-Ce-Cu-La | D06 193 Al-Ce-Cu-La | D06 245 Al-Cu-La-Mg | D06 248 Al-Cu-La-Mg | D06 255 Al-Cu-La-Ni | D06 257 Al-Cu-La-Ni | D06 258 Al-Cu-La-Ni | D06 259 Al-Cu-La-Ni | D06 265 Al-Cu-La-Ni | D06 270 Al-Ce-Cu-La | D06 272 Al-Ce-Cu-La | D06 274 Al-Ce-Cu-La | D06 276 Al-Ce-Cu-La | D06 278 Al-Ce-Cu-La | D06 285 Al-Cu-La-Ni | D06 286 Al-Cu-La-Ni | D06 287 Al-Cu-La-Ni | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 292 Al-Ce-Cu-La-Ni | D06 304 Al-Cu-La-Ni | D06 307 Al-Cu-La-Ni | D06 308 Al-Cu-La-Ni | D06 309 Al-Cu-La-Ni | D06 311 Al-Cu-La-Ni | D06 312 Al-Cu-La-Ni | D06 319 Al-Ce-Cu-La | D06 321 Al-Ce-Cu-La | D06 323 Al-Ce-Cu-La | D06 338 Al-Ce-Cu-La | D06 340 Al-Ce-Cu-La | D06 345 Al-Co-Cu-La-Ni | D06 346 Al-Cu-La-Ni | D06 362 Al-Ce-Cu-La | D06 385 Al-Ce-Cu-La
+Al-Cu-Mg,7,D06 176 Al-Ca-Cu-Mg | D06 178 Al-Ca-Cu-Mg | D06 245 Al-Cu-La-Mg | D06 248 Al-Cu-La-Mg | D06 249 Al-Ca-Cu-Mg | D06 352 Al-Ca-Cu-Mg | D06 383 Al-Ca-Cu-Mg
+Al-Cu-Nb,8,D06 147 Ag-Al-Cu-Nb-Zr | D06 148 Ag-Al-Cu-Nb-Zr | D06 210 Al-Ce-Cu-Nb | D06 213 Al-Ce-Cu-Nb | D06 217 Al-Ce-Cu-Nb | D06 226 Al-Cu-Nb-Ni-Zr | D06 244 Al-Cu-Nb-Ni-Zr | D06 374 Al-Cu-Nb-Zr
+Al-Cu-Nd,2,landolt_previously_screened | D06 408 Al-Cu-Nd-Zr
+Al-Cu-Ni,65,D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 78 Ag-Al-Co-Cu-La-Ni | D06 81 Ag-Al-Cu-La-Ni | D06 149 Ag-Al-Cu-Ni-Zr | D06 150 Ag-Al-Cu-Ni-Zr | D06 151 Ag-Al-Cu-Ni-Zr | D06 203 Al-Ce-Cu-Ni | D06 214 Al-Ce-Cu-Ni | D06 226 Al-Cu-Nb-Ni-Zr | D06 227 Al-Cu-Ni-Ti-Zr | D06 229 Al-Cu-Ni-Ti-Zr | D06 243 Al-Cu-Ni-Zr | D06 244 Al-Cu-Nb-Ni-Zr | D06 246 Al-Cu-Ni-Zr | D06 251 Al-Cu-Ni-Zr | D06 252 Al-Cu-Hf-Ni | D06 253 Al-Cu-Ni-Zr | D06 255 Al-Cu-La-Ni | D06 256 Al-Cu-Hf-Ni | D06 257 Al-Cu-La-Ni | D06 258 Al-Cu-La-Ni | D06 259 Al-Cu-La-Ni | D06 260 Al-Cu-Ni-Y-Zr | D06 263 Al-Cu-Hf-Ni | D06 264 Al-Cu-Ni-Zr | D06 265 Al-Cu-La-Ni | D06 283 Al-Cu-Ni-Y-Zr | D06 285 Al-Cu-La-Ni | D06 286 Al-Cu-La-Ni | D06 287 Al-Cu-La-Ni | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 292 Al-Ce-Cu-La-Ni | D06 304 Al-Cu-La-Ni | D06 305 Al-Cu-Ni-Zr | D06 306 Al-Cu-Ni-Zr | D06 307 Al-Cu-La-Ni | D06 308 Al-Cu-La-Ni | D06 309 Al-Cu-La-Ni | D06 311 Al-Cu-La-Ni | D06 312 Al-Cu-La-Ni | D06 345 Al-Co-Cu-La-Ni | D06 346 Al-Cu-La-Ni | D06 356 Al-Cu-Ni-Pr | D06 376 Al-Cu-Ni-Zr | D06 394 Al-Cu-Ni-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 416 Al-Cu-Ni-Zr | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 428 Al-Cu-Ni-Ti-Zr | D06 430 Al-Cu-Ni-Zr
+Al-Cu-Pd,4,D06 140 Ag-Al-Cu-Pd-Zr | D06 152 Ag-Al-Cu-Pd-Zr | D06 153 Ag-Al-Cu-Pd-Zr | D06 154 Ag-Al-Cu-Pd-Zr
+Al-Cu-Pr,2,D06 404 | D06 356 Al-Cu-Ni-Pr
+Al-Cu-Sc,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Al-Cu-Si,7,D06 215 Al-Ce-Cu-Si | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr
+Al-Cu-Ti,23,landolt_previously_screened | D06 155 Ag-Al-Cu-Ti-Zr | D06 156 Ag-Al-Cu-Ti-Zr | D06 157 Ag-Al-Cu-Ti-Zr | D06 172 Al-Cu-Hf-Ti | D06 227 Al-Cu-Ni-Ti-Zr | D06 229 Al-Cu-Ni-Ti-Zr | D06 236 Al-Cu-Ti-Zr | D06 314 Al-Cu-Hf-Ti | D06 379 Al-Cu-Hf-Ti | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 396 Al-Be-Cu-Ti-Zr | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 428 Al-Cu-Ni-Ti-Zr | D06 436 Al-Cu-Ti-Y-Zr | D06 437 Al-Cu-Ti-Y-Zr | D06 439 Al-Cu-Ti-Y-Zr | D06 440 Al-Cu-Ti-Y-Zr
+Al-Cu-V,1,D06 377 Al-Cu-V-Zr
+Al-Cu-Y,11,D06 250 Al-Cu-Y-Zr | D06 260 Al-Cu-Ni-Y-Zr | D06 283 Al-Cu-Ni-Y-Zr | D06 410 Al-Cu-Y-Zr | D06 411 Al-Cu-Y-Zr | D06 412 Al-Cu-Y-Zr | D06 434 Al-Cu-Y-Zr | D06 436 Al-Cu-Ti-Y-Zr | D06 437 Al-Cu-Ti-Y-Zr | D06 439 Al-Cu-Ti-Y-Zr | D06 440 Al-Cu-Ti-Y-Zr
+Al-Cu-Zn,7,D06 198 Al-Ce-Cu-Zn | D06 201 Al-Ce-Cu-Zn | D06 205 Al-Ce-Cu-Zn | D06 206 Al-Ce-Cu-Zn | D06 220 Al-Ce-Cu-Zn | D06 221 Al-Ce-Cu-Zn | D06 222 Al-Ce-Cu-Zn
+Al-Cu-Zr,113,excluded | D06 0 Ag-Al-Co-Cu-Zr | D06 1 Ag-Al-Cu-Fe-Zr | D06 5 Ag-Al-Cu-Zr | D06 8 Ag-Al-Cu-Zr | D06 28 Ag-Al-Cu-Zr | D06 34 Ag-Al-Cu-Zr | D06 35 Ag-Al-Cu-Zr | D06 48 Ag-Al-Co-Cu-Zr | D06 49 Ag-Al-Cu-Zr | D06 50 Ag-Al-Cu-Zr | D06 51 Ag-Al-Cu-Zr | D06 52 Ag-Al-Cu-Zr | D06 53 Ag-Al-Cu-Fe-Zr | D06 64 Ag-Al-Cu-Zr | D06 65 Ag-Al-Cu-Zr | D06 66 Ag-Al-Cu-Zr | D06 67 Ag-Al-Cu-Zr | D06 71 Ag-Al-Cu-Zr | D06 86 Ag-Al-Co-Cu-Zr | D06 93 Ag-Al-Cu-Zr | D06 94 Ag-Al-Cu-Zr | D06 95 Ag-Al-Cu-Fe-Zr | D06 113 Ag-Al-Cu-Zr | D06 121 Ag-Al-Co-Cu-Zr | D06 122 Ag-Al-Cu-Zr | D06 123 Ag-Al-Cu-Zr | D06 124 Ag-Al-Cu-Fe-Zr | D06 134 Ag-Al-Cu-Zr | D06 136 Ag-Al-Cu-Zr | D06 137 Ag-Al-Au-Cu-Zr | D06 138 Ag-Al-Au-Cu-Zr | D06 139 Ag-Al-Au-Cu-Zr | D06 140 Ag-Al-Cu-Pd-Zr | D06 141 Ag-Al-Cu-Zr | D06 142 Ag-Al-Cu-Fe-Zr | D06 143 Ag-Al-Cu-Fe-Zr | D06 144 Ag-Al-Cu-Fe-Zr | D06 145 Ag-Al-Cu-Hf-Zr | D06 146 Ag-Al-Cu-Hf-Zr | D06 147 Ag-Al-Cu-Nb-Zr | D06 148 Ag-Al-Cu-Nb-Zr | D06 149 Ag-Al-Cu-Ni-Zr | D06 150 Ag-Al-Cu-Ni-Zr | D06 151 Ag-Al-Cu-Ni-Zr | D06 152 Ag-Al-Cu-Pd-Zr | D06 153 Ag-Al-Cu-Pd-Zr | D06 154 Ag-Al-Cu-Pd-Zr | D06 155 Ag-Al-Cu-Ti-Zr | D06 156 Ag-Al-Cu-Ti-Zr | D06 157 Ag-Al-Cu-Ti-Zr | D06 158 Ag-Al-Cu-Zr | D06 159 Ag-Al-Cu-Zr | D06 160 Ag-Al-Cu-Zr | D06 161 Ag-Al-Cu-Zr | D06 162 Ag-Al-Cu-Zr | D06 164 Ag-Al-Be-Cu-Zr | D06 165 Ag-Al-Cu-Zr | D06 166 Ag-Al-Cu-Zr | D06 168 Ag-Al-Cu-Zr | D06 169 Ag-Al-Cu-Zr | D06 226 Al-Cu-Nb-Ni-Zr | D06 227 Al-Cu-Ni-Ti-Zr | D06 228 Al-Cu-Fe-Zr | D06 229 Al-Cu-Ni-Ti-Zr | D06 230 Al-Cu-Fe-Zr | D06 231 Al-Cu-Fe-Zr | D06 232 Al-Cu-Fe-Zr | D06 233 Al-Cu-Fe-Zr | D06 236 Al-Cu-Ti-Zr | D06 243 Al-Cu-Ni-Zr | D06 244 Al-Cu-Nb-Ni-Zr | D06 246 Al-Cu-Ni-Zr | D06 250 Al-Cu-Y-Zr | D06 251 Al-Cu-Ni-Zr | D06 253 Al-Cu-Ni-Zr | D06 260 Al-Cu-Ni-Y-Zr | D06 264 Al-Cu-Ni-Zr | D06 283 Al-Cu-Ni-Y-Zr | D06 305 Al-Cu-Ni-Zr | D06 306 Al-Cu-Ni-Zr | D06 371 Al-Co-Cu-Zr | D06 372 Al-Cr-Cu-Zr | D06 373 Al-Cu-Ga-Zr | D06 374 Al-Cu-Nb-Zr | D06 375 Al-Cu-Fe-Zr | D06 376 Al-Cu-Ni-Zr | D06 377 Al-Cu-V-Zr | D06 394 Al-Cu-Ni-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 396 Al-Be-Cu-Ti-Zr | D06 402 Al-Be-Cu-Zr | D06 403 Al-Be-Cu-Zr | D06 405 Al-Cu-Gd-Zr | D06 406 Al-Cu-Gd-Zr | D06 407 Al-Cu-Gd-Zr | D06 408 Al-Cu-Nd-Zr | D06 410 Al-Cu-Y-Zr | D06 411 Al-Cu-Y-Zr | D06 412 Al-Cu-Y-Zr | D06 416 Al-Cu-Ni-Zr | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 428 Al-Cu-Ni-Ti-Zr | D06 430 Al-Cu-Ni-Zr | D06 431 Al-Cu-Gd-Zr | D06 434 Al-Cu-Y-Zr | D06 436 Al-Cu-Ti-Y-Zr | D06 437 Al-Cu-Ti-Y-Zr | D06 439 Al-Cu-Ti-Y-Zr | D06 440 Al-Cu-Ti-Y-Zr
+Al-Er-Gd,1,D06 368 Al-Co-Er-Gd
+Al-Fe-La,2,D06 80 Ag-Al-Cu-Fe-La | D06 82 Ag-Al-Cu-Fe-La
+Al-Fe-Mn,1,D06 239 Al-Fe-Mn-Pr
+Al-Fe-Mo,2,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-Fe-Nd,1,explicit
+Al-Fe-P,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-Fe-Pr,2,D06 240 | D06 239 Al-Fe-Mn-Pr
+Al-Fe-Si,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-Fe-Y,2,D06 241 | D06 171 Al-B-Co-Fe-Mo-Y-Zr
+Al-Fe-Zr,14,D06 1 Ag-Al-Cu-Fe-Zr | D06 53 Ag-Al-Cu-Fe-Zr | D06 95 Ag-Al-Cu-Fe-Zr | D06 124 Ag-Al-Cu-Fe-Zr | D06 142 Ag-Al-Cu-Fe-Zr | D06 143 Ag-Al-Cu-Fe-Zr | D06 144 Ag-Al-Cu-Fe-Zr | D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 228 Al-Cu-Fe-Zr | D06 230 Al-Cu-Fe-Zr | D06 231 Al-Cu-Fe-Zr | D06 232 Al-Cu-Fe-Zr | D06 233 Al-Cu-Fe-Zr | D06 375 Al-Cu-Fe-Zr
+Al-Ga-Zr,1,D06 373 Al-Cu-Ga-Zr
+Al-Gd-La,1,D06 369 Al-Co-Gd-La-Ni
+Al-Gd-Ni,7,excluded | landolt_previously_screened | D06 284 | D06 332 | D06 349 | D06 363 | D06 369 Al-Co-Gd-La-Ni
+Al-Gd-Zr,4,D06 405 Al-Cu-Gd-Zr | D06 406 Al-Cu-Gd-Zr | D06 407 Al-Cu-Gd-Zr | D06 431 Al-Cu-Gd-Zr
+Al-Ge-Ni,1,excluded
+Al-Ge-V,1,landolt_previously_screened
+Al-Hf-Ni,4,D06 252 Al-Cu-Hf-Ni | D06 256 Al-Cu-Hf-Ni | D06 263 Al-Cu-Hf-Ni | D06 400 Al-B-Cu-Hf-Ni-Si-Ti
+Al-Hf-Si,1,D06 400 Al-B-Cu-Hf-Ni-Si-Ti
+Al-Hf-Ti,4,D06 172 Al-Cu-Hf-Ti | D06 314 Al-Cu-Hf-Ti | D06 379 Al-Cu-Hf-Ti | D06 400 Al-B-Cu-Hf-Ni-Si-Ti
+Al-Hf-Zr,2,D06 145 Ag-Al-Cu-Hf-Zr | D06 146 Ag-Al-Cu-Hf-Zr
+Al-La-Mg,2,D06 245 Al-Cu-La-Mg | D06 248 Al-Cu-La-Mg
+Al-La-Ni,38,excluded | landolt_previously_screened | D06 350 | D06 370 | D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 78 Ag-Al-Co-Cu-La-Ni | D06 81 Ag-Al-Cu-La-Ni | D06 255 Al-Cu-La-Ni | D06 257 Al-Cu-La-Ni | D06 258 Al-Cu-La-Ni | D06 259 Al-Cu-La-Ni | D06 265 Al-Cu-La-Ni | D06 285 Al-Cu-La-Ni | D06 286 Al-Cu-La-Ni | D06 287 Al-Cu-La-Ni | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 292 Al-Ce-Cu-La-Ni | D06 304 Al-Cu-La-Ni | D06 307 Al-Cu-La-Ni | D06 308 Al-Cu-La-Ni | D06 309 Al-Cu-La-Ni | D06 311 Al-Cu-La-Ni | D06 312 Al-Cu-La-Ni | D06 345 Al-Co-Cu-La-Ni | D06 346 Al-Cu-La-Ni | D06 367 Al-Ce-La-Ni | D06 369 Al-Co-Gd-La-Ni | D06 382 Al-La-Ni-Y
+Al-La-Y,1,D06 382 Al-La-Ni-Y
+Al-Mg-Pd,1,landolt_previously_screened
+Al-Mg-Zn,6,D06 177 Al-Ca-Mg-Zn | D06 179 Al-Ca-Mg-Zn | D06 266 Al-Ca-Mg-Zn | D06 267 Al-Ca-Mg-Zn | D06 313 Al-Ca-Mg-Zn | D06 316 Al-Ca-Mg-Zn
+Al-Mn-Pr,1,D06 239 Al-Fe-Mn-Pr
+Al-Mn-Si,1,landolt_previously_screened
+Al-Mo-P,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-Mo-Si,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-Mo-Y,1,D06 171 Al-B-Co-Fe-Mo-Y-Zr
+Al-Mo-Zr,1,D06 171 Al-B-Co-Fe-Mo-Y-Zr
+Al-Nb-Ni,11,D06 226 Al-Cu-Nb-Ni-Zr | D06 244 Al-Cu-Nb-Ni-Zr | D06 380 Al-Nb-Ni-Ta-Zr | D06 381 Al-Nb-Ni-Zr | D06 387 Al-Nb-Ni-Ti-Zr | D06 388 Al-Nb-Ni-Ti-Zr | D06 389 Al-Nb-Ni-Zr | D06 390 Al-Nb-Ni-Zr | D06 391 Al-Nb-Ni-Zr | D06 392 Al-Nb-Ni-Zr | D06 393 Al-Nb-Ni-Ti-Zr
+Al-Nb-Ta,1,D06 380 Al-Nb-Ni-Ta-Zr
+Al-Nb-Ti,3,D06 387 Al-Nb-Ni-Ti-Zr | D06 388 Al-Nb-Ni-Ti-Zr | D06 393 Al-Nb-Ni-Ti-Zr
+Al-Nb-Zr,14,D06 147 Ag-Al-Cu-Nb-Zr | D06 148 Ag-Al-Cu-Nb-Zr | D06 226 Al-Cu-Nb-Ni-Zr | D06 244 Al-Cu-Nb-Ni-Zr | D06 374 Al-Cu-Nb-Zr | D06 380 Al-Nb-Ni-Ta-Zr | D06 381 Al-Nb-Ni-Zr | D06 387 Al-Nb-Ni-Ti-Zr | D06 388 Al-Nb-Ni-Ti-Zr | D06 389 Al-Nb-Ni-Zr | D06 390 Al-Nb-Ni-Zr | D06 391 Al-Nb-Ni-Zr | D06 392 Al-Nb-Ni-Zr | D06 393 Al-Nb-Ni-Ti-Zr
+Al-Nd-Ni,1,landolt_previously_screened
+Al-Nd-Zr,1,D06 408 Al-Cu-Nd-Zr
+Al-Ni-Pr,1,D06 356 Al-Cu-Ni-Pr
+Al-Ni-Sc,2,D06 333 Al-Co-Ni-Sc-Y | D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Al-Ni-Si,7,landolt_previously_screened | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr
+Al-Ni-Sm,1,landolt_previously_screened
+Al-Ni-Ta,1,D06 380 Al-Nb-Ni-Ta-Zr
+Al-Ni-Ti,15,landolt_previously_screened | D06 227 Al-Cu-Ni-Ti-Zr | D06 229 Al-Cu-Ni-Ti-Zr | D06 242 Al-Ni-Ti-Zr | D06 387 Al-Nb-Ni-Ti-Zr | D06 388 Al-Nb-Ni-Ti-Zr | D06 393 Al-Nb-Ni-Ti-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 428 Al-Cu-Ni-Ti-Zr
+Al-Ni-Y,4,D06 260 Al-Cu-Ni-Y-Zr | D06 283 Al-Cu-Ni-Y-Zr | D06 333 Al-Co-Ni-Sc-Y | D06 382 Al-La-Ni-Y
+Al-Ni-Zr,37,excluded | D06 149 Ag-Al-Cu-Ni-Zr | D06 150 Ag-Al-Cu-Ni-Zr | D06 151 Ag-Al-Cu-Ni-Zr | D06 226 Al-Cu-Nb-Ni-Zr | D06 227 Al-Cu-Ni-Ti-Zr | D06 229 Al-Cu-Ni-Ti-Zr | D06 242 Al-Ni-Ti-Zr | D06 243 Al-Cu-Ni-Zr | D06 244 Al-Cu-Nb-Ni-Zr | D06 246 Al-Cu-Ni-Zr | D06 251 Al-Cu-Ni-Zr | D06 253 Al-Cu-Ni-Zr | D06 260 Al-Cu-Ni-Y-Zr | D06 264 Al-Cu-Ni-Zr | D06 283 Al-Cu-Ni-Y-Zr | D06 305 Al-Cu-Ni-Zr | D06 306 Al-Cu-Ni-Zr | D06 376 Al-Cu-Ni-Zr | D06 380 Al-Nb-Ni-Ta-Zr | D06 381 Al-Nb-Ni-Zr | D06 387 Al-Nb-Ni-Ti-Zr | D06 388 Al-Nb-Ni-Ti-Zr | D06 389 Al-Nb-Ni-Zr | D06 390 Al-Nb-Ni-Zr | D06 391 Al-Nb-Ni-Zr | D06 392 Al-Nb-Ni-Zr | D06 393 Al-Nb-Ni-Ti-Zr | D06 394 Al-Cu-Ni-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 416 Al-Cu-Ni-Zr | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 428 Al-Cu-Ni-Ti-Zr | D06 430 Al-Cu-Ni-Zr
+Al-P-Si,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Al-Pd-Zr,4,D06 140 Ag-Al-Cu-Pd-Zr | D06 152 Ag-Al-Cu-Pd-Zr | D06 153 Ag-Al-Cu-Pd-Zr | D06 154 Ag-Al-Cu-Pd-Zr
+Al-Sc-Si,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Al-Sc-Ti,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Al-Sc-Y,3,D06 333 Al-Co-Ni-Sc-Y | D06 334 Al-Co-Sc-Y | D06 335 Al-Co-Sc-Y
+Al-Si-Ti,6,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr
+Al-Si-Zr,4,D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr
+Al-Ta-Zr,1,D06 380 Al-Nb-Ni-Ta-Zr
+Al-Ti-Y,4,D06 436 Al-Cu-Ti-Y-Zr | D06 437 Al-Cu-Ti-Y-Zr | D06 439 Al-Cu-Ti-Y-Zr | D06 440 Al-Cu-Ti-Y-Zr
+Al-Ti-Zr,21,D06 155 Ag-Al-Cu-Ti-Zr | D06 156 Ag-Al-Cu-Ti-Zr | D06 157 Ag-Al-Cu-Ti-Zr | D06 227 Al-Cu-Ni-Ti-Zr | D06 229 Al-Cu-Ni-Ti-Zr | D06 236 Al-Cu-Ti-Zr | D06 242 Al-Ni-Ti-Zr | D06 387 Al-Nb-Ni-Ti-Zr | D06 388 Al-Nb-Ni-Ti-Zr | D06 393 Al-Nb-Ni-Ti-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 396 Al-Be-Cu-Ti-Zr | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 428 Al-Cu-Ni-Ti-Zr | D06 436 Al-Cu-Ti-Y-Zr | D06 437 Al-Cu-Ti-Y-Zr | D06 439 Al-Cu-Ti-Y-Zr | D06 440 Al-Cu-Ti-Y-Zr
+Al-V-Zr,1,D06 377 Al-Cu-V-Zr
+Al-Y-Zr,12,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 250 Al-Cu-Y-Zr | D06 260 Al-Cu-Ni-Y-Zr | D06 283 Al-Cu-Ni-Y-Zr | D06 410 Al-Cu-Y-Zr | D06 411 Al-Cu-Y-Zr | D06 412 Al-Cu-Y-Zr | D06 434 Al-Cu-Y-Zr | D06 436 Al-Cu-Ti-Y-Zr | D06 437 Al-Cu-Ti-Y-Zr | D06 439 Al-Cu-Ti-Y-Zr | D06 440 Al-Cu-Ti-Y-Zr
+Au-Cu-Pd,2,D06 108 Ag-Au-Cu-Pd-Si | D06 442 Au-Cu-Pd-Si
+Au-Cu-Si,5,excluded | D06 443 | D06 96 Ag-Au-Cu-Si | D06 108 Ag-Au-Cu-Pd-Si | D06 442 Au-Cu-Pd-Si
+Au-Cu-Zr,3,D06 137 Ag-Al-Au-Cu-Zr | D06 138 Ag-Al-Au-Cu-Zr | D06 139 Ag-Al-Au-Cu-Zr
+Au-Ge-Si,1,D06 444
+Au-Pd-Si,4,landolt_previously_screened | D06 441 | D06 108 Ag-Au-Cu-Pd-Si | D06 442 Au-Cu-Pd-Si
+B-C-Co,10,landolt_previously_screened | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 621 B-C-Co-Cr-Er-Mo | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 623 B-C-Co-Cr-Mo | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+B-C-Cr,16,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 507 B-C-Cr-Fe-P | D06 508 B-C-Cr-Fe-P | D06 509 B-C-Cr-Fe-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 604 B-C-Cr-Fe-P | D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 621 B-C-Co-Cr-Er-Mo | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 623 B-C-Co-Cr-Mo | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 626 B-C-Cr-Er-Fe-Mo | D06 628 B-C-Cr-Fe-Mo-Y | D06 633 B-C-Cr-Er-Fe-Mo
+B-C-Er,5,D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 621 B-C-Co-Cr-Er-Mo | D06 626 B-C-Cr-Er-Fe-Mo | D06 633 B-C-Cr-Er-Fe-Mo | D06 634 B-C-Er-Fe-Mo
+B-C-Fe,34,landolt_previously_screened | D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 507 B-C-Cr-Fe-P | D06 508 B-C-Cr-Fe-P | D06 509 B-C-Cr-Fe-P | D06 510 B-C-Fe-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 515 B-C-Fe-Mo-P | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 603 B-C-Fe-P-Si | D06 604 B-C-Cr-Fe-P | D06 612 B-C-Fe-Ga-P-Si | D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 626 B-C-Cr-Er-Fe-Mo | D06 628 B-C-Cr-Fe-Mo-Y | D06 633 B-C-Cr-Er-Fe-Mo | D06 634 B-C-Er-Fe-Mo
+B-C-Ga,3,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 612 B-C-Fe-Ga-P-Si
+B-C-Mn,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+B-C-Mo,28,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 515 B-C-Fe-Mo-P | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 621 B-C-Co-Cr-Er-Mo | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 623 B-C-Co-Cr-Mo | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 626 B-C-Cr-Er-Fe-Mo | D06 628 B-C-Cr-Fe-Mo-Y | D06 633 B-C-Cr-Er-Fe-Mo | D06 634 B-C-Er-Fe-Mo
+B-C-Nb,3,D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P
+B-C-Ni,2,landolt_previously_screened | D06 514 B-C-Cr-Fe-Mo-Ni-P
+B-C-P,24,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 507 B-C-Cr-Fe-P | D06 508 B-C-Cr-Fe-P | D06 509 B-C-Cr-Fe-P | D06 510 B-C-Fe-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 515 B-C-Fe-Mo-P | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 603 B-C-Fe-P-Si | D06 604 B-C-Cr-Fe-P | D06 612 B-C-Fe-Ga-P-Si
+B-C-Si,14,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 603 B-C-Fe-P-Si | D06 612 B-C-Fe-Ga-P-Si
+B-C-Y,5,D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 628 B-C-Cr-Fe-Mo-Y
+B-Ce-Cu,1,D06 173 Al-B-Ce-Cu
+B-Co-Cr,13,landolt_previously_screened | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 475 B-Co-Cr-Fe-Nb-Si | D06 479 B-Co-Cr-Fe-Nb-Si | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 621 B-C-Co-Cr-Er-Mo | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 623 B-C-Co-Cr-Mo | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+B-Co-Dy,4,D06 560 B-Co-Dy-Fe-Mo | D06 561 B-Co-Dy-Fe-Mo | D06 562 B-Co-Dy-Fe-Mo | D06 563 B-Co-Dy-Fe-Mo
+B-Co-Er,1,D06 621 B-C-Co-Cr-Er-Mo
+B-Co-Fe,44,landolt_previously_screened | D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 473 B-Co-Fe-Gd-Nb-Si | D06 474 B-Co-Fe-Nb-Si-Y | D06 475 B-Co-Cr-Fe-Nb-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 477 B-Co-Fe-Nb-Si-Y | D06 478 B-Co-Fe-Nb-Si-Zr | D06 479 B-Co-Cr-Fe-Nb-Si | D06 481 B-Co-Fe-Nb-Si | D06 482 B-Co-Fe-Nb-Si | D06 483 B-Co-Fe-Nb-Si | D06 484 B-Co-Fe-Nb-Si | D06 485 B-Co-Fe-Nb-Si | D06 486 B-Co-Fe-Nb-Si | D06 487 B-Co-Fe-Nb-Si | D06 488 B-Co-Fe-Nb-Si | D06 489 B-Co-Fe-Nb-Si | D06 525 B-Co-Fe-Y | D06 526 B-Co-Fe-Y | D06 527 B-Co-Fe-Y | D06 528 B-Co-Fe-Y | D06 529 B-Co-Fe-Y | D06 530 B-Co-Fe-Y | D06 531 B-Co-Fe-Y | D06 532 B-Co-Fe-Y | D06 560 B-Co-Dy-Fe-Mo | D06 561 B-Co-Dy-Fe-Mo | D06 562 B-Co-Dy-Fe-Mo | D06 563 B-Co-Dy-Fe-Mo | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 589 B-Co-Fe-Ta | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+B-Co-Gd,1,D06 473 B-Co-Fe-Gd-Nb-Si
+B-Co-Mn,1,landolt_previously_screened
+B-Co-Mo,18,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 476 B-Co-Fe-Mo-Nb-Si | D06 560 B-Co-Dy-Fe-Mo | D06 561 B-Co-Dy-Fe-Mo | D06 562 B-Co-Dy-Fe-Mo | D06 563 B-Co-Dy-Fe-Mo | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 621 B-C-Co-Cr-Er-Mo | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 623 B-C-Co-Cr-Mo | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+B-Co-Nb,19,D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 473 B-Co-Fe-Gd-Nb-Si | D06 474 B-Co-Fe-Nb-Si-Y | D06 475 B-Co-Cr-Fe-Nb-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 477 B-Co-Fe-Nb-Si-Y | D06 478 B-Co-Fe-Nb-Si-Zr | D06 479 B-Co-Cr-Fe-Nb-Si | D06 481 B-Co-Fe-Nb-Si | D06 482 B-Co-Fe-Nb-Si | D06 483 B-Co-Fe-Nb-Si | D06 484 B-Co-Fe-Nb-Si | D06 485 B-Co-Fe-Nb-Si | D06 486 B-Co-Fe-Nb-Si | D06 487 B-Co-Fe-Nb-Si | D06 488 B-Co-Fe-Nb-Si | D06 489 B-Co-Fe-Nb-Si
+B-Co-P,3,D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si
+B-Co-Si,24,landolt_previously_screened | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 473 B-Co-Fe-Gd-Nb-Si | D06 474 B-Co-Fe-Nb-Si-Y | D06 475 B-Co-Cr-Fe-Nb-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 477 B-Co-Fe-Nb-Si-Y | D06 478 B-Co-Fe-Nb-Si-Zr | D06 479 B-Co-Cr-Fe-Nb-Si | D06 481 B-Co-Fe-Nb-Si | D06 482 B-Co-Fe-Nb-Si | D06 483 B-Co-Fe-Nb-Si | D06 484 B-Co-Fe-Nb-Si | D06 485 B-Co-Fe-Nb-Si | D06 486 B-Co-Fe-Nb-Si | D06 487 B-Co-Fe-Nb-Si | D06 488 B-Co-Fe-Nb-Si | D06 489 B-Co-Fe-Nb-Si | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si
+B-Co-Ta,3,expansion/support | explicit | D06 589 B-Co-Fe-Ta
+B-Co-Ti,2,landolt_previously_screened | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+B-Co-Y,17,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 474 B-Co-Fe-Nb-Si-Y | D06 477 B-Co-Fe-Nb-Si-Y | D06 525 B-Co-Fe-Y | D06 526 B-Co-Fe-Y | D06 527 B-Co-Fe-Y | D06 528 B-Co-Fe-Y | D06 529 B-Co-Fe-Y | D06 530 B-Co-Fe-Y | D06 531 B-Co-Fe-Y | D06 532 B-Co-Fe-Y | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+B-Co-Zr,5,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 478 B-Co-Fe-Nb-Si-Zr | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+B-Cr-Er,4,D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 621 B-C-Co-Cr-Er-Mo | D06 626 B-C-Cr-Er-Fe-Mo | D06 633 B-C-Cr-Er-Fe-Mo
+B-Cr-Fe,40,landolt_previously_screened | D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 475 B-Co-Cr-Fe-Nb-Si | D06 479 B-Co-Cr-Fe-Nb-Si | D06 507 B-C-Cr-Fe-P | D06 508 B-C-Cr-Fe-P | D06 509 B-C-Cr-Fe-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 533 B-Cr-Fe-Nb | D06 534 B-Cr-Fe-Nb | D06 535 B-Cr-Fe-Nb | D06 536 B-Cr-Fe-Nb | D06 537 B-Cr-Fe-Nb | D06 538 B-Cr-Fe-Nb | D06 539 B-Cr-Fe-Nb | D06 540 B-Cr-Fe-Nb | D06 541 B-Cr-Fe-Nb | D06 577 B-Cr-Fe-Nb | D06 578 B-Cr-Fe-Nb | D06 579 B-Cr-Fe-Nb | D06 580 B-Cr-Fe-Nb | D06 581 B-Cr-Fe-Nb | D06 582 B-Cr-Fe-Nb | D06 583 B-Cr-Fe-Nb | D06 585 B-Cr-Fe-Nb | D06 586 B-Cr-Fe-Nb | D06 587 B-Cr-Fe-Nb | D06 604 B-C-Cr-Fe-P | D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 626 B-C-Cr-Er-Fe-Mo | D06 628 B-C-Cr-Fe-Mo-Y | D06 633 B-C-Cr-Er-Fe-Mo
+B-Cr-Mn,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+B-Cr-Mo,13,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 621 B-C-Co-Cr-Er-Mo | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 623 B-C-Co-Cr-Mo | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 626 B-C-Cr-Er-Fe-Mo | D06 628 B-C-Cr-Fe-Mo-Y | D06 633 B-C-Cr-Er-Fe-Mo
+B-Cr-Nb,29,D06 447 B-Cr-Nb-Ni-P | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 475 B-Co-Cr-Fe-Nb-Si | D06 479 B-Co-Cr-Fe-Nb-Si | D06 533 B-Cr-Fe-Nb | D06 534 B-Cr-Fe-Nb | D06 535 B-Cr-Fe-Nb | D06 536 B-Cr-Fe-Nb | D06 537 B-Cr-Fe-Nb | D06 538 B-Cr-Fe-Nb | D06 539 B-Cr-Fe-Nb | D06 540 B-Cr-Fe-Nb | D06 541 B-Cr-Fe-Nb | D06 577 B-Cr-Fe-Nb | D06 578 B-Cr-Fe-Nb | D06 579 B-Cr-Fe-Nb | D06 580 B-Cr-Fe-Nb | D06 581 B-Cr-Fe-Nb | D06 582 B-Cr-Fe-Nb | D06 583 B-Cr-Fe-Nb | D06 585 B-Cr-Fe-Nb | D06 586 B-Cr-Fe-Nb | D06 587 B-Cr-Fe-Nb | D06 588 B-Cr-Nb-Ni-P | D06 605 B-Cr-Nb-Ni-P | D06 617 B-Cr-Nb-Ni-P | D06 635 B-Cr-Nb-Ni-P
+B-Cr-Ni,6,D06 447 B-Cr-Nb-Ni-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 588 B-Cr-Nb-Ni-P | D06 605 B-Cr-Nb-Ni-P | D06 617 B-Cr-Nb-Ni-P | D06 635 B-Cr-Nb-Ni-P
+B-Cr-P,11,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 447 B-Cr-Nb-Ni-P | D06 507 B-C-Cr-Fe-P | D06 508 B-C-Cr-Fe-P | D06 509 B-C-Cr-Fe-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 588 B-Cr-Nb-Ni-P | D06 604 B-C-Cr-Fe-P | D06 605 B-Cr-Nb-Ni-P | D06 617 B-Cr-Nb-Ni-P | D06 635 B-Cr-Nb-Ni-P
+B-Cr-Si,6,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 475 B-Co-Cr-Fe-Nb-Si | D06 479 B-Co-Cr-Fe-Nb-Si
+B-Cr-Y,6,D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 628 B-C-Cr-Fe-Mo-Y
+B-Cr-Zr,1,D06 457 B-Co-Cr-Fe-Mo-Y-Zr
+B-Cu-Fe,1,landolt_previously_screened
+B-Cu-Hf,1,D06 400 Al-B-Cu-Hf-Ni-Si-Ti
+B-Cu-Ni,3,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 446 B-Cu-Ni-Si-Sn-Ti
+B-Cu-Sc,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+B-Cu-Si,3,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 446 B-Cu-Ni-Si-Sn-Ti
+B-Cu-Sn,1,D06 446 B-Cu-Ni-Si-Sn-Ti
+B-Cu-Ti,3,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 446 B-Cu-Ni-Si-Sn-Ti
+B-Cu-Zr,1,landolt_previously_screened
+B-Dy-Fe,8,D06 559 B-Dy-Fe-Mo | D06 560 B-Co-Dy-Fe-Mo | D06 561 B-Co-Dy-Fe-Mo | D06 562 B-Co-Dy-Fe-Mo | D06 563 B-Co-Dy-Fe-Mo | D06 564 B-Dy-Fe-Mo | D06 565 B-Dy-Fe-Mo | D06 568 B-Dy-Fe-Mo
+B-Dy-Mo,8,D06 559 B-Dy-Fe-Mo | D06 560 B-Co-Dy-Fe-Mo | D06 561 B-Co-Dy-Fe-Mo | D06 562 B-Co-Dy-Fe-Mo | D06 563 B-Co-Dy-Fe-Mo | D06 564 B-Dy-Fe-Mo | D06 565 B-Dy-Fe-Mo | D06 568 B-Dy-Fe-Mo
+B-Er-Fe,5,D06 569 B-Er-Fe-Nb | D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 626 B-C-Cr-Er-Fe-Mo | D06 633 B-C-Cr-Er-Fe-Mo | D06 634 B-C-Er-Fe-Mo
+B-Er-Mn,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+B-Er-Mo,5,D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 621 B-C-Co-Cr-Er-Mo | D06 626 B-C-Cr-Er-Fe-Mo | D06 633 B-C-Cr-Er-Fe-Mo | D06 634 B-C-Er-Fe-Mo
+B-Er-Nb,1,D06 569 B-Er-Fe-Nb
+B-Fe-Ga,3,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 612 B-C-Fe-Ga-P-Si
+B-Fe-Gd,2,D06 473 B-Co-Fe-Gd-Nb-Si | D06 570 B-Fe-Gd-Nb
+B-Fe-Hf,6,D06 461 B-Fe-Hf-Si | D06 462 B-Fe-Hf-Si | D06 463 B-Fe-Hf-Si | D06 465 B-Fe-Hf-Si | D06 466 B-Fe-Hf-Si | D06 521 B-Fe-Hf-Nb
+B-Fe-Ho,1,D06 571 B-Fe-Ho-Nb
+B-Fe-Mn,3,landolt_previously_screened | D06 467 B-Fe-Mn-Y | D06 619 B-C-Cr-Er-Fe-Mn-Mo
+B-Fe-Mo,45,landolt_previously_screened | D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 476 B-Co-Fe-Mo-Nb-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 515 B-C-Fe-Mo-P | D06 543 B-Fe-Mo-Y | D06 546 B-Fe-Mo-Y | D06 549 B-Fe-Mo-Y | D06 552 B-Fe-Mo-Y | D06 555 B-Fe-Mo-Y | D06 559 B-Dy-Fe-Mo | D06 560 B-Co-Dy-Fe-Mo | D06 561 B-Co-Dy-Fe-Mo | D06 562 B-Co-Dy-Fe-Mo | D06 563 B-Co-Dy-Fe-Mo | D06 564 B-Dy-Fe-Mo | D06 565 B-Dy-Fe-Mo | D06 568 B-Dy-Fe-Mo | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 626 B-C-Cr-Er-Fe-Mo | D06 628 B-C-Cr-Fe-Mo-Y | D06 633 B-C-Cr-Er-Fe-Mo | D06 634 B-C-Er-Fe-Mo
+B-Fe-Nb,68,landolt_previously_screened | D06 452 B-Fe-Nb-Si | D06 453 B-Fe-Nb-Si | D06 455 B-Fe-Nb-Si | D06 468 B-Fe-Nb-Y | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 473 B-Co-Fe-Gd-Nb-Si | D06 474 B-Co-Fe-Nb-Si-Y | D06 475 B-Co-Cr-Fe-Nb-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 477 B-Co-Fe-Nb-Si-Y | D06 478 B-Co-Fe-Nb-Si-Zr | D06 479 B-Co-Cr-Fe-Nb-Si | D06 480 B-Fe-Nb-Si-Tb | D06 481 B-Co-Fe-Nb-Si | D06 482 B-Co-Fe-Nb-Si | D06 483 B-Co-Fe-Nb-Si | D06 484 B-Co-Fe-Nb-Si | D06 485 B-Co-Fe-Nb-Si | D06 486 B-Co-Fe-Nb-Si | D06 487 B-Co-Fe-Nb-Si | D06 488 B-Co-Fe-Nb-Si | D06 489 B-Co-Fe-Nb-Si | D06 490 B-Fe-Nb-Ni-Si | D06 491 B-Fe-Nb-Ni-Si | D06 492 B-Fe-Nb-Ni-Si | D06 493 B-Fe-Nb-Si-Tb | D06 494 B-Fe-Nb-Si-Tb | D06 495 B-Fe-Nb-Si-Tb | D06 496 B-Fe-Nb-Si-Y | D06 497 B-Fe-Nb-Ni-Si | D06 498 B-Fe-Nb-Si-Tb | D06 499 B-Fe-Nb-Si | D06 501 B-Fe-Nb-Si-Y | D06 502 B-Fe-Nb-Si-Y | D06 503 B-Fe-Nb-Si-Y | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 513 B-Fe-Nb-Si | D06 520 B-Fe-Nb-Si | D06 521 B-Fe-Hf-Nb | D06 533 B-Cr-Fe-Nb | D06 534 B-Cr-Fe-Nb | D06 535 B-Cr-Fe-Nb | D06 536 B-Cr-Fe-Nb | D06 537 B-Cr-Fe-Nb | D06 538 B-Cr-Fe-Nb | D06 539 B-Cr-Fe-Nb | D06 540 B-Cr-Fe-Nb | D06 541 B-Cr-Fe-Nb | D06 569 B-Er-Fe-Nb | D06 570 B-Fe-Gd-Nb | D06 571 B-Fe-Ho-Nb | D06 572 B-Fe-Nb-Tb | D06 573 B-Fe-Nb-Tm | D06 577 B-Cr-Fe-Nb | D06 578 B-Cr-Fe-Nb | D06 579 B-Cr-Fe-Nb | D06 580 B-Cr-Fe-Nb | D06 581 B-Cr-Fe-Nb | D06 582 B-Cr-Fe-Nb | D06 583 B-Cr-Fe-Nb | D06 585 B-Cr-Fe-Nb | D06 586 B-Cr-Fe-Nb | D06 587 B-Cr-Fe-Nb
+B-Fe-Nd,1,landolt_previously_screened
+B-Fe-Ni,10,landolt_previously_screened | D06 490 B-Fe-Nb-Ni-Si | D06 491 B-Fe-Nb-Ni-Si | D06 492 B-Fe-Nb-Ni-Si | D06 497 B-Fe-Nb-Ni-Si | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 544 B-Fe-Ni-Y | D06 547 B-Fe-Ni-Y | D06 550 B-Fe-Ni-Y | D06 553 B-Fe-Ni-Y
+B-Fe-P,25,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 448 B-Fe-P-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 507 B-C-Cr-Fe-P | D06 508 B-C-Cr-Fe-P | D06 509 B-C-Cr-Fe-P | D06 510 B-C-Fe-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 515 B-C-Fe-Mo-P | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 603 B-C-Fe-P-Si | D06 604 B-C-Cr-Fe-P | D06 612 B-C-Fe-Ga-P-Si
+B-Fe-Si,67,D06 449 | D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 448 B-Fe-P-Si | D06 450 B-Fe-Si-Zr | D06 451 B-Fe-Si-Zr | D06 452 B-Fe-Nb-Si | D06 453 B-Fe-Nb-Si | D06 454 B-Fe-Si-Zr | D06 455 B-Fe-Nb-Si | D06 456 B-Fe-Si-Zr | D06 459 B-Fe-Si-Zr | D06 460 B-Fe-Si-Zr | D06 461 B-Fe-Hf-Si | D06 462 B-Fe-Hf-Si | D06 463 B-Fe-Hf-Si | D06 464 B-Fe-Si-Zr | D06 465 B-Fe-Hf-Si | D06 466 B-Fe-Hf-Si | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 473 B-Co-Fe-Gd-Nb-Si | D06 474 B-Co-Fe-Nb-Si-Y | D06 475 B-Co-Cr-Fe-Nb-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 477 B-Co-Fe-Nb-Si-Y | D06 478 B-Co-Fe-Nb-Si-Zr | D06 479 B-Co-Cr-Fe-Nb-Si | D06 480 B-Fe-Nb-Si-Tb | D06 481 B-Co-Fe-Nb-Si | D06 482 B-Co-Fe-Nb-Si | D06 483 B-Co-Fe-Nb-Si | D06 484 B-Co-Fe-Nb-Si | D06 485 B-Co-Fe-Nb-Si | D06 486 B-Co-Fe-Nb-Si | D06 487 B-Co-Fe-Nb-Si | D06 488 B-Co-Fe-Nb-Si | D06 489 B-Co-Fe-Nb-Si | D06 490 B-Fe-Nb-Ni-Si | D06 491 B-Fe-Nb-Ni-Si | D06 492 B-Fe-Nb-Ni-Si | D06 493 B-Fe-Nb-Si-Tb | D06 494 B-Fe-Nb-Si-Tb | D06 495 B-Fe-Nb-Si-Tb | D06 496 B-Fe-Nb-Si-Y | D06 497 B-Fe-Nb-Ni-Si | D06 498 B-Fe-Nb-Si-Tb | D06 499 B-Fe-Nb-Si | D06 501 B-Fe-Nb-Si-Y | D06 502 B-Fe-Nb-Si-Y | D06 503 B-Fe-Nb-Si-Y | D06 513 B-Fe-Nb-Si | D06 520 B-Fe-Nb-Si | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 603 B-C-Fe-P-Si | D06 612 B-C-Fe-Ga-P-Si
+B-Fe-Ta,1,D06 589 B-Co-Fe-Ta
+B-Fe-Tb,6,D06 480 B-Fe-Nb-Si-Tb | D06 493 B-Fe-Nb-Si-Tb | D06 494 B-Fe-Nb-Si-Tb | D06 495 B-Fe-Nb-Si-Tb | D06 498 B-Fe-Nb-Si-Tb | D06 572 B-Fe-Nb-Tb
+B-Fe-Ti,1,D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+B-Fe-Tm,1,D06 573 B-Fe-Nb-Tm
+B-Fe-V,1,landolt_previously_screened
+B-Fe-W,2,landolt_previously_screened | D06 557 B-Fe-W-Y
+B-Fe-Y,35,explicit | D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 467 B-Fe-Mn-Y | D06 468 B-Fe-Nb-Y | D06 474 B-Co-Fe-Nb-Si-Y | D06 477 B-Co-Fe-Nb-Si-Y | D06 496 B-Fe-Nb-Si-Y | D06 501 B-Fe-Nb-Si-Y | D06 502 B-Fe-Nb-Si-Y | D06 503 B-Fe-Nb-Si-Y | D06 525 B-Co-Fe-Y | D06 526 B-Co-Fe-Y | D06 527 B-Co-Fe-Y | D06 528 B-Co-Fe-Y | D06 529 B-Co-Fe-Y | D06 530 B-Co-Fe-Y | D06 531 B-Co-Fe-Y | D06 532 B-Co-Fe-Y | D06 543 B-Fe-Mo-Y | D06 544 B-Fe-Ni-Y | D06 546 B-Fe-Mo-Y | D06 547 B-Fe-Ni-Y | D06 549 B-Fe-Mo-Y | D06 550 B-Fe-Ni-Y | D06 552 B-Fe-Mo-Y | D06 553 B-Fe-Ni-Y | D06 555 B-Fe-Mo-Y | D06 557 B-Fe-W-Y | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 628 B-C-Cr-Fe-Mo-Y
+B-Fe-Zr,13,landolt_previously_screened | D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 450 B-Fe-Si-Zr | D06 451 B-Fe-Si-Zr | D06 454 B-Fe-Si-Zr | D06 456 B-Fe-Si-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 459 B-Fe-Si-Zr | D06 460 B-Fe-Si-Zr | D06 464 B-Fe-Si-Zr | D06 478 B-Co-Fe-Nb-Si-Zr | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+B-Ga-Mo,2,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si
+B-Ga-P,3,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 612 B-C-Fe-Ga-P-Si
+B-Ga-Si,3,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 612 B-C-Fe-Ga-P-Si
+B-Gd-Nb,2,D06 473 B-Co-Fe-Gd-Nb-Si | D06 570 B-Fe-Gd-Nb
+B-Gd-Si,1,D06 473 B-Co-Fe-Gd-Nb-Si
+B-Hf-Nb,1,D06 521 B-Fe-Hf-Nb
+B-Hf-Ni,1,D06 400 Al-B-Cu-Hf-Ni-Si-Ti
+B-Hf-Si,6,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 461 B-Fe-Hf-Si | D06 462 B-Fe-Hf-Si | D06 463 B-Fe-Hf-Si | D06 465 B-Fe-Hf-Si | D06 466 B-Fe-Hf-Si
+B-Hf-Ti,1,D06 400 Al-B-Cu-Hf-Ni-Si-Ti
+B-Ho-Nb,1,D06 571 B-Fe-Ho-Nb
+B-La-Mg,1,D06 445 B-La-Mg-Ni
+B-La-Ni,1,D06 445 B-La-Mg-Ni
+B-Mg-Ni,1,D06 445 B-La-Mg-Ni
+B-Mn-Mo,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+B-Mn-Y,1,D06 467 B-Fe-Mn-Y
+B-Mo-Nb,4,D06 476 B-Co-Fe-Mo-Nb-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P
+B-Mo-Ni,1,D06 514 B-C-Cr-Fe-Mo-Ni-P
+B-Mo-P,17,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 515 B-C-Fe-Mo-P | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si
+B-Mo-Si,15,landolt_previously_screened | D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si
+B-Mo-Ti,1,D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+B-Mo-Y,13,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 543 B-Fe-Mo-Y | D06 546 B-Fe-Mo-Y | D06 549 B-Fe-Mo-Y | D06 552 B-Fe-Mo-Y | D06 555 B-Fe-Mo-Y | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 628 B-C-Cr-Fe-Mo-Y
+B-Mo-Zr,4,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+B-Nb-Ni,11,D06 447 B-Cr-Nb-Ni-P | D06 490 B-Fe-Nb-Ni-Si | D06 491 B-Fe-Nb-Ni-Si | D06 492 B-Fe-Nb-Ni-Si | D06 497 B-Fe-Nb-Ni-Si | D06 500 B-Nb-Ni-Si | D06 511 B-Nb-Ni-Sn | D06 588 B-Cr-Nb-Ni-P | D06 605 B-Cr-Nb-Ni-P | D06 617 B-Cr-Nb-Ni-P | D06 635 B-Cr-Nb-Ni-P
+B-Nb-P,8,D06 447 B-Cr-Nb-Ni-P | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 588 B-Cr-Nb-Ni-P | D06 605 B-Cr-Nb-Ni-P | D06 617 B-Cr-Nb-Ni-P | D06 635 B-Cr-Nb-Ni-P
+B-Nb-Si,39,D06 452 B-Fe-Nb-Si | D06 453 B-Fe-Nb-Si | D06 455 B-Fe-Nb-Si | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 473 B-Co-Fe-Gd-Nb-Si | D06 474 B-Co-Fe-Nb-Si-Y | D06 475 B-Co-Cr-Fe-Nb-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 477 B-Co-Fe-Nb-Si-Y | D06 478 B-Co-Fe-Nb-Si-Zr | D06 479 B-Co-Cr-Fe-Nb-Si | D06 480 B-Fe-Nb-Si-Tb | D06 481 B-Co-Fe-Nb-Si | D06 482 B-Co-Fe-Nb-Si | D06 483 B-Co-Fe-Nb-Si | D06 484 B-Co-Fe-Nb-Si | D06 485 B-Co-Fe-Nb-Si | D06 486 B-Co-Fe-Nb-Si | D06 487 B-Co-Fe-Nb-Si | D06 488 B-Co-Fe-Nb-Si | D06 489 B-Co-Fe-Nb-Si | D06 490 B-Fe-Nb-Ni-Si | D06 491 B-Fe-Nb-Ni-Si | D06 492 B-Fe-Nb-Ni-Si | D06 493 B-Fe-Nb-Si-Tb | D06 494 B-Fe-Nb-Si-Tb | D06 495 B-Fe-Nb-Si-Tb | D06 496 B-Fe-Nb-Si-Y | D06 497 B-Fe-Nb-Ni-Si | D06 498 B-Fe-Nb-Si-Tb | D06 499 B-Fe-Nb-Si | D06 500 B-Nb-Ni-Si | D06 501 B-Fe-Nb-Si-Y | D06 502 B-Fe-Nb-Si-Y | D06 503 B-Fe-Nb-Si-Y | D06 513 B-Fe-Nb-Si | D06 520 B-Fe-Nb-Si
+B-Nb-Sn,1,D06 511 B-Nb-Ni-Sn
+B-Nb-Tb,6,D06 480 B-Fe-Nb-Si-Tb | D06 493 B-Fe-Nb-Si-Tb | D06 494 B-Fe-Nb-Si-Tb | D06 495 B-Fe-Nb-Si-Tb | D06 498 B-Fe-Nb-Si-Tb | D06 572 B-Fe-Nb-Tb
+B-Nb-Tm,1,D06 573 B-Fe-Nb-Tm
+B-Nb-Y,7,D06 468 B-Fe-Nb-Y | D06 474 B-Co-Fe-Nb-Si-Y | D06 477 B-Co-Fe-Nb-Si-Y | D06 496 B-Fe-Nb-Si-Y | D06 501 B-Fe-Nb-Si-Y | D06 502 B-Fe-Nb-Si-Y | D06 503 B-Fe-Nb-Si-Y
+B-Nb-Zr,1,D06 478 B-Co-Fe-Nb-Si-Zr
+B-Ni-P,7,landolt_previously_screened | D06 447 B-Cr-Nb-Ni-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 588 B-Cr-Nb-Ni-P | D06 605 B-Cr-Nb-Ni-P | D06 617 B-Cr-Nb-Ni-P | D06 635 B-Cr-Nb-Ni-P
+B-Ni-Sc,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+B-Ni-Si,9,D06 469 | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 446 B-Cu-Ni-Si-Sn-Ti | D06 490 B-Fe-Nb-Ni-Si | D06 491 B-Fe-Nb-Ni-Si | D06 492 B-Fe-Nb-Ni-Si | D06 497 B-Fe-Nb-Ni-Si | D06 500 B-Nb-Ni-Si
+B-Ni-Sn,2,D06 446 B-Cu-Ni-Si-Sn-Ti | D06 511 B-Nb-Ni-Sn
+B-Ni-Ti,3,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 446 B-Cu-Ni-Si-Sn-Ti
+B-Ni-Y,4,D06 544 B-Fe-Ni-Y | D06 547 B-Fe-Ni-Y | D06 550 B-Fe-Ni-Y | D06 553 B-Fe-Ni-Y
+B-P-Si,15,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 448 B-Fe-P-Si | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 603 B-C-Fe-P-Si | D06 612 B-C-Fe-Ga-P-Si
+B-Sc-Si,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+B-Sc-Ti,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+B-Si-Sn,1,D06 446 B-Cu-Ni-Si-Sn-Ti
+B-Si-Tb,5,D06 480 B-Fe-Nb-Si-Tb | D06 493 B-Fe-Nb-Si-Tb | D06 494 B-Fe-Nb-Si-Tb | D06 495 B-Fe-Nb-Si-Tb | D06 498 B-Fe-Nb-Si-Tb
+B-Si-Ti,4,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 446 B-Cu-Ni-Si-Sn-Ti | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+B-Si-Y,6,D06 474 B-Co-Fe-Nb-Si-Y | D06 477 B-Co-Fe-Nb-Si-Y | D06 496 B-Fe-Nb-Si-Y | D06 501 B-Fe-Nb-Si-Y | D06 502 B-Fe-Nb-Si-Y | D06 503 B-Fe-Nb-Si-Y
+B-Si-Zr,9,D06 450 B-Fe-Si-Zr | D06 451 B-Fe-Si-Zr | D06 454 B-Fe-Si-Zr | D06 456 B-Fe-Si-Zr | D06 459 B-Fe-Si-Zr | D06 460 B-Fe-Si-Zr | D06 464 B-Fe-Si-Zr | D06 478 B-Co-Fe-Nb-Si-Zr | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+B-Sn-Ti,1,D06 446 B-Cu-Ni-Si-Sn-Ti
+B-Ti-Zr,1,D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+B-W-Y,1,D06 557 B-Fe-W-Y
+B-Y-Zr,3,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr
+Ba-Cu-La,1,landolt_previously_screened
+Be-C-Cu,2,D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr
+Be-C-Ni,2,D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr
+Be-C-Ti,2,D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr
+Be-C-Zr,2,D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr
+Be-Cr-Cu,2,D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 668 Be-Cr-Cu-Ti-Zr
+Be-Cr-Ni,1,D06 663 Be-Cr-Cu-Ni-Ti-Zr
+Be-Cr-Ti,4,D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 668 Be-Cr-Cu-Ti-Zr | D06 673 Be-Cr-Ti-Zr | D06 674 Be-Cr-Ti-Zr
+Be-Cr-Zr,4,D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 668 Be-Cr-Cu-Ti-Zr | D06 673 Be-Cr-Ti-Zr | D06 674 Be-Cr-Ti-Zr
+Be-Cu-Fe,4,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 666 Be-Cu-Fe-Nb-Zr | D06 669 Be-Cu-Fe-Ti-Zr
+Be-Cu-Mg,5,D06 650 Be-Cu-Mg-Tb | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Be-Cu-Nb,4,D06 642 Be-Cu-Nb-Ni-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 666 Be-Cu-Fe-Nb-Zr
+Be-Cu-Ni,25,D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 641 Be-Cu-Ni-Ti-Zr | D06 642 Be-Cu-Nb-Ni-Zr | D06 643 Be-Cu-Ni-Ti-Zr | D06 644 Be-Cu-Ni-Ti-Zr | D06 645 Be-Cu-Ni-Ti-Zr | D06 646 Be-Cu-Ni-Ti-Zr | D06 647 Be-Cu-Ni-Ti-Zr | D06 648 Be-Cu-Ni-Ti-Zr | D06 649 Be-Cu-Ni-Ti-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr | D06 661 Be-Cu-Ni-Ti-Zr | D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 665 Be-Cu-Ni-Ti-V-Zr | D06 670 Be-Cu-Ni-Ti-Zr | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 680 Be-Cu-Ni-Sn-Ti | D06 681 Be-Cu-Ni-Ti-Zr
+Be-Cu-Sn,2,D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 680 Be-Cu-Ni-Sn-Ti
+Be-Cu-Tb,1,D06 650 Be-Cu-Mg-Tb
+Be-Cu-Ti,31,D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 115 Ag-Be-Cu-Ti-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 396 Al-Be-Cu-Ti-Zr | D06 638 Be-Cu-Ti-Zr | D06 639 Be-Cu-Ti-Zr | D06 641 Be-Cu-Ni-Ti-Zr | D06 643 Be-Cu-Ni-Ti-Zr | D06 644 Be-Cu-Ni-Ti-Zr | D06 645 Be-Cu-Ni-Ti-Zr | D06 646 Be-Cu-Ni-Ti-Zr | D06 647 Be-Cu-Ni-Ti-Zr | D06 648 Be-Cu-Ni-Ti-Zr | D06 649 Be-Cu-Ni-Ti-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr | D06 661 Be-Cu-Ni-Ti-Zr | D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 665 Be-Cu-Ni-Ti-V-Zr | D06 667 Be-Cu-Ti-Zr | D06 668 Be-Cr-Cu-Ti-Zr | D06 669 Be-Cu-Fe-Ti-Zr | D06 670 Be-Cu-Ni-Ti-Zr | D06 671 Be-Cu-Ti-V-Zr | D06 672 Be-Cu-Ti-Zr | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 680 Be-Cu-Ni-Sn-Ti | D06 681 Be-Cu-Ni-Ti-Zr
+Be-Cu-V,2,D06 665 Be-Cu-Ni-Ti-V-Zr | D06 671 Be-Cu-Ti-V-Zr
+Be-Cu-Y,4,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Be-Cu-Zr,39,D06 640 | D06 662 | D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 115 Ag-Be-Cu-Ti-Zr | D06 164 Ag-Al-Be-Cu-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 396 Al-Be-Cu-Ti-Zr | D06 402 Al-Be-Cu-Zr | D06 403 Al-Be-Cu-Zr | D06 638 Be-Cu-Ti-Zr | D06 639 Be-Cu-Ti-Zr | D06 641 Be-Cu-Ni-Ti-Zr | D06 642 Be-Cu-Nb-Ni-Zr | D06 643 Be-Cu-Ni-Ti-Zr | D06 644 Be-Cu-Ni-Ti-Zr | D06 645 Be-Cu-Ni-Ti-Zr | D06 646 Be-Cu-Ni-Ti-Zr | D06 647 Be-Cu-Ni-Ti-Zr | D06 648 Be-Cu-Ni-Ti-Zr | D06 649 Be-Cu-Ni-Ti-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr | D06 661 Be-Cu-Ni-Ti-Zr | D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 665 Be-Cu-Ni-Ti-V-Zr | D06 666 Be-Cu-Fe-Nb-Zr | D06 667 Be-Cu-Ti-Zr | D06 668 Be-Cr-Cu-Ti-Zr | D06 669 Be-Cu-Fe-Ti-Zr | D06 670 Be-Cu-Ni-Ti-Zr | D06 671 Be-Cu-Ti-V-Zr | D06 672 Be-Cu-Ti-Zr | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 681 Be-Cu-Ni-Ti-Zr
+Be-Fe-Mg,1,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr
+Be-Fe-Nb,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 666 Be-Cu-Fe-Nb-Zr
+Be-Fe-Ni,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr
+Be-Fe-Ti,2,D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 669 Be-Cu-Fe-Ti-Zr
+Be-Fe-Y,1,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr
+Be-Fe-Zr,4,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 666 Be-Cu-Fe-Nb-Zr | D06 669 Be-Cu-Fe-Ti-Zr
+Be-Mg-Nb,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr
+Be-Mg-Ni,4,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Be-Mg-Tb,1,D06 650 Be-Cu-Mg-Tb
+Be-Mg-Ti,2,D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Be-Mg-Y,4,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Be-Mg-Zr,4,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Be-Nb-Ni,3,D06 642 Be-Cu-Nb-Ni-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr
+Be-Nb-Y,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr
+Be-Nb-Zr,5,landolt_previously_screened | D06 642 Be-Cu-Nb-Ni-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 666 Be-Cu-Fe-Nb-Zr
+Be-Ni-Sn,2,D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 680 Be-Cu-Ni-Sn-Ti
+Be-Ni-Ti,23,D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 641 Be-Cu-Ni-Ti-Zr | D06 643 Be-Cu-Ni-Ti-Zr | D06 644 Be-Cu-Ni-Ti-Zr | D06 645 Be-Cu-Ni-Ti-Zr | D06 646 Be-Cu-Ni-Ti-Zr | D06 647 Be-Cu-Ni-Ti-Zr | D06 648 Be-Cu-Ni-Ti-Zr | D06 649 Be-Cu-Ni-Ti-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 657 Be-Ni-Ti-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr | D06 661 Be-Cu-Ni-Ti-Zr | D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 665 Be-Cu-Ni-Ti-V-Zr | D06 670 Be-Cu-Ni-Ti-Zr | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 680 Be-Cu-Ni-Sn-Ti | D06 681 Be-Cu-Ni-Ti-Zr
+Be-Ni-V,1,D06 665 Be-Cu-Ni-Ti-V-Zr
+Be-Ni-Y,4,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Be-Ni-Zr,25,D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 641 Be-Cu-Ni-Ti-Zr | D06 642 Be-Cu-Nb-Ni-Zr | D06 643 Be-Cu-Ni-Ti-Zr | D06 644 Be-Cu-Ni-Ti-Zr | D06 645 Be-Cu-Ni-Ti-Zr | D06 646 Be-Cu-Ni-Ti-Zr | D06 647 Be-Cu-Ni-Ti-Zr | D06 648 Be-Cu-Ni-Ti-Zr | D06 649 Be-Cu-Ni-Ti-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 657 Be-Ni-Ti-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr | D06 661 Be-Cu-Ni-Ti-Zr | D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 665 Be-Cu-Ni-Ti-V-Zr | D06 670 Be-Cu-Ni-Ti-Zr | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 681 Be-Cu-Ni-Ti-Zr
+Be-Si-Ti,1,landolt_previously_screened
+Be-Sn-Ti,2,D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 680 Be-Cu-Ni-Sn-Ti
+Be-Sn-Zr,1,D06 679 Be-Cu-Ni-Sn-Ti-Zr
+Be-Ti-V,2,D06 665 Be-Cu-Ni-Ti-V-Zr | D06 671 Be-Cu-Ti-V-Zr
+Be-Ti-Y,2,D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Be-Ti-Zr,37,D06 675 | D06 676 | D06 677 | D06 678 | D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 115 Ag-Be-Cu-Ti-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 396 Al-Be-Cu-Ti-Zr | D06 638 Be-Cu-Ti-Zr | D06 639 Be-Cu-Ti-Zr | D06 641 Be-Cu-Ni-Ti-Zr | D06 643 Be-Cu-Ni-Ti-Zr | D06 644 Be-Cu-Ni-Ti-Zr | D06 645 Be-Cu-Ni-Ti-Zr | D06 646 Be-Cu-Ni-Ti-Zr | D06 647 Be-Cu-Ni-Ti-Zr | D06 648 Be-Cu-Ni-Ti-Zr | D06 649 Be-Cu-Ni-Ti-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 657 Be-Ni-Ti-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr | D06 661 Be-Cu-Ni-Ti-Zr | D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 665 Be-Cu-Ni-Ti-V-Zr | D06 667 Be-Cu-Ti-Zr | D06 668 Be-Cr-Cu-Ti-Zr | D06 669 Be-Cu-Fe-Ti-Zr | D06 670 Be-Cu-Ni-Ti-Zr | D06 671 Be-Cu-Ti-V-Zr | D06 672 Be-Cu-Ti-Zr | D06 673 Be-Cr-Ti-Zr | D06 674 Be-Cr-Ti-Zr | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 681 Be-Cu-Ni-Ti-Zr
+Be-V-Zr,2,D06 665 Be-Cu-Ni-Ti-V-Zr | D06 671 Be-Cu-Ti-V-Zr
+Be-Y-Zr,4,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Bi-Ce-Cu,1,D06 174 Al-Bi-Ce-Cu
+C-Ce-Cu,1,D06 175 Al-C-Ce-Cu
+C-Co-Cr,7,landolt_previously_screened | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 621 B-C-Co-Cr-Er-Mo | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 623 B-C-Co-Cr-Mo | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+C-Co-Er,1,D06 621 B-C-Co-Cr-Er-Mo
+C-Co-Fe,7,D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+C-Co-Mo,10,landolt_previously_screened | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 621 B-C-Co-Cr-Er-Mo | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 623 B-C-Co-Cr-Mo | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+C-Co-P,3,D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si
+C-Co-Si,3,D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si
+C-Co-Y,4,D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+C-Cr-Er,4,D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 621 B-C-Co-Cr-Er-Mo | D06 626 B-C-Cr-Er-Fe-Mo | D06 633 B-C-Cr-Er-Fe-Mo
+C-Cr-Fe,15,landolt_previously_screened | D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 507 B-C-Cr-Fe-P | D06 508 B-C-Cr-Fe-P | D06 509 B-C-Cr-Fe-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 604 B-C-Cr-Fe-P | D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 626 B-C-Cr-Er-Fe-Mo | D06 628 B-C-Cr-Fe-Mo-Y | D06 633 B-C-Cr-Er-Fe-Mo
+C-Cr-Mn,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+C-Cr-Mo,12,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 621 B-C-Co-Cr-Er-Mo | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 623 B-C-Co-Cr-Mo | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 626 B-C-Cr-Er-Fe-Mo | D06 628 B-C-Cr-Fe-Mo-Y | D06 633 B-C-Cr-Er-Fe-Mo
+C-Cr-Ni,1,D06 514 B-C-Cr-Fe-Mo-Ni-P
+C-Cr-P,6,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 507 B-C-Cr-Fe-P | D06 508 B-C-Cr-Fe-P | D06 509 B-C-Cr-Fe-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 604 B-C-Cr-Fe-P
+C-Cr-Si,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+C-Cr-Y,5,D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 628 B-C-Cr-Fe-Mo-Y
+C-Cu-Ni,2,D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr
+C-Cu-Ti,2,D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr
+C-Cu-Zr,2,D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr
+C-Er-Fe,4,D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 626 B-C-Cr-Er-Fe-Mo | D06 633 B-C-Cr-Er-Fe-Mo | D06 634 B-C-Er-Fe-Mo
+C-Er-Mn,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+C-Er-Mo,5,D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 621 B-C-Co-Cr-Er-Mo | D06 626 B-C-Cr-Er-Fe-Mo | D06 633 B-C-Cr-Er-Fe-Mo | D06 634 B-C-Er-Fe-Mo
+C-Fe-Ga,3,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 612 B-C-Fe-Ga-P-Si
+C-Fe-Mn,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+C-Fe-Mo,27,landolt_previously_screened | D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 515 B-C-Fe-Mo-P | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 626 B-C-Cr-Er-Fe-Mo | D06 628 B-C-Cr-Fe-Mo-Y | D06 633 B-C-Cr-Er-Fe-Mo | D06 634 B-C-Er-Fe-Mo
+C-Fe-Nb,3,D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P
+C-Fe-Ni,1,D06 514 B-C-Cr-Fe-Mo-Ni-P
+C-Fe-P,29,landolt_previously_screened | expansion/thresholds | D06 684 | D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 507 B-C-Cr-Fe-P | D06 508 B-C-Cr-Fe-P | D06 509 B-C-Cr-Fe-P | D06 510 B-C-Fe-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 515 B-C-Fe-Mo-P | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 603 B-C-Fe-P-Si | D06 604 B-C-Cr-Fe-P | D06 612 B-C-Fe-Ga-P-Si | D06 682 C-Fe-P-Si-Tm | D06 683 C-Fe-P-Si-Tm
+C-Fe-Si,17,landolt_previously_screened | D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 603 B-C-Fe-P-Si | D06 612 B-C-Fe-Ga-P-Si | D06 682 C-Fe-P-Si-Tm | D06 683 C-Fe-P-Si-Tm
+C-Fe-Tm,2,D06 682 C-Fe-P-Si-Tm | D06 683 C-Fe-P-Si-Tm
+C-Fe-W,1,landolt_previously_screened
+C-Fe-Y,5,D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 628 B-C-Cr-Fe-Mo-Y
+C-Ga-Mo,2,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si
+C-Ga-P,3,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 612 B-C-Fe-Ga-P-Si
+C-Ga-Si,3,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 612 B-C-Fe-Ga-P-Si
+C-Mn-Mo,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+C-Mo-Nb,3,D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P
+C-Mo-Ni,2,landolt_previously_screened | D06 514 B-C-Cr-Fe-Mo-Ni-P
+C-Mo-P,17,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 515 B-C-Fe-Mo-P | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si
+C-Mo-Si,12,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si
+C-Mo-Y,5,D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 628 B-C-Cr-Fe-Mo-Y
+C-Nb-P,3,D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P
+C-Ni-P,1,D06 514 B-C-Cr-Fe-Mo-Ni-P
+C-Ni-Ti,2,D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr
+C-Ni-Zr,2,D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr
+C-P-Si,16,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 603 B-C-Fe-P-Si | D06 612 B-C-Fe-Ga-P-Si | D06 682 C-Fe-P-Si-Tm | D06 683 C-Fe-P-Si-Tm
+C-P-Tm,2,D06 682 C-Fe-P-Si-Tm | D06 683 C-Fe-P-Si-Tm
+C-Si-Tm,2,D06 682 C-Fe-P-Si-Tm | D06 683 C-Fe-P-Si-Tm
+C-Ti-Zr,2,D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr
+Ca-Cu-La,1,landolt_previously_screened
+Ca-Cu-Mg,35,D06 717 | D06 718 | D06 719 | D06 720 | D06 721 | D06 723 | D06 724 | D06 725 | D06 730 | D06 731 | D06 732 | D06 733 | D06 734 | D06 754 | D06 755 | D06 9 Ag-Ca-Cu-Mg | D06 58 Ag-Ca-Cu-Mg | D06 59 Ag-Ca-Cu-Mg | D06 61 Ag-Ca-Cu-Mg | D06 62 Ag-Ca-Cu-Mg | D06 72 Ag-Ca-Cu-Mg | D06 74 Ag-Ca-Cu-Mg | D06 75 Ag-Ca-Cu-Mg | D06 109 Ag-Ca-Cu-Mg | D06 176 Al-Ca-Cu-Mg | D06 178 Al-Ca-Cu-Mg | D06 249 Al-Ca-Cu-Mg | D06 352 Al-Ca-Cu-Mg | D06 383 Al-Ca-Cu-Mg | D06 710 Ca-Cu-Mg-Zn | D06 712 Ca-Cu-Mg-Zn | D06 714 Ca-Cu-Mg-Zn | D06 715 Ca-Cu-Mg-Zn | D06 716 Ca-Cu-Mg-Zn | D06 722 Ca-Cu-Mg-Zn
+Ca-Cu-Zn,6,D06 710 Ca-Cu-Mg-Zn | D06 712 Ca-Cu-Mg-Zn | D06 714 Ca-Cu-Mg-Zn | D06 715 Ca-Cu-Mg-Zn | D06 716 Ca-Cu-Mg-Zn | D06 722 Ca-Cu-Mg-Zn
+Ca-Mg-Zn,33,D06 726 | D06 727 | D06 728 | D06 729 | D06 735 | D06 736 | D06 737 | D06 738 | D06 739 | D06 740 | D06 741 | D06 747 | D06 748 | D06 749 | D06 750 | D06 751 | D06 752 | D06 753 | D06 756 | D06 757 | D06 758 | D06 177 Al-Ca-Mg-Zn | D06 179 Al-Ca-Mg-Zn | D06 266 Al-Ca-Mg-Zn | D06 267 Al-Ca-Mg-Zn | D06 313 Al-Ca-Mg-Zn | D06 316 Al-Ca-Mg-Zn | D06 710 Ca-Cu-Mg-Zn | D06 712 Ca-Cu-Mg-Zn | D06 714 Ca-Cu-Mg-Zn | D06 715 Ca-Cu-Mg-Zn | D06 716 Ca-Cu-Mg-Zn | D06 722 Ca-Cu-Mg-Zn
+Ce-Co-Cu,9,D06 209 Al-Ce-Co-Cu | D06 211 Al-Ce-Co-Cu | D06 216 Al-Ce-Co-Cu | D06 218 Al-Ce-Co-Cu | D06 219 Al-Ce-Co-Cu | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni
+Ce-Co-La,31,D06 181 Al-Ce-Co-La | D06 182 Al-Ce-Co-La | D06 183 Al-Ce-Co-La | D06 184 Al-Ce-Co-La | D06 186 Al-Ce-Co-La | D06 188 Al-Ce-Co-La | D06 189 Al-Ce-Co-La | D06 191 Al-Ce-Co-La | D06 194 Al-Ce-Co-La | D06 195 Al-Ce-Co-La | D06 196 Al-Ce-Co-La | D06 199 Al-Ce-Co-La | D06 202 Al-Ce-Co-La | D06 269 Al-Ce-Co-La | D06 271 Al-Ce-Co-La | D06 273 Al-Ce-Co-La | D06 275 Al-Ce-Co-La | D06 277 Al-Ce-Co-La | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 318 Al-Ce-Co-La | D06 320 Al-Ce-Co-La | D06 322 Al-Ce-Co-La | D06 324 Al-Ce-Co-La | D06 337 Al-Ce-Co-La | D06 339 Al-Ce-Co-La | D06 341 Al-Ce-Co-La | D06 342 Al-Ce-Co-La | D06 384 Al-Ce-Co-La
+Ce-Co-Ni,4,D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni
+Ce-Cu-Fe,4,D06 197 Al-Ce-Cu-Fe | D06 200 Al-Ce-Cu-Fe | D06 204 Al-Ce-Cu-Fe | D06 212 Al-Ce-Cu-Fe
+Ce-Cu-La,22,D06 185 Al-Ce-Cu-La | D06 187 Al-Ce-Cu-La | D06 190 Al-Ce-Cu-La | D06 192 Al-Ce-Cu-La | D06 193 Al-Ce-Cu-La | D06 270 Al-Ce-Cu-La | D06 272 Al-Ce-Cu-La | D06 274 Al-Ce-Cu-La | D06 276 Al-Ce-Cu-La | D06 278 Al-Ce-Cu-La | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 292 Al-Ce-Cu-La-Ni | D06 319 Al-Ce-Cu-La | D06 321 Al-Ce-Cu-La | D06 323 Al-Ce-Cu-La | D06 338 Al-Ce-Cu-La | D06 340 Al-Ce-Cu-La | D06 362 Al-Ce-Cu-La | D06 385 Al-Ce-Cu-La
+Ce-Cu-Mg,1,landolt_previously_screened
+Ce-Cu-Nb,3,D06 210 Al-Ce-Cu-Nb | D06 213 Al-Ce-Cu-Nb | D06 217 Al-Ce-Cu-Nb
+Ce-Cu-Ni,7,D06 203 Al-Ce-Cu-Ni | D06 214 Al-Ce-Cu-Ni | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 292 Al-Ce-Cu-La-Ni
+Ce-Cu-Si,1,D06 215 Al-Ce-Cu-Si
+Ce-Cu-Zn,7,D06 198 Al-Ce-Cu-Zn | D06 201 Al-Ce-Cu-Zn | D06 205 Al-Ce-Cu-Zn | D06 206 Al-Ce-Cu-Zn | D06 220 Al-Ce-Cu-Zn | D06 221 Al-Ce-Cu-Zn | D06 222 Al-Ce-Cu-Zn
+Ce-La-Ni,6,D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 292 Al-Ce-Cu-La-Ni | D06 367 Al-Ce-La-Ni
+Ce-Mg-Ni,1,landolt_previously_screened
+Co-Cr-Er,1,D06 621 B-C-Co-Cr-Er-Mo
+Co-Cr-Fe,10,D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 475 B-Co-Cr-Fe-Nb-Si | D06 479 B-Co-Cr-Fe-Nb-Si | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+Co-Cr-Mo,7,D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 621 B-C-Co-Cr-Er-Mo | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 623 B-C-Co-Cr-Mo | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+Co-Cr-Nb,5,D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 475 B-Co-Cr-Fe-Nb-Si | D06 479 B-Co-Cr-Fe-Nb-Si
+Co-Cr-Si,5,D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 475 B-Co-Cr-Fe-Nb-Si | D06 479 B-Co-Cr-Fe-Nb-Si
+Co-Cr-Y,5,D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+Co-Cr-Zr,2,landolt_previously_screened | D06 457 B-Co-Cr-Fe-Mo-Y-Zr
+Co-Cu-La,16,D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 77 Ag-Al-Co-Cu-La | D06 78 Ag-Al-Co-Cu-La-Ni | D06 79 Ag-Al-Co-Cu-La | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 345 Al-Co-Cu-La-Ni
+Co-Cu-Ni,14,D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 78 Ag-Al-Co-Cu-La-Ni | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 345 Al-Co-Cu-La-Ni
+Co-Cu-Zr,5,D06 0 Ag-Al-Co-Cu-Zr | D06 48 Ag-Al-Co-Cu-Zr | D06 86 Ag-Al-Co-Cu-Zr | D06 121 Ag-Al-Co-Cu-Zr | D06 371 Al-Co-Cu-Zr
+Co-Dy-Fe,4,D06 560 B-Co-Dy-Fe-Mo | D06 561 B-Co-Dy-Fe-Mo | D06 562 B-Co-Dy-Fe-Mo | D06 563 B-Co-Dy-Fe-Mo
+Co-Dy-Mo,4,D06 560 B-Co-Dy-Fe-Mo | D06 561 B-Co-Dy-Fe-Mo | D06 562 B-Co-Dy-Fe-Mo | D06 563 B-Co-Dy-Fe-Mo
+Co-Er-Gd,1,D06 368 Al-Co-Er-Gd
+Co-Er-Mo,1,D06 621 B-C-Co-Cr-Er-Mo
+Co-Fe-Gd,1,D06 473 B-Co-Fe-Gd-Nb-Si
+Co-Fe-Mo,16,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 476 B-Co-Fe-Mo-Nb-Si | D06 560 B-Co-Dy-Fe-Mo | D06 561 B-Co-Dy-Fe-Mo | D06 562 B-Co-Dy-Fe-Mo | D06 563 B-Co-Dy-Fe-Mo | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+Co-Fe-Nb,19,D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 473 B-Co-Fe-Gd-Nb-Si | D06 474 B-Co-Fe-Nb-Si-Y | D06 475 B-Co-Cr-Fe-Nb-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 477 B-Co-Fe-Nb-Si-Y | D06 478 B-Co-Fe-Nb-Si-Zr | D06 479 B-Co-Cr-Fe-Nb-Si | D06 481 B-Co-Fe-Nb-Si | D06 482 B-Co-Fe-Nb-Si | D06 483 B-Co-Fe-Nb-Si | D06 484 B-Co-Fe-Nb-Si | D06 485 B-Co-Fe-Nb-Si | D06 486 B-Co-Fe-Nb-Si | D06 487 B-Co-Fe-Nb-Si | D06 488 B-Co-Fe-Nb-Si | D06 489 B-Co-Fe-Nb-Si
+Co-Fe-P,3,D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si
+Co-Fe-Si,23,D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 473 B-Co-Fe-Gd-Nb-Si | D06 474 B-Co-Fe-Nb-Si-Y | D06 475 B-Co-Cr-Fe-Nb-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 477 B-Co-Fe-Nb-Si-Y | D06 478 B-Co-Fe-Nb-Si-Zr | D06 479 B-Co-Cr-Fe-Nb-Si | D06 481 B-Co-Fe-Nb-Si | D06 482 B-Co-Fe-Nb-Si | D06 483 B-Co-Fe-Nb-Si | D06 484 B-Co-Fe-Nb-Si | D06 485 B-Co-Fe-Nb-Si | D06 486 B-Co-Fe-Nb-Si | D06 487 B-Co-Fe-Nb-Si | D06 488 B-Co-Fe-Nb-Si | D06 489 B-Co-Fe-Nb-Si | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si
+Co-Fe-Ta,1,D06 589 B-Co-Fe-Ta
+Co-Fe-Ti,1,D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Co-Fe-Y,17,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 474 B-Co-Fe-Nb-Si-Y | D06 477 B-Co-Fe-Nb-Si-Y | D06 525 B-Co-Fe-Y | D06 526 B-Co-Fe-Y | D06 527 B-Co-Fe-Y | D06 528 B-Co-Fe-Y | D06 529 B-Co-Fe-Y | D06 530 B-Co-Fe-Y | D06 531 B-Co-Fe-Y | D06 532 B-Co-Fe-Y | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+Co-Fe-Zr,6,landolt_previously_screened | D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 478 B-Co-Fe-Nb-Si-Zr | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Co-Gd-La,1,D06 369 Al-Co-Gd-La-Ni
+Co-Gd-Nb,1,D06 473 B-Co-Fe-Gd-Nb-Si
+Co-Gd-Ni,1,D06 369 Al-Co-Gd-La-Ni
+Co-Gd-Si,1,D06 473 B-Co-Fe-Gd-Nb-Si
+Co-La-Ni,15,D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 78 Ag-Al-Co-Cu-La-Ni | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 345 Al-Co-Cu-La-Ni | D06 369 Al-Co-Gd-La-Ni
+Co-Mo-Nb,1,D06 476 B-Co-Fe-Mo-Nb-Si
+Co-Mo-P,3,D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si
+Co-Mo-Si,5,D06 476 B-Co-Fe-Mo-Nb-Si | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si
+Co-Mo-Ti,1,D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Co-Mo-Y,7,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+Co-Mo-Zr,5,landolt_previously_screened | D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Co-Nb-Ni,7,D06 759 Co-Nb-Ni-Zr | D06 760 Co-Nb-Ni-Sn | D06 761 Co-Nb-Ni-Zr | D06 762 Co-Nb-Ni-Zr | D06 763 Co-Nb-Ni-Sn | D06 764 Co-Nb-Ni-Zr | D06 765 Co-Nb-Ni-Sn
+Co-Nb-Si,19,D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 473 B-Co-Fe-Gd-Nb-Si | D06 474 B-Co-Fe-Nb-Si-Y | D06 475 B-Co-Cr-Fe-Nb-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 477 B-Co-Fe-Nb-Si-Y | D06 478 B-Co-Fe-Nb-Si-Zr | D06 479 B-Co-Cr-Fe-Nb-Si | D06 481 B-Co-Fe-Nb-Si | D06 482 B-Co-Fe-Nb-Si | D06 483 B-Co-Fe-Nb-Si | D06 484 B-Co-Fe-Nb-Si | D06 485 B-Co-Fe-Nb-Si | D06 486 B-Co-Fe-Nb-Si | D06 487 B-Co-Fe-Nb-Si | D06 488 B-Co-Fe-Nb-Si | D06 489 B-Co-Fe-Nb-Si
+Co-Nb-Sn,3,D06 760 Co-Nb-Ni-Sn | D06 763 Co-Nb-Ni-Sn | D06 765 Co-Nb-Ni-Sn
+Co-Nb-Y,2,D06 474 B-Co-Fe-Nb-Si-Y | D06 477 B-Co-Fe-Nb-Si-Y
+Co-Nb-Zr,5,D06 478 B-Co-Fe-Nb-Si-Zr | D06 759 Co-Nb-Ni-Zr | D06 761 Co-Nb-Ni-Zr | D06 762 Co-Nb-Ni-Zr | D06 764 Co-Nb-Ni-Zr
+Co-Ni-P,1,landolt_previously_screened
+Co-Ni-Sc,1,D06 333 Al-Co-Ni-Sc-Y
+Co-Ni-Sn,3,D06 760 Co-Nb-Ni-Sn | D06 763 Co-Nb-Ni-Sn | D06 765 Co-Nb-Ni-Sn
+Co-Ni-Y,1,D06 333 Al-Co-Ni-Sc-Y
+Co-Ni-Zr,5,landolt_previously_screened | D06 759 Co-Nb-Ni-Zr | D06 761 Co-Nb-Ni-Zr | D06 762 Co-Nb-Ni-Zr | D06 764 Co-Nb-Ni-Zr
+Co-P-Si,3,D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si
+Co-Sc-Y,3,D06 333 Al-Co-Ni-Sc-Y | D06 334 Al-Co-Sc-Y | D06 335 Al-Co-Sc-Y
+Co-Si-Ti,1,D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Co-Si-Y,2,D06 474 B-Co-Fe-Nb-Si-Y | D06 477 B-Co-Fe-Nb-Si-Y
+Co-Si-Zr,2,D06 478 B-Co-Fe-Nb-Si-Zr | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Co-Ti-Zr,2,excluded | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Co-V-Zr,1,landolt_previously_screened
+Co-W-Zr,1,landolt_previously_screened
+Co-Y-Zr,3,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr
+Cr-Cu-Ni,1,D06 663 Be-Cr-Cu-Ni-Ti-Zr
+Cr-Cu-Ti,2,D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 668 Be-Cr-Cu-Ti-Zr
+Cr-Cu-Zr,3,D06 372 Al-Cr-Cu-Zr | D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 668 Be-Cr-Cu-Ti-Zr
+Cr-Er-Fe,3,D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 626 B-C-Cr-Er-Fe-Mo | D06 633 B-C-Cr-Er-Fe-Mo
+Cr-Er-Mn,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+Cr-Er-Mo,4,D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 621 B-C-Co-Cr-Er-Mo | D06 626 B-C-Cr-Er-Fe-Mo | D06 633 B-C-Cr-Er-Fe-Mo
+Cr-Fe-Mn,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+Cr-Fe-Mo,11,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 626 B-C-Cr-Er-Fe-Mo | D06 628 B-C-Cr-Fe-Mo-Y | D06 633 B-C-Cr-Er-Fe-Mo
+Cr-Fe-Nb,24,D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 475 B-Co-Cr-Fe-Nb-Si | D06 479 B-Co-Cr-Fe-Nb-Si | D06 533 B-Cr-Fe-Nb | D06 534 B-Cr-Fe-Nb | D06 535 B-Cr-Fe-Nb | D06 536 B-Cr-Fe-Nb | D06 537 B-Cr-Fe-Nb | D06 538 B-Cr-Fe-Nb | D06 539 B-Cr-Fe-Nb | D06 540 B-Cr-Fe-Nb | D06 541 B-Cr-Fe-Nb | D06 577 B-Cr-Fe-Nb | D06 578 B-Cr-Fe-Nb | D06 579 B-Cr-Fe-Nb | D06 580 B-Cr-Fe-Nb | D06 581 B-Cr-Fe-Nb | D06 582 B-Cr-Fe-Nb | D06 583 B-Cr-Fe-Nb | D06 585 B-Cr-Fe-Nb | D06 586 B-Cr-Fe-Nb | D06 587 B-Cr-Fe-Nb
+Cr-Fe-Ni,1,D06 514 B-C-Cr-Fe-Mo-Ni-P
+Cr-Fe-P,7,landolt_previously_screened | D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 507 B-C-Cr-Fe-P | D06 508 B-C-Cr-Fe-P | D06 509 B-C-Cr-Fe-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 604 B-C-Cr-Fe-P
+Cr-Fe-Si,6,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 475 B-Co-Cr-Fe-Nb-Si | D06 479 B-Co-Cr-Fe-Nb-Si
+Cr-Fe-Y,6,D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 628 B-C-Cr-Fe-Mo-Y
+Cr-Fe-Zr,2,landolt_previously_screened | D06 457 B-Co-Cr-Fe-Mo-Y-Zr
+Cr-Mn-Mo,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+Cr-Mo-Ni,1,D06 514 B-C-Cr-Fe-Mo-Ni-P
+Cr-Mo-P,2,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 514 B-C-Cr-Fe-Mo-Ni-P
+Cr-Mo-Si,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Cr-Mo-Y,6,D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 628 B-C-Cr-Fe-Mo-Y
+Cr-Mo-Zr,1,D06 457 B-Co-Cr-Fe-Mo-Y-Zr
+Cr-Nb-Ni,6,D06 447 B-Cr-Nb-Ni-P | D06 588 B-Cr-Nb-Ni-P | D06 605 B-Cr-Nb-Ni-P | D06 617 B-Cr-Nb-Ni-P | D06 635 B-Cr-Nb-Ni-P | D06 766 Cr-Nb-Ni-P
+Cr-Nb-P,6,D06 447 B-Cr-Nb-Ni-P | D06 588 B-Cr-Nb-Ni-P | D06 605 B-Cr-Nb-Ni-P | D06 617 B-Cr-Nb-Ni-P | D06 635 B-Cr-Nb-Ni-P | D06 766 Cr-Nb-Ni-P
+Cr-Nb-Si,5,D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 475 B-Co-Cr-Fe-Nb-Si | D06 479 B-Co-Cr-Fe-Nb-Si
+Cr-Ni-P,8,landolt_previously_screened | D06 447 B-Cr-Nb-Ni-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 588 B-Cr-Nb-Ni-P | D06 605 B-Cr-Nb-Ni-P | D06 617 B-Cr-Nb-Ni-P | D06 635 B-Cr-Nb-Ni-P | D06 766 Cr-Nb-Ni-P
+Cr-Ni-Ti,1,D06 663 Be-Cr-Cu-Ni-Ti-Zr
+Cr-Ni-Zr,2,landolt_previously_screened | D06 663 Be-Cr-Cu-Ni-Ti-Zr
+Cr-P-Si,1,D06 315 Al-B-C-Cr-Fe-Mo-P-Si
+Cr-Ti-Zr,4,D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 668 Be-Cr-Cu-Ti-Zr | D06 673 Be-Cr-Ti-Zr | D06 674 Be-Cr-Ti-Zr
+Cr-Y-Zr,1,D06 457 B-Co-Cr-Fe-Mo-Y-Zr
+Cu-Dy-Mg,1,D06 784
+Cu-Er-Mg,4,D06 785 | D06 10 Ag-Cu-Er-Mg | D06 167 Ag-Cu-Er-Mg | D06 170 Ag-Cu-Er-Mg
+Cu-Fe-La,2,D06 80 Ag-Al-Cu-Fe-La | D06 82 Ag-Al-Cu-Fe-La
+Cu-Fe-Mg,1,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr
+Cu-Fe-Nb,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 666 Be-Cu-Fe-Nb-Zr
+Cu-Fe-Ni,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr
+Cu-Fe-Ti,2,D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 669 Be-Cu-Fe-Ti-Zr
+Cu-Fe-Y,1,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr
+Cu-Fe-Zr,17,D06 1 Ag-Al-Cu-Fe-Zr | D06 53 Ag-Al-Cu-Fe-Zr | D06 95 Ag-Al-Cu-Fe-Zr | D06 124 Ag-Al-Cu-Fe-Zr | D06 142 Ag-Al-Cu-Fe-Zr | D06 143 Ag-Al-Cu-Fe-Zr | D06 144 Ag-Al-Cu-Fe-Zr | D06 228 Al-Cu-Fe-Zr | D06 230 Al-Cu-Fe-Zr | D06 231 Al-Cu-Fe-Zr | D06 232 Al-Cu-Fe-Zr | D06 233 Al-Cu-Fe-Zr | D06 375 Al-Cu-Fe-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 666 Be-Cu-Fe-Nb-Zr | D06 669 Be-Cu-Fe-Ti-Zr
+Cu-Ga-La,1,explicit
+Cu-Ga-Zr,6,D06 891 | D06 892 | D06 900 | D06 901 | D06 908 | D06 373 Al-Cu-Ga-Zr
+Cu-Gd-Mg,17,excluded | D06 11 Ag-Cu-Gd-Mg | D06 12 Ag-Cu-Gd-Mg-Y | D06 13 Ag-Cu-Gd-Mg-Y | D06 29 Ag-Cu-Gd-Mg | D06 46 Ag-Cu-Gd-Mg | D06 97 Ag-Cu-Gd-Mg-Pd | D06 98 Ag-Cu-Gd-Mg | D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 118 Ag-Cu-Gd-Mg | D06 767 Cu-Gd-Mg-Ni | D06 779 Cu-Gd-Mg-Ni | D06 788 Cu-Gd-Mg-Y | D06 874 Cu-Gd-Mg-Ni
+Cu-Gd-Ni,7,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 767 Cu-Gd-Mg-Ni | D06 779 Cu-Gd-Mg-Ni | D06 874 Cu-Gd-Mg-Ni
+Cu-Gd-Pd,1,D06 97 Ag-Cu-Gd-Mg-Pd
+Cu-Gd-Y,6,D06 12 Ag-Cu-Gd-Mg-Y | D06 13 Ag-Cu-Gd-Mg-Y | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 788 Cu-Gd-Mg-Y
+Cu-Gd-Zn,4,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn
+Cu-Gd-Zr,4,D06 405 Al-Cu-Gd-Zr | D06 406 Al-Cu-Gd-Zr | D06 407 Al-Cu-Gd-Zr | D06 431 Al-Cu-Gd-Zr
+Cu-Hf-Mn,3,D06 887 Cu-Hf-Mn-Ti | D06 893 Cu-Hf-Mn-Ti | D06 895 Cu-Hf-Mn-Ti
+Cu-Hf-Nb,5,landolt_previously_screened | D06 904 Cu-Hf-Nb-Ti | D06 906 Cu-Hf-Nb-Ti | D06 909 Cu-Hf-Nb-Ti | D06 910 Cu-Hf-Nb-Ti
+Cu-Hf-Ni,10,excluded | landolt_previously_screened | D06 252 Al-Cu-Hf-Ni | D06 256 Al-Cu-Hf-Ni | D06 263 Al-Cu-Hf-Ni | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 845 Cu-Hf-Ni-Ti-Zr | D06 846 Cu-Hf-Ni-Ti-Zr
+Cu-Hf-Si,7,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 869 Cu-Hf-Si-Ti | D06 875 Cu-Hf-Si-Ti | D06 889 Cu-Hf-Si-Ti | D06 896 Cu-Hf-Si-Ti
+Cu-Hf-Ti,32,excluded | D06 902 | D06 917 | D06 918 | D06 919 | D06 172 Al-Cu-Hf-Ti | D06 314 Al-Cu-Hf-Ti | D06 379 Al-Cu-Hf-Ti | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 845 Cu-Hf-Ni-Ti-Zr | D06 846 Cu-Hf-Ni-Ti-Zr | D06 852 Cu-Hf-Ti-Y | D06 869 Cu-Hf-Si-Ti | D06 870 Cu-Hf-Ti-Y | D06 875 Cu-Hf-Si-Ti | D06 876 Cu-Hf-Ti-Y | D06 887 Cu-Hf-Mn-Ti | D06 888 Cu-Hf-Ti-V | D06 889 Cu-Hf-Si-Ti | D06 890 Cu-Hf-Ti-Y | D06 893 Cu-Hf-Mn-Ti | D06 894 Cu-Hf-Ti-V | D06 895 Cu-Hf-Mn-Ti | D06 896 Cu-Hf-Si-Ti | D06 897 Cu-Hf-Ti-V | D06 898 Cu-Hf-Ti-Y | D06 904 Cu-Hf-Nb-Ti | D06 906 Cu-Hf-Nb-Ti | D06 909 Cu-Hf-Nb-Ti | D06 910 Cu-Hf-Nb-Ti
+Cu-Hf-V,3,D06 888 Cu-Hf-Ti-V | D06 894 Cu-Hf-Ti-V | D06 897 Cu-Hf-Ti-V
+Cu-Hf-Y,5,D06 852 Cu-Hf-Ti-Y | D06 870 Cu-Hf-Ti-Y | D06 876 Cu-Hf-Ti-Y | D06 890 Cu-Hf-Ti-Y | D06 898 Cu-Hf-Ti-Y
+Cu-Hf-Zr,9,D06 16 Ag-Cu-Hf-Zr | D06 17 Ag-Cu-Hf-Zr | D06 18 Ag-Cu-Hf-Zr | D06 145 Ag-Al-Cu-Hf-Zr | D06 146 Ag-Al-Cu-Hf-Zr | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 845 Cu-Hf-Ni-Ti-Zr | D06 846 Cu-Hf-Ni-Ti-Zr
+Cu-Ho-Mg,1,D06 789
+Cu-In-Zr,1,D06 126 Ag-Cu-In-Zr
+Cu-La-Mg,3,landolt_previously_screened | D06 245 Al-Cu-La-Mg | D06 248 Al-Cu-La-Mg
+Cu-La-Ni,31,D06 4 Ag-Al-Co-Cu-La-Ni | D06 32 Ag-Al-Co-Cu-La-Ni | D06 39 Ag-Al-Co-Cu-La-Ni | D06 40 Ag-Al-Co-Cu-La-Ni | D06 42 Ag-Al-Co-Cu-La-Ni | D06 43 Ag-Al-Co-Cu-La-Ni | D06 55 Ag-Al-Co-Cu-La-Ni | D06 57 Ag-Al-Co-Cu-La-Ni | D06 78 Ag-Al-Co-Cu-La-Ni | D06 81 Ag-Al-Cu-La-Ni | D06 255 Al-Cu-La-Ni | D06 257 Al-Cu-La-Ni | D06 258 Al-Cu-La-Ni | D06 259 Al-Cu-La-Ni | D06 265 Al-Cu-La-Ni | D06 285 Al-Cu-La-Ni | D06 286 Al-Cu-La-Ni | D06 287 Al-Cu-La-Ni | D06 288 Al-Ce-Co-Cu-La-Ni | D06 289 Al-Ce-Co-Cu-La-Ni | D06 290 Al-Ce-Co-Cu-La-Ni | D06 291 Al-Ce-Co-Cu-La-Ni | D06 292 Al-Ce-Cu-La-Ni | D06 304 Al-Cu-La-Ni | D06 307 Al-Cu-La-Ni | D06 308 Al-Cu-La-Ni | D06 309 Al-Cu-La-Ni | D06 311 Al-Cu-La-Ni | D06 312 Al-Cu-La-Ni | D06 345 Al-Co-Cu-La-Ni | D06 346 Al-Cu-La-Ni
+Cu-La-Sr,1,landolt_previously_screened
+Cu-Mg-Nb,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr
+Cu-Mg-Nd,5,landolt_previously_screened | D06 790 | D06 820 Cu-Mg-Nd-Y | D06 822 Cu-Mg-Nd-Y | D06 823 Cu-Mg-Nd-Y
+Cu-Mg-Ni,18,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 767 Cu-Gd-Mg-Ni | D06 769 Cu-Mg-Ni-Y | D06 775 Cu-Mg-Ni-Y | D06 779 Cu-Gd-Mg-Ni | D06 782 Cu-Mg-Ni-Y | D06 874 Cu-Gd-Mg-Ni | D06 925 Cu-Mg-Ni-Y | D06 926 Cu-Mg-Ni-Y | D06 927 Cu-Mg-Ni-Y
+Cu-Mg-Pd,1,D06 97 Ag-Cu-Gd-Mg-Pd
+Cu-Mg-Pr,1,D06 791
+Cu-Mg-Tb,11,D06 792 | D06 14 Ag-Cu-Mg-Tb | D06 41 Ag-Cu-Mg-Tb | D06 99 Ag-Cu-Mg-Tb | D06 133 Ag-Cu-Mg-Tb | D06 650 Be-Cu-Mg-Tb | D06 780 Cu-Mg-Tb-Zn | D06 781 Cu-Mg-Tb-Zn | D06 793 Cu-Mg-Tb-Y | D06 794 Cu-Mg-Tb-Y | D06 795 Cu-Mg-Tb-Y
+Cu-Mg-Ti,2,D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Cu-Mg-Y,37,excluded | landolt_previously_screened | D06 796 | D06 797 | D06 798 | D06 802 | D06 809 | D06 810 | D06 817 | D06 818 | D06 821 | D06 12 Ag-Cu-Gd-Mg-Y | D06 13 Ag-Cu-Gd-Mg-Y | D06 24 Ag-Cu-Mg-Y | D06 56 Ag-Cu-Mg-Y | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn | D06 125 Ag-Cu-Mg-Y | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 769 Cu-Mg-Ni-Y | D06 775 Cu-Mg-Ni-Y | D06 782 Cu-Mg-Ni-Y | D06 788 Cu-Gd-Mg-Y | D06 793 Cu-Mg-Tb-Y | D06 794 Cu-Mg-Tb-Y | D06 795 Cu-Mg-Tb-Y | D06 820 Cu-Mg-Nd-Y | D06 822 Cu-Mg-Nd-Y | D06 823 Cu-Mg-Nd-Y | D06 925 Cu-Mg-Ni-Y | D06 926 Cu-Mg-Ni-Y | D06 927 Cu-Mg-Ni-Y
+Cu-Mg-Zn,13,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn | D06 710 Ca-Cu-Mg-Zn | D06 712 Ca-Cu-Mg-Zn | D06 714 Ca-Cu-Mg-Zn | D06 715 Ca-Cu-Mg-Zn | D06 716 Ca-Cu-Mg-Zn | D06 722 Ca-Cu-Mg-Zn | D06 780 Cu-Mg-Tb-Zn | D06 781 Cu-Mg-Tb-Zn
+Cu-Mg-Zr,4,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Cu-Mn-Ti,3,D06 887 Cu-Hf-Mn-Ti | D06 893 Cu-Hf-Mn-Ti | D06 895 Cu-Hf-Mn-Ti
+Cu-Nb-Ni,11,D06 226 Al-Cu-Nb-Ni-Zr | D06 244 Al-Cu-Nb-Ni-Zr | D06 642 Be-Cu-Nb-Ni-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 776 Cu-Nb-Ni-Zr | D06 857 Cu-Nb-Ni-Si-Ti | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr
+Cu-Nb-Si,5,D06 857 Cu-Nb-Ni-Si-Ti | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr
+Cu-Nb-Ti,10,landolt_previously_screened | D06 857 Cu-Nb-Ni-Si-Ti | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 904 Cu-Hf-Nb-Ti | D06 906 Cu-Hf-Nb-Ti | D06 909 Cu-Hf-Nb-Ti | D06 910 Cu-Hf-Nb-Ti
+Cu-Nb-Y,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr
+Cu-Nb-Zr,15,landolt_previously_screened | D06 147 Ag-Al-Cu-Nb-Zr | D06 148 Ag-Al-Cu-Nb-Zr | D06 226 Al-Cu-Nb-Ni-Zr | D06 244 Al-Cu-Nb-Ni-Zr | D06 374 Al-Cu-Nb-Zr | D06 642 Be-Cu-Nb-Ni-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 666 Be-Cu-Fe-Nb-Zr | D06 776 Cu-Nb-Ni-Zr | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr
+Cu-Nd-Y,3,D06 820 Cu-Mg-Nd-Y | D06 822 Cu-Mg-Nd-Y | D06 823 Cu-Mg-Nd-Y
+Cu-Nd-Zr,1,D06 408 Al-Cu-Nd-Zr
+Cu-Ni-P,6,landolt_previously_screened | D06 772 Cu-Ni-P-Pt | D06 803 Cu-Ni-P-Pt | D06 812 Cu-Ni-P-Pd | D06 813 Cu-Ni-P-Pd | D06 814 Cu-Ni-P-Pd
+Cu-Ni-Pd,3,D06 812 Cu-Ni-P-Pd | D06 813 Cu-Ni-P-Pd | D06 814 Cu-Ni-P-Pd
+Cu-Ni-Pr,1,D06 356 Al-Cu-Ni-Pr
+Cu-Ni-Pt,2,D06 772 Cu-Ni-P-Pt | D06 803 Cu-Ni-P-Pt
+Cu-Ni-Sc,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Cu-Ni-Si,16,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 446 B-Cu-Ni-Si-Sn-Ti | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 857 Cu-Nb-Ni-Si-Ti | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 864 Cu-Ni-Si-Ti-Zr
+Cu-Ni-Sn,5,D06 446 B-Cu-Ni-Si-Sn-Ti | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 680 Be-Cu-Ni-Sn-Ti | D06 805 Cu-Ni-Sn-Ti | D06 863 Cu-Ni-Si-Sn-Ti-Zr
+Cu-Ni-Ti,71,D06 826 | D06 851 | D06 19 Ag-Cu-Ni-Ti-Zr | D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 227 Al-Cu-Ni-Ti-Zr | D06 229 Al-Cu-Ni-Ti-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 428 Al-Cu-Ni-Ti-Zr | D06 446 B-Cu-Ni-Si-Sn-Ti | D06 641 Be-Cu-Ni-Ti-Zr | D06 643 Be-Cu-Ni-Ti-Zr | D06 644 Be-Cu-Ni-Ti-Zr | D06 645 Be-Cu-Ni-Ti-Zr | D06 646 Be-Cu-Ni-Ti-Zr | D06 647 Be-Cu-Ni-Ti-Zr | D06 648 Be-Cu-Ni-Ti-Zr | D06 649 Be-Cu-Ni-Ti-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr | D06 661 Be-Cu-Ni-Ti-Zr | D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 665 Be-Cu-Ni-Ti-V-Zr | D06 670 Be-Cu-Ni-Ti-Zr | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 680 Be-Cu-Ni-Sn-Ti | D06 681 Be-Cu-Ni-Ti-Zr | D06 805 Cu-Ni-Sn-Ti | D06 831 Cu-Ni-Ti-Zr | D06 832 Cu-Ni-Ti-Zr | D06 833 Cu-Ni-Ti-Zr | D06 834 Cu-Ni-Ti-Zr | D06 836 Cu-Ni-Ti-Zr | D06 837 Cu-Ni-Ti-Zr | D06 838 Cu-Ni-Ti-Zr | D06 840 Cu-Ni-Ti-Zr | D06 841 Cu-Ni-Ti-Zr | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 845 Cu-Hf-Ni-Ti-Zr | D06 846 Cu-Hf-Ni-Ti-Zr | D06 847 Cu-Ni-Ti-Zr | D06 848 Cu-Ni-Ti-Zr | D06 849 Cu-Ni-Ti-Zr | D06 850 Cu-Ni-Ti-Zr | D06 853 Cu-Ni-Ti-Zr | D06 854 Cu-Ni-Ti-Zr | D06 857 Cu-Nb-Ni-Si-Ti | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 862 Cu-Ni-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 864 Cu-Ni-Si-Ti-Zr | D06 865 Cu-Ni-Ti-Zr | D06 866 Cu-Ni-Ti-Zr | D06 867 Cu-Ni-Ti-Zr | D06 868 Cu-Ni-Ti-Zr | D06 877 Cu-Ni-Ti-Zr | D06 903 Cu-Ni-Ti-Zr | D06 905 Cu-Ni-Ti-Zr | D06 907 Cu-Ni-Ti-Zr
+Cu-Ni-V,1,D06 665 Be-Cu-Ni-Ti-V-Zr
+Cu-Ni-Y,16,D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn | D06 260 Al-Cu-Ni-Y-Zr | D06 283 Al-Cu-Ni-Y-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 769 Cu-Mg-Ni-Y | D06 775 Cu-Mg-Ni-Y | D06 782 Cu-Mg-Ni-Y | D06 925 Cu-Mg-Ni-Y | D06 926 Cu-Mg-Ni-Y | D06 927 Cu-Mg-Ni-Y
+Cu-Ni-Zn,5,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn
+Cu-Ni-Zr,86,landolt_previously_screened | D06 19 Ag-Cu-Ni-Ti-Zr | D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 149 Ag-Al-Cu-Ni-Zr | D06 150 Ag-Al-Cu-Ni-Zr | D06 151 Ag-Al-Cu-Ni-Zr | D06 226 Al-Cu-Nb-Ni-Zr | D06 227 Al-Cu-Ni-Ti-Zr | D06 229 Al-Cu-Ni-Ti-Zr | D06 243 Al-Cu-Ni-Zr | D06 244 Al-Cu-Nb-Ni-Zr | D06 246 Al-Cu-Ni-Zr | D06 251 Al-Cu-Ni-Zr | D06 253 Al-Cu-Ni-Zr | D06 260 Al-Cu-Ni-Y-Zr | D06 264 Al-Cu-Ni-Zr | D06 283 Al-Cu-Ni-Y-Zr | D06 305 Al-Cu-Ni-Zr | D06 306 Al-Cu-Ni-Zr | D06 376 Al-Cu-Ni-Zr | D06 394 Al-Cu-Ni-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 416 Al-Cu-Ni-Zr | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 428 Al-Cu-Ni-Ti-Zr | D06 430 Al-Cu-Ni-Zr | D06 641 Be-Cu-Ni-Ti-Zr | D06 642 Be-Cu-Nb-Ni-Zr | D06 643 Be-Cu-Ni-Ti-Zr | D06 644 Be-Cu-Ni-Ti-Zr | D06 645 Be-Cu-Ni-Ti-Zr | D06 646 Be-Cu-Ni-Ti-Zr | D06 647 Be-Cu-Ni-Ti-Zr | D06 648 Be-Cu-Ni-Ti-Zr | D06 649 Be-Cu-Ni-Ti-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr | D06 661 Be-Cu-Ni-Ti-Zr | D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 665 Be-Cu-Ni-Ti-V-Zr | D06 670 Be-Cu-Ni-Ti-Zr | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 681 Be-Cu-Ni-Ti-Zr | D06 776 Cu-Nb-Ni-Zr | D06 831 Cu-Ni-Ti-Zr | D06 832 Cu-Ni-Ti-Zr | D06 833 Cu-Ni-Ti-Zr | D06 834 Cu-Ni-Ti-Zr | D06 836 Cu-Ni-Ti-Zr | D06 837 Cu-Ni-Ti-Zr | D06 838 Cu-Ni-Ti-Zr | D06 840 Cu-Ni-Ti-Zr | D06 841 Cu-Ni-Ti-Zr | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 845 Cu-Hf-Ni-Ti-Zr | D06 846 Cu-Hf-Ni-Ti-Zr | D06 847 Cu-Ni-Ti-Zr | D06 848 Cu-Ni-Ti-Zr | D06 849 Cu-Ni-Ti-Zr | D06 850 Cu-Ni-Ti-Zr | D06 853 Cu-Ni-Ti-Zr | D06 854 Cu-Ni-Ti-Zr | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 862 Cu-Ni-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 864 Cu-Ni-Si-Ti-Zr | D06 865 Cu-Ni-Ti-Zr | D06 866 Cu-Ni-Ti-Zr | D06 867 Cu-Ni-Ti-Zr | D06 868 Cu-Ni-Ti-Zr | D06 877 Cu-Ni-Ti-Zr | D06 903 Cu-Ni-Ti-Zr | D06 905 Cu-Ni-Ti-Zr | D06 907 Cu-Ni-Ti-Zr
+Cu-P-Pd,9,expansion/thresholds | D06 2 Ag-Cu-P-Pd-Si | D06 36 Ag-Cu-P-Pd-Si | D06 54 Ag-Cu-P-Pd-Si | D06 68 Ag-Cu-P-Pd-Si | D06 812 Cu-Ni-P-Pd | D06 813 Cu-Ni-P-Pd | D06 814 Cu-Ni-P-Pd | D06 913 Cu-P-Pd-Si
+Cu-P-Pt,2,D06 772 Cu-Ni-P-Pt | D06 803 Cu-Ni-P-Pt
+Cu-P-Si,5,D06 2 Ag-Cu-P-Pd-Si | D06 36 Ag-Cu-P-Pd-Si | D06 54 Ag-Cu-P-Pd-Si | D06 68 Ag-Cu-P-Pd-Si | D06 913 Cu-P-Pd-Si
+Cu-Pd-Si,17,excluded | landolt_previously_screened | D06 768 | D06 770 | D06 777 | D06 778 | D06 839 | D06 914 | D06 915 | D06 916 | D06 2 Ag-Cu-P-Pd-Si | D06 36 Ag-Cu-P-Pd-Si | D06 54 Ag-Cu-P-Pd-Si | D06 68 Ag-Cu-P-Pd-Si | D06 108 Ag-Au-Cu-Pd-Si | D06 442 Au-Cu-Pd-Si | D06 913 Cu-P-Pd-Si
+Cu-Pd-Ti,6,D06 815 Cu-Pd-Ti-Zr | D06 824 Cu-Pd-Ti-Zr | D06 825 Cu-Pd-Ti-Zr | D06 827 Cu-Pd-Ti-Zr | D06 835 Cu-Pd-Ti-Zr | D06 842 Cu-Pd-Ti-Zr
+Cu-Pd-Zr,10,D06 140 Ag-Al-Cu-Pd-Zr | D06 152 Ag-Al-Cu-Pd-Zr | D06 153 Ag-Al-Cu-Pd-Zr | D06 154 Ag-Al-Cu-Pd-Zr | D06 815 Cu-Pd-Ti-Zr | D06 824 Cu-Pd-Ti-Zr | D06 825 Cu-Pd-Ti-Zr | D06 827 Cu-Pd-Ti-Zr | D06 835 Cu-Pd-Ti-Zr | D06 842 Cu-Pd-Ti-Zr
+Cu-Sc-Si,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Cu-Sc-Ti,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Cu-Si-Sn,3,D06 446 B-Cu-Ni-Si-Sn-Ti | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 871 Cu-Si-Sn-Ti-Zr
+Cu-Si-Ti,22,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 446 B-Cu-Ni-Si-Sn-Ti | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 857 Cu-Nb-Ni-Si-Ti | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 864 Cu-Ni-Si-Ti-Zr | D06 869 Cu-Hf-Si-Ti | D06 871 Cu-Si-Sn-Ti-Zr | D06 872 Cu-Si-Ti-Zr | D06 875 Cu-Hf-Si-Ti | D06 889 Cu-Hf-Si-Ti | D06 896 Cu-Hf-Si-Ti
+Cu-Si-Zr,14,D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 864 Cu-Ni-Si-Ti-Zr | D06 871 Cu-Si-Sn-Ti-Zr | D06 872 Cu-Si-Ti-Zr
+Cu-Sn-Ti,8,D06 446 B-Cu-Ni-Si-Sn-Ti | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 680 Be-Cu-Ni-Sn-Ti | D06 805 Cu-Ni-Sn-Ti | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 871 Cu-Si-Sn-Ti-Zr | D06 873 Cu-Sn-Ti-Zr | D06 912 Cu-Sn-Ti-Zr
+Cu-Sn-Zr,5,D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 871 Cu-Si-Sn-Ti-Zr | D06 873 Cu-Sn-Ti-Zr | D06 912 Cu-Sn-Ti-Zr
+Cu-Tb-Y,3,D06 793 Cu-Mg-Tb-Y | D06 794 Cu-Mg-Tb-Y | D06 795 Cu-Mg-Tb-Y
+Cu-Tb-Zn,2,D06 780 Cu-Mg-Tb-Zn | D06 781 Cu-Mg-Tb-Zn
+Cu-Ti-V,5,D06 665 Be-Cu-Ni-Ti-V-Zr | D06 671 Be-Cu-Ti-V-Zr | D06 888 Cu-Hf-Ti-V | D06 894 Cu-Hf-Ti-V | D06 897 Cu-Hf-Ti-V
+Cu-Ti-Y,12,D06 436 Al-Cu-Ti-Y-Zr | D06 437 Al-Cu-Ti-Y-Zr | D06 439 Al-Cu-Ti-Y-Zr | D06 440 Al-Cu-Ti-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 852 Cu-Hf-Ti-Y | D06 870 Cu-Hf-Ti-Y | D06 876 Cu-Hf-Ti-Y | D06 890 Cu-Hf-Ti-Y | D06 898 Cu-Hf-Ti-Y | D06 911 Cu-Ti-Y-Zr
+Cu-Ti-Zr,114,landolt_previously_screened | D06 855 | D06 878 | D06 879 | D06 880 | D06 881 | D06 882 | D06 883 | D06 884 | D06 899 | D06 920 | D06 921 | D06 922 | D06 19 Ag-Cu-Ni-Ti-Zr | D06 21 Ag-Cu-Ti-Zr | D06 22 Ag-Cu-Ti-Zr | D06 25 Ag-Cu-Ti-Zr | D06 30 Ag-Cu-Ti-Zr | D06 45 Ag-Cu-Ti-Zr | D06 47 Ag-Cu-Ti-Zr | D06 101 Ag-Cu-Ti-Zr | D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 115 Ag-Be-Cu-Ti-Zr | D06 116 Ag-Cu-Ti-Zr | D06 127 Ag-Cu-Ti-Zr | D06 128 Ag-Cu-Ti-Zr | D06 155 Ag-Al-Cu-Ti-Zr | D06 156 Ag-Al-Cu-Ti-Zr | D06 157 Ag-Al-Cu-Ti-Zr | D06 227 Al-Cu-Ni-Ti-Zr | D06 229 Al-Cu-Ni-Ti-Zr | D06 236 Al-Cu-Ti-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 396 Al-Be-Cu-Ti-Zr | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 428 Al-Cu-Ni-Ti-Zr | D06 436 Al-Cu-Ti-Y-Zr | D06 437 Al-Cu-Ti-Y-Zr | D06 439 Al-Cu-Ti-Y-Zr | D06 440 Al-Cu-Ti-Y-Zr | D06 638 Be-Cu-Ti-Zr | D06 639 Be-Cu-Ti-Zr | D06 641 Be-Cu-Ni-Ti-Zr | D06 643 Be-Cu-Ni-Ti-Zr | D06 644 Be-Cu-Ni-Ti-Zr | D06 645 Be-Cu-Ni-Ti-Zr | D06 646 Be-Cu-Ni-Ti-Zr | D06 647 Be-Cu-Ni-Ti-Zr | D06 648 Be-Cu-Ni-Ti-Zr | D06 649 Be-Cu-Ni-Ti-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr | D06 661 Be-Cu-Ni-Ti-Zr | D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 665 Be-Cu-Ni-Ti-V-Zr | D06 667 Be-Cu-Ti-Zr | D06 668 Be-Cr-Cu-Ti-Zr | D06 669 Be-Cu-Fe-Ti-Zr | D06 670 Be-Cu-Ni-Ti-Zr | D06 671 Be-Cu-Ti-V-Zr | D06 672 Be-Cu-Ti-Zr | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 681 Be-Cu-Ni-Ti-Zr | D06 815 Cu-Pd-Ti-Zr | D06 824 Cu-Pd-Ti-Zr | D06 825 Cu-Pd-Ti-Zr | D06 827 Cu-Pd-Ti-Zr | D06 831 Cu-Ni-Ti-Zr | D06 832 Cu-Ni-Ti-Zr | D06 833 Cu-Ni-Ti-Zr | D06 834 Cu-Ni-Ti-Zr | D06 835 Cu-Pd-Ti-Zr | D06 836 Cu-Ni-Ti-Zr | D06 837 Cu-Ni-Ti-Zr | D06 838 Cu-Ni-Ti-Zr | D06 840 Cu-Ni-Ti-Zr | D06 841 Cu-Ni-Ti-Zr | D06 842 Cu-Pd-Ti-Zr | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 845 Cu-Hf-Ni-Ti-Zr | D06 846 Cu-Hf-Ni-Ti-Zr | D06 847 Cu-Ni-Ti-Zr | D06 848 Cu-Ni-Ti-Zr | D06 849 Cu-Ni-Ti-Zr | D06 850 Cu-Ni-Ti-Zr | D06 853 Cu-Ni-Ti-Zr | D06 854 Cu-Ni-Ti-Zr | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 862 Cu-Ni-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 864 Cu-Ni-Si-Ti-Zr | D06 865 Cu-Ni-Ti-Zr | D06 866 Cu-Ni-Ti-Zr | D06 867 Cu-Ni-Ti-Zr | D06 868 Cu-Ni-Ti-Zr | D06 871 Cu-Si-Sn-Ti-Zr | D06 872 Cu-Si-Ti-Zr | D06 873 Cu-Sn-Ti-Zr | D06 877 Cu-Ni-Ti-Zr | D06 903 Cu-Ni-Ti-Zr | D06 905 Cu-Ni-Ti-Zr | D06 907 Cu-Ni-Ti-Zr | D06 911 Cu-Ti-Y-Zr | D06 912 Cu-Sn-Ti-Zr
+Cu-V-Zr,3,D06 377 Al-Cu-V-Zr | D06 665 Be-Cu-Ni-Ti-V-Zr | D06 671 Be-Cu-Ti-V-Zr
+Cu-Y-Zn,4,D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn
+Cu-Y-Zr,16,D06 250 Al-Cu-Y-Zr | D06 260 Al-Cu-Ni-Y-Zr | D06 283 Al-Cu-Ni-Y-Zr | D06 410 Al-Cu-Y-Zr | D06 411 Al-Cu-Y-Zr | D06 412 Al-Cu-Y-Zr | D06 434 Al-Cu-Y-Zr | D06 436 Al-Cu-Ti-Y-Zr | D06 437 Al-Cu-Ti-Y-Zr | D06 439 Al-Cu-Ti-Y-Zr | D06 440 Al-Cu-Ti-Y-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 911 Cu-Ti-Y-Zr
+Dy-Fe-Mo,8,D06 559 B-Dy-Fe-Mo | D06 560 B-Co-Dy-Fe-Mo | D06 561 B-Co-Dy-Fe-Mo | D06 562 B-Co-Dy-Fe-Mo | D06 563 B-Co-Dy-Fe-Mo | D06 564 B-Dy-Fe-Mo | D06 565 B-Dy-Fe-Mo | D06 568 B-Dy-Fe-Mo
+Er-Fe-Mn,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+Er-Fe-Mo,4,D06 619 B-C-Cr-Er-Fe-Mn-Mo | D06 626 B-C-Cr-Er-Fe-Mo | D06 633 B-C-Cr-Er-Fe-Mo | D06 634 B-C-Er-Fe-Mo
+Er-Fe-Nb,1,D06 569 B-Er-Fe-Nb
+Er-Mn-Mo,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+Fe-Ga-Mo,2,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si
+Fe-Ga-P,3,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 612 B-C-Fe-Ga-P-Si
+Fe-Ga-Si,3,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 612 B-C-Fe-Ga-P-Si
+Fe-Gd-Nb,2,D06 473 B-Co-Fe-Gd-Nb-Si | D06 570 B-Fe-Gd-Nb
+Fe-Gd-Si,1,D06 473 B-Co-Fe-Gd-Nb-Si
+Fe-Hf-Nb,1,D06 521 B-Fe-Hf-Nb
+Fe-Hf-Si,5,D06 461 B-Fe-Hf-Si | D06 462 B-Fe-Hf-Si | D06 463 B-Fe-Hf-Si | D06 465 B-Fe-Hf-Si | D06 466 B-Fe-Hf-Si
+Fe-Ho-Nb,1,D06 571 B-Fe-Ho-Nb
+Fe-Mg-Nb,1,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr
+Fe-Mg-Ni,1,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr
+Fe-Mg-Y,1,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr
+Fe-Mg-Zr,1,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr
+Fe-Mn-Mo,1,D06 619 B-C-Cr-Er-Fe-Mn-Mo
+Fe-Mn-Pr,1,D06 239 Al-Fe-Mn-Pr
+Fe-Mn-Y,1,D06 467 B-Fe-Mn-Y
+Fe-Mo-Nb,4,D06 476 B-Co-Fe-Mo-Nb-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P
+Fe-Mo-Ni,1,D06 514 B-C-Cr-Fe-Mo-Ni-P
+Fe-Mo-P,17,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P | D06 514 B-C-Cr-Fe-Mo-Ni-P | D06 515 B-C-Fe-Mo-P | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si
+Fe-Mo-Si,14,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si
+Fe-Mo-Ti,1,D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Fe-Mo-Y,13,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 543 B-Fe-Mo-Y | D06 546 B-Fe-Mo-Y | D06 549 B-Fe-Mo-Y | D06 552 B-Fe-Mo-Y | D06 555 B-Fe-Mo-Y | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y | D06 628 B-C-Cr-Fe-Mo-Y
+Fe-Mo-Zr,4,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Fe-Nb-Ni,6,D06 490 B-Fe-Nb-Ni-Si | D06 491 B-Fe-Nb-Ni-Si | D06 492 B-Fe-Nb-Ni-Si | D06 497 B-Fe-Nb-Ni-Si | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 928 Fe-Nb-Ni-Zr
+Fe-Nb-P,3,D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P
+Fe-Nb-Si,38,D06 452 B-Fe-Nb-Si | D06 453 B-Fe-Nb-Si | D06 455 B-Fe-Nb-Si | D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 473 B-Co-Fe-Gd-Nb-Si | D06 474 B-Co-Fe-Nb-Si-Y | D06 475 B-Co-Cr-Fe-Nb-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 477 B-Co-Fe-Nb-Si-Y | D06 478 B-Co-Fe-Nb-Si-Zr | D06 479 B-Co-Cr-Fe-Nb-Si | D06 480 B-Fe-Nb-Si-Tb | D06 481 B-Co-Fe-Nb-Si | D06 482 B-Co-Fe-Nb-Si | D06 483 B-Co-Fe-Nb-Si | D06 484 B-Co-Fe-Nb-Si | D06 485 B-Co-Fe-Nb-Si | D06 486 B-Co-Fe-Nb-Si | D06 487 B-Co-Fe-Nb-Si | D06 488 B-Co-Fe-Nb-Si | D06 489 B-Co-Fe-Nb-Si | D06 490 B-Fe-Nb-Ni-Si | D06 491 B-Fe-Nb-Ni-Si | D06 492 B-Fe-Nb-Ni-Si | D06 493 B-Fe-Nb-Si-Tb | D06 494 B-Fe-Nb-Si-Tb | D06 495 B-Fe-Nb-Si-Tb | D06 496 B-Fe-Nb-Si-Y | D06 497 B-Fe-Nb-Ni-Si | D06 498 B-Fe-Nb-Si-Tb | D06 499 B-Fe-Nb-Si | D06 501 B-Fe-Nb-Si-Y | D06 502 B-Fe-Nb-Si-Y | D06 503 B-Fe-Nb-Si-Y | D06 513 B-Fe-Nb-Si | D06 520 B-Fe-Nb-Si
+Fe-Nb-Tb,6,D06 480 B-Fe-Nb-Si-Tb | D06 493 B-Fe-Nb-Si-Tb | D06 494 B-Fe-Nb-Si-Tb | D06 495 B-Fe-Nb-Si-Tb | D06 498 B-Fe-Nb-Si-Tb | D06 572 B-Fe-Nb-Tb
+Fe-Nb-Ti,1,excluded
+Fe-Nb-Tm,1,D06 573 B-Fe-Nb-Tm
+Fe-Nb-Y,8,D06 468 B-Fe-Nb-Y | D06 474 B-Co-Fe-Nb-Si-Y | D06 477 B-Co-Fe-Nb-Si-Y | D06 496 B-Fe-Nb-Si-Y | D06 501 B-Fe-Nb-Si-Y | D06 502 B-Fe-Nb-Si-Y | D06 503 B-Fe-Nb-Si-Y | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr
+Fe-Nb-Zr,4,D06 478 B-Co-Fe-Nb-Si-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 666 Be-Cu-Fe-Nb-Zr | D06 928 Fe-Nb-Ni-Zr
+Fe-Ni-P,2,landolt_previously_screened | D06 514 B-C-Cr-Fe-Mo-Ni-P
+Fe-Ni-Si,4,D06 490 B-Fe-Nb-Ni-Si | D06 491 B-Fe-Nb-Ni-Si | D06 492 B-Fe-Nb-Ni-Si | D06 497 B-Fe-Nb-Ni-Si
+Fe-Ni-Ti,1,D06 664 Be-Cu-Fe-Ni-Ti-Zr
+Fe-Ni-Y,5,D06 544 B-Fe-Ni-Y | D06 547 B-Fe-Ni-Y | D06 550 B-Fe-Ni-Y | D06 553 B-Fe-Ni-Y | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr
+Fe-Ni-Zr,4,landolt_previously_screened | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 928 Fe-Nb-Ni-Zr
+Fe-P-Si,18,landolt_previously_screened | D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 448 B-Fe-P-Si | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si | D06 603 B-C-Fe-P-Si | D06 612 B-C-Fe-Ga-P-Si | D06 682 C-Fe-P-Si-Tm | D06 683 C-Fe-P-Si-Tm
+Fe-P-Tm,2,D06 682 C-Fe-P-Si-Tm | D06 683 C-Fe-P-Si-Tm
+Fe-Si-Tb,5,D06 480 B-Fe-Nb-Si-Tb | D06 493 B-Fe-Nb-Si-Tb | D06 494 B-Fe-Nb-Si-Tb | D06 495 B-Fe-Nb-Si-Tb | D06 498 B-Fe-Nb-Si-Tb
+Fe-Si-Ti,1,D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Fe-Si-Tm,2,D06 682 C-Fe-P-Si-Tm | D06 683 C-Fe-P-Si-Tm
+Fe-Si-Y,6,D06 474 B-Co-Fe-Nb-Si-Y | D06 477 B-Co-Fe-Nb-Si-Y | D06 496 B-Fe-Nb-Si-Y | D06 501 B-Fe-Nb-Si-Y | D06 502 B-Fe-Nb-Si-Y | D06 503 B-Fe-Nb-Si-Y
+Fe-Si-Zr,9,D06 450 B-Fe-Si-Zr | D06 451 B-Fe-Si-Zr | D06 454 B-Fe-Si-Zr | D06 456 B-Fe-Si-Zr | D06 459 B-Fe-Si-Zr | D06 460 B-Fe-Si-Zr | D06 464 B-Fe-Si-Zr | D06 478 B-Co-Fe-Nb-Si-Zr | D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Fe-Ti-Zr,3,D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 669 Be-Cu-Fe-Ti-Zr
+Fe-W-Y,1,D06 557 B-Fe-W-Y
+Fe-Y-Zr,4,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr
+Ga-Mo-P,2,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si
+Ga-Mo-Si,2,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si
+Ga-P-Si,3,D06 596 B-C-Fe-Ga-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 612 B-C-Fe-Ga-P-Si
+Gd-La-Ni,1,D06 369 Al-Co-Gd-La-Ni
+Gd-Mg-Nd,1,D06 931 Gd-Mg-Nd-Ni
+Gd-Mg-Ni,15,D06 930 | D06 3 Ag-Gd-Mg-Ni | D06 38 Ag-Gd-Mg-Ni | D06 70 Ag-Gd-Mg-Ni | D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 107 Ag-Gd-Mg-Ni | D06 117 Ag-Gd-Mg-Ni | D06 131 Ag-Gd-Mg-Ni | D06 767 Cu-Gd-Mg-Ni | D06 779 Cu-Gd-Mg-Ni | D06 874 Cu-Gd-Mg-Ni | D06 931 Gd-Mg-Nd-Ni
+Gd-Mg-Pd,1,D06 97 Ag-Cu-Gd-Mg-Pd
+Gd-Mg-Y,6,D06 12 Ag-Cu-Gd-Mg-Y | D06 13 Ag-Cu-Gd-Mg-Y | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 788 Cu-Gd-Mg-Y
+Gd-Mg-Zn,4,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn
+Gd-Nb-Si,1,D06 473 B-Co-Fe-Gd-Nb-Si
+Gd-Nd-Ni,1,D06 931 Gd-Mg-Nd-Ni
+Gd-Ni-Y,3,D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn
+Gd-Ni-Zn,4,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn
+Gd-Y-Zn,3,D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn
+Ge-Nb-Si,1,landolt_previously_screened
+Hf-Mn-Ti,3,D06 887 Cu-Hf-Mn-Ti | D06 893 Cu-Hf-Mn-Ti | D06 895 Cu-Hf-Mn-Ti
+Hf-Nb-Si,1,landolt_previously_screened
+Hf-Nb-Ti,4,D06 904 Cu-Hf-Nb-Ti | D06 906 Cu-Hf-Nb-Ti | D06 909 Cu-Hf-Nb-Ti | D06 910 Cu-Hf-Nb-Ti
+Hf-Ni-Si,3,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr
+Hf-Ni-Ti,5,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 845 Cu-Hf-Ni-Ti-Zr | D06 846 Cu-Hf-Ni-Ti-Zr
+Hf-Ni-Zr,4,D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 845 Cu-Hf-Ni-Ti-Zr | D06 846 Cu-Hf-Ni-Ti-Zr
+Hf-Si-Ti,7,D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 869 Cu-Hf-Si-Ti | D06 875 Cu-Hf-Si-Ti | D06 889 Cu-Hf-Si-Ti | D06 896 Cu-Hf-Si-Ti
+Hf-Si-V,1,landolt_previously_screened
+Hf-Si-Zr,2,D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr
+Hf-Ti-V,3,D06 888 Cu-Hf-Ti-V | D06 894 Cu-Hf-Ti-V | D06 897 Cu-Hf-Ti-V
+Hf-Ti-Y,5,D06 852 Cu-Hf-Ti-Y | D06 870 Cu-Hf-Ti-Y | D06 876 Cu-Hf-Ti-Y | D06 890 Cu-Hf-Ti-Y | D06 898 Cu-Hf-Ti-Y
+Hf-Ti-Zr,4,D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 845 Cu-Hf-Ni-Ti-Zr | D06 846 Cu-Hf-Ni-Ti-Zr
+La-Mg-Ni,1,D06 445 B-La-Mg-Ni
+La-Mg-Zn,1,landolt_previously_screened
+La-Ni-Y,1,D06 382 Al-La-Ni-Y
+Mg-Mn-Y,1,landolt_previously_screened
+Mg-Nb-Ni,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr
+Mg-Nb-Y,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr
+Mg-Nb-Zr,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr
+Mg-Nd-Ni,7,excluded | landolt_previously_screened | D06 952 | D06 954 | D06 955 | D06 956 | D06 931 Gd-Mg-Nd-Ni
+Mg-Nd-Y,3,D06 820 Cu-Mg-Nd-Y | D06 822 Cu-Mg-Nd-Y | D06 823 Cu-Mg-Nd-Y
+Mg-Ni-Pr,3,D06 950 | D06 951 | D06 953
+Mg-Ni-Ti,2,D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Mg-Ni-Y,15,landolt_previously_screened | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 769 Cu-Mg-Ni-Y | D06 775 Cu-Mg-Ni-Y | D06 782 Cu-Mg-Ni-Y | D06 925 Cu-Mg-Ni-Y | D06 926 Cu-Mg-Ni-Y | D06 927 Cu-Mg-Ni-Y
+Mg-Ni-Zn,5,D06 102 Ag-Cu-Gd-Mg-Ni-Zn | D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn
+Mg-Ni-Zr,4,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Mg-Tb-Y,3,D06 793 Cu-Mg-Tb-Y | D06 794 Cu-Mg-Tb-Y | D06 795 Cu-Mg-Tb-Y
+Mg-Tb-Zn,2,D06 780 Cu-Mg-Tb-Zn | D06 781 Cu-Mg-Tb-Zn
+Mg-Ti-Y,2,D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Mg-Ti-Zr,2,D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Mg-Y-Zn,4,D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn
+Mg-Y-Zr,4,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Mn-Ni-Zr,1,landolt_previously_screened
+Mo-Nb-P,3,D06 504 B-C-Fe-Mo-Nb-P | D06 505 B-C-Fe-Mo-Nb-P | D06 506 B-C-Fe-Mo-Nb-P
+Mo-Nb-Si,1,D06 476 B-Co-Fe-Mo-Nb-Si
+Mo-Ni-P,1,D06 514 B-C-Cr-Fe-Mo-Ni-P
+Mo-P-Si,12,D06 315 Al-B-C-Cr-Fe-Mo-P-Si | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 595 B-C-Fe-Mo-P-Si | D06 596 B-C-Fe-Ga-Mo-P-Si | D06 597 B-C-Fe-Mo-P-Si | D06 598 B-C-Fe-Ga-Mo-P-Si | D06 599 B-C-Fe-Mo-P-Si | D06 600 B-C-Fe-Mo-P-Si | D06 601 B-C-Fe-Mo-P-Si | D06 602 B-C-Fe-Mo-P-Si
+Mo-Si-Ti,1,D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Mo-Si-Zr,1,D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Mo-Ti-Zr,1,D06 576 B-Co-Fe-Mo-Si-Ti-Zr
+Mo-Y-Zr,3,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr
+Nb-Ni-P,7,excluded | D06 447 B-Cr-Nb-Ni-P | D06 588 B-Cr-Nb-Ni-P | D06 605 B-Cr-Nb-Ni-P | D06 617 B-Cr-Nb-Ni-P | D06 635 B-Cr-Nb-Ni-P | D06 766 Cr-Nb-Ni-P
+Nb-Ni-Pd,5,D06 957 Nb-Ni-Pd-Zr | D06 958 Nb-Ni-Pd-Zr | D06 959 Nb-Ni-Pd-Zr | D06 960 Nb-Ni-Pd-Zr | D06 962 Nb-Ni-Pd-Zr
+Nb-Ni-Si,10,D06 490 B-Fe-Nb-Ni-Si | D06 491 B-Fe-Nb-Ni-Si | D06 492 B-Fe-Nb-Ni-Si | D06 497 B-Fe-Nb-Ni-Si | D06 500 B-Nb-Ni-Si | D06 857 Cu-Nb-Ni-Si-Ti | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr
+Nb-Ni-Sn,11,D06 976 | D06 979 | D06 980 | D06 981 | D06 983 | D06 984 | D06 511 B-Nb-Ni-Sn | D06 760 Co-Nb-Ni-Sn | D06 763 Co-Nb-Ni-Sn | D06 765 Co-Nb-Ni-Sn | D06 967 Nb-Ni-Sn-Zr
+Nb-Ni-Ta,3,expansion/thresholds | D06 965 | D06 380 Al-Nb-Ni-Ta-Zr
+Nb-Ni-Ti,9,D06 387 Al-Nb-Ni-Ti-Zr | D06 388 Al-Nb-Ni-Ti-Zr | D06 393 Al-Nb-Ni-Ti-Zr | D06 857 Cu-Nb-Ni-Si-Ti | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 968 Nb-Ni-Ti-Zr
+Nb-Ni-Y,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr
+Nb-Ni-Zr,45,D06 961 | D06 963 | D06 964 | D06 966 | D06 969 | D06 970 | D06 971 | D06 972 | D06 973 | D06 974 | D06 975 | D06 977 | D06 978 | D06 982 | D06 226 Al-Cu-Nb-Ni-Zr | D06 244 Al-Cu-Nb-Ni-Zr | D06 380 Al-Nb-Ni-Ta-Zr | D06 381 Al-Nb-Ni-Zr | D06 387 Al-Nb-Ni-Ti-Zr | D06 388 Al-Nb-Ni-Ti-Zr | D06 389 Al-Nb-Ni-Zr | D06 390 Al-Nb-Ni-Zr | D06 391 Al-Nb-Ni-Zr | D06 392 Al-Nb-Ni-Zr | D06 393 Al-Nb-Ni-Ti-Zr | D06 642 Be-Cu-Nb-Ni-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 759 Co-Nb-Ni-Zr | D06 761 Co-Nb-Ni-Zr | D06 762 Co-Nb-Ni-Zr | D06 764 Co-Nb-Ni-Zr | D06 776 Cu-Nb-Ni-Zr | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 928 Fe-Nb-Ni-Zr | D06 957 Nb-Ni-Pd-Zr | D06 958 Nb-Ni-Pd-Zr | D06 959 Nb-Ni-Pd-Zr | D06 960 Nb-Ni-Pd-Zr | D06 962 Nb-Ni-Pd-Zr | D06 967 Nb-Ni-Sn-Zr | D06 968 Nb-Ni-Ti-Zr
+Nb-Pd-Zr,5,D06 957 Nb-Ni-Pd-Zr | D06 958 Nb-Ni-Pd-Zr | D06 959 Nb-Ni-Pd-Zr | D06 960 Nb-Ni-Pd-Zr | D06 962 Nb-Ni-Pd-Zr
+Nb-Si-Tb,5,D06 480 B-Fe-Nb-Si-Tb | D06 493 B-Fe-Nb-Si-Tb | D06 494 B-Fe-Nb-Si-Tb | D06 495 B-Fe-Nb-Si-Tb | D06 498 B-Fe-Nb-Si-Tb
+Nb-Si-Ti,5,D06 857 Cu-Nb-Ni-Si-Ti | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr
+Nb-Si-Y,6,D06 474 B-Co-Fe-Nb-Si-Y | D06 477 B-Co-Fe-Nb-Si-Y | D06 496 B-Fe-Nb-Si-Y | D06 501 B-Fe-Nb-Si-Y | D06 502 B-Fe-Nb-Si-Y | D06 503 B-Fe-Nb-Si-Y
+Nb-Si-Zr,6,landolt_previously_screened | D06 478 B-Co-Fe-Nb-Si-Zr | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr
+Nb-Sn-Zr,1,D06 967 Nb-Ni-Sn-Zr
+Nb-Ta-Zr,1,D06 380 Al-Nb-Ni-Ta-Zr
+Nb-Ti-Zr,8,D06 387 Al-Nb-Ni-Ti-Zr | D06 388 Al-Nb-Ni-Ti-Zr | D06 393 Al-Nb-Ni-Ti-Zr | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 968 Nb-Ni-Ti-Zr
+Nb-Y-Zr,2,D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr
+Ni-P-Pd,8,landolt_previously_screened | expansion/thresholds | D06 986 | D06 991 | D06 996 | D06 812 Cu-Ni-P-Pd | D06 813 Cu-Ni-P-Pd | D06 814 Cu-Ni-P-Pd
+Ni-P-Pt,3,landolt_previously_screened | D06 772 Cu-Ni-P-Pt | D06 803 Cu-Ni-P-Pt
+Ni-Pd-S,4,D06 988 | D06 989 | D06 990 | D06 992
+Ni-Pd-Si,1,landolt_previously_screened
+Ni-Pd-Zr,5,D06 957 Nb-Ni-Pd-Zr | D06 958 Nb-Ni-Pd-Zr | D06 959 Nb-Ni-Pd-Zr | D06 960 Nb-Ni-Pd-Zr | D06 962 Nb-Ni-Pd-Zr
+Ni-Sc-Si,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Ni-Sc-Ti,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Ni-Sc-Y,1,D06 333 Al-Co-Ni-Sc-Y
+Ni-Si-Sn,3,D06 446 B-Cu-Ni-Si-Sn-Ti | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 993 Ni-Si-Sn-Ti-Zr
+Ni-Si-Ti,19,landolt_previously_screened | D06 400 Al-B-Cu-Hf-Ni-Si-Ti | D06 401 Al-B-Cu-Ni-Sc-Si-Ti | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 446 B-Cu-Ni-Si-Sn-Ti | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 857 Cu-Nb-Ni-Si-Ti | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 864 Cu-Ni-Si-Ti-Zr | D06 993 Ni-Si-Sn-Ti-Zr | D06 994 Ni-Si-Ti-Zr
+Ni-Si-Zr,14,D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 864 Cu-Ni-Si-Ti-Zr | D06 993 Ni-Si-Sn-Ti-Zr | D06 994 Ni-Si-Ti-Zr
+Ni-Sn-Ta,1,expansion/thresholds
+Ni-Sn-Ti,7,D06 446 B-Cu-Ni-Si-Sn-Ti | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 680 Be-Cu-Ni-Sn-Ti | D06 805 Cu-Ni-Sn-Ti | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 993 Ni-Si-Sn-Ti-Zr | D06 995 Ni-Sn-Ti-Zr
+Ni-Sn-Zr,5,D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 967 Nb-Ni-Sn-Zr | D06 993 Ni-Si-Sn-Ti-Zr | D06 995 Ni-Sn-Ti-Zr
+Ni-Ta-Zr,1,D06 380 Al-Nb-Ni-Ta-Zr
+Ni-Ti-V,1,D06 665 Be-Cu-Ni-Ti-V-Zr
+Ni-Ti-Y,2,D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+Ni-Ti-Zr,73,landolt_previously_screened | D06 19 Ag-Cu-Ni-Ti-Zr | D06 114 Ag-Be-Cu-Ni-Ti-Zr | D06 227 Al-Cu-Ni-Ti-Zr | D06 229 Al-Cu-Ni-Ti-Zr | D06 242 Al-Ni-Ti-Zr | D06 387 Al-Nb-Ni-Ti-Zr | D06 388 Al-Nb-Ni-Ti-Zr | D06 393 Al-Nb-Ni-Ti-Zr | D06 395 Al-Be-Cu-Ni-Ti-Zr | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 428 Al-Cu-Ni-Ti-Zr | D06 641 Be-Cu-Ni-Ti-Zr | D06 643 Be-Cu-Ni-Ti-Zr | D06 644 Be-Cu-Ni-Ti-Zr | D06 645 Be-Cu-Ni-Ti-Zr | D06 646 Be-Cu-Ni-Ti-Zr | D06 647 Be-Cu-Ni-Ti-Zr | D06 648 Be-Cu-Ni-Ti-Zr | D06 649 Be-Cu-Ni-Ti-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 657 Be-Ni-Ti-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 659 Be-C-Cu-Ni-Ti-Zr | D06 660 Be-C-Cu-Ni-Ti-Zr | D06 661 Be-Cu-Ni-Ti-Zr | D06 663 Be-Cr-Cu-Ni-Ti-Zr | D06 664 Be-Cu-Fe-Ni-Ti-Zr | D06 665 Be-Cu-Ni-Ti-V-Zr | D06 670 Be-Cu-Ni-Ti-Zr | D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 681 Be-Cu-Ni-Ti-Zr | D06 831 Cu-Ni-Ti-Zr | D06 832 Cu-Ni-Ti-Zr | D06 833 Cu-Ni-Ti-Zr | D06 834 Cu-Ni-Ti-Zr | D06 836 Cu-Ni-Ti-Zr | D06 837 Cu-Ni-Ti-Zr | D06 838 Cu-Ni-Ti-Zr | D06 840 Cu-Ni-Ti-Zr | D06 841 Cu-Ni-Ti-Zr | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 845 Cu-Hf-Ni-Ti-Zr | D06 846 Cu-Hf-Ni-Ti-Zr | D06 847 Cu-Ni-Ti-Zr | D06 848 Cu-Ni-Ti-Zr | D06 849 Cu-Ni-Ti-Zr | D06 850 Cu-Ni-Ti-Zr | D06 853 Cu-Ni-Ti-Zr | D06 854 Cu-Ni-Ti-Zr | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 862 Cu-Ni-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 864 Cu-Ni-Si-Ti-Zr | D06 865 Cu-Ni-Ti-Zr | D06 866 Cu-Ni-Ti-Zr | D06 867 Cu-Ni-Ti-Zr | D06 868 Cu-Ni-Ti-Zr | D06 877 Cu-Ni-Ti-Zr | D06 903 Cu-Ni-Ti-Zr | D06 905 Cu-Ni-Ti-Zr | D06 907 Cu-Ni-Ti-Zr | D06 968 Nb-Ni-Ti-Zr | D06 993 Ni-Si-Sn-Ti-Zr | D06 994 Ni-Si-Ti-Zr | D06 995 Ni-Sn-Ti-Zr
+Ni-V-Zr,2,landolt_previously_screened | D06 665 Be-Cu-Ni-Ti-V-Zr
+Ni-Y-Zn,4,D06 103 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 104 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 105 Ag-Cu-Gd-Mg-Ni-Y-Zn | D06 106 Ag-Cu-Mg-Ni-Y-Zn
+Ni-Y-Zr,6,D06 260 Al-Cu-Ni-Y-Zr | D06 283 Al-Cu-Ni-Y-Zr | D06 652 Be-Cu-Fe-Mg-Nb-Ni-Y-Zr | D06 653 Be-Cu-Mg-Nb-Ni-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr
+P-Pd-Si,5,D06 2 Ag-Cu-P-Pd-Si | D06 36 Ag-Cu-P-Pd-Si | D06 54 Ag-Cu-P-Pd-Si | D06 68 Ag-Cu-P-Pd-Si | D06 913 Cu-P-Pd-Si
+P-Si-Tm,2,D06 682 C-Fe-P-Si-Tm | D06 683 C-Fe-P-Si-Tm
+Pd-Ti-Zr,6,D06 815 Cu-Pd-Ti-Zr | D06 824 Cu-Pd-Ti-Zr | D06 825 Cu-Pd-Ti-Zr | D06 827 Cu-Pd-Ti-Zr | D06 835 Cu-Pd-Ti-Zr | D06 842 Cu-Pd-Ti-Zr
+Sc-Si-Ti,1,D06 401 Al-B-Cu-Ni-Sc-Si-Ti
+Si-Sn-Ti,4,D06 446 B-Cu-Ni-Si-Sn-Ti | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 871 Cu-Si-Sn-Ti-Zr | D06 993 Ni-Si-Sn-Ti-Zr
+Si-Sn-Zr,3,D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 871 Cu-Si-Sn-Ti-Zr | D06 993 Ni-Si-Sn-Ti-Zr
+Si-Ti-V,1,landolt_previously_screened
+Si-Ti-Zr,18,landolt_previously_screened | D06 424 Al-Cu-Ni-Si-Ti-Zr | D06 425 Al-Cu-Ni-Si-Ti-Zr | D06 426 Al-Cu-Ni-Si-Ti-Zr | D06 427 Al-Cu-Ni-Si-Ti-Zr | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 843 Cu-Hf-Ni-Si-Ti-Zr | D06 844 Cu-Hf-Ni-Si-Ti-Zr | D06 858 Cu-Nb-Ni-Si-Ti-Zr | D06 859 Cu-Nb-Ni-Si-Ti-Zr | D06 860 Cu-Nb-Ni-Si-Ti-Zr | D06 861 Cu-Nb-Ni-Si-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 864 Cu-Ni-Si-Ti-Zr | D06 871 Cu-Si-Sn-Ti-Zr | D06 872 Cu-Si-Ti-Zr | D06 993 Ni-Si-Sn-Ti-Zr | D06 994 Ni-Si-Ti-Zr
+Sn-Ti-Zr,7,D06 679 Be-Cu-Ni-Sn-Ti-Zr | D06 863 Cu-Ni-Si-Sn-Ti-Zr | D06 871 Cu-Si-Sn-Ti-Zr | D06 873 Cu-Sn-Ti-Zr | D06 912 Cu-Sn-Ti-Zr | D06 993 Ni-Si-Sn-Ti-Zr | D06 995 Ni-Sn-Ti-Zr
+Ti-V-Zr,2,D06 665 Be-Cu-Ni-Ti-V-Zr | D06 671 Be-Cu-Ti-V-Zr
+Ti-Y-Zr,7,D06 436 Al-Cu-Ti-Y-Zr | D06 437 Al-Cu-Ti-Y-Zr | D06 439 Al-Cu-Ti-Y-Zr | D06 440 Al-Cu-Ti-Y-Zr | D06 655 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 658 Be-Cu-Mg-Ni-Ti-Y-Zr | D06 911 Cu-Ti-Y-Zr

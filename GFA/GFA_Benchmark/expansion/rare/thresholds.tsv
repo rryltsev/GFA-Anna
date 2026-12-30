@@ -1,0 +1,6 @@
+source	file	doi	page	location	method	formula	Dmm	Tg	Tx	Tl	temperature_unit
+Uporov23	2023 Uporov GFA in Gd–Co–Al system.pdf	10.1016/j.ssc.2023.115158	3-4	F2+T1.1	suction_Cu_XRD_threshold	Gd56Co19Al25	<3	605	650	1042	K
+Uporov23	2023 Uporov GFA in Gd–Co–Al system.pdf	10.1016/j.ssc.2023.115158	3-4	F2+T1.2	suction_Cu_XRD_threshold	Gd55Co18Al27	>=3	602	668	1057	K
+Uporov23	2023 Uporov GFA in Gd–Co–Al system.pdf	10.1016/j.ssc.2023.115158	3-4	F2+T1.3	suction_Cu_XRD_threshold	Gd54Co17.5Al28.5	>=3	606	679	1126	K
+Uporov23	2023 Uporov GFA in Gd–Co–Al system.pdf	10.1016/j.ssc.2023.115158	3-4	F2+T1.4	suction_Cu_XRD_threshold	Gd53Co17Al30	>=3	615	679	1152	K
+Uporov23	2023 Uporov GFA in Gd–Co–Al system.pdf	10.1016/j.ssc.2023.115158	3-4	F2+T1.5	suction_Cu_XRD_threshold	Gd51Co16Al33	<3	629	675	1242	K

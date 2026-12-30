@@ -1,0 +1,42 @@
+{
+ "closed_utc": "2026-12-28T06:48:55.139424+00:00",
+ "search_systems": 67,
+ "source_row_count": 29407,
+ "registered_sha256": {
+  "data/bulk.csv": "3c22467c9e0571010ddc4c4e5d3b9d498ae35a28e4ae29da8bf0c8c06a383ca8",
+  "inputs/bulk_primary.tsv": "a37346bf6c78310e4a0ea563f7a414fea00493b8d32c59f0aa4a0d1b6bba4181",
+  "data/bulk_search.jsonl": "8d6e6106621a3c9c8dfafacdf4607929b115a636ead8157fdc71d1f23fac4bc1",
+  "gfa_bench/bulk.py": "38a167fca0e9f1806a7b1de0791e13545f25d43f7509894d26dcb05cfeeb4cfb",
+  "registration.json": "ccd0fdf4f5646fb1e5599e931399371e8e2566339af51013ef76924e22085289"
+ },
+ "primary_series": {
+  "Jiao12|injection_Cu|10.1016/j.jnoncrysol.2011.10.033|Ca-Cu-Mg": [
+   "T1.1",
+   "T1.2",
+   "T1.3",
+   "T1.4",
+   "T1.5",
+   "T1.6",
+   "T1.7"
+  ],
+  "Zhang04|cast_Cu|10.2320/matertrans.45.532|Cu-Ga-Zr": [
+   "T1.1",
+   "T1.2",
+   "T1.4",
+   "T1.5",
+   "T1.6"
+  ],
+  "Zhang06|suction_Cu|10.1016/j.actamat.2006.02.044|Al-Ce-Cu": [
+   "T1.1",
+   "T1.2",
+   "T1.3",
+   "T1.4",
+   "T1.5",
+   "T1.6",
+   "T1.7",
+   "T1.8",
+   "T1.9"
+  ]
+ },
+ "rule": "table only, rods, omit invalid sums; separate sensitivity without Zhang04 (rod tc), with Fig 6 correction, or with all Jiao Fig2 points; never pool secondary series"
+}

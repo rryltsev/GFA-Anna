@@ -1,0 +1,10 @@
+{
+ "sha256": "addfb27d983bd075a789a40409259e7d6f6fe85080a2599acf22d493d3287285",
+ "systems": [
+  "Ag-Mg-Y",
+  "Cu-Mg-Yb",
+  "Mg-Yb-Zn"
+ ],
+ "source": "partial.csv",
+ "eligibility": "partial_allowlist.csv"
+}

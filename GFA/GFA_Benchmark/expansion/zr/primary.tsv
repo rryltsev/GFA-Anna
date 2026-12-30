@@ -1,0 +1,58 @@
+source	file	doi	page	location	method	formula	Dmm	Tg	Tx	Tl	temperature_unit
+Men05	46_10_2218.pdf	10.2320/matertrans.46.2218	2218	sec3.1	injection_Cu	Ti50Zr5Cu45	1				K
+Men05	46_10_2218.pdf	10.2320/matertrans.46.2218	2218	sec3.2	injection_Cu	Ti45Zr5Cu50	2				K
+Men05	46_10_2218.pdf	10.2320/matertrans.46.2218	2218	sec3.3	injection_Cu	Ti42.5Zr10Cu47.5	2				K
+Men05	46_10_2218.pdf	10.2320/matertrans.46.2218	2218	sec3.4	injection_Cu	Ti37.5Zr12.5Cu50	2				K
+Men05	46_10_2218.pdf	10.2320/matertrans.46.2218	2218	sec3.5	injection_Cu	Ti42.5Zr7.5Cu50	3				K
+Men05	46_10_2218.pdf	10.2320/matertrans.46.2218	2218	sec3.6	injection_Cu	Ti40Zr10Cu50	3				K
+Men05	46_10_2218.pdf	10.2320/matertrans.46.2218	2219	sec3.7	injection_Cu	Ti35Zr15Cu50	1				K
+Duan08Ag	Duan10.pdf	10.7907/ZH3G-JF43	143	T8.1.2	injection_Cu	Cu48Zr50Ag2	>=2	668	719	1192	K
+Duan08Ag	Duan10.pdf	10.7907/ZH3G-JF43	143	T8.1.3	injection_Cu	Cu45Zr50Ag5	>=4	669	728	1188	K
+Duan08Ag	Duan10.pdf	10.7907/ZH3G-JF43	143	T8.1.4	injection_Cu	Cu43Zr50Ag7	>=4	669	727	1171	K
+Duan08Ag	Duan10.pdf	10.7907/ZH3G-JF43	143	T8.1.5	injection_Cu	Cu40Zr50Ag10	>=5	667	733	1177	K
+Duan08Ag	Duan10.pdf	10.7907/ZH3G-JF43	143	T8.1.6	injection_Cu	Cu38Zr50Ag12	>=4	663	734	1187	K
+Duan08Ag	Duan10.pdf	10.7907/ZH3G-JF43	143	T8.2.2	injection_Cu	Cu57Zr36Ag7	>=4	712	755	1156	K
+Duan08Ag	Duan10.pdf	10.7907/ZH3G-JF43	143	T8.2.3	injection_Cu	Cu54Zr36Ag10	>=6	719	759	1146	K
+Duan08Ag	Duan10.pdf	10.7907/ZH3G-JF43	146,147	F8.3.1	injection_Cu	Cu60Zr36Ag4	<3				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.1	injection_Cu	Cu30Zr50Be20	>=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.2	injection_Cu	Cu29Zr55Be16	>=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.3	injection_Cu	Cu27.5Zr50Be22.5	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.4	injection_Cu	Cu27.5Zr52.5Be20	>=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.5	injection_Cu	Cu25Zr50Be25	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.6	injection_Cu	Cu25Zr52.5Be22.5	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.7	injection_Cu	Cu25Zr55Be20	>=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.8	injection_Cu	Cu22.5Zr50Be27.5	>=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.9	injection_Cu	Cu22.5Zr52.5Be25	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.10	injection_Cu	Cu22.5Zr55Be22.5	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.11	injection_Cu	Cu22.5Zr57.5Be20	>=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.12	injection_Cu	Cu20Zr50Be30	<=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.13	injection_Cu	Cu20Zr52.5Be27.5	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.14	injection_Cu	Cu20Zr55Be25	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.15	injection_Cu	Cu20Zr57.5Be22.5	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.16	injection_Cu	Cu20Zr60Be20	>=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.17	injection_Cu	Cu17.5Zr52.5Be30	<=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.18	injection_Cu	Cu17.5Zr55Be27.5	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.19	injection_Cu	Cu17.5Zr57.5Be25	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.20	injection_Cu	Cu17.5Zr60Be22.5	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.21	injection_Cu	Cu17.5Zr65Be17.5	>=4				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.22	injection_Cu	Cu15Zr55Be30	<=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.23	injection_Cu	Cu15Zr57.5Be27.5	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.24	injection_Cu	Cu15Zr60Be25	>=8				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.25	injection_Cu	Cu15Zr65Be20	>=4				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.26	injection_Cu	Cu12.5Zr57.5Be30	<=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.27	injection_Cu	Cu12.5Zr60Be27.5	>=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.28	injection_Cu	Cu12.5Zr65Be22.5	>=4				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.29	injection_Cu	Cu10Zr60Be30	<=6				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.30	injection_Cu	Cu10Zr65Be25	<=4				K
+Duan08Be	Duan7.pdf	10.7907/ZH3G-JF43	97	F5.1.31	injection_Cu	Cu7.5Zr65Be27.5	<=4				K
+Chen07	Chen07_1.jpg	10.1016/j.jallcom.2007.02.114	109-113	F1.1	injection_Cu	Ni62.5Nb32.5Zr5	3				K
+Chen07	Chen07_1.jpg	10.1016/j.jallcom.2007.02.114	109-113	F1.2	injection_Cu	Ni62Nb33Zr5	3				K
+Chen07	Chen07_1.jpg	10.1016/j.jallcom.2007.02.114	109-113	F1.3	injection_Cu	Ni62Nb32Zr6	2.5				K
+Chen07	Chen07_1.jpg	10.1016/j.jallcom.2007.02.114	109-113	F1.7	injection_Cu	Ni63Nb32Zr5	2.5				K
+Chen07	Chen07_1.jpg	10.1016/j.jallcom.2007.02.114	109-113	F1.12	injection_Cu	Ni63Nb33Zr4	2.5				K
+Chen07	Chen07_1.jpg	10.1016/j.jallcom.2007.02.114	109-113	F1.13	injection_Cu	Ni62Nb34Zr4	2.5				K
+Chen07	Chen07_1.jpg	10.1016/j.jallcom.2007.02.114	109-113	F1.14	injection_Cu	Ni61Nb33Zr6	2				K
+Chen07	Chen07_1.jpg	10.1016/j.jallcom.2007.02.114	109-113	F1.15	injection_Cu	Ni61Nb34Zr5	2				K
+Chen07	Chen07_1.jpg	10.1016/j.jallcom.2007.02.114	109-113	F1.16	injection_Cu	Ni61Nb38Zr1	2				K
+Chen07	Chen07_1.jpg	10.1016/j.jallcom.2007.02.114	109-113	F1.17	injection_Cu	Ni62Nb36Zr2	>=2				K
+Chen07	Chen07_1.jpg	10.1016/j.jallcom.2007.02.114	109-113	F1.19	injection_Cu	Ni60Nb39Zr1	<1.5				K

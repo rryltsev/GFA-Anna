@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-28T07:19:43.515314+00:00",
+  "baseline": {
+    "registration.json": "ccd0fdf4f5646fb1e5599e931399371e8e2566339af51013ef76924e22085289",
+    "inputs/bulk_closed.json": "833e9d7ee61d6f5cef35364e85c63539cda54435ebae1b81f89640c51e7e3022",
+    "inputs/bulk_primary.tsv": "a37346bf6c78310e4a0ea563f7a414fea00493b8d32c59f0aa4a0d1b6bba4181",
+    "GFA_Benchmark_Codex.md": "c418ac64816d4ad7c656cf3af1c7902b906e79742fe4e68e55669f37fc36c2eb",
+    "run_manifest.json": "3aca69ab26b6d45dcd183031e0ed7de66168cb651ae071465d070562a28e9b4f"
+  },
+  "mask": [
+    "Ag-Co-Cr",
+    "Al-Co-La",
+    "Al-Co-Mn",
+    "Al-Co-Ni",
+    "Al-Co-Sc",
+    "Al-Co-Y",
+    "Al-Co-Zr",
+    "Al-Cu-Hf",
+    "Al-Cu-La",
+    "Al-Cu-Zr",
+    "Al-Gd-Ni",
+    "Al-Ge-Ni",
+    "Al-La-Ni",
+    "Al-Ni-Zr",
+    "Au-Cu-Si",
+    "Co-Ti-Zr",
+    "Cu-Gd-Mg",
+    "Cu-Hf-Ni",
+    "Cu-Hf-Ti",
+    "Cu-Mg-Y",
+    "Cu-Pd-Si",
+    "Fe-Nb-Ti",
+    "Mg-Nd-Ni",
+    "Nb-Ni-P"
+  ],
+  "design": "Literature extension only, no tuning, all primary reports found in this wave regardless of effect. Close when searches by chemical family and new repositories and their sources are reviewed, before any scoring, do not stop on direction or significance. First 3 systems remain a separate historical block. No pooling across protocols to pass thresholds. Use all systems, including when more than 15 pass. Distinguish new vs admitted by mask and exact prior chemistry in RF. Record near misses, sparse series, bounded observations, no conversion of plates or target imputation. Follow original protocol for graphs and pairs.",
+  "endpoint": {
+    "target": "Dmax_rod_mm",
+    "n_elements": 3,
+    "min_compositions": 5,
+    "min_pairs": 3,
+    "statistic": "macro_system_mean_within_series_concordance",
+    "contrast": [
+      "W",
+      "negP"
+    ],
+    "additional_endpoint": "best_observed_at_2"
+  },
+  "secondary": [
+    "H",
+    "A0",
+    "negMax",
+    "entropy",
+    "delta",
+    "fixed",
+    "RF",
+    "free recommendations",
+    "sensitivity to prior screening and shared DOI"
+  ]
+}

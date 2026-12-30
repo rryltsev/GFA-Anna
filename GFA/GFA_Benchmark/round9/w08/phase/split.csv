@@ -1,0 +1,3 @@
+scenario,system,edge,formula,replace_formula,kind,source,url,note
+La23_split_Simon,Al-C-La,C-La,La2C2.7,,experimental_addition,"Simon and Gulden 2004, Z. Anorg. Allg. Chem. 630 pp.2191–2198, abstract",https://doi.org/10.1002/zaac.200400226,"Добавить к La2C3. Несколько недель при 1150 K дали разделение на два состава с a=879.88(4) и 881.80(5) пм соответственно. Взят исходный карбид до реакции с H2. Не включать вместе с вариантом Wang."
+La23_split_Wang,Al-C-La,C-La,La2C2.67,,secondary_addition,"Wang et al. 2005 p.1 §II, citing Simon and Gulden 2004",https://arxiv.org/pdf/cond-mat/0503597#page=1,"Добавить к La2C3. По x=0.33 в La2C3−x в повторном изложении. Не самостоятельная фаза относительно La2C2.7. Не включать вместе с вариантом Simon."

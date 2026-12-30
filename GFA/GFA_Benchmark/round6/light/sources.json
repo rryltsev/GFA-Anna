@@ -1,0 +1,1467 @@
+[
+ {
+  "source": "https://api.crossref.org/works/10.1016/j.intermet.2014.03.020",
+  "name": "cross130.json",
+  "time": "2026-12-28T10:54:29.634005+00:00",
+  "use": "local research only",
+  "size": 14601,
+  "sha256": "086e3c8a1c174f1cb7414108275f856baed6313bb4eb115a151790c83ef205da",
+  "final": "https://api.crossref.org/works/10.1016/j.intermet.2014.03.020",
+  "status": 200
+ },
+ {
+  "source": "https://api.crossref.org/works/10.1063/1.2836956",
+  "name": "cross132.json",
+  "time": "2026-12-28T10:54:29.678163+00:00",
+  "use": "local research only",
+  "size": 10351,
+  "sha256": "568a0bca208817dda42536e5ac4303d9171e3e0e49e2a5bfbaf7ba6ce7289cac",
+  "final": "https://api.crossref.org/works/10.1063/1.2836956",
+  "status": 200
+ },
+ {
+  "source": "https://api.crossref.org/works/10.1016/s1005-8850(07)60108-x",
+  "name": "cross153.json",
+  "time": "2026-12-28T10:54:30.200794+00:00",
+  "use": "local research only",
+  "size": 2873,
+  "sha256": "040710b9e1015a640fbd53957b97dc561206b2c80b5da20e41ec0cde69ceb605",
+  "final": "https://api.crossref.org/works/10.1016/s1005-8850(07)60108-x",
+  "status": 200
+ },
+ {
+  "source": "https://api.crossref.org/works/10.1109/intmag.2005.1463576",
+  "name": "cross166.json",
+  "time": "2026-12-28T10:54:30.430937+00:00",
+  "use": "local research only",
+  "size": 2331,
+  "sha256": "fef563538c34a73099d92f179ed1a1198b1080808edf0372012be9f1c83fcfa5",
+  "final": "https://api.crossref.org/works/10.1109/intmag.2005.1463576",
+  "status": 200
+ },
+ {
+  "source": "https://api.crossref.org/works/10.1063/1.5066554",
+  "name": "cross200.json",
+  "time": "2026-12-28T10:54:30.947118+00:00",
+  "use": "local research only",
+  "size": 15544,
+  "sha256": "cfce1431d1c5d61bf25a7932c11d6cc5df91840bd06d1066cf0c1478ac2c834e",
+  "final": "https://api.crossref.org/works/10.1063/1.5066554",
+  "status": 200
+ },
+ {
+  "source": "https://api.crossref.org/works/10.1016/j.jallcom.2007.02.041",
+  "name": "cross207.json",
+  "time": "2026-12-28T10:54:31.116451+00:00",
+  "use": "local research only",
+  "size": 6348,
+  "sha256": "ded1ac266aa2ef6c131d947a03fb4512f18f2c08674026bd14e03381d17486da",
+  "final": "https://api.crossref.org/works/10.1016/j.jallcom.2007.02.041",
+  "status": 200
+ },
+ {
+  "source": "https://www.researchgate.net/publication/261715783_Ternary_La-Al-C_bulk_metallic_glasses",
+  "name": "lac_biblio.htm",
+  "time": "2026-12-28T10:56:28.894205+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "source": "https://linkinghub.elsevier.com/retrieve/pii/S0966979514001083",
+  "name": "LaC_biblio2.htm",
+  "time": "2026-12-28T10:59:03.140615+00:00",
+  "use": "local research only",
+  "size": 2664,
+  "sha256": "746437a8af35abfaa4f4ce61929a2e3dbcb9a88f323727fb188d4fb5332ea64a",
+  "final": "https://linkinghub.elsevier.com/retrieve/pii/S0966979514001083",
+  "status": 200
+ },
+ {
+  "source": "https://api.elsevier.com/content/object/pii/S0966979514001083?httpAccept=text/xml",
+  "name": "lac_caption.xml",
+  "time": "2026-12-28T11:02:22.495407+00:00",
+  "use": "local research only",
+  "size": 611,
+  "sha256": "cc22f65cb84ab6fc52636cf0850d7d44f45ca2e85771ac9ddb327d931ec2c87c",
+  "final": "https://api.elsevier.com/content/object/pii/S0966979514001083",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=cites:W1988686757&per_page=200&select=id,doi,title,publication_year,open_access,authorships",
+  "name": "lac_citations.json",
+  "time": "2026-12-28T10:56:28.893205+00:00",
+  "use": "local research only",
+  "size": 119454,
+  "sha256": "2826de56057c0d13de3d90935eb74829ef9785173b52b340102a02c0a375ec3a",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/datasets?doi=10.1016/j.intermet.2014.03.020&format=json",
+  "name": "lac_cris.json",
+  "time": "2026-12-28T11:02:25.755326+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 405: Method Not Allowed"
+ },
+ {
+  "source": "https://api.crossref.org/works/10.1016/j.jnoncrysol.2014.05.002",
+  "name": "lac_Cross2.json",
+  "time": "2026-12-28T10:56:28.893205+00:00",
+  "use": "local research only",
+  "size": 17994,
+  "sha256": "d598cecb2835a9476c746e6755e74c2fd133dc76f19a163f347b378f8e84f77e",
+  "final": "https://api.crossref.org/works/10.1016/j.jnoncrysol.2014.05.002",
+  "status": 200
+ },
+ {
+  "source": "https://api.crossref.org/works/10.1016/j.jnoncrysol.2016.05.026",
+  "name": "LaC_Cross3.json",
+  "time": "2026-12-28T10:59:03.139615+00:00",
+  "use": "local research only",
+  "size": 13368,
+  "sha256": "f1bcb7f93950de3f97d4c8a16155f14e25df774cdb5d8e1ed0cd16306bc86553",
+  "final": "https://api.crossref.org/works/10.1016/j.jnoncrysol.2016.05.026",
+  "status": 200
+ },
+ {
+  "source": "https://api.crossref.org/works?filter=relation.type:is-supplement-to,relation.object:10.1016%2Fj.intermet.2014.03.020&rows=5",
+  "name": "lac_crossref_references.json",
+  "time": "2026-12-28T11:02:24.008932+00:00",
+  "use": "local research only",
+  "size": 186,
+  "sha256": "d83d11d14424a728ec9b7d343fdfd29c4938cddb387d4161e1a9fe71140658bd",
+  "final": "https://api.crossref.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier:10.1016%2Fj.intermet.2014.03.020",
+  "name": "lac_datacite.json",
+  "time": "2026-12-28T11:02:24.353664+00:00",
+  "use": "local research only",
+  "size": 179,
+  "sha256": "29eaa6194250fce95bca15d78d9a512e982f7fdc21129093b522dd72949feac3",
+  "final": "https://api.datacite.org/dois",
+  "status": 200
+ },
+ {
+  "source": "https://doi.org/10.1016/j.intermet.2014.03.020",
+  "name": "lac_doi_resolver.htm",
+  "time": "2026-12-28T11:02:23.862221+00:00",
+  "use": "local research only",
+  "size": 2664,
+  "sha256": "746437a8af35abfaa4f4ce61929a2e3dbcb9a88f323727fb188d4fb5332ea64a",
+  "final": "https://linkinghub.elsevier.com/retrieve/pii/S0966979514001083",
+  "status": 200
+ },
+ {
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0966979514001083#fig1",
+  "name": "lac_figrepro.html",
+  "time": "2026-12-28T11:02:23.755802+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "source": "https://api.figshare.com/v2/articles?resource_doi=10.1016%2Fj.intermet.2014.03.020",
+  "name": "lac_figshare.json",
+  "time": "2026-12-28T11:02:24.224681+00:00",
+  "use": "local research only",
+  "size": 2,
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "final": "https://api.figshare.com/v2/articles",
+  "status": 200
+ },
+ {
+  "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016%2Fj.intermet.2014.03.020&format=json",
+  "name": "lac_ispt.json",
+  "time": "2026-12-28T11:02:24.021333+00:00",
+  "use": "local research only",
+  "size": 197,
+  "sha256": "774f2e945e1be85ca151c5a23d4d4fa51407e7302c2c2ba3101f5ac8b0eec63d",
+  "final": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309314002105-gr1.jpg",
+  "name": "LaC_jncs_gr1.jpg",
+  "time": "2026-12-28T10:59:20.423449+00:00",
+  "use": "local research only",
+  "size": 40890,
+  "sha256": "6d429cd3e1de18d1c96367c548f4c59093482359741182c2a12c2fb64e72ac36",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309314002105-gr1.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://api.crossref.org/works/10.1016/j.intermet.2014.03.020/transform/application/vnd.citationstyles.csl+json",
+  "name": "LaC_lens.json",
+  "time": "2026-12-28T10:59:03.780466+00:00",
+  "use": "local research only",
+  "size": 14472,
+  "sha256": "4e012a85b5467a68393a336b4b34a8c72ac6176b2a61fae0ff16857400caf1d1",
+  "final": "https://api.crossref.org/works/10.1016/j.intermet.2014.03.020/transform/application/vnd.citationstyles.csl+json",
+  "status": 200
+ },
+ {
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0022309314002105",
+  "name": "LaC_Micro.htm",
+  "time": "2026-12-28T10:59:03.139615+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "source": "https://api.openalex.org/works/https://doi.org/10.1016/j.intermet.2014.03.020",
+  "name": "lac_oa.json",
+  "time": "2026-12-28T10:55:32.422139+00:00",
+  "use": "local research only",
+  "size": 16480,
+  "sha256": "85a2b8c938fa5aa6122ddb4bff180463e074c4596d1c1feaf4336e8aa4119145",
+  "final": "https://api.openalex.org/works/https://doi.org/10.1016/j.intermet.2014.03.020",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/publications?doi=10.1016/j.intermet.2014.03.020&format=json",
+  "name": "LaC_OP.json",
+  "time": "2026-12-28T10:59:03.702471+00:00",
+  "use": "local research only",
+  "size": 15247,
+  "sha256": "e52e0f7482c7f4e01ecc986cbbb8dfdc89e22df368d6332277132574bed3b1a5",
+  "final": "https://api.openaire.eu/search/publications",
+  "status": 200
+ },
+ {
+  "source": "https://api.elsevier.com/content/article/pii/S0966979514001083?httpAccept=application/pdf",
+  "name": "lac_publish_pdf.pdf",
+  "time": "2026-12-28T11:02:22.481401+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 406: Not Acceptable"
+ },
+ {
+  "source": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.intermet.2014.03.020?fields=title,abstract,openAccessPdf,authors,year",
+  "name": "lac_semantic.json",
+  "time": "2026-12-28T10:55:32.423139+00:00",
+  "use": "local research only",
+  "size": 922,
+  "sha256": "94987650332f9d764d7d0082eeb17a914e542ced1a7e5211543dec87b247f01c",
+  "final": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.intermet.2014.03.020",
+  "status": 200
+ },
+ {
+  "source": "https://api.elsevier.com/content/article/pii/S0966979514001083?view=STANDARD",
+  "name": "lac_standard.xml",
+  "time": "2026-12-28T11:02:22.481401+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "source": "https://api.elsevier.com/content/article/pii/S0966979514001083?httpAccept=text/plain",
+  "name": "lac_text.txt",
+  "time": "2026-12-28T11:02:22.481401+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "source": "https://api.elsevier.com/content/article/doi/10.1016/j.intermet.2014.03.020?view=FULL&httpAccept=text/xml",
+  "name": "lac_xml_full.xml",
+  "time": "2026-12-28T11:02:22.480897+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 401: Unauthorized"
+ },
+ {
+  "source": "https://www.sciencedirect.com/science/article/pii/S0966979514001083",
+  "name": "lacfull.html",
+  "time": "2026-12-28T10:55:32.421138+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr1.jpg",
+  "name": "lacgr1.jpg",
+  "time": "2026-12-28T10:54:40.384714+00:00",
+  "use": "local research only",
+  "size": 60731,
+  "sha256": "542d03e69c409c0868890cb7f9e122c606c727cfec382e7b595e889a0b2d2d1e",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr1.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr1_lrg.jpg",
+  "name": "lacgr1_lrg.jpg",
+  "time": "2026-12-28T10:55:33.241812+00:00",
+  "use": "local research only",
+  "size": 357641,
+  "sha256": "096c02f9204f3126414d29884f0e1f9f3179b5919fa0c11c475e5db0d9af9f77",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr1_lrg.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr2.jpg",
+  "name": "lacgr2.jpg",
+  "time": "2026-12-28T10:54:40.384714+00:00",
+  "use": "local research only",
+  "size": 47265,
+  "sha256": "3555972897ed9b20ca2f40cb57cc501228321c81a56197842cb471d1721a08e1",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr2.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr2_lrg.jpg",
+  "name": "lacgr2_lrg.jpg",
+  "time": "2026-12-28T10:55:33.408071+00:00",
+  "use": "local research only",
+  "size": 315454,
+  "sha256": "ef855650a0d1afdf7cf6722aba8eccc4bca04971831899688261e9e138b9b69d",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr2_lrg.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr3.jpg",
+  "name": "lacgr3.jpg",
+  "time": "2026-12-28T10:54:40.385715+00:00",
+  "use": "local research only",
+  "size": 61383,
+  "sha256": "7c4330d7f5b90f9e0c0890cecf61679c0873d1000476facbc72084af2da87065",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr3.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr3_lrg.jpg",
+  "name": "lacgr3_lrg.jpg",
+  "time": "2026-12-28T10:55:33.919747+00:00",
+  "use": "local research only",
+  "size": 374209,
+  "sha256": "8906eef64904ceaf813eae2c3aa81756ffa01f788f2ccb7d4c5e151427b202ab",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr3_lrg.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr4.jpg",
+  "name": "lacgr4.jpg",
+  "time": "2026-12-28T10:54:40.385715+00:00",
+  "use": "local research only",
+  "size": 48842,
+  "sha256": "a75109505856e7a3df0337f87e04ec61d3a59d6384ce1a4ab7c9d8fa0d59e25b",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr4.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr5.jpg",
+  "name": "lacgr5.jpg",
+  "time": "2026-12-28T10:54:40.385715+00:00",
+  "use": "local research only",
+  "size": 36009,
+  "sha256": "b564f787c8a722cb9e2ac63a0e8103b78723049a1572acb9c0281000538fe1ef",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979514001083-gr5.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://api.elsevier.com/content/abstract/doi/10.1016/j.intermet.2014.03.020",
+  "name": "lacmeta.xml",
+  "time": "2026-12-28T10:55:33.219589+00:00",
+  "use": "local research only",
+  "size": 965,
+  "sha256": "6e914ee6af903e6a4498e1a5489017a292c7c3503301c400de07865bbea4bc03",
+  "final": "https://api.elsevier.com/content/abstract/doi/10.1016/j.intermet.2014.03.020",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309316301843-gr1.jpg",
+  "name": "LaCMgr1.jpg",
+  "time": "2026-12-28T10:59:19.909677+00:00",
+  "use": "local research only",
+  "size": 103813,
+  "sha256": "c0bee6bd78f08cf3f376bcf2aa43d3ab92b5a81bdb9e0968db7876e92f7ae75a",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309316301843-gr1.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309316301843-gr2.jpg",
+  "name": "LaCMgr2.jpg",
+  "time": "2026-12-28T10:59:19.910677+00:00",
+  "use": "local research only",
+  "size": 17912,
+  "sha256": "bfee9944a89020f718f752de4ba2a6947db13beaac165ac59e84d9470e69c81f",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309316301843-gr2.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0966979514001083",
+  "name": "lacpublisher.html",
+  "time": "2026-12-28T10:55:32.421138+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "source": "https://api.elsevier.com/content/article/PII:S0966979514001083?httpAccept=text/xml",
+  "name": "lacxml.xml",
+  "time": "2026-12-28T10:55:32.422139+00:00",
+  "use": "local research only",
+  "size": 1789,
+  "sha256": "f1a4c99493a44183fe5f19640d689f6609bbf87a81695dd32d883953b3a260ab",
+  "final": "https://api.elsevier.com/content/article/PII:S0966979514001083",
+  "status": 200
+ },
+ {
+  "source": "https://arxiv.org/pdf/2403.14131",
+  "name": "met_glass2403.pdf",
+  "time": "2026-12-28T10:59:03.139615+00:00",
+  "use": "local research only",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr1.jpg",
+  "name": "mgca1.jpg",
+  "time": "2026-12-28T10:48:59.323652+00:00",
+  "use": "local research only",
+  "size": 29867,
+  "sha256": "4f6a38263d08695bef26c1dddb09427a2baa8925371f0d7cd2db698702f4651c",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr1.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr2.jpg",
+  "name": "mgca2.jpg",
+  "time": "2026-12-28T10:48:59.324651+00:00",
+  "use": "local research only",
+  "size": 46015,
+  "sha256": "2e7ca55a8e047229cd10d0ca07d09bb91feb9138b4c6e2d9b1954ead0d0226f5",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr2.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr3.jpg",
+  "name": "mgca3.jpg",
+  "time": "2026-12-28T10:48:59.324651+00:00",
+  "use": "local research only",
+  "size": 35393,
+  "sha256": "c0c8e0a449ad9acb5cc6f81b3e056994e44366ed84cf46ec84b6073675c8b8f2",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr3.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr4.jpg",
+  "name": "mgca4.jpg",
+  "time": "2026-12-28T10:48:59.324651+00:00",
+  "use": "local research only",
+  "size": 55460,
+  "sha256": "d242e1d2a4ae1dd091528b99688a7a381bc1176b4d8b533599f4a5989817d437",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr4.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr5.jpg",
+  "name": "mgca5.jpg",
+  "time": "2026-12-28T10:48:59.338650+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr6.jpg",
+  "name": "mgca6.jpg",
+  "time": "2026-12-28T10:49:00.457115+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "source": "https://api.crossref.org/works/10.1016%2Fj.scriptamat.2014.06.002",
+  "name": "mgcani-doi.json",
+  "time": "2026-12-28T10:51:50.829944+00:00",
+  "use": "local research only",
+  "size": 8794,
+  "sha256": "e95d5a38a8bc2911df60b35b7a240d4f60541dcdde4f5d9215af846fbd45a955",
+  "final": "https://api.crossref.org/works/10.1016%2Fj.scriptamat.2014.06.002",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works/https://doi.org/10.1016/j.scriptamat.2014.06.002",
+  "name": "mgcani-oa.json",
+  "time": "2026-12-28T10:51:50.830945+00:00",
+  "use": "local research only",
+  "size": 18432,
+  "sha256": "dc5052811324fd483c2770db397e869cb274bd1563990c39e85bd316fe4d3328",
+  "final": "https://api.openalex.org/works/https://doi.org/10.1016/j.scriptamat.2014.06.002",
+  "status": 200
+ },
+ {
+  "source": "https://research.unsw.edu.au/people/dr-kevin-james-laws/publications",
+  "name": "mgcani-og.htm",
+  "time": "2026-12-28T10:51:51.766371+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 503: Service Unavailable"
+ },
+ {
+  "source": "https://unsworks.unsw.edu.au/search?query=Ultra%20magnesium-rich",
+  "name": "mgcani-unsw.htm",
+  "time": "2026-12-28T10:51:50.830945+00:00",
+  "use": "local research only",
+  "size": 1062,
+  "sha256": "dbd3c5e4afeef99bc2f2d48001655c4bf62d4424241d5e238e666aee1531e44a",
+  "final": "https://unsworks.unsw.edu.au/search",
+  "status": 200
+ },
+ {
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S135964621400222X",
+  "name": "mgcanijourn.htm",
+  "time": "2026-12-28T10:51:50.829944+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "source": "https://export.arxiv.org/pdf/2403.14131",
+  "name": "MLalt2403.pdf",
+  "time": "2026-12-28T10:59:19.909677+00:00",
+  "use": "local research only",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/UpLoadFile/2010022308362873499.pdf",
+  "name": "mmp-APL.pdf",
+  "time": "2026-12-28T10:52:16.617935+00:00",
+  "use": "local research only",
+  "size": 142595,
+  "sha256": "1e2f719743a91f9bea3ce95045a2775d919a8ea75f15012821b70e51c51dc3ed",
+  "final": "https://mmp.iphy.ac.cn/UpLoadFile/2010022308362873499.pdf",
+  "status": 200,
+  "pages": 3
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/UpLoadFile/2010012010524273499.pdf",
+  "name": "mmp-rare.pdf",
+  "time": "2026-12-28T10:52:16.616936+00:00",
+  "use": "local research only",
+  "size": 1978772,
+  "sha256": "0c9513b4f1e7c2ed2da2736d4a056a6d4617e146be1d4afd034925119df4552b",
+  "final": "https://mmp.iphy.ac.cn/UpLoadFile/2010012010524273499.pdf",
+  "status": 200,
+  "pages": 17
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1596",
+  "name": "mmp-source.htm",
+  "time": "2026-12-28T10:52:16.616936+00:00",
+  "use": "local research only",
+  "size": 13537,
+  "sha256": "0785799ec31e68b08b2e37f54af2c4f855029731626fcc407b6cf4d35e135ec4",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/",
+  "name": "mmp.htm",
+  "time": "2026-12-28T10:51:50.828944+00:00",
+  "use": "local research only",
+  "size": 1596,
+  "sha256": "bc1ea3612e33b76aa864c5fb08d26ca8052a0b87adb82c0853489c486871c2ca",
+  "final": "https://mmp.iphy.ac.cn/",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/UpLoadFile/2010011715583073499.pdf",
+  "name": "mmp114.pdf",
+  "time": "2026-12-28T10:54:28.183093+00:00",
+  "use": "local research only",
+  "size": 150880,
+  "sha256": "98d587e1a50ee8f240ef3955a1b151ae647760bdb30a61d489a3be497d20ef02",
+  "final": "https://mmp.iphy.ac.cn/UpLoadFile/2010011715583073499.pdf",
+  "status": 200,
+  "pages": 4
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/UpLoadFile/2010011715571673499.pdf",
+  "name": "mmp116.pdf",
+  "time": "2026-12-28T10:54:28.184093+00:00",
+  "use": "local research only",
+  "size": 343751,
+  "sha256": "ecb51dc6ceec45768463c15e93b875f5bb53d8bf9f896d7d0ac1003235c0145e",
+  "final": "https://mmp.iphy.ac.cn/UpLoadFile/2010011715571673499.pdf",
+  "status": 200,
+  "pages": 6
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/UpLoadFile/2010011716314073499.pdf",
+  "name": "mmp164.pdf",
+  "time": "2026-12-28T10:54:28.184093+00:00",
+  "use": "local research only",
+  "size": 761630,
+  "sha256": "7eb629f7a4c5ddc4fa6cea95f876398ba6a80ccce819fee07f7af95b4aa324cf",
+  "final": "https://mmp.iphy.ac.cn/UpLoadFile/2010011716314073499.pdf",
+  "status": 200,
+  "pages": 5
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1589",
+  "name": "mmp2002_1.htm",
+  "time": "2026-12-28T10:53:16.640239+00:00",
+  "use": "local research only",
+  "size": 13645,
+  "sha256": "8ade2d97bee58bb8069741393ba5284119457954412bba65de00aa5d18f1efdb",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1589&page=2",
+  "name": "mmp2002_2.htm",
+  "time": "2026-12-28T10:53:35.282097+00:00",
+  "use": "local research only",
+  "size": 11565,
+  "sha256": "334956e2d4b931228b4b5cdda7cdda77cec54437aa0b926a482fe5f1edf1627d",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1590",
+  "name": "mmp2003_1.htm",
+  "time": "2026-12-28T10:53:16.525491+00:00",
+  "use": "local research only",
+  "size": 13369,
+  "sha256": "8217ac09ba33d080335c5c6f10f86087fe7efc069b0901f84e6ae8661e244038",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1590&page=2",
+  "name": "mmp2003_2.htm",
+  "time": "2026-12-28T10:53:35.282097+00:00",
+  "use": "local research only",
+  "size": 13723,
+  "sha256": "3d4a89129571cd8310676bc244b2238784a47e1ff49d0385a30fbf8087dc8611",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1590&page=3",
+  "name": "mmp2003_3.htm",
+  "time": "2026-12-28T10:53:35.283097+00:00",
+  "use": "local research only",
+  "size": 13757,
+  "sha256": "9740323291ec927261da379903e97ab957961820136e3b6900ab14491f235af9",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1590&page=4",
+  "name": "mmp2003_4.htm",
+  "time": "2026-12-28T10:53:35.283097+00:00",
+  "use": "local research only",
+  "size": 10457,
+  "sha256": "f170dc0a1bbf1a3b798b47abd61f130d41c4d90416778dfd42e15d4ed232fa86",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1591",
+  "name": "mmp2004_1.htm",
+  "time": "2026-12-28T10:53:16.495179+00:00",
+  "use": "local research only",
+  "size": 13653,
+  "sha256": "50d38a50e224bb05cc6c71d7555d558754513741c7d2755c239c78e747c63a30",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1591&page=2",
+  "name": "mmp2004_2.htm",
+  "time": "2026-12-28T10:53:35.284098+00:00",
+  "use": "local research only",
+  "size": 13637,
+  "sha256": "ade27ec82d3ee2dcd36e7344244c0963479211e98ac7a685d1746e3efea78306",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1591&page=3",
+  "name": "mmp2004_3.htm",
+  "time": "2026-12-28T10:53:36.420727+00:00",
+  "use": "local research only",
+  "size": 10414,
+  "sha256": "d760ac04292e45958ceb73ce35ce3818c1a2ff02c6fb4af47787a2d722758dce",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1592",
+  "name": "mmp2005_1.htm",
+  "time": "2026-12-28T10:53:15.874827+00:00",
+  "use": "local research only",
+  "size": 13606,
+  "sha256": "24aa788b2711ab097eb6852b64b0cbbcc2599816491cf24ce6e6f3eef30a03a4",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1592&page=2",
+  "name": "mmp2005_2.htm",
+  "time": "2026-12-28T10:53:36.424912+00:00",
+  "use": "local research only",
+  "size": 13640,
+  "sha256": "0521c10360fbb89fe198e6c5feb663668515bfdcf3913065c18b8261ec069a37",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1592&page=3",
+  "name": "mmp2005_3.htm",
+  "time": "2026-12-28T10:53:36.433155+00:00",
+  "use": "local research only",
+  "size": 10549,
+  "sha256": "4a39aac7ec9e957b2796a68054ac93d8867678e753af7f02c430176eebe1f30e",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1593",
+  "name": "mmp2006_1.htm",
+  "time": "2026-12-28T10:53:15.738603+00:00",
+  "use": "local research only",
+  "size": 13590,
+  "sha256": "1ae75a7736d7da25af04a0b632c9fc0dc2ce0855d7b228b4da65f706a8dd6e29",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1593&page=2",
+  "name": "mmp2006_2.htm",
+  "time": "2026-12-28T10:53:36.525996+00:00",
+  "use": "local research only",
+  "size": 13765,
+  "sha256": "023467116dfe1d4489546a9a25f569e7af9bd59d0b02212a087e966d6043696d",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1593&page=3",
+  "name": "mmp2006_3.htm",
+  "time": "2026-12-28T10:53:36.621410+00:00",
+  "use": "local research only",
+  "size": 13038,
+  "sha256": "32eb83f9c22d58f4efc02fcae2374f0a375c96c428c0dcafc48337a45febb3d4",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1594",
+  "name": "mmp2007_1.htm",
+  "time": "2026-12-28T10:53:15.686334+00:00",
+  "use": "local research only",
+  "size": 13622,
+  "sha256": "5e86dd6a3b9fdd5a90059e5130ec5b37b0afc90475309d25731afb1b2e9b2a95",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1594&page=2",
+  "name": "mmp2007_2.htm",
+  "time": "2026-12-28T10:53:37.323297+00:00",
+  "use": "local research only",
+  "size": 10977,
+  "sha256": "75a71ac559a1dfd493ac5d749bf09104195cba4f093cd12711af34cdc58231e9",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1595",
+  "name": "mmp2008_1.htm",
+  "time": "2026-12-28T10:53:15.648621+00:00",
+  "use": "local research only",
+  "size": 13358,
+  "sha256": "74eef9d5535d60dcbb1902f02a5a603579faf4a9132be2ecb86d915620b639bd",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1596",
+  "name": "mmp2009_1.htm",
+  "time": "2026-12-28T10:53:15.610210+00:00",
+  "use": "local research only",
+  "size": 13537,
+  "sha256": "9f50e8ebd7595e813d4031dfdc78609a2f88706913f20818e81a596a38f201fc",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1596&page=2",
+  "name": "mmp2009_2.htm",
+  "time": "2026-12-28T10:53:37.323838+00:00",
+  "use": "local research only",
+  "size": 12545,
+  "sha256": "1e17d86f4758043dd8282b394635ade49672f609d9fa28aef10d409a6cea71d3",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1571",
+  "name": "mmp2010_1.htm",
+  "time": "2026-12-28T10:53:14.838933+00:00",
+  "use": "local research only",
+  "size": 10750,
+  "sha256": "85d1907a1e99692207e2751faed9799b367a65213b75f39766911e4f1f8941d6",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1598",
+  "name": "mmp2011_1.htm",
+  "time": "2026-12-28T10:53:14.817300+00:00",
+  "use": "local research only",
+  "size": 13508,
+  "sha256": "545710d5cb43a6976f3e3f44cb4297c9e7a232a0cfb50f8cc98a16a60646c862",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1598&page=2",
+  "name": "mmp2011_2.htm",
+  "time": "2026-12-28T10:53:37.422655+00:00",
+  "use": "local research only",
+  "size": 13691,
+  "sha256": "982f59233249bcb456f91bab26e760538cf74bcb1f555a088ec10fef3702b0e7",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1598&page=3",
+  "name": "mmp2011_3.htm",
+  "time": "2026-12-28T10:53:37.450787+00:00",
+  "use": "local research only",
+  "size": 9391,
+  "sha256": "a3bbbcfcc0153fa44b017b33055fa381c10ae50008e1c379fa4945fe170e0479",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1599",
+  "name": "mmp2012_1.htm",
+  "time": "2026-12-28T10:53:14.785820+00:00",
+  "use": "local research only",
+  "size": 13558,
+  "sha256": "18806526f350e3485dac568b4aea192c134c03a3b8886fa36f82f37916593185",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1599&page=2",
+  "name": "mmp2012_2.htm",
+  "time": "2026-12-28T10:53:37.493477+00:00",
+  "use": "local research only",
+  "size": 13598,
+  "sha256": "42e511800f79a8eec254877cb3aab12b351fb587409278914bb4119bc1767cec",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1599&page=3",
+  "name": "mmp2012_3.htm",
+  "time": "2026-12-28T10:53:38.285019+00:00",
+  "use": "local research only",
+  "size": 12040,
+  "sha256": "72a81d2b79fd1aee1c70010163e1765a83aac5963fb76c57d90d6f7326f56a2c",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1601",
+  "name": "mmp2013_1.htm",
+  "time": "2026-12-28T10:53:14.767176+00:00",
+  "use": "local research only",
+  "size": 13435,
+  "sha256": "cea9f8791cc3d2dd54f52179e72b5244dd81d78fb7874598152d2d36e38fb3fb",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1601&page=2",
+  "name": "mmp2013_2.htm",
+  "time": "2026-12-28T10:53:38.290144+00:00",
+  "use": "local research only",
+  "size": 13608,
+  "sha256": "262bef4d105fe0370066877da5874620731dd2d095df8a5c51d3504c45f8a4b1",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1601&page=3",
+  "name": "mmp2013_3.htm",
+  "time": "2026-12-28T10:53:38.290679+00:00",
+  "use": "local research only",
+  "size": 9929,
+  "sha256": "e2349232c8a08b2322c891e941a1e6f99821711155a7a9cfb2388e44facf23ab",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1602",
+  "name": "mmp2014_1.htm",
+  "time": "2026-12-28T10:53:14.692755+00:00",
+  "use": "local research only",
+  "size": 13441,
+  "sha256": "ab1ce7022cf2a8c4c793e21ee6fd94fa8d13e7040f3c5685f95376c49bfaf65e",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1602&page=2",
+  "name": "mmp2014_2.htm",
+  "time": "2026-12-28T10:53:38.306905+00:00",
+  "use": "local research only",
+  "size": 13670,
+  "sha256": "df89931e7b74372fd155a0c20d27a25d817fe639a44631b34a06b99a19577121",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1602&page=3",
+  "name": "mmp2014_3.htm",
+  "time": "2026-12-28T10:53:38.462593+00:00",
+  "use": "local research only",
+  "size": 9766,
+  "sha256": "2457bfc4f4b1362f3d722197a676dc38d79881f9ab79819761ffabadc19e9b65",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1603",
+  "name": "mmp2015_1.htm",
+  "time": "2026-12-28T10:53:13.939634+00:00",
+  "use": "local research only",
+  "size": 13389,
+  "sha256": "87a21041b801e49d79bf49a9d5027399773ec79187c43d917142d70fb99edb5a",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1603&page=2",
+  "name": "mmp2015_2.htm",
+  "time": "2026-12-28T10:53:39.127843+00:00",
+  "use": "local research only",
+  "size": 13644,
+  "sha256": "d26b5446a278a1b2bb58084fab9ad53b6f06045f5bf6fc0976160042e13ef750",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1603&page=3",
+  "name": "mmp2015_3.htm",
+  "time": "2026-12-28T10:53:39.159503+00:00",
+  "use": "local research only",
+  "size": 10414,
+  "sha256": "62aee4df2f7a3e7ab2c6db35d4fb27c080422725a97fc9908f1eb4fa83ef25c0",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1604",
+  "name": "mmp2016_1.htm",
+  "time": "2026-12-28T10:53:13.899086+00:00",
+  "use": "local research only",
+  "size": 13436,
+  "sha256": "7fb0e0c3fce3df0d4e1986ea7a178b8dd941e0a6b2d944fcc511a73dd4474a52",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1604&page=2",
+  "name": "mmp2016_2.htm",
+  "time": "2026-12-28T10:53:39.178520+00:00",
+  "use": "local research only",
+  "size": 9745,
+  "sha256": "0aa8af8ad36bc807d1f3a5c7f15fb8a7019464adfeed229f9620cbe3e91c6b2e",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1605",
+  "name": "mmp2017_1.htm",
+  "time": "2026-12-28T10:53:13.898534+00:00",
+  "use": "local research only",
+  "size": 11867,
+  "sha256": "5d5d5aae59dba1bcc238da5d91c794879c723d4d05c7d9507ecf7286b5b0ff31",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1606",
+  "name": "mmp2018_1.htm",
+  "time": "2026-12-28T10:53:13.870112+00:00",
+  "use": "local research only",
+  "size": 11254,
+  "sha256": "21a3d1364113737119edb551a7a5d8c2166e3799d003fa133a3405aceb188a65",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1607",
+  "name": "mmp2019_1.htm",
+  "time": "2026-12-28T10:53:13.799847+00:00",
+  "use": "local research only",
+  "size": 11123,
+  "sha256": "1193f6285d84ff82bfbfe1c1912d9f7eb0d8d5137ccb36164c9a2c13533ab1a5",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=1608",
+  "name": "mmp2020_1.htm",
+  "time": "2026-12-28T10:53:12.656224+00:00",
+  "use": "local research only",
+  "size": 9679,
+  "sha256": "c212121ddbd2d5ad20698b34ab38bae45dae73a2e176116079ebb588bd314191",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=2080",
+  "name": "mmp2021_1.htm",
+  "time": "2026-12-28T10:53:12.624842+00:00",
+  "use": "local research only",
+  "size": 8755,
+  "sha256": "767c9b5b428cdf50c683c6371ac037c02684ed0c41a989e8b976db4878318837",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=2081",
+  "name": "mmp2022_1.htm",
+  "time": "2026-12-28T10:53:12.624842+00:00",
+  "use": "local research only",
+  "size": 11372,
+  "sha256": "c89f141fc4e770b51b4818a3441becee520262c442d369a32c991b7df423161b",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=2289",
+  "name": "mmp2023_1.htm",
+  "time": "2026-12-28T10:53:12.624842+00:00",
+  "use": "local research only",
+  "size": 11125,
+  "sha256": "629387563a04a0580d83a5c0606f51e6950c5338dc984b3faef81a4648e98970",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=3551",
+  "name": "mmp2024_1.htm",
+  "time": "2026-12-28T10:53:12.624333+00:00",
+  "use": "local research only",
+  "size": 13715,
+  "sha256": "f9a85ead59ed31b47cd58bb276e774a1882daaf24e878941a40bdca83fb3c4fa",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=3551&page=2",
+  "name": "mmp2024_2.htm",
+  "time": "2026-12-28T10:53:39.277596+00:00",
+  "use": "local research only",
+  "size": 13616,
+  "sha256": "0ec1763ddce65d61f0966a04129baa7df72e24dd759ac1a3bae8879905b14c27",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/cn_down.php?id=3551&page=3",
+  "name": "mmp2024_3.htm",
+  "time": "2026-12-28T10:53:39.433011+00:00",
+  "use": "local research only",
+  "size": 10549,
+  "sha256": "5f4a93bd0296473a99238ebd1445f46f3871bb5c8300f6e848ce467e3c5c2258",
+  "final": "https://mmp.iphy.ac.cn/cn_down.php",
+  "status": 200
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/UpLoadFile/2012061410425973499.pdf",
+  "name": "mmp204.pdf",
+  "time": "2026-12-28T10:54:28.185093+00:00",
+  "use": "local research only",
+  "size": 796303,
+  "sha256": "15989a29f00e8c2017c896317383d9811b5223fb3d3137e98f05c090b76dd040",
+  "final": "https://mmp.iphy.ac.cn/UpLoadFile/2012061410425973499.pdf",
+  "status": 200,
+  "pages": 5
+ },
+ {
+  "source": "https://mmp.iphy.ac.cn/UpLoadFile/2013041513001773499.pdf",
+  "name": "mmp238.pdf",
+  "time": "2026-12-28T10:54:28.185093+00:00",
+  "use": "local research only",
+  "size": 594749,
+  "sha256": "1d8d73b36f08953ed591ea9ae596f8051a61b7ed2838b7d800ab68bca05cf982",
+  "final": "https://mmp.iphy.ac.cn/UpLoadFile/2013041513001773499.pdf",
+  "status": 200,
+  "pages": 4
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22Mg%22%20AND%20%22bulk%20metallic%20glass%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s1.json",
+  "time": "2026-12-28T10:52:17.841449+00:00",
+  "use": "local research only",
+  "size": 46889,
+  "sha256": "d50c4449566759900ac648c0b65052eb35d1e93caec67431553deddbda3f5f4e",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22ternary%22%20AND%20%22bulk%20metallic%20glasses%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s10.json",
+  "time": "2026-12-28T10:53:06.981221+00:00",
+  "use": "local research only",
+  "size": 16076,
+  "sha256": "8b60fd404c0ad197ac803c45bc35dcbd3952acbdf5fc2a6dd72da86a262b03e3",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22ternary%22%20AND%20%22glass-forming%20ability%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s11.json",
+  "time": "2026-12-28T10:53:08.333459+00:00",
+  "use": "local research only",
+  "size": 26216,
+  "sha256": "702914183c049b7fb6c909ad14d8f6db1bb0b4f57f3dfda9d522b1da1bf3404c",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22ternary%22%20AND%20%22bulk%20glassy%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s12.json",
+  "time": "2026-12-28T10:53:08.405031+00:00",
+  "use": "local research only",
+  "size": 3478,
+  "sha256": "bdea9d6680e6cdd6deaf874cbcdcfdf2a33c5b9c3ab3cfb1df1a0763d43c23b8",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:(%22La%22%20OR%20%22Ce%22)%20AND%20%22bulk%20metallic%20glasses%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s13.json",
+  "time": "2026-12-28T10:53:08.514715+00:00",
+  "use": "local research only",
+  "size": 20982,
+  "sha256": "92861816b86649e616b142e27a5b85a76e10cea8bfd91958b965ed9e6a93c173",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:(%22Gd%22%20OR%20%22Dy%22%20OR%20%22Ho%22%20OR%20%22Er%22%20OR%20%22Y%22%20OR%20%22Sm%22%20OR%20%22Tb%22%20OR%20%22Yb%22%20OR%20%22Eu%22%20OR%20%22Pr%22%20OR%20%22Tm%22%20OR%20%22Sc%22%20OR%20%22Lu%22)%20AND%20%22bulk%20metallic%20glasses%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s14.json",
+  "time": "2026-12-28T10:53:08.515342+00:00",
+  "use": "local research only",
+  "size": 48204,
+  "sha256": "7405715de2ae235d5001e645a35c6dbaed0761fbe978ecc6c5b548a94646db14",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22low-density%22%20AND%20%22metallic%20glasses%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s15.json",
+  "time": "2026-12-28T10:53:08.819261+00:00",
+  "use": "local research only",
+  "size": 3342,
+  "sha256": "cd8bb7986ed35bab6caf37c46e08aa92b8f59e0323f12bfbd470e978ae7a087c",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22magnesium%22%20AND%20%22bulk%20metallic%20glasses%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s16.json",
+  "time": "2026-12-28T10:53:09.424780+00:00",
+  "use": "local research only",
+  "size": 6090,
+  "sha256": "706a942bf88d22509d7f0a83aec84c6712cb2a89a377df5ac0801ccd30531a6e",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22ternary%22%20AND%20%22metallic%20glasses%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s17.json",
+  "time": "2026-12-28T10:53:09.478048+00:00",
+  "use": "local research only",
+  "size": 37391,
+  "sha256": "b9ba639cf619af9b62effd4e6b2ef17bf4b45e931b95f1f661a71bba7fb28214",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22ternary%22%20AND%20%22bulk%20amorphous%20alloys%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s18.json",
+  "time": "2026-12-28T10:53:09.691183+00:00",
+  "use": "local research only",
+  "size": 1241,
+  "sha256": "c83265726f5b626a30b37b355a04abf88ffdfd31886cc6b6a46edfe5ae7c6c33",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22rare%20earth%22%20AND%20%22bulk%20metallic%20glass%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s2.json",
+  "time": "2026-12-28T10:52:17.926985+00:00",
+  "use": "local research only",
+  "size": 3079,
+  "sha256": "e7932bbb97422967d4da439be90987ea9078c7e17e6bc6b68a1c08c1b3f592ee",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22Ca%22%20AND%20%22bulk%20metallic%20glass%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s3.json",
+  "time": "2026-12-28T10:52:19.255705+00:00",
+  "use": "local research only",
+  "size": 12363,
+  "sha256": "06a63dfab59091f59a51aec1e6b84e81bed498bde37bf05bb58858aec7931b54",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22Yb%22%20AND%20%22metallic%20glass%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s4.json",
+  "time": "2026-12-28T10:52:19.414051+00:00",
+  "use": "local research only",
+  "size": 2510,
+  "sha256": "7866a1839daf7ebb239cd513f5ac8ad935b16b493bccd44485e1c00e8abd0186",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22ternary%22%20AND%20%22bulk%20metallic%20glass%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s5.json",
+  "time": "2026-12-28T10:52:19.681868+00:00",
+  "use": "local research only",
+  "size": 11248,
+  "sha256": "d78a4d2697ab689acd7e9c4f74a05499eca8e5ead9162d05fd100a2e4f8ae6b1",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22Mg%22%20AND%20%22bulk%20metallic%20glasses%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s6.json",
+  "time": "2026-12-28T10:53:06.979211+00:00",
+  "use": "local research only",
+  "size": 40009,
+  "sha256": "837432b5d2fd6a334f8038c725904d37a237dd86caabb43e1da4dc54e2fc984d",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22rare%20earth%22%20AND%20%22bulk%20metallic%20glasses%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s7.json",
+  "time": "2026-12-28T10:53:06.980221+00:00",
+  "use": "local research only",
+  "size": 9140,
+  "sha256": "0ef164677aebbd73b01b8ecd17f65062c188e3d4507de1f15756df426b9c302e",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22Ca%22%20AND%20%22bulk%20metallic%20glasses%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s8.json",
+  "time": "2026-12-28T10:53:06.980221+00:00",
+  "use": "local research only",
+  "size": 16819,
+  "sha256": "923f830882f8cd63837d5af6e482fc8279458c4aa0901ef4f48c48181311f114",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://api.openalex.org/works?filter=title.search:%22Yb%22%20AND%20%22metallic%20glasses%22&per_page=200&select=id,doi,title,publication_year,open_access",
+  "name": "OA_s9.json",
+  "time": "2026-12-28T10:53:06.981221+00:00",
+  "use": "local research only",
+  "size": 3801,
+  "sha256": "a0bc9f9c51e7fa73fc5c881ffe323f59d7a40f98362d994f912f926a6c29ad50",
+  "final": "https://api.openalex.org/works",
+  "status": 200
+ },
+ {
+  "source": "https://explore.openaire.eu/search/publication?pid=10.1016%2Fj.intermet.2014.03.020",
+  "name": "OpenAIRE_Doi.htm",
+  "time": "2026-12-28T11:00:09.691035+00:00",
+  "use": "local research only",
+  "size": 193128,
+  "sha256": "82a16aef09254decdb0077469de732908a3bb4f0974f3b7df2c7989e9ff5d591",
+  "final": "https://explore.openaire.eu/restrict-search",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/publications?doi=10.1016/j.jnoncrysol.2014.05.002&format=json",
+  "name": "openaire_jncs.json",
+  "time": "2026-12-28T11:00:09.691035+00:00",
+  "use": "local research only",
+  "size": 14999,
+  "sha256": "08077e90da43e8f57c497e1ea8c959a5881d300700316b32dc33e78e4396d3c9",
+  "final": "https://api.openaire.eu/search/publications",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/publications?doi=10.1016/j.jnoncrysol.2016.05.026&format=json",
+  "name": "openaire_jncs16.json",
+  "time": "2026-12-28T11:00:09.692036+00:00",
+  "use": "local research only",
+  "size": 13767,
+  "sha256": "85d2268d32c7305c31210fc6d47141888c648521d9fbcfa2dcb7256117a78ce9",
+  "final": "https://api.openaire.eu/search/publications",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/publications?doi=10.1002/kin.21518&format=json",
+  "name": "openaire_kin.json",
+  "time": "2026-12-28T11:00:13.198909+00:00",
+  "use": "local research only",
+  "size": 17882,
+  "sha256": "8ca86b95b078656aec5a8c52daf1f153b7d0b33b97a741d1aec66cbed70c5a5c",
+  "final": "https://api.openaire.eu/search/publications",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/publications?doi=10.1007/s10973-022-11433-1&format=json",
+  "name": "openaire_kin2.json",
+  "time": "2026-12-28T11:00:13.457559+00:00",
+  "use": "local research only",
+  "size": 14783,
+  "sha256": "e617fa491f37bd15c20bd4cfb2f731a0ee91b6f6c1cfdc257740244271afbf99",
+  "final": "https://api.openaire.eu/search/publications",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/publications?doi=10.1016/j.scriptamat.2014.06.002&format=json",
+  "name": "openaire_mgca.json",
+  "time": "2026-12-28T11:00:17.046956+00:00",
+  "use": "local research only",
+  "size": 21458,
+  "sha256": "651ff5a1b36ef28848908448ca4b0e2c8e87f8eefc81f5169413bfb5789bb182",
+  "final": "https://api.openaire.eu/search/publications",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/publications?doi=10.1016/j.msea.2014.12.048&format=json",
+  "name": "openaire_msea.json",
+  "time": "2026-12-28T11:00:09.692036+00:00",
+  "use": "local research only",
+  "size": 18437,
+  "sha256": "43926840a12d17fa99b67a98e286fd740118e966ebcf2ff26ba81183486ac949",
+  "final": "https://api.openaire.eu/search/publications",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/publications?doi=10.1016/S1005-8850(07)60108-X&format=json",
+  "name": "openaire_smco.json",
+  "time": "2026-12-28T11:00:19.658071+00:00",
+  "use": "local research only",
+  "size": 15796,
+  "sha256": "64fa5f97d0837a3b7eeebcf5f97d36d380e6e390c4d2968c3d8076cd49b663b5",
+  "final": "https://api.openaire.eu/search/publications",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/publications?doi=10.1007/s40195-016-0368-3&format=json",
+  "name": "openaire_st.json",
+  "time": "2026-12-28T11:00:17.024714+00:00",
+  "use": "local research only",
+  "size": 17774,
+  "sha256": "47d1404d64943a0777fa0346fccff6aae5c3395bd1a0b7ddde01ec3422305ce2",
+  "final": "https://api.openaire.eu/search/publications",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/publications?doi=10.1016/j.tca.2020.178858&format=json",
+  "name": "openaire_tca.json",
+  "time": "2026-12-28T11:00:17.020877+00:00",
+  "use": "local research only",
+  "size": 16567,
+  "sha256": "83cf997f9a349fc729af8cc40c78c43962116289ba42e7ad17227c83f9dd200a",
+  "final": "https://api.openaire.eu/search/publications",
+  "status": 200
+ },
+ {
+  "source": "https://explore.openaire.eu/search/publication?articleId=doi_dedup___::a7bb2f55de52b02b0b394e1596bf4dbc",
+  "name": "OpenAIRE_Web.htm",
+  "time": "2026-12-28T11:00:09.691035+00:00",
+  "use": "local research only",
+  "size": 193146,
+  "sha256": "8dddaba61d43367ee78479ec9cc2a56cf4eae5987a33f36b574d319532f7e67d",
+  "final": "https://explore.openaire.eu/restrict-search",
+  "status": 200
+ },
+ {
+  "source": "https://api.openaire.eu/search/publications?doi=10.1109/INTMAG.2005.1463576&format=json",
+  "name": "openaire_ymb.json",
+  "time": "2026-12-28T11:00:19.710460+00:00",
+  "use": "local research only",
+  "size": 12989,
+  "sha256": "1af2f11919fcdaa835ce5b2d7345fc9afd274c9f1c193b4273daf2a00e339193",
+  "final": "https://api.openaire.eu/search/publications",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S100588500760108X-gr1.jpg",
+  "name": "smacogr1.jpg",
+  "time": "2026-12-28T10:54:41.144284+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S100588500760108X-gr2.jpg",
+  "name": "smacogr2.jpg",
+  "time": "2026-12-28T10:54:41.156406+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S100588500760108X-gr3.jpg",
+  "name": "smacogr3.jpg",
+  "time": "2026-12-28T10:54:41.161601+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "source": "https://unsworks.unsw.edu.au/server/api/core/items/28ed325c-2abe-42e5-849a-b4031fa5c692/bundles",
+  "name": "UNSW-MgCa-bundles.json",
+  "time": "2026-12-28T10:53:16.794494+00:00",
+  "use": "local research only",
+  "size": 298,
+  "sha256": "b4ed83648593cf13676fae5f3e3fff955fdb7acdb16dc92f78507bc74121c142",
+  "final": "https://unsworks.unsw.edu.au/server/api/core/items/28ed325c-2abe-42e5-849a-b4031fa5c692/bundles",
+  "status": 200
+ },
+ {
+  "source": "https://unsworks.unsw.edu.au/server/api/pid/find?id=1959.4%2Funsworks_35776",
+  "name": "UNSW-MgCa-remote.json",
+  "time": "2026-12-28T10:52:16.617935+00:00",
+  "use": "local research only",
+  "size": 10237,
+  "sha256": "d65e861ff50e8fbc8f70a72c9ae0d361c6efb37e56415b98b1ae9e69df9c35ac",
+  "final": "https://unsworks.unsw.edu.au/server/api/core/items/28ed325c-2abe-42e5-849a-b4031fa5c692",
+  "status": 200
+ },
+ {
+  "source": "https://hdl.handle.net/1959.4/unsworks_35776",
+  "name": "UNSW-MgCa.htm",
+  "time": "2026-12-28T10:52:16.616936+00:00",
+  "use": "local research only",
+  "size": 1062,
+  "sha256": "dbd3c5e4afeef99bc2f2d48001655c4bf62d4424241d5e238e666aee1531e44a",
+  "final": "https://unsworks.unsw.edu.au/handle/1959.4/unsworks_35776",
+  "status": 200
+ },
+ {
+  "source": "https://arxiv.org/pdf/2612.21314",
+  "name": "W2612.pdf",
+  "time": "2026-12-28T10:59:03.138615+00:00",
+  "use": "local research only",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+ },
+ {
+  "source": "https://borowiecki.dev/pdf/2612.21314",
+  "name": "Walt2612.pdf",
+  "time": "2026-12-28T10:59:19.908677+00:00",
+  "use": "local research only",
+  "size": 2885752,
+  "sha256": "68f75aebe84c3202b8527ce78613cc4846aed109e5b4e939bec075b16893d308",
+  "final": "https://borowiecki.dev/pdf/2612.21314",
+  "status": 200,
+  "pages": 70
+ },
+ {
+  "source": "https://export.arxiv.org/pdf/2612.21314",
+  "name": "Walt2612a.pdf",
+  "time": "2026-12-28T10:59:19.909677+00:00",
+  "use": "local research only",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+ }
+]

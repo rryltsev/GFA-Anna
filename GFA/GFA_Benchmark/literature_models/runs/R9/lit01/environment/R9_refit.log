@@ -1,0 +1,15 @@
+all 120 eligible
+no_patent 104 eligible
+xrd 119 eligible
+published 118 eligible
+ten 117 eligible
+boride 117 eligible
+rounding 117 eligible
+ho_range 118 eligible
+union 102 eligible
+union_no_patent 86 eligible
+ho_all 114 eligible
+combined 98 eligible
+combined_no_patent 82 eligible
+Stress 330 training fits with 3 seeds 4236 point forecasts. Both references reproduced.
+Original and new complete-case checks 78

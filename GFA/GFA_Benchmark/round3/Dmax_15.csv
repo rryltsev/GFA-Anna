@@ -1,0 +1,184 @@
+﻿Система;Состав, ат.%;Dmax, мм (значение или граница);Точный Dmax, мм;Нижняя граница, мм;Верхняя граница, мм;Открыта слева;Открыта справа;Входит в 15;Метод;Страница;Позиция;Источник;Просмотр Landolt;Встречалась в составе многокомпонентных;Источник H15;W;−P;H;H15;ID
+Ag-Mg-Y;Mg76.9Ag15.4Y7.7;1,5;1,5;1,5;1,5;0;0;True;cylindrical_Cu_mold_XRD;3;T1.1;https://doi.org/10.1016/j.jallcom.2020.157803;True;True;структуры;-66,28035;0,31135667;-63,311084;-60,91304;c7534c5dca779aeb37
+Ag-Mg-Y;Mg75.0Ag17.3Y7.7;1,5;1,5;1,5;1,5;0;0;True;cylindrical_Cu_mold_XRD;3;T1.2;https://doi.org/10.1016/j.jallcom.2020.157803;True;True;структуры;-64,38035;0,37165394;-61,411084;-59,01304;0f81832a79a751a635
+Ag-Mg-Y;Mg73.1Ag19.2Y7.7;2,5;2,5;2,5;2,5;0;0;True;cylindrical_Cu_mold_XRD;3;T1.3;https://doi.org/10.1016/j.jallcom.2020.157803;True;True;структуры;-62,48035;0,4354057;-59,511084;-57,11304;d38b38761b3bb699a6
+Ag-Mg-Y;Mg72.7Ag18.2Y9.1;1,0;1;1;1;0;0;True;cylindrical_Cu_mold_XRD;3;T1.4;https://doi.org/10.1016/j.jallcom.2020.157803;True;True;структуры;-62,08035;0,47520773;-59,111084;-56,71304;be343b212517450989
+Ag-Mg-Y;Mg70.0Ag20.9Y9.1;1,0;1;1;1;0;0;True;cylindrical_Cu_mold_XRD;3;T1.5;https://doi.org/10.1016/j.jallcom.2020.157803;True;True;структуры;-59,38035;0,58164752;-56,411084;-54,01304;9c66648ae5588fb07a
+Ag-Mg-Y;Mg69.2Ag23.1Y7.7;2,0;2;2;2;0;0;True;cylindrical_Cu_mold_XRD;3;T1.6;https://doi.org/10.1016/j.jallcom.2020.157803;True;True;структуры;-58,58035;0,57425199;-55,611084;-53,21304;f5f162f111cd94a31a
+Ag-Mg-Y;Mg67.3Ag23.6Y9.1;1,5;1,5;1,5;1,5;0;0;True;cylindrical_Cu_mold_XRD;3;T1.7;https://doi.org/10.1016/j.jallcom.2020.157803;True;True;структуры;-56,68035;0,69277639;-53,711084;-51,31304;a5365f28365988bec7
+Ag-Mg-Y;Mg67.3Ag25.0Y7.7;2,0;2;2;2;0;0;True;cylindrical_Cu_mold_XRD;3;T1.8;https://doi.org/10.1016/j.jallcom.2020.157803;True;True;структуры;-56,68035;0,64433805;-53,711084;-51,31304;be7e0e8230f9e105e8
+Ag-Mg-Y;Mg65.0Ag26.6Y8.4;1,5;1,5;1,5;1,5;0;0;True;cylindrical_Cu_mold_XRD;3;T1.9;https://doi.org/10.1016/j.jallcom.2020.157803;True;True;структуры;-54,38035;0,76074;-51,411084;-49,01304;604bfcca9f14177d51
+Ag-Mg-Y;Mg63.6Ag27.3Y9.1;1,5;1,5;1,5;1,5;0;0;True;cylindrical_Cu_mold_XRD;3;T1.10;https://doi.org/10.1016/j.jallcom.2020.157803;True;True;структуры;-52,98035;0,84862945;-50,011084;-47,61304;abf89caf9a83a67ae5
+Ag-Mg-Yb;Mg75Ag15Yb10;1;1;1;1;0;0;True;vacuum_cast_rods;5;T2.2;https://doi.org/10.1038/s41598-017-03643-7;False;False;структуры;-63,295991;0,22374451;-59,55111;-58,175738;459567e6584c7ef4be
+Ag-Mg-Yb;Mg75Ag17.5Yb7.5;1,5;1,5;1,5;1,5;0;0;True;vacuum_cast_rods;5;T2.3;https://doi.org/10.1038/s41598-017-03643-7;False;False;структуры;-63,295991;0,23053325;-59,55111;-58,175738;7df7803bbf380652b5
+Ag-Mg-Yb;Mg72.5Ag17.5Yb10;1;1;1;1;0;0;True;vacuum_cast_rods;5;T2.5;https://doi.org/10.1038/s41598-017-03643-7;False;False;структуры;-60,795991;0,2887369;-57,05111;-55,675738;3d4683c3aed1a113a8
+Ag-Mg-Yb;Mg72.5Ag20Yb7.5;1;1;1;1;0;0;True;vacuum_cast_rods;5;T2.6;https://doi.org/10.1038/s41598-017-03643-7;False;False;структуры;-60,795991;0,28981069;-57,05111;-55,675738;d6a243493ab77dd47b
+Ag-Mg-Yb;Mg70Ag20Yb10;1;1;1;1;0;0;True;vacuum_cast_rods;5;T2.8;https://doi.org/10.1038/s41598-017-03643-7;False;False;структуры;-58,295991;0,3592838;-54,55111;-53,175738;aa2dcb762d05891ae7
+Ag-Mg-Yb;Mg70Ag22.5Yb7.5;1,5;1,5;1,5;1,5;0;0;True;vacuum_cast_rods;5;T2.9;https://doi.org/10.1038/s41598-017-03643-7;False;False;структуры;-58,295991;0,35286366;-54,55111;-53,175738;dd1b3c58ac46ce8d74
+Ag-Mg-Yb;Mg67.5Ag25Yb7.5;1,5;1,5;1,5;1,5;0;0;True;vacuum_cast_rods;5;T2.12;https://doi.org/10.1038/s41598-017-03643-7;False;False;структуры;-55,795991;0,41837216;-52,05111;-50,675738;f03894ad001a229795
+Ag-P-Pt;Pt64Ag14P22;<0,5;;;0,5;0;1;True;quartz0.5_water_flux_unspecified;38;T3.ex11;https://patents.google.com/patent/US10161018B2;False;False;нет допуска;-30,947013;4,4589516;-37,896279;;32837c30e4352909e2
+Ag-P-Pt;Pt63.5Ag13.5P23;0,5;0,5;0,5;0,5;0;0;True;quartz0.5_water_flux_unspecified;38;T3.ex12;https://patents.google.com/patent/US10161018B2;False;False;нет допуска;-29,947013;4,788832;-37,396279;;32a7c2e35360f1f419
+Ag-P-Pt;Pt62.6Ag12.9P24.5;0,5;0,5;0,5;0,5;0;0;True;quartz0.5_water_flux_unspecified;38;T3.ex13;https://patents.google.com/patent/US10161018B2;False;False;нет допуска;-28,447013;5,2975971;-36,496279;;68efd9ccd7c14828a5
+Ag-P-Pt;Pt61.8Ag12.2P26;1;1;1;1;0;0;True;quartz0.5_water_flux_unspecified;38;T3.ex14;https://patents.google.com/patent/US10161018B2;False;False;нет допуска;-26,947013;5,7964276;-35,696279;;8fe3cf407db263f629
+Ag-P-Pt;Pt61.3Ag11.7P27;0,5;0,5;0,5;0,5;0;0;True;quartz0.5_water_flux_unspecified;38;T3.ex15;https://patents.google.com/patent/US10161018B2;False;False;нет допуска;-25,947013;6,1218487;-35,196279;;de98b1f3545350e5a5
+Ag-P-Pt;Pt60.7Ag11.3P28;<0,5;;;0,5;0;1;True;quartz0.5_water_flux_unspecified;38;T3.ex16;https://patents.google.com/patent/US10161018B2;False;False;нет допуска;-24,947013;6,4532145;-34,596279;;523e762470a32de762
+Al-Co-Ho;Ho50Al35Co15;2;2;2;2;0;0;True;injection_Cu_XRD;4065;Fig1.1;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-14,455838;12,830849;-11,145398;-10,892079;d6d4052a2986fb1dce
+Al-Co-Ho;Ho52.5Al32.5Co15;4;4;4;4;0;0;True;injection_Cu_XRD;4065;Fig1.2;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-11,955838;12,386026;-8,6453984;-8,3920788;bd243071011ec47725
+Al-Co-Ho;Ho55Al32.5Co12.5;2;2;2;2;0;0;True;injection_Cu_XRD;4065;Fig1.3;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-14,232018;11,091991;-10,038349;-8,3920788;1336221c2349736423
+Al-Co-Ho;Ho50Al30Co20;3;3;3;3;0;0;True;injection_Cu_XRD;4065;Fig1.4;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-9,455838;14,209556;-6,1453984;-5,8920788;457297db65ce22ef1b
+Al-Co-Ho;Ho52.5Al30Co17.5;7;7;7;7;0;0;True;injection_Cu_XRD;4065;Fig1.5;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-9,455838;13,065167;-6,1453984;-5,8920788;aee3e7f5326ac0d3e8
+Al-Co-Ho;Ho55Al30Co15;4;4;4;4;0;0;True;injection_Cu_XRD;4065;Fig1.6;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-11,732018;11,811926;-7,5383485;-5,8920788;3895ac8a50a6a25481
+Al-Co-Ho;Ho52.5Al27.5Co20;5;5;5;5;0;0;True;injection_Cu_XRD;4065;Fig1.7;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-6,955838;13,623675;-3,6453984;-3,3920788;b8e931b4f776351c8a
+Al-Co-Ho;Ho55Al27.5Co17.5;>=8;;8;;0;0;True;injection_Cu_XRD;4065;Fig1.8.Fig2;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-9,2320183;12,417105;-5,0383485;-3,3920788;0f837e8927e5cc02b4
+Al-Co-Ho;Ho57.5Al27.5Co15;2;2;2;2;0;0;True;injection_Cu_XRD;4065;Fig1.9;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-11,732018;11,121639;-7,5383485;-5,7375931;966ffc24e5f6aabb24
+Al-Co-Ho;Ho60Al27.5Co12.5;1;1;1;1;0;0;True;injection_Cu_XRD;4065;Fig1.10;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-14,232018;9,7645552;-10,038349;-8,2375931;ea78cf1fc2aef94d67
+Al-Co-Ho;Ho52.5Al25Co22.5;4;4;4;4;0;0;True;injection_Cu_XRD;4065;Fig1.11;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-4,455838;14,050984;-1,1453984;-2,6544857;b8678cb8ea2bd46925
+Al-Co-Ho;Ho55Al25Co20;5;5;5;5;0;0;True;injection_Cu_XRD;4065;Fig1.12;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-6,7320183;12,896996;-2,5383485;-0,89207878;3000d8d117419cbbd4
+Al-Co-Ho;Ho57.5Al25Co17.5;5;5;5;5;0;0;True;injection_Cu_XRD;4065;Fig1.13;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-9,2320183;11,647931;-5,0383485;-3,2375931;92510d79139e66fa61
+Al-Co-Ho;Ho60Al25Co15;1;1;1;1;0;0;True;injection_Cu_XRD;4065;Fig1.14;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-11,732018;10,33032;-7,5383485;-5,7375931;bb1282cfea8e0544a5
+Al-Co-Ho;Ho55Al22.5Co22.5;2;2;2;2;0;0;True;injection_Cu_XRD;4065;Fig1.15;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-4,2320183;13,241187;-1,3929501;-1,7624069;a97d499357195b12a1
+Al-Co-Ho;Ho57.5Al22.5Co20;2;2;2;2;0;0;True;injection_Cu_XRD;4065;Fig1.16;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-6,7320183;12,045026;-3,8929501;-2,3455143;5e992aeda637b63da7
+Al-Co-Ho;Ho60Al22.5Co17.5;2;2;2;2;0;0;True;injection_Cu_XRD;4065;Fig1.17;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-9,2320183;10,774046;-6,3929501;-4,8455143;13ba58755d653dd855
+Al-Co-Ho;Ho60Al20Co20;2;2;2;2;0;0;True;injection_Cu_XRD;4065;Fig1.18;https://doi.org/10.1016/j.jmmm.2012.07.018;False;False;структуры;-7,2761803;11,085457;-6,3929501;-4,8455143;3a3e7be249a11986d4
+B-Co-Er;Co65.5Er2B32.5;<1;;;1;0;1;True;Cu_mould_Ar_rod_XRD_CuKa;1635;F1a.02;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-53,327008;12,365624;-50,412017;-50,5492;e5a59fcddf87285183
+B-Co-Er;Co65Er5B30;<1;;;1;0;1;True;Cu_mould_Ar_rod_XRD_CuKa;1635;F1a.03;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-52,827008;17,001002;-49,158232;-49,873866;eadfd291c3fd96af01
+B-Co-Er;Co66Er4B30;<1;;;1;0;1;True;Cu_mould_Ar_rod_XRD_CuKa;1635;F1a.04;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-53,827008;14,893218;-50,158232;-50,873866;fd75c83d5963e2f126
+B-Co-Er;Co66.5Er3.5B30;<1;;;1;0;1;True;Cu_mould_Ar_rod_XRD_CuKa;1635;F1a.05;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-54,327008;13,861414;-50,658232;-51,373866;ebec86a346a78058d0
+B-Co-Er;Co68Er2B30;<1;;;1;0;1;True;Cu_mould_Ar_rod_XRD_CuKa;1635;F1a.07;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-55,827008;10,866694;-52,158232;-52,873866;efaed74729a8562995
+B-Co-Er;Co68.5Er4B27.5;1;1;1;1;0;0;True;Cu_mould_Ar_rod_XRD_CuKa;1635-1636;F1a.09|T1.5;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-56,327008;13,000032;-52,658232;-52,577558;f687037ce062f0a051
+B-Co-Er;Co69Er3.5B27.5;1;1;1;1;0;0;True;Cu_mould_Ar_rod_XRD_CuKa;1635-1636;F1a.10|T1.4;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-56,827008;12,067967;-53,158232;-53,077558;49cf921cc4b254f4e4
+B-Co-Er;Co70.5Er2B27.5;<1;;;1;0;1;True;Cu_mould_Ar_rod_XRD_CuKa;1635;F1a.12;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-58,327008;9,3748484;-54,658232;-54,577558;f2202ef2e03ddcc4a5
+B-Co-Er;Co70Er4B26;1;1;1;1;0;0;True;Cu_mould_Ar_rod_XRD_CuKa;1635-1636;F1a.13|T1.3;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-57,827008;11,878466;-54,158232;-54,077558;42372833d114ef65e1
+B-Co-Er;Co70Er5B25;<1;;;1;0;1;True;Cu_mould_Ar_rod_XRD_CuKa;1635;F1a.14;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-57,827008;12,851057;-54,158232;-54,077558;3d3288977e746e7bc9
+B-Co-Er;Co71Er4B25;1;1;1;1;0;0;True;Cu_mould_Ar_rod_XRD_CuKa;1635-1636;F1a.15|T1.2;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-58,827008;11,141079;-55,158232;-55,077558;d6729546611750a58e
+B-Co-Er;Co71.5Er3.5B25;1;1;1;1;0;0;True;Cu_mould_Ar_rod_XRD_CuKa;1635-1636;F1a.16|T1.1;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-59,327008;10,309431;-55,658232;-55,577558;7a87b190f68c603110
+B-Co-Er;Co72Er3B25;<1;;;1;0;1;True;Cu_mould_Ar_rod_XRD_CuKa;1635;F1a.17;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-59,827008;9,4946895;-56,158232;-56,077558;09e672d80fab18a8ae
+B-Co-Er;Co73Er2B25;<1;;;1;0;1;True;Cu_mould_Ar_rod_XRD_CuKa;1635;F1a.18;https://doi.org/10.1007/s40195-024-01722-z;False;True;структуры;-60,827008;7,9191843;-57,158232;-57,077558;959f854a86c2d7242a
+B-Co-Mo;Co57Mo31B12;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.1;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-54,145987;4,3955904;-43,036747;-42,757379;6b70ef227e8185cc05
+B-Co-Mo;Co56Mo29B15;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.2;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-52,113445;6,2080838;-40,036747;-39,757379;9cdfd0acc713454db0
+B-Co-Mo;Co59Mo28B13;1,5;1,5;1,5;1,5;0;0;True;Cu_mould_rod_XRD;119657;F1a.3;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-54,113445;4,7656139;-42,036747;-41,757379;c0619e99a33d917582
+B-Co-Mo;Co61Mo28B11;<1;;;1;0;1;True;Cu_mould_rod_XRD;119657;F1a.4;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-56,113445;3,5825364;-44,036747;-43,757379;4cf0c3639876efa52a
+B-Co-Mo;Co58Mo26B16;<1;;;1;0;1;True;Cu_mould_rod_XRD;119657;F1a.5;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-51,113445;6,556869;-39,036747;-40,350861;b697737f19dca04897
+B-Co-Mo;Co60Mo26B14;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.6;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-53,113445;5,198357;-41,036747;-42,350861;8a176735a96ff695ad
+B-Co-Mo;Co62Mo26B12;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.7;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-55,113445;3,9790755;-43,036747;-44,350861;437b1fdf3729ba00ad
+B-Co-Mo;Co59Mo24B17;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.8;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-50,113445;6,986874;-39,751745;-41,350861;b5496b168b17754cc1
+B-Co-Mo;Co61Mo24B15;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.9;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-52,113445;5,6096325;-41,751745;-43,350861;6ea518827e10ce7683
+B-Co-Mo;Co63Mo24B13;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.10;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-54,113445;4,3626576;-43,751745;-45,350861;abccd9708390c8195c
+B-Co-Mo;Co65Mo24B11;<1;;;1;0;1;True;Cu_mould_rod_XRD;119657;F1a.11;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-56,113445;3,2590362;-45,751745;-47,350861;b30043063fde44abe9
+B-Co-Mo;Co62Mo22B16;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.12;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-51,113445;5,992291;-42,751745;-44,350861;e59c90aabf179b479b
+B-Co-Mo;Co64Mo22B14;2;2;2;2;0;0;True;Cu_mould_rod_XRD;119657;F1a.13;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-53,113445;4,7263467;-44,751745;-46,350861;cd19c365e74b309656
+B-Co-Mo;Co66Mo22B12;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.14;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-55,113445;3,5950268;-46,751745;-48,350861;38740ed355c05978ef
+B-Co-Mo;Co63Mo20B17;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.15;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-50,113445;6,3391337;-43,751745;-45,350861;f257712317229fd4a5
+B-Co-Mo;Co65Mo20B15;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.16;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-52,113445;5,0631121;-45,751745;-47,350861;cf8f1577c3ab7b1d18
+B-Co-Mo;Co67Mo20B13;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.17;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-54,113445;3,9127409;-47,751745;-49,350861;a854a21e6f4da6f048
+B-Co-Mo;Co66Mo18B16;1;1;1;1;0;0;True;Cu_mould_rod_XRD;119657;F1a.18;https://doi.org/10.1016/j.jnoncrysol.2019.119657;False;True;сечения;-51,368708;5,3658299;-46,751745;-48,350861;37bfaf651cff55f651
+B-Co-Nb;Co64Nb8B28;1,5;1,5;1,5;1,5;0;0;True;Cu_mould_rod_XRD;Fig.3;F3.x1+APS.T1.25;https://doi.org/10.1016/j.jnoncrysol.2012.08.007;False;True;сечения;-54,060889;13,998915;-46,843136;-48,227219;25caa3b38dd013e592
+B-Co-Nb;Co63Nb8B29;2,0;2;2;2;0;0;True;Cu_mould_rod_XRD;Fig.3;F3.x2+APS.T1.25;https://doi.org/10.1016/j.jnoncrysol.2012.08.007;False;True;сечения;-53,060889;14,788808;-45,843136;-47,227219;d7add09755717009c6
+B-Co-Nb;Co62Nb8B30;2,0;2;2;2;0;0;True;Cu_mould_rod_XRD;Fig.3;F3.x3+APS.T1.25;https://doi.org/10.1016/j.jnoncrysol.2012.08.007;False;True;сечения;-52,060889;15,580395;-44,843136;-46,227219;a45be04b2ac113b741
+B-Co-Nb;Co61Nb8B31;1,5;1,5;1,5;1,5;0;0;True;Cu_mould_rod_XRD;Fig.3;F3.x4+APS.T1.25;https://doi.org/10.1016/j.jnoncrysol.2012.08.007;False;True;сечения;-51,060889;16,371411;-43,843136;-45,227219;ceb40edc35aaa2dd0f
+B-Co-Nb;Co60Nb8B32;1,5;1,5;1,5;1,5;0;0;True;Cu_mould_rod_XRD;Fig.3;F3.x5+APS.T1.25;https://doi.org/10.1016/j.jnoncrysol.2012.08.007;False;True;сечения;-50,060889;17,159575;-42,843136;-44,227219;78e64eeeecd3a2c2b6
+B-Co-W;Co54W30B16;1;1;1;1;0;0;True;Cu_mould_rod_XRD;120194;F1a.1;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-51,159454;5,8702681;-39,843344;-39,109816;a9d5bafbf4e41b8e9d
+B-Co-W;Co58W29B13;1;1;1;1;0;0;True;Cu_mould_rod_XRD;120194;F1a.2;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-54,159454;3,9285736;-42,843344;-42,109816;72bdfc99845b7dc805
+B-Co-W;Co56W28B16;2;2;2;2;0;0;True;Cu_mould_rod_XRD;120194;F1a.3;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-51,159454;5,702116;-39,843344;-39,109816;92a4de23176f10f79c
+B-Co-W;Co54W27B19;1;1;1;1;0;0;True;Cu_mould_rod_XRD;120194;F1a.4;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-48,159454;7,7091486;-36,843344;-36,109816;4e949d9be286daec9a
+B-Co-W;Co61W27B12;<1;;;1;0;1;True;Cu_mould_rod_XRD;120194;F1a.5;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-55,159454;3,2679632;-43,843344;-43,109816;ed1f4769c10a9c4598
+B-Co-W;Co59W26B15;2;2;2;2;0;0;True;Cu_mould_rod_XRD;120194;F1a.6;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-52,159454;4,8910955;-40,843344;-40,109816;2c61ed362d91405c85
+B-Co-W;Co57W25B18;1;1;1;1;0;0;True;Cu_mould_rod_XRD;120194;F1a.7;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-49,159454;6,7575475;-37,843344;-37,109816;cefa9866f4343de988
+B-Co-W;Co64W25B11;<1;;;1;0;1;True;Cu_mould_rod_XRD;120194;F1a.8;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-56,159454;2,6671287;-44,843344;-44,109816;66cf691a50264dab3b
+B-Co-W;Co62W24B14;1,5;1,5;1,5;1,5;0;0;True;Cu_mould_rod_XRD;120194;F1a.9;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-53,159454;4,136162;-42,636057;-41,109816;59a17edfe4b3859048
+B-Co-W;Co60W23B17;1;1;1;1;0;0;True;Cu_mould_rod_XRD;120194;F1a.10;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-50,159454;5,8560212;-40,636057;-38,983596;de174285b1a4647455
+B-Co-W;Co67W23B10;<1;;;1;0;1;True;Cu_mould_rod_XRD;120194;F1a.11;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-57,159454;2,1286276;-47,636057;-45,983596;18bac4912f89b4a9ea
+B-Co-W;Co58W22B20;<1;;;1;0;1;True;Cu_mould_rod_XRD;120194;F1a.12;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-47,159454;7,7709293;-38,636057;-36,983596;80ee828e20a5fdb778
+B-Co-W;Co65W22B13;2;2;2;2;0;0;True;Cu_mould_rod_XRD;120194;F1a.13;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-54,159454;3,4414289;-45,636057;-43,983596;dee9d7baf068ccdacc
+B-Co-W;Co63W21B16;2;2;2;2;0;0;True;Cu_mould_rod_XRD;120194;F1a.14;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-51,159454;5,0101015;-43,636057;-41,983596;f7dcd94e3dbc599060
+B-Co-W;Co61W20B19;1;1;1;1;0;0;True;Cu_mould_rod_XRD;120194;F1a.15;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-48,159454;6,7825775;-41,636057;-39,983596;acb44c4365e920f7a5
+B-Co-W;Co68W20B12;1;1;1;1;0;0;True;Cu_mould_rod_XRD;120194;F1a.16;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-55,159454;2,8101171;-48,636057;-46,983596;eba69a2613025ccf2a
+B-Co-W;Co66W19B15;1,5;1,5;1,5;1,5;0;0;True;Cu_mould_rod_XRD;120194;F1a.17;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-52,159454;4,2244517;-46,636057;-44,983596;1de431efae169ab942
+B-Co-W;Co64W18B18;1;1;1;1;0;0;True;Cu_mould_rod_XRD;120194;F1a.18;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-49,159454;5,8490247;-44,636057;-42,983596;a471dd8971c86d9355
+B-Co-W;Co71W18B11;<1;;;1;0;1;True;Cu_mould_rod_XRD;120194;F1a.19;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-56,159454;2,2445515;-51,636057;-49,983596;787150e14c21a12fe6
+B-Co-W;Co62W17B21;<1;;;1;0;1;True;Cu_mould_rod_XRD;120194;F1a.20;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-47,111939;7,6280343;-42,636057;-40,983596;f1db4322f16579073c
+B-Co-W;Co69W17B14;1;1;1;1;0;0;True;Cu_mould_rod_XRD;120194;F1a.21;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-54,111939;3,5028785;-49,636057;-47,983596;022b570a2fe69c724e
+B-Co-W;Co67W16B17;1,5;1,5;1,5;1,5;0;0;True;Cu_mould_rod_XRD;120194;F1a.22;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-52,111939;4,9753866;-47,636057;-45,983596;ce1a594fdbda49ae33
+B-Co-W;Co65W15B20;1;1;1;1;0;0;True;Cu_mould_rod_XRD;120194;F1a.23;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-50,111939;6,6096835;-45,636057;-43,983596;b477a9b55445a03bec
+B-Co-W;Co70W14B16;<1;;;1;0;1;True;Cu_mould_rod_XRD;120194;F1a.24;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-55,111939;4,1659425;-50,636057;-48,983596;489455464b6fe11393
+B-Co-W;Co68W13B19;<1;;;1;0;1;True;Cu_mould_rod_XRD;120194;F1a.25;https://doi.org/10.1016/j.jnoncrysol.2020.120194;False;False;сечения;-53,111939;5,6502266;-48,636057;-46,983596;eacd14ca3d9da5749b
+Ca-Mg-Pd;Mg72.5Pd15Ca12.5;1;1;1;1;0;0;True;vacuum_cast_rods;6;T3.2;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-60,334618;4,1607298;-57,474395;;8f2924f0fc6b62b6b0
+Ca-Mg-Pd;Mg72.5Pd17.5Ca10;2;2;2;2;0;0;True;vacuum_cast_rods;6;T3.3;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-60,334618;4,1834002;-57,474395;;c91441c5bee2fde906
+Ca-Mg-Pd;Mg72.5Pd20Ca7.5;2;2;2;2;0;0;True;vacuum_cast_rods;6;T3.4;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-60,334618;3,9491834;-57,474395;;2ce37db781face6c2f
+Ca-Mg-Pd;Mg72.5Pd22.5Ca5;1;1;1;1;0;0;True;vacuum_cast_rods;6;T3.5;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-60,334618;3,4517206;-57,474395;;9112532784fd90a0d8
+Ca-Mg-Pd;Mg70Pd17.5Ca12.5;1,5;1,5;1,5;1,5;0;0;True;vacuum_cast_rods;6;T3.6;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-57,834618;5,1709002;-54,974395;;ce271b92634eea50ad
+Ca-Mg-Pd;Mg70Pd20Ca10;3;3;3;3;0;0;True;vacuum_cast_rods;6;T3.7;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-57,834618;5,0846162;-54,974395;;05375934e340aacc82
+Ca-Mg-Pd;Mg70Pd22.5Ca7.5;1;1;1;1;0;0;True;vacuum_cast_rods;6;T3.8;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-57,834618;4,7168251;-54,974395;;9e8bf738aabc5de626
+Ca-Mg-Pd;Mg67.5Pd22.5Ca10;2,5;2,5;2,5;2,5;0;0;True;vacuum_cast_rods;6;T3.9;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-55,334618;6,0240467;-52,474395;;0bdc5f5e01651535a5
+Ca-Mg-Pd;Mg67.5Pd25Ca7.5;1;1;1;1;0;0;True;vacuum_cast_rods;6;T3.10;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-55,334618;5,5064827;-52,474395;;b4432fc13a772d1150
+Ce-Cu-Ga;Ce70Ga4Cu26;3;3;3;3;0;0;True;diameter_XRD;1-5;F3a+F1.x4;https://doi.org/10.1016/j.intermet.2012.09.015;False;False;структуры;-18,483933;6,0134412;-22,098085;-19,644806;d1ba5f3323014a468b
+Ce-Cu-Ga;Ce70Ga6Cu24;10;10;10;10;0;0;True;diameter_XRD;1-5;F3a+F1.x6;https://doi.org/10.1016/j.intermet.2012.09.015;False;False;структуры;-16,483933;6,4584372;-20,098085;-17,644806;39c9ca51a29e4241e9
+Ce-Cu-Ga;Ce70Ga8Cu22;10;10;10;10;0;0;True;diameter_XRD;1-5;F3a+F1.x8;https://doi.org/10.1016/j.intermet.2012.09.015;False;False;структуры;-15,734599;6,8270192;-18,098085;-16,597291;31d0860110c19f6103
+Ce-Cu-Ga;Ce70Ga10Cu20;10;10;10;10;0;0;True;diameter_XRD;1-5;F3a+F1.x10;https://doi.org/10.1016/j.intermet.2012.09.015;False;False;структуры;-15,734599;7,1262311;-17,091161;-16,597291;58b9d322fb2ee10eac
+Ce-Cu-Ga;Ce70Ga11Cu19;8;8;8;8;0;0;True;diameter_XRD;1-5;F3a+F1.x11;https://doi.org/10.1016/j.intermet.2012.09.015;False;False;структуры;-15,734599;7,2506979;-17,091161;-16,597291;fe0311da77453692d4
+Ce-Cu-Ga;Ce70Ga12Cu18;8;8;8;8;0;0;True;diameter_XRD;1-5;F3a+F1.x12;https://doi.org/10.1016/j.intermet.2012.09.015;False;False;структуры;-15,734599;7,3585572;-17,091161;-16,597291;15aa7b18e90c890d4d
+Ce-Cu-Ga;Ce70Ga13Cu17;3;3;3;3;0;0;True;diameter_XRD;1-5;F3a+F1.x13;https://doi.org/10.1016/j.intermet.2012.09.015;False;False;структуры;-15,734599;7,4497957;-17,091161;-16,597291;07ff9eae0005f2e2e6
+Ce-Cu-Ga;Ce70Ga15Cu15;2;2;2;2;0;0;True;diameter_XRD;1-5;F3a+F1.x15;https://doi.org/10.1016/j.intermet.2012.09.015;False;False;структуры;-15,734599;7,5819804;-17,091161;-16,597291;d39618314d924c6226
+Cu-Mg-Yb;Mg55Cu36Yb9;2;2;2;2;0;0;True;suction_cast_rods;190;T1.1;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-49,355145;1,1756879;-40,014741;-37,528149;2d056e2f09f4a045cb
+Cu-Mg-Yb;Mg54.5Cu27.3Yb18.2;1;1;1;1;0;0;True;suction_cast_rods;190;T1.2;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-44,017756;1,4470291;-39,514741;-37,028149;b38ed09b1af3614f78
+Cu-Mg-Yb;Mg50Cu36.4Yb13.6;2,5;2,5;2,5;2,5;0;0;True;suction_cast_rods;190;T1.3;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-44,755145;1,6166655;-35,014741;-32,528149;bb41b001e18b87c575
+Cu-Mg-Yb;Mg50Cu30Yb20;1,5;1,5;1,5;1,5;0;0;True;suction_cast_rods;190;T1.4;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-39,517756;1,7655496;-35,014741;-32,528149;e745b43b21f42c9eff
+Cu-Mg-Yb;Mg45.5Cu36.4Yb18.2;1,5;1,5;1,5;1,5;0;0;True;suction_cast_rods;190;T1.5;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-40,173326;2,0376098;-30,469286;-27,982695;73d0d3f4b737b53cdf
+Cu-Mg-Yb;Mg44Cu40.5Yb15.5;2;2;2;2;0;0;True;suction_cast_rods;190;T1.6;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-41,51004;1,9977178;-29,014741;-26,528149;d0b6194d2175be232c
+Cu-Mg-Yb;Mg43Cu30Yb27;2;2;2;2;0;0;True;suction_cast_rods;190;T1.7;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-32,517756;2,2535095;-28,014741;-25,528149;92c29011360b3f17d7
+Cu-Mg-Yb;Mg40.8Cu36.4Yb22.9;3,5;3,5;3,5;3,5;0;0;True;suction_cast_rods;190;T1.8;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-35,478022;2,4509164;-25,773982;-23,28739;a4c5b44c6550a74936
+Cu-Mg-Yb;Mg36.4Cu27.3Yb36.4;3;3;3;3;0;0;True;suction_cast_rods;190;T1.9;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-25,881393;2,4747366;-23,485022;-21,649089;4dd04167bc58fdf1ce
+Cu-Mg-Yb;Mg33.4Cu33.3Yb33.3;2,5;2,5;2,5;2,5;0;0;True;suction_cast_rods;190;T1.10;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-25,055145;2,9348062;-18,414741;-15,928149;dd728346d9ae07d020
+Cu-Mg-Yb;Cu45.5Mg36.4Yb18.1;3;3;3;3;0;0;True;suction_cast_rods;192;T2.1;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-33,91004;2,4823114;-21,414741;-18,928149;cc7ef64d5d191d972a
+Cu-Mg-Yb;Cu45.5Mg27.25Yb27.25;2,5;2,5;2,5;2,5;0;0;True;suction_cast_rods;192;T2.2;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-24,76004;3,3808925;-12,264741;-9,7781495;c269e650ed3fc429a5
+Cu-Mg-Yb;Cu45.5Mg22.7Yb31.8;1;1;1;1;0;0;True;suction_cast_rods;192;T2.3;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-20,21004;3,7288336;-7,7147409;-5,2281495;97e42efb71c1949170
+Cu-Mg-Yb;Cu40.9Mg36.4Yb22.7;3;3;3;3;0;0;True;suction_cast_rods;192;T2.4;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-33,91004;2,7258955;-21,414741;-18,928149;60cb9200a53608bd17
+Cu-Mg-Yb;Cu40.9Mg31.8Yb27.3;3;3;3;3;0;0;True;suction_cast_rods;192;T2.5;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-29,31004;3,1284311;-16,814741;-14,328149;3b888ca63c97f1c874
+Cu-Mg-Yb;Cu36.4Mg36.4Yb27.2;3;3;3;3;0;0;True;suction_cast_rods;192;T2.7;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-31,155145;2,800886;-21,414741;-18,928149;7a9ffd594dbd1b08bf
+Cu-Mg-Yb;Cu36.4Mg31.8Yb31.8;1,5;1,5;1,5;1,5;0;0;True;suction_cast_rods;192;T2.8;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-26,555145;3,1201103;-16,814741;-14,328149;b7c516b075e4341a95
+Cu-Mg-Yb;Cu36.4Mg27.2Yb36.4;1;1;1;1;0;0;True;suction_cast_rods;192;T2.9;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-21,955145;3,3726961;-14,35775;-12,521817;e4d9beffa27f0a071b
+Cu-Mg-Yb;Yb65Mg17.5Cu17.5;1,5;1,5;1,5;1,5;0;0;True;suction_cast_rods;193;T3.2;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-13,662612;1,434223;-17,668707;-15,876041;028fe92b4c30a968f8
+Cu-Mg-Yb;Yb60Mg20Cu20;2,5;2,5;2,5;2,5;0;0;True;suction_cast_rods;193;T3.3;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-11,162612;1,8131347;-15,168707;-13,376041;44db7d9fe0946375d2
+Cu-Mg-Yb;Yb60Mg15Cu25;1;1;1;1;0;0;True;suction_cast_rods;193;T3.4;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-6,162612;2,325363;-10,168707;-8,3760415;f7f5fe27889b82ef23
+Cu-Mg-Yb;Yb60Mg13Cu27;1;1;1;1;0;0;True;suction_cast_rods;193;T3.5;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-4,162612;2,5129798;-8,1687072;-7,1244551;60fbf80b029ad5cbdb
+Cu-Mg-Yb;Yb55Mg30Cu15;1,5;1,5;1,5;1,5;0;0;True;suction_cast_rods;193;T3.6;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-19,517756;1,3385571;-20,168707;-18,376041;96ae8d40a7cd185eb7
+Cu-Mg-Yb;Yb55Mg25Cu20;1,5;1,5;1,5;1,5;0;0;True;suction_cast_rods;193;T3.7;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-14,517756;1,89289;-15,168707;-13,376041;5cb633d8a01c28bb78
+Cu-Mg-Yb;Yb55Mg20Cu25;1,5;1,5;1,5;1,5;0;0;True;suction_cast_rods;193;T3.8;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-9,5177565;2,4474073;-10,168707;-8,3760415;61736f771a493f53de
+Cu-Mg-Yb;Yb50Mg30Cu20;1;1;1;1;0;0;True;suction_cast_rods;193;T3.10;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-19,517756;1,9139166;-17,955112;-16,251586;a900c3944cc9032fd2
+Cu-Mg-Yb;Yb50Mg25Cu25;1;1;1;1;0;0;True;suction_cast_rods;193;T3.11;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-14,517756;2,4883755;-12,955112;-11,251586;17d5dcd786919f817f
+Cu-Mg-Yb;Yb40Mg30Cu30;1;1;1;1;0;0;True;suction_cast_rods;193;T3.13;https://doi.org/10.1016/j.actamat.2017.02.013;False;False;структуры;-19,517756;2,8934164;-17,955112;-16,251586;7a485ab8ce5740827b
+Cu-P-Pt;Pt60Cu20P20;5;5;5;5;0;0;True;B2O3_quartz0.5_water;39;T2.ex1;https://patents.google.com/patent/US10036087B2;False;True;нет допуска;-32,96328;4,6294248;-16,234777;;5d913c69d5539ea50b
+Cu-P-Pt;Pt58.25Cu21.75P20;10;10;10;10;0;0;True;B2O3_quartz0.5_water;39;T2.ex6;https://patents.google.com/patent/US10036087B2;False;True;нет допуска;-32,96328;4,7188739;-16,234777;;8376592a9ebb6fbe69
+Cu-P-Pt;Pt55Cu25P20;26;26;26;26;0;0;True;B2O3_quartz0.5_water;40;T2.ex8;https://patents.google.com/patent/US10036087B2;False;True;нет допуска;-32,96328;4,8382125;-16,234777;;6300540578540db5a1
+Cu-P-Pt;Pt53Cu27P20;28;28;28;28;0;0;True;B2O3_quartz0.5_water;40;T2.ex10;https://patents.google.com/patent/US10036087B2;False;True;нет допуска;-32,96328;4,8816279;-16,234777;;ab1e154c0e26799ab2
+Cu-P-Pt;Pt50Cu30P20;22;22;22;22;0;0;True;B2O3_quartz0.5_water;40;T2.ex12;https://patents.google.com/patent/US10036087B2;False;True;нет допуска;-32,96328;4,9044118;-17,661964;;65a197722cf716ae77
+Cu-P-Pt;Pt65.9Cu11.1P23;5;5;5;5;0;0;True;B2O3_quartz0.5_water;43;T6.ex35;https://patents.google.com/patent/US10036087B2;False;True;нет допуска;-29,96328;4,9041509;-14,472813;;f72bc1371669832308
+La-Mg-Ni;Mg71Ni18La11;0,5;0,5;0,5;0,5;0;0;True;induction_Ar_XRD;968-971;F2+F1.4;https://doi.org/10.1016/j.intermet.2009.04.012;False;True;сечения;-62,524989;1,2882379;-58,590189;-59,903066;67eda7f76f01e8973d
+La-Mg-Ni;Mg69Ni18La13;0,5;0,5;0,5;0,5;0;0;True;induction_Ar_XRD;968-971;F2+F1.E2;https://doi.org/10.1016/j.intermet.2009.04.012;False;True;сечения;-60,524989;1,5669187;-56,590189;-57,903066;b8d770d7e4f28ea5b1
+La-Mg-Ni;Mg65Ni20La15;0,5;0,5;0,5;0,5;0;0;True;induction_Ar_XRD;968-971;F2+F1.1;https://doi.org/10.1016/j.intermet.2009.04.012;False;True;сечения;-56,524989;2,1567496;-52,590189;-53,903066;624d0fc236009693e5
+La-Mg-Ni;Mg60Ni23.6La16.4;2,5;2,5;2,5;2,5;0;0;True;induction_Ar_XRD;968-971;F2+F1.5;https://doi.org/10.1016/j.intermet.2009.04.012;False;True;сечения;-51,524989;3,019136;-47,590189;-48,903066;328163935d09845368
+La-Mg-Ni;Mg50Ni30La20;1;1;1;1;0;0;True;induction_Ar_XRD;968-971;F2+F1.9;https://doi.org/10.1016/j.intermet.2009.04.012;False;True;сечения;-41,524989;5,2434986;-37,590189;-38,903066;ed4176950881d0b8c4
+Mg-Pd-Yb;Mg77.5Pd15Yb7.5;1;1;1;1;0;0;True;vacuum_cast_rods;7;T4.1;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-62,959762;1,0081809;-59,184178;;3c48cdded36bc3605a
+Mg-Pd-Yb;Mg75Pd17.5Yb7.5;1;1;1;1;0;0;True;vacuum_cast_rods;7;T4.2;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-60,459762;1,3570659;-56,684178;;3cdb8b21d656839ae3
+Mg-Pd-Yb;Mg75Pd15Yb10;2;2;2;2;0;0;True;vacuum_cast_rods;7;T4.3;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-60,459762;1,1761799;-56,684178;;0a3e8a77e1a9b454bb
+Mg-Pd-Yb;Mg73.75Pd16.25Yb10;>=4;;4;;0;0;True;vacuum_cast_rods;7;T4.4;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-59,209762;1,3668111;-55,434178;;e3c89c104ca30e4b2c
+Mg-Pd-Yb;Mg72.5Pd20Yb7.5;1;1;1;1;0;0;True;vacuum_cast_rods;7;T4.5;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-57,959762;1,74386;-54,184178;;4f348070ef86c3d949
+Mg-Pd-Yb;Mg72.5Pd18.75Yb8.75;2;2;2;2;0;0;True;vacuum_cast_rods;7;T4.6;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-57,959762;1,6636697;-54,184178;;1e041a66890f702e7b
+Mg-Pd-Yb;Mg72.5Pd17.5Yb10;3;3;3;3;0;0;True;vacuum_cast_rods;7;T4.7;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-57,959762;1,5686456;-54,184178;;8e775a62438d5bffa2
+Mg-Pd-Yb;Mg72.5Pd15Yb12.5;1;1;1;1;0;0;True;vacuum_cast_rods;7;T4.8;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-57,959762;1,3437732;-54,184178;;a8aebb6746784350af
+Mg-Pd-Yb;Mg70Pd20Yb10;1;1;1;1;0;0;True;vacuum_cast_rods;7;T4.9;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-55,459762;2,0015025;-51,684178;;e4d1b0d57d752a75ee
+Mg-Pd-Yb;Mg70Pd17.5Yb12.5;1;1;1;1;0;0;True;vacuum_cast_rods;7;T4.10;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-55,459762;1,7786628;-51,684178;;6d08b6aeac41769944
+Mg-Pd-Yb;Mg70Pd15Yb15;1;1;1;1;0;0;True;vacuum_cast_rods;7;T4.11;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-55,459762;1,5101441;-51,684178;;0d962822da01603a73
+Mg-Pd-Yb;Mg67.5Pd22.5Yb10;1;1;1;1;0;0;True;vacuum_cast_rods;7;T4.12;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-52,959762;2,4653123;-49,184178;;86ec5bdb4399d8065b
+Mg-Pd-Yb;Mg67.5Pd20Yb12.5;1;1;1;1;0;0;True;vacuum_cast_rods;7;T4.13;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-52,959762;2,2562997;-49,184178;;c0f5fa3d2e43fc6580
+Mg-Pd-Yb;Mg67.5Pd17.5Yb15;1;1;1;1;0;0;True;vacuum_cast_rods;7;T4.14;https://doi.org/10.1038/s41598-017-03643-7;False;False;нет допуска;-52,959762;1,9862943;-49,184178;;26c83d4d9de0b2494b
+Ni-P-Pt;Pt56.9Ni22.1P21;2;2;2;2;0;0;True;quartz0.5_water_flux_unspecified;37;T1.ex1;https://patents.google.com/patent/US10161018B2;True;True;нет допуска;-31,573923;5,224035;-18,792666;;c00f7536f2d99854e4
+Ni-P-Pt;Pt56.6Ni21.4P22;4;4;4;4;0;0;True;quartz0.5_water_flux_unspecified;37;T1.ex2;https://patents.google.com/patent/US10161018B2;True;True;нет допуска;-30,573923;5,5538208;-17,792666;;8a2da796f6d94af83c
+Ni-P-Pt;Pt56.4Ni21.1P22.5;5;5;5;5;0;0;True;quartz0.5_water_flux_unspecified;37;T1.ex3;https://patents.google.com/patent/US10161018B2;True;True;нет допуска;-30,073923;5,721687;-17,292666;;0ab3b68a7b8670d9de
+Ni-P-Pt;Pt56.3Ni20.7P23;5;5;5;5;0;0;True;quartz0.5_water_flux_unspecified;37;T1.ex4;https://patents.google.com/patent/US10161018B2;True;True;нет допуска;-29,573923;5,8828907;-16,792666;;3c7dde2addc6e1aa6a
+Ni-P-Pt;Pt56.1Ni20.4P23.5;6;6;6;6;0;0;True;quartz0.5_water_flux_unspecified;37;T1.ex5;https://patents.google.com/patent/US10161018B2;True;True;нет допуска;-29,073923;6,0501126;-16,292666;;984367e31952b6785a
+Ni-P-Pt;Pt56Ni20P24;7;7;7;7;0;0;True;quartz0.5_water_flux_unspecified;37;T1.ex6;https://patents.google.com/patent/US10161018B2;True;True;нет допуска;-28,573923;6,2099871;-15,792666;;e1ffdd096a415712b1
+Ni-P-Pt;Pt55.8Ni19.7P24.5;7;7;7;7;0;0;True;quartz0.5_water_flux_unspecified;37;T1.ex7;https://patents.google.com/patent/US10161018B2;True;True;нет допуска;-28,073923;6,3759442;-15,292666;;56658d6ec51ebcfde9
+Ni-P-Pt;Pt55.7Ni19.3P25;7;7;7;7;0;0;True;quartz0.5_water_flux_unspecified;37;T1.ex8;https://patents.google.com/patent/US10161018B2;True;True;нет допуска;-27,573923;6,5338518;-14,792666;;4047e369e6dc833369
+Ni-P-Pt;Pt55.4Ni18.6P26;6;6;6;6;0;0;True;quartz0.5_water_flux_unspecified;37;T1.ex9;https://patents.google.com/patent/US10161018B2;True;True;нет допуска;-26,573923;6,8532281;-13,792666;;ba4252f7932e875f3c
+Ni-P-Pt;Pt55.1Ni17.9P27;2;2;2;2;0;0;True;quartz0.5_water_flux_unspecified;37;T1.ex10;https://patents.google.com/patent/US10161018B2;True;True;нет допуска;-25,573923;7,1668634;-12,792666;;fd6af5814b726eac64

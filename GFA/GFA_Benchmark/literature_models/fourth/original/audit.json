@@ -1,0 +1,64 @@
+{
+  "sha256": {
+    "Magpie.jar": "10cee50f509c0398806b54fbf3fbcdd7e2f7982f6d16cf8535893d8cdf3f42e1",
+    "oqmd_hull.txt": "385ac614d5b549c13c57b4a32fb2227f7fcc624dd03a18984983730b7697d234",
+    "weka.jar": "41ac002540c42e9d519f904ef13fb0f12e2b5313cdc31aa7e06de458176c88eb",
+    "magpie-02d83afa1943d66dfe6e60433a2d252eb3e5657b.zip": "fdd9c87778fe73513e6a158e6609451babb06d50244418ff718321dc6eceef00",
+    "elements.csv": "8d8f521ff8dae678e0544762a3cf99840bf72dff768a91f8aa260ce84f8157bd",
+    "phases.csv": "e49b14e03ee88c012cb5b6bad244440c259e4956ca3f4750394abdf93f01ad59"
+  },
+  "phases": {
+    "input_rows": 22930,
+    "unique": 22846,
+    "unary": 89,
+    "duplicates": 76,
+    "total_after_unary": 22869,
+    "matched": 22869,
+    "max_fraction_delta": 0.0,
+    "nested_matches_first": 22757,
+    "nonunary_lower_than_first": 38,
+    "energy_exact": 22869,
+    "max_energy_delta": 0.0
+  },
+  "jar": {
+    "weka_version": "3-7-13",
+    "version_runtime": "3-7-13",
+    "magpie_weka_classes": 2864,
+    "runtime_weka_classes": 2864,
+    "identical": 2864,
+    "bytecode_lines": 52,
+    "bytecode_matching": 52,
+    "classes": [
+      {
+        "name": "APEAttributeGenerator",
+        "major": 52,
+        "sha256": "61b1cb62659f6ede16465a4b5490d154efdf02a46bf80df19e3522b8ff1f9743",
+        "checked_lines": 33
+      },
+      {
+        "name": "GCLPCalculator",
+        "major": 52,
+        "sha256": "25ff85230a3539c2a76bb204c8930de0f00c45dc6bed3e606cee45cba441298d",
+        "checked_lines": 8
+      },
+      {
+        "name": "GCLPAttributeGenerator",
+        "major": 52,
+        "sha256": "2217370a95c85aa999b2affee526d0115865d29a73f39f0a0b4bcd2d01e98505",
+        "checked_lines": 7
+      },
+      {
+        "name": "WekaClassifier",
+        "major": 52,
+        "sha256": "a15098403acd4151fd625631da393d567872d179b1eb10eacaf46f6b6e95cfbc",
+        "checked_lines": 2
+      },
+      {
+        "name": "WekaRegression",
+        "major": 52,
+        "sha256": "abef895336f84dc9734480fe6104ca311629bc1104bb7cfb5344397f0c35af8b",
+        "checked_lines": 2
+      }
+    ]
+  }
+}

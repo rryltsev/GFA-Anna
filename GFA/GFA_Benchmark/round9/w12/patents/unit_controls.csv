@@ -1,0 +1,5 @@
+﻿publication,locator,printed_at_percent,printed_wt_percent,remainder_element,calculated_remainder_at_percent,secondary_at_percent_from_wt,max_abs_delta_at_percent,masked_bound_mm,excluded_reason,url
+CN110172649B,p. 6 §§0048-0051,Cu47.5Zr45.1Al7.4,Cu41.17Zr56.11Al2.72,Cu,47.5,Cu47.506058Zr45.102127Al7.391815,0.008185,>=5,"mask, Fig. 2 sample 1, Fig. 3 HRTEM",https://patentimages.storage.googleapis.com/1a/2a/a7/bf9559b6bca7af/CN110172649B.pdf
+CN110172649B,"p. 7 §§0063-0068,0070",Cu50Zr43Al7,Cu43.59Zr53.82Al2.59,Cu,50.0,Cu49.999293Zr43.004046Al6.996661,0.004046,<5,"mask, Fig. 2 control",https://patentimages.storage.googleapis.com/1a/2a/a7/bf9559b6bca7af/CN110172649B.pdf
+CN101550522A,p. 7 step 1,Ti44.10Cu37.04Zr9.80Ni7.06Sn2,Ti35.13Cu39.16Zr14.87Ni6.89Sn3.95,,,Ti44.109618Cu37.037855Zr9.797217Ni7.055443Sn1.999867,0.009618,,"quinary, mass conversion control",https://patentimages.storage.googleapis.com/8b/8c/23/6dc773937e832e/CN101550522A.pdf
+CN106119589A,p. 10 §0065,,Au60.70Sn15.95Ga23.35,,,Au39.639602Sn17.282798Ga43.0776,,,"printing feedstock, no rods",https://patentimages.storage.googleapis.com/54/97/98/1f7a4997ae7398/CN106119589A.pdf

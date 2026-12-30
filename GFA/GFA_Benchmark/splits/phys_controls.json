@@ -1,0 +1,57 @@
+{
+  "seed": 20261228,
+  "replicates": 200,
+  "permutation_panel": [
+    "Al",
+    "Ti",
+    "V",
+    "Cr",
+    "Fe",
+    "Co",
+    "Ni",
+    "Cu",
+    "Zr",
+    "Nb"
+  ],
+  "permutation_types": [
+    "r",
+    "h",
+    "rh"
+  ],
+  "observed": "identity",
+  "methods": [
+    "W",
+    "H",
+    "negP"
+  ],
+  "tracks": [
+    "meltspin",
+    "sputter"
+  ],
+  "sources": [
+    "D01",
+    "D03"
+  ],
+  "preserve_seen": true,
+  "sensitivity_scope": "all strict D01 meltspin and D03 sputter, including prior cases",
+  "scenarios": [
+    "r_rounded_pm",
+    "h_all_plus1",
+    "h_all_minus1",
+    "each_h_pair_plus_or_minus1",
+    "Nd_plus_or_minus_10_percent",
+    "each_ordered_transfer_min_0.1_atpct_or_half_donor"
+  ],
+  "stats": "C, macro within system. Pair a randomized or perturbed model only with its original on common IDs.",
+  "cutoffs": [
+    0.0,
+    1e-09
+  ],
+  "grid_n": 400,
+  "registration": "ccd0fdf4f5646fb1e5599e931399371e8e2566339af51013ef76924e22085289",
+  "mapping_sha256": "ef68bb8f248555a5dbc66dc1ec600cf74df52987072a3e03682b3a5db291c287",
+  "inputs": {
+    "inputs/pilot_properties.json": "72852cfcb4c6c4b5b928704fff925c07948192d05d83d909c5a81c820b1619cc",
+    "raw/tak.tsv": "5b461ab99d7605fb8b306bda9cfe047b266ffa3e67387cb4b0ffeccaf57a5f48"
+  }
+}

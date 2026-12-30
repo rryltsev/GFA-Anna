@@ -1,0 +1,27 @@
+key	system	status	url	locator	evidence
+09	Ca-Mg-Ni	needs_primary_table	https://doi.org/10.1016/j.scriptamat.2014.06.002	Fig. 1; Fig. 2; Fig. 3a-d; Fig. 4b	19 plotted centres. Wedge axis. Rods 1.0 and 1.2 mm only for Mg85.35Ni9.09Ca5.56.
+Xu117	Ca-Mg-Ni	secondary_unverified_geometry	https://ars.els-cdn.com/content/image/1-s2.0-S0022309323003423-mmc1.docx	Table S1 rows 837–849 ref. 117	13 positive labels. 12 plausible locations. Row 840 not located. Row 841 below the observed 1.0 mm rod. Not assigned to rod Dmax.
+Jilani	Ca-Mg-Ni	secondary	https://doi.org/10.26190/unsworks/3985	Table 2.12 p. 62; eq. 4.1 p. 113	Three reviewed sizes consistent to 0.03 mm with a hypothesis of wedge thickness 0.7 times rod size. No new confirmation of rod diameters.
+Jilani21	Ca-Mg-Pd|Mg-Pd-Yb	wedge	https://doi.org/10.1016/j.scriptamat.2021.114120	Fig. 1a,b	Legend uses micrometres for a different article. No scale transfer.
+10	Cu-S-Zr	sample_3	https://www.sciencedirect.com/science/article/abs/pii/S1359645423003956	Sample preparation; Fig. 2b rows 2/4/6; Fig. 3	Cylinders, DSC 2 mm at 0.5/1.5/2.5 at.% S. No XRD at these compositions in Fig. 1, no whole-rod amorphous criterion.
+10-XRD	Cu-S-Zr	older_4	https://ars.els-cdn.com/content/image/1-s2.0-S1359645423003956-gr1_lrg.jpg	Fig. 1b,c	2 mm XRD, x=1,2,3,4. Narrow orange peak x=1. Only conditional upper bounds if rods and monotone criterion. Kept previous statuses.
+56	Cu-Se-Zr	older_5	https://doi.org/10.1016/j.vacuum.2025.114373	Fig. 1b,c and 4c	Se3 at 1 mm has three markers, shoulder. At 2 mm has sharp peaks. No exact value assigned.
+50	Cu-Zn-Zr	figure_conflict	https://www.sciencedirect.com/science/article/abs/pii/S0925838815319782	Fig. 2c vs Wu 2015 Fig. 2f	7.5 vs 10 at.% Zn labels. Image registration supports the same field. Do not infer a new experiment.
+Wu15	Cu-Zn-Zr	earlier_r8	https://doi.org/10.3390/met5042134	Fig. 2a,d,f,h pp. 2137–38	Rods 2 mm. Position along ingot matters. Compare Wu16.
+ZnCN	Cu-Zn-Zr	earlier_patent	https://patentimages.storage.googleapis.com/96/44/7a/112b3ab75d4e20/CN105401104A.pdf#page=6	Fig. 1	14 at.% Zn. Field consistent with Fig. 2d in Wu16.
+47	Cu-Mo-Zr|Cu-Ta-Zr	retain_queue	https://doi.org/10.1063/1.2183367	Author and subgroup queries in search.json	No new dissertation with XRD and rod-size series was found.
+58	Cu-Mo-Zr|Cu-Ta-Zr	retain_queue	https://doi.org/10.1016/S1005-8850(07)60105-4	Current figure and attachment requests in downloads.csv	No new material verifying individual rod maxima.
+Liu	Cu-Mg-Y	excluded_762	https://doi.org/10.7907/27c9-s363	pp. 18 and 21, Fig. 2.2	Flat 1 mm strips, x>0 adds Li.
+Granata	Al-Cu-Zr	excluded_762	https://doi.org/10.3929/ethz-a-010583905	pp. 76,79	Two base compositions plus hydrogen processing.
+Luo	Al-Cu-Zr	excluded_762	https://doi.org/10.1016/j.actamat.2019.04.022	p. 217 §§2.1–2.2	3 mm rods and quaternary plates. Hydrogen processing. No eligible composition series.
+UVA	Ca-Mg|Al-Ca-Mg	binary_and_ribbons	https://doi.org/10.18130/v3-y891-yf55	DataCite abstract	Binary Ca72Mg28. Ca75Mg15Al10 ribbons approximately 20 µm, system excluded by 762.
+ISIS	Ca-Mg-Zn	excluded_762	https://doi.org/10.5286/isis.e.rb1510188	DataCite experiment abstract	Diffraction and structure, no direct rod Dmax in metadata.
+Kuball	Ni-S-Ti|Cu-S-Ti	plate_caution	https://publikationen.sulb.uni-saarland.de/bitstream/20.500.11880/29345/1/PhD_Thesis_UdS_Kuball.pdf	Indexed text pp. 69–74 and 82; Figs. 4.10, 4.12, Table 4.3	Caption 500 µm plate, later text uses diameter. No Cu-Zr-S ternary confirmed. Local HTTP 403.
+Bajpai	multiple	secondary_duplicates	https://github.com/bajpaianurag/Dmax-certified-inverse-design/blob/v1.1.2/Final_MMG_Dmax_dataset.csv	Rows 164,224,300,681,682,701,732,739	8 unmasked observations, all eight repeated in R11. No sample methods in table.
+Yu	Gd+Al-Cu-Zr	four	https://doi.org/10.1557/jmr.2006.0212	Abstract	Example composition contains Gd and Al.
+Zhang	Cu-Sn-Zr|Cu-Nb-Zr	excluded_762	https://doi.org/10.1142/S0217979215501787	Abstract	Thermal stability and devitrification.
+LiuB	Cu-Cr-Ni-Ti-Zr	four_or_more	https://www.ams.org.cn/CN/Y2005/V41/I7/738	Abstract	Cr added to a quaternary base.
+ZhangDY	Al-Cu-Dy-Zr	four	https://www.cjmr.org/CN/10.11901/1005.3093.2020.063	Abstract	Dy added to a ternary base.
+B2composite	Al-Cu-Ta-Zr	four_or_more	https://doi.org/10.15980/j.tzzz.2024.03.011	Abstract	Additional Ti, Co or Sn.
+Inoue	Cu-Zr-X	no_confirmed_series	https://doi.org/10.4028/www.scientific.net/MSF.502.281	Metadata pp. 281–286	Thermal stability. No explicit numerical rod series in metadata.
+Kasyap	Cu-Zr-X	no_confirmed_series	https://doi.org/10.1063/1.4810395	Metadata pp. 651–652	Two-page conference item. No reliable evidence for a multi-diameter rod series in accessible metadata.

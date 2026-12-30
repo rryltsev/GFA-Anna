@@ -1,0 +1,8 @@
+Zr,Cu,Al,approx_D_mm,status
+35,57,8,,verify_original
+40,52,8,,verify_original
+45,47,8,15,check_series
+50,42,8,18,best_confirmed
+55,37,8,12,figure_only
+60,32,8,12,figure_only
+65,27,8,10,figure_only

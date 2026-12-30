@@ -1,0 +1,63 @@
+{
+  "filename": "10.1016@j.intermet.2009.04.012.pdf",
+  "sha256": "91971ca24c5258ff21721b1a3384f2dd1ac71907baefc76e4dc3674983021f50",
+  "doi": "10.1016/j.intermet.2009.04.012",
+  "method": "builtin_vlm",
+  "reason": "Local visual inspection was required. No external upload or OCR.",
+  "pages": 4,
+  "requested": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reviewed": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "printed": [
+    968,
+    969,
+    970,
+    971
+  ],
+  "scope": "Targeted extraction of both tables, all figure captions and protocol data. English summaries of the relevant surrounding text. Not a full transcription.",
+  "blocks": "blocks.jsonl",
+  "schema": "id, page (one-based), print_page, order, type, content. Optional asset and records, file links and block references.",
+  "checks": "Both tables matched the printed pages and every cell token in the text layer. Fig. 2 compared to all six matching row pairs in Table 1. The 5 inherited La compositions and diameters match.",
+  "limitations": "The lower endpoint for alloy 6 is unspecified. Three sub-0.5 mm La results are ribbon-derived. Figure 1 covers the Mg-rich sector only. No additional points inferred from graph coordinates.",
+  "input_sha256": {
+    "round6/observations.csv": "a0ddcfc6aaa97194e0a71aa8a50ed84442b00ad739f859cf4368c3a9da762d19",
+    "round5/phases/phases.csv": "a15dc81d974a2413384dd4c1d57786ac559317ee0bf1fa60e23c9cf7cd96549f"
+  },
+  "files": {
+    "blocks.jsonl": "255768d884a5fb882f9fff21e561293b3f85afcac1ca8d6484aeebe7c9a6b61f",
+    "build.py": "9397f0d36fcb5832fe2c53eddd78230a5d5cfd9913ba120367f08c90e8c295e2",
+    "censored.tsv": "383ebb4b680f590cf0c08e5ce99911a84680c100ac5716534bd6fcbed8709c09",
+    "comparison.csv": "1378b9117471af1293a04b609b1cb5a038182ac871c252c0b76d657911403aa7",
+    "counts.csv": "3516ee356b654464ddbe7651bef44a10f3b5482f45068134ba24f353de78448b",
+    "fig1.csv": "8cbea2572b94d4b3bfccdd15eaeb8b37c08595ae0f6aa5beb329135c5fcba647",
+    "fig2.csv": "a1a49fa34302fcac05881b900b37defc774ca20c7f582b93ffab330a87f9f81d",
+    "fig2.png": "177997a02da0e4ea553397abed95c8b0db4c331d26b516a8d5a970312f85f5e1",
+    "fig3.png": "43cc486bfc20d1aa820dcbb816a6d399bc5d83b7d42b852cdef6bbe53cecb5a5",
+    "fig4.png": "85fa8721d5e84bbc94a03fc1d12344858fc6993a3f9447b05776a5c12a9b0ed0",
+    "indirect.tsv": "8c69ec8d337b952a1f6dc02f399f8c9f33828e39eec051d880b37bd7fa06c39f",
+    "p1.png": "6243145625d27fc3add072a5f5316441e4b3128b87d749d8fa41dd1f01c544c6",
+    "p2.png": "850e49820fa5a9775644f9bc113cfa03db8b497e919c4c9a9f847b1744465c2a",
+    "p3.png": "7074483c35bd5e6ae6d9a954399042da23367a42e2cf4f2a250b00c76d693709",
+    "p4.png": "955ade89d7010934b22c2103b526b2f982a803289f562ded00ab7396bf6b9387",
+    "phase.png": "91bd6c72819b9cc3ceec5ab0221f5a3f4421efad1af721df34de7a046019d609",
+    "phase0.png": "33d4aa88f12b339dc5877ed03aa11ab36b7f7c2d13a748ec521be2044552ef66",
+    "phase1.png": "7c56d915c3699cee42a2e52731b997863f1b6cdde00ae180e404e220a50cd500",
+    "phase2.png": "e11987a9f4889628d18b93fcb6a89a628b80ab8478acbcbcb06c2779c962cb3c",
+    "primary.tsv": "9e656dfaedc32e08b6237d4aa68f5963604c0ca66590dbb64db571d5a800f154",
+    "README.md": "022f62df100c7f91e1122ae507895187fc97f7580686116d1cc85e6ec3e7582d",
+    "review.py": "aff87c4a2ee0a57b49b764ccefa005a432c5647808d9910e1b31567ebf586450",
+    "table1.csv": "827f0538bdf10b8fb94c0d5c742b51b7aeefe1352e82e3226d5d17b1ce8636eb",
+    "table1.png": "42553f5f0f3e45d0d98bc0a5009b50c9b37f7d140e0b6a680bdc87f4425ba49f",
+    "table2.csv": "ec06dc8ac92033ac0fff268aa26dd02423195f991ba8853e619717855a58dd56",
+    "table2.png": "9caaf2790daea0c186bfb4fe4b9cd34edc1dbdcb310168e2935edbcc0279a3be"
+  }
+}

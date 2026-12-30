@@ -1,0 +1,48 @@
+{
+  "r_pm": {
+    "Al": 143.2,
+    "Zr": 160.3,
+    "Ni": 124.6,
+    "Co": 125.1,
+    "Cu": 127.8,
+    "Hf": 157.8,
+    "Ti": 146.2,
+    "Gd": 180.1,
+    "Sc": 164.1,
+    "Y": 180.2
+  },
+  "h_kJ_mol": {
+    "Zr-Ni": -49,
+    "Zr-Co": -41,
+    "Zr-Cu": -23,
+    "Zr-Al": -44,
+    "Co-Al": -19,
+    "Ni-Al": -22,
+    "Cu-Al": -1,
+    "Ni-Cu": 4,
+    "Hf-Cu": -17,
+    "Hf-Ti": 0,
+    "Hf-Al": -39,
+    "Hf-Ni": -42,
+    "Ti-Cu": -9,
+    "Gd-Ni": -31,
+    "Gd-Al": -39,
+    "Sc-Co": -30,
+    "Sc-Al": -38,
+    "Y-Co": -22,
+    "Y-Al": -38
+  },
+  "systems": [
+    "Zr-Ni-Al",
+    "Zr-Co-Al",
+    "Zr-Cu-Al",
+    "Hf-Cu-Ti",
+    "Hf-Cu-Ni",
+    "Hf-Cu-Al",
+    "Gd-Ni-Al",
+    "Y-Co-Al",
+    "Sc-Co-Al"
+  ],
+  "radius_source": "Guo, Liu, 2011, Tab. 1, DOI 10.1016/S1002-0071(12)60080-X",
+  "heat_source": "Takeuchi, Inoue, 2005, Tables 1–2, DOI 10.2320/matertrans.46.2817"
+}

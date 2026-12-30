@@ -1,0 +1,57 @@
+{
+  "run_id": "pilot_20261225_speed_Ni_P1",
+  "started": "2026-12-25T18:00:54+05:00",
+  "origin": "real_md",
+  "status": "technical",
+  "system": "Ni_P1",
+  "N": 1000,
+  "seeds": {
+    "xyz": 922001,
+    "labels": 922002,
+    "velocity": 922003,
+    "reserved": 922004
+  },
+  "RNG": "numpy.default_rng PCG64",
+  "ase": "3.29.0",
+  "hyff": "1.5.0",
+  "torch": "2.7.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "numpy": "1.26.4",
+  "model": "mat-pro-omat",
+  "engine": "fast",
+  "precision": "fp16",
+  "weights": "~/.cache/hyff/checkpoints/mat-pro-omat/weights.safetensors",
+  "weights_sha256": "58e3945bf223e5943722dcd57ff06c8ae7e9ea4e575a7aeb3917c84a945df730",
+  "masses_u": {
+    "28": 58.6934,
+    "40": 91.224,
+    "13": 26.9815385
+  },
+  "initial_v_A3": 19.6,
+  "initial_rmin_A": 2.3810204496346326,
+  "pbc": [
+    true,
+    true,
+    true
+  ],
+  "origin_A": [
+    0,
+    0,
+    0
+  ],
+  "atom_id": "one-based stable, row i -> i+1",
+  "variables": "ASE float64, unwrapped A, eV, fs, GPa, K, v A/fs, F eV/A",
+  "source": {
+    "src/common.py": "107aaff78e485071e5dd5d33794c87174deed9782a193ae980e819e7bc2af7e3",
+    "src/dynamics.py": "6c84d998f339f8942e65a3c84661fb681ea07fa5794eaead6865a913d97b21cb",
+    "src/fast_qc.py": "c4119848fdbc243c6929d0fe06a961af300a2b2d0a25684e6be5b57fa76802f8",
+    "src/graphs.py": "858870156457c207f040f71ac120ecde139dc1b1aef5b80470a02fd5d9aa3a38",
+    "src/liquid_qc.py": "5144df8014c1c4b8002d545e8b8f86167e8eb5700e4b4dc7d68132d448e43c93",
+    "src/nve_qc.py": "5df3283dde41215c42b877893183d4595b869bf65d97cc90edc392e3314bb2ec",
+    "src/review.py": "9f0e06a2d449655181d44913734f0e104934a593058bc8d26c1753bc34af9105",
+    "src/screen.py": "a850d0bf70b0ac317f703aec5b4e99039d3717ac191db19392f1434d0a29a9d3",
+    "src/tables.py": "74bd25f0483113e23d2402971c5a52e5edf6df85c10304594d00c42858001d12",
+    "src/tech.py": "4106ec96a05e62cb657171044bbeb9c62e870b0812e8498178207aaf1863ccde",
+    "configs/pilot.json": "5b5dc19fd651e6715dbed72b1db92090ed061ea386f0c7ec3d901b8e5dd4b888"
+  }
+}

@@ -1,0 +1,7 @@
+omegaconf
+numpy
+elementy
+metallurgy
+cerebral>=0.0.8
+eyeglass
+pytest

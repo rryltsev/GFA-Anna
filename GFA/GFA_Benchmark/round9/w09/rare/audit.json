@@ -1,0 +1,21 @@
+{
+  "mask762": 762,
+  "prior_plus_mask": 796,
+  "prior_round8_rows": 29,
+  "prior_round9_rows": 51,
+  "archive_named": 158,
+  "untitled_urls": 9,
+  "SEU_landing_pages": 31,
+  "archive_PDFs": 29,
+  "NIMTE_pdf_links": 220,
+  "queries": 132,
+  "DOI_probes": 30,
+  "author_probes": 18,
+  "network_keys": 1356,
+  "network_doi": 1283,
+  "earlier_index": 203,
+  "new_samples": 3,
+  "uncertain_in_reserve": 0,
+  "unresolved_samples": 1,
+  "eligible": 0
+}

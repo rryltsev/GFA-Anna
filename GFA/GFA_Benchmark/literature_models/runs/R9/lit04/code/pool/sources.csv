@@ -1,0 +1,46 @@
+from_id,to_id,source_group,code,year,decision,elements,evidence
+1,6836,10.1007/b58222,10.1007/b58222,1997,handbook,,Kawazoe et al. Landolt–Börnstein III 37A. Matminer corroboration required
+6837,7247,10.1016/j.jallcom.2008.07.087,S0925838808012206,2009,aggregate,,Long et al. GFA criterion across many alloys
+7248,7269,10.1016/j.jallcom.2009.06.205,S0925838809014078,2009,experiment,Ca-Cu-Mg,Laws et al. Synthesis of Cu-based bulk metallic glasses in the ternary Cu–Mg–Ca system
+7270,7283,10.1016/j.jallcom.2007.09.063,S0925838807018543,2008,experiment,B-Fe-Y+Ni-Co,Huang et al. Formation of bulk metallic glasses in Fe–M–Y–B
+7284,7985,10.1016/j.pmatsci.2011.07.001,S0079642511000934,2012,aggregate,,Wang et al. Review of elastic properties
+7986,8051,pii:S100200711260080X,S100200711260080X,,unverified,,Heterogeneous formulas including HEA and no Dmax
+8052,8101,10.1016/s1002-0071(12)60051-3,S1002007112600513,2011,aggregate,,Dong et al. GFA criterion and no Dmax
+8102,8105,JAP112-063503,JAPIAU/v112/i6/p063503,,unverified,,No Dmax
+8106,8116,10.1016/j.matchemphys.2009.02.041,S0254058409001321,2009,aggregate,,Li et al. Correlation between expansion and glass formability
+8117,8151,10.1038/ncomms9123,ncomms9123,2015,related,,Laws et al. Mg noble-metal systems intersect R9 and no Dmax
+8152,8195,JAP106-094902,JAPIAU/v106/i9/p094902,,unverified,,No Dmax
+8196,8208,10.1016/j.scriptamat.2008.02.006,S1359646208001279,2008,aggregate,,Kato et al. Thermal expansion and glass transition across several systems
+8209,8220,10.2320/matertrans.44.1839,matertrans/44.1839,2003,unverified,,Repeated compositions and only one diameter
+8221,8245,10.1016/s0025-5408(01)00715-2,S0025540801007152,2001,aggregate,,Senkov et al. Atomic size distribution
+8246,8255,10.1016/j.jnoncrysol.2009.06.040,S0022309309004505,2009,unverified,,An et al. Zr62.5Al12.1Cu7.95Ni17.45. Multiple unrelated systems and one Dmax
+8256,8256,10.1016/j.jallcom.2009.06.134,S0925838809012778,2009,experiment,Al-Cu-Ni-Zr,An et al. Zr63.5Al10.7Cu10.7Ni15.1 bulk metallic glass
+8257,8260,10.1016/j.mseb.2009.04.010,S0921510709001378,2009,experiment,B-Fe-Hf-Nb+Y,Long et al. Y effects in Fe–Nb–Hf–Y–B
+8261,8265,10.1016/j.jallcom.2009.05.002,S0925838809009189,2009,related,,González et al. Mg–Ni–La substitutions overlap blocked
+8266,8270,pii:S0925838808007615,S0925838808007615,,unverified,,Potential transcription error and unresolved provenance
+8271,8275,10.1016/j.msea.2009.03.082,S0921509309004122,2009,experiment,B-Fe-Nb+Co,Chang et al. Fe–Co–Nb–B bulk metallic glasses
+8276,8280,10.1016/j.jallcom.2008.01.016,S0925838808000418,2009,unverified,,Cai et al. No Dmax
+8281,8287,10.1016/j.intermet.2009.04.012,S0966979509001307,2009,related,,González et al. Direct source of blocked Mg–Ni–La
+8288,8293,10.1016/j.jallcom.2010.02.069,10.1016/j.jallcom.2010.02.069,2010,experiment,Al-Cu-Ni-Zr,Li et al. Zr-rich glasses
+8294,8295,10.1016/j.intermet.2010.02.036,10.1016/j.intermet.2010.02.036,2010,experiment,Cu-Ni-Sn-Ti-Zr,Xie et al. Ti-based bulk glass
+8296,8296,10.1016/j.jallcom.2009.10.125,S092583880902101X,2010,experiment,Al-Cu-Ni-Zr,Cai et al. Zr61.5Al10.7Cu13.65Ni14.15
+8297,8299,10.1016/s1003-6326(11)61032-7,S1003632611610327,2011,experiment,B-C-Fe-Mo-Nb-P,Guo et al. Addition of Nb
+8300,8304,10.1016/j.jallcom.2011.01.078,10.1016/j.jallcom.2011.01.078,2011,experiment,Al-Co-Cu-Zr+Ag,Hua et al. Ni-free Zr-based bulk glasses
+8305,8314,10.1016/j.msea.2009.11.042,10.1016/j.msea.2009.11.042,2010,experiment,B-Fe-Y+W,Huang et al. Fe–W–Y–B
+8315,8321,10.1016/j.jnoncrysol.2011.10.033,10.1016/j.jnoncrysol.2011.10.033,2012,experiment,Ca-Cu-Mg,Jiao et al. Ca–Mg–Cu
+8322,8322,pii:S0925838810027532,S0925838810027532,,unverified,,No Dmax
+8323,8343,10.1016/j.jallcom.2011.10.097,10.1016/j.jallcom.2011.10.097,2012,experiment,Ag-Ca-Mg+Cu,Laws et al. Ag–Mg–Ca–Cu
+8344,8346,10.1016/j.intermet.2011.09.006,S0966979511002986,2012,experiment,Ni-Ti-Zr+Cu,Lee et al. Zr–Ti–Ni–Cu
+8347,8350,10.1016/j.intermet.2010.01.021,S0966979510000324,2010,experiment,B-C-Fe-P-Si+Ga,Li et al. Fe–C–Si–B–P–Ga
+8351,8357,10.1016/j.jallcom.2012.09.087,S0925838812016817,2014,experiment,B-Fe-Nb-Si-Tb,Li et al. Addition of Tb
+8358,8362,10.1016/j.jallcom.2011.03.120,10.1016/j.jallcom.2011.03.120,2011,wrong_source,,Zr Cu Ag data attributed to paper on Gd55Ni22Mn3Al20
+8363,8367,10.1016/j.msea.2010.07.067,10.1016/j.msea.2010.07.067,2010,experiment,Al-Cu-Zr+Si,Malekan et al. Addition of Si
+8368,8374,pii:S0966979510004929,S0966979510004929,,unverified,,Unresolved Mg–Gd–Ag–Ni citation
+8375,8378,10.1016/j.msea.2010.08.092,S0921509310010038,2010,experiment,B-Dy-Fe-Mo,Tao et al. Dy addition
+8379,8384,scopus:79551686687,79551686687,,unverified,,Unresolved Scopus record
+8385,8386,10.1016/j.jallcom.2010.03.102,S0925838810005839,2010,wrong_source,,Ce Cu Al data attributed to paper on La Al Cu Mg
+8387,8391,10.1016/j.jallcom.2010.03.102,S0925838810005839,2010,experiment,Al-Cu-La-Mg,Wu et al. Addition of Mg to La–Al–Cu
+8392,8392,10.1016/j.jallcom.2011.03.120,10.1016/j.jallcom.2011.03.120,2011,experiment,Al-Gd-Mn-Ni,Xia et al. Gd55Ni22Mn3Al20
+8393,8396,pii:S0925838810004883,S0925838810004883,,unverified,,Unresolved citation and potential overlap with similar Ti-based series
+8397,8399,10.1016/j.jallcom.2011.02.107,S0925838811004543,2011,experiment,Ag-Al-Cu-Zr+Be,Xu et al. Zr–Cu–Ag–Al–Be
+8400,8415,10.1016/j.jallcom.2010.02.052,S0925838810002665,2010,experiment,Ag-Al-Cu-Zr+Ti-Hf-Nb-Fe-Au-Pd-Ni,Zhang et al. Zr48Cu36Al8Ag8 substitutions

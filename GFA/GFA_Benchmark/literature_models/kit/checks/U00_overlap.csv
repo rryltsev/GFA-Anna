@@ -1,0 +1,10 @@
+system,n_R9,n_SI1_superset,n_SI1_exact,distinct_R9_match,n_Dtrain_superset,n_Dtrain_exact,excel_rows_SI1_exact,excel_rows_Dtrain_superset
+Ag-Mg-Yb,7,7,6,6,0,0,"7542,7546,7549,7552,7555,7558",
+Al-C-La,5,0,0,0,0,0,,
+Al-Co-Ho,17,5,1,1,2,1,7881,"7881,7905"
+B-Co-W,17,1,0,0,0,0,,
+Ca-Mg-Pd,9,9,9,9,0,0,"7536,7539,7543,7547,7550,7553,7556,7559,7560",
+Ce-Cu-Ga,8,0,0,0,0,0,,
+Cu-Mg-Yb,28,2,0,0,1,0,,7887
+Mg-Pd-Yb,13,13,12,12,0,0,"7537,7540,7544,7551,7554,7557,7561,7562,7563,7564,7565,7566",
+Mg-Yb-Zn,16,5,0,0,1,0,,7887

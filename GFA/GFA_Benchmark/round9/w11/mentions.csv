@@ -1,0 +1,591 @@
+﻿uid,field,system,occurrence,state
+0005ef887ad9f7d274c2b31e85c1743f6649704a,title,Al-Cu-Zr,Cu_(50)Zr_(42)Al,excluded
+00d44c78921a1e3e4df94555388ffc614a9d03b2,title,Li-O-Te,Li2O-80TeO,lead
+017c4a8fc8c72d68a336511f2b7b84faa8489971,title,B-C-Y,BY C,excluded
+10.1002/9781118663547.ch31,abstract,Gd-Mg-Ni,Mg-Ni-Gd,excluded
+10.1002/9781118663547.ch31,abstract,Gd-Mg-Ni,Mg75Ni15Gd,excluded
+10.1002/9781118663547.ch31,abstract,Gd-Mg-Ni,Mg84Ni10Gd,excluded
+10.1002/9781118663547.ch31,abstract,Gd-Mg-Ni,Mg84Ni10Gd6 Mg5Gd Mg Mg2Ni,excluded
+10.1002/adem.200700040,title,Cu-Mg-Y,Cu-Mg-Y,excluded
+10.1002/adem.200700051,title,Cu-Hf-Ti,Cu-Hf-Ti,excluded
+10.1002/adem.200800363,title,Al-Cu-Zr,Cu46Zr47Al,excluded
+10.1002/adem.200900100,title,Al-La-Ni,Al-Ni-La,excluded
+10.1002/adom.202503826,abstract,Ba-F-La,Ba2LaF,lead
+10.1002/lpor.202500664,abstract,Bi-Ge-O,Bi4Ge3O,lead
+10.1002/pssb.202000115,title,Ga-Ge-S,Ga2S3-GeS,lead
+10.1002/pssb.202000115,abstract,Ga-Ge-S,Ga2S3)0.2 + 0.2x(GeS,lead
+10.1002/pssb.202000115,abstract,Ga-Ge-S,Ga2S3)0.2-0.2x(GeS,lead
+10.1002/pssb.202000115,abstract,Ga-Ge-S,Ga2S3-GeS,lead
+10.1002/pssb.202000115,abstract,Ga-Ge-S,Ga2S3/GeS,lead
+10.1002/pssb.202000115,abstract,K-Na-Rb,"Na, K, Rb",lead
+10.1006/jssc.1998.7867,title,Ag-Mo-O,Ag2MoO,lead
+10.1007/978-1-4757-5062-1_17,title,As-Ge-Se,As-Se-Ge,lead
+10.1007/978-3-662-04426-1_5,title,Al-Ge-Si,"Si,Ge)-Al",lead
+10.1007/bf00357812,title,Ba-Ca-Sr,"Ca, Sr, Ba",lead
+10.1007/bf00721365,title,Cr-Nb-Ni,NiCrNb,excluded
+10.1007/bf01130177,title,B-Fe-Si,Fe-B-Si,excluded
+10.1007/bf01130177,title,C-Fe-P,Fe-P-C,excluded
+10.1007/s00339-013-8058-8,title,B-Fe-Nd,Nd-Fe-B,excluded
+10.1007/s10832-006-9938-5,title,B-O-Zn,ZnO-B2O,lead
+10.1007/s10853-007-1830-4,title,Al-Gd-Ni,Gd-Ni-Al,excluded
+10.1007/s10853-009-3822-z,title,Cu-Dy-Mg,Mg-Cu-Dy,excluded
+10.1007/s11431-011-4608-5,title,Fe-Hf-Nb,Fe-Hf-Nb,excluded
+10.1007/s11433-013-5253-8,title,Al-La-Ni,Al-La-Ni,excluded
+10.1007/s11434-011-4763-x,title,Nb-Ni-Zr,Ni-Nb-Zr,excluded
+10.1007/s11434-011-4763-x,abstract,Nb-Ni-Zr,Ni-Nb-Zr,excluded
+10.1007/s11434-011-4763-x,abstract,Nb-Ni-Zr,Ni61Nb35.5-xZr,excluded
+10.1007/s11434-011-4763-x,abstract,Ni-Sn-Zr,Ni2SnZr,excluded
+10.1007/s11434-011-4784-5,abstract,Cu-Ti-Zr,Cu50Zr45Ti,excluded
+10.1007/s11581-021-04434-x,title,Al-Ni-Y,Ni-Y-Al,excluded
+10.1007/s11661-007-9287-2,title,Cu-Mg-Nd,Mg-Cu-Nd,excluded
+10.1007/s11661-011-1065-5,title,Cu-Dy-Hf,Cu75Hf20Dy,lead
+10.1007/s11661-015-3124-9,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.1007/s11665-014-0972-1,abstract,Cu-Mg-Y,Mg60Cu30Y,excluded
+10.1007/s11665-016-1898-6,abstract,Cu-Ti-Zr,"Cu8Zr3, CuTiZr",excluded
+10.1007/s11837-025-07893-z,title,Al-Cu-Zr,Zr55.1Cu39.9Al,excluded
+10.1007/s12540-025-01986-9,abstract,Ca-Mg-Zn,Mg72Ca12Zn,excluded
+10.1007/s12666-019-01561-y,title,Al-Ni-Zr,Al-Ni-Zr,excluded
+10.1007/s13369-021-05966-0,abstract,B-Co-Fe,Fe-B-Co,excluded
+10.1016/0022-3093(80)90045-9,title,Ag-I-O,AgIAg2O,lead
+10.1016/0022-3093(80)90430-5,title,Ge-Li-S,Li2SGeS,lead
+10.1016/0022-3093(81)90187-3,title,B-Ge-Ni,NiBGe,lead
+10.1016/0022-3093(94)90127-9,title,As-Ge-Se,GeAsSe,lead
+10.1016/0022-3093(95)00376-2,title,B-Co-Er,CoErB,excluded
+10.1016/0025-5408(76)90050-7,title,Bi-Ge-S,GeBiS,lead
+10.1016/0025-5408(79)90075-8,title,Li-O-P,LiPO3Li,lead
+10.1016/0025-5408(80)90003-3,title,Ag-O-P,AgPO3 Ag,lead
+10.1016/0025-5408(80)90003-3,title,Ag-P-S,AgPS3 Ag,lead
+10.1016/0167-2738(90)90424-p,title,B-Li-S,B2S3Li2S,lead
+10.1016/0167-2738(90)90424-p,title,Li-P-S,P2S5Li2S,lead
+10.1016/0921-5107(94)90243-7,title,Ag-Ga-Ge,GeGaAg,lead
+10.1016/b978-0-444-86939-5.50051-8,title,C-O-P,COPP,lead
+10.1016/b978-0-444-86939-5.50098-1,title,B-Ni-Pd,Ni-Pd B,lead
+10.1016/j.acme.2017.05.009,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.1016/j.actamat.2004.04.001,abstract,Ni-Ti-Zr,Ni45Ti20Zr,excluded
+10.1016/j.actamat.2005.03.012,title,Al-Cu-Zr,Zr-Cu-Al,excluded
+10.1016/j.actamat.2007.02.026,abstract,Al-Ce-Co,Ce 0.3 ) 65 Al 10 Co,excluded
+10.1016/j.actamat.2007.02.026,abstract,Al-Ce-Co,Ce 65 Al 10 Co,excluded
+10.1016/j.actamat.2007.02.026,abstract,Al-Co-La,La 65 Al 10 Co,excluded
+10.1016/j.actamat.2015.09.009,title,Nb-Ni-Sn,Ni-Nb-Sn,excluded
+10.1016/j.actamat.2017.02.013,title,Cu-Mg-Yb,Mg-Cu-Yb,strict
+10.1016/j.actamat.2018.07.039,title,Ni-Pd-S,Pd-Ni-S,excluded
+10.1016/j.actamat.2018.07.039,abstract,Ni-Pd-S,Pd-Ni-S,excluded
+10.1016/j.actamat.2018.07.039,abstract,Ni-Pd-S,Pd31Ni42S,excluded
+10.1016/j.actamat.2018.07.039,abstract,Ni-Pd-S,Pd37Ni37S,excluded
+10.1016/j.actamat.2018.07.040,title,Ag-Cu-Zr,Cu-Zr-Ag,excluded
+10.1016/j.actamat.2018.11.052,abstract,Au-B-K,K Au-B,lead
+10.1016/j.actbio.2012.03.009,title,Ca-Mg-Zn,Ca-Mg-Zn,excluded
+10.1016/j.addma.2020.101416,abstract,C-I-K,KIC,lead
+10.1016/j.apt.2016.09.032,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.1016/j.ceramint.2020.04.087,abstract,Ge-Sb-Se,Ge-Sb-Se,lead
+10.1016/j.ceramint.2020.04.087,abstract,Ge-Sb-Se,Ge27.5Sb12.5Se,lead
+10.1016/j.commatsci.2020.110025,abstract,Al-Co-Zr,ZrCoAl,excluded
+10.1016/j.commatsci.2020.110025,abstract,B-C-N,CBNN,lead
+10.1016/j.corsci.2011.01.033,title,Al-Cu-Mg,Al-Cu-Mg,excluded
+10.1016/j.electacta.2018.11.081,title,Ba-O-Ti,BaTiO,lead
+10.1016/j.electacta.2018.11.081,abstract,Ba-O-Ti,BaTiO,lead
+10.1016/j.ijhydene.2016.03.123,title,Cu-Ni-P,NiCuP,excluded
+10.1016/j.intermet.2006.12.010,title,Al-Cu-Zr,Cu45Zr48-xAl,excluded
+10.1016/j.intermet.2007.11.009,title,Al-Cu-Zr,CuZrAl,excluded
+10.1016/j.intermet.2007.11.009,title,B-Fe-Y,FeYB,excluded
+10.1016/j.intermet.2008.07.023,title,Al-Cu-Zr,CuZr(Al,excluded
+10.1016/j.intermet.2009.04.012,title,La-Mg-Ni,Mg-Ni-La,excluded
+10.1016/j.intermet.2010.03.041,title,Al-Ni-Zr,Zr-Ni-Al,excluded
+10.1016/j.intermet.2011.08.020,abstract,B-Fe-Ni,"Fe, Ni)23B",excluded
+10.1016/j.intermet.2012.09.015,title,Ce-Cu-Ga,Ce-Ga-Cu,strict
+10.1016/j.intermet.2014.03.007,title,Cu-Gd-Mg,MgCuGd,excluded
+10.1016/j.intermet.2015.09.002,title,Al-Cu-Zr,ZrCuAl,excluded
+10.1016/j.intermet.2019.03.007,abstract,Ni-Ti-Zr,Zr40Ti40Ni,excluded
+10.1016/j.intermet.2019.03.018,abstract,Al-Cu-Zr,Zr38Cu36Al,excluded
+10.1016/j.intermet.2019.03.018,abstract,Al-Cu-Zr,Zr51Cu28Al,excluded
+10.1016/j.intermet.2019.106688,abstract,Al-Cu-Zr,Zr-Cu-Al,excluded
+10.1016/j.intermet.2019.106688,abstract,Al-Cu-Zr,"Zr55Cu35Al10, Zr60Cu30Al",excluded
+10.1016/j.intermet.2021.107135,abstract,B-Co-Y,Co75-xYxB,excluded
+10.1016/j.jallcom.2004.06.022,title,Cu-Gd-Mg,Mg-Cu-Gd,excluded
+10.1016/j.jallcom.2006.06.088,title,Al-Cu-Zr,Zr-Cu-Al,excluded
+10.1016/j.jallcom.2006.08.181,title,Cu-Hf-Ti,Cu-Hf-Ti,excluded
+10.1016/j.jallcom.2006.11.010,title,Cu-Ni-Ti,Ti-Cu-Ni,excluded
+10.1016/j.jallcom.2007.12.050,title,Al-Ni-Ti,Ti-Ni-Al,excluded
+10.1016/j.jallcom.2008.01.075,title,Nb-Ni-Zr,Ni-Nb-Zr,excluded
+10.1016/j.jallcom.2008.07.055,title,Ni-Si-Ti,Ti-Ni-Si,excluded
+10.1016/j.jallcom.2009.05.002,title,La-Mg-Ni,Mg-Ni-La,excluded
+10.1016/j.jallcom.2009.05.023,title,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.1016/j.jallcom.2010.02.078,title,Al-Co-Zr,Zr-Co-Al,excluded
+10.1016/j.jallcom.2011.10.054,title,Al-Ca-Ni,Al-Ca-Ni,excluded
+10.1016/j.jallcom.2011.10.097,abstract,Ag-Ca-Mg,Ag-Mg-Ca,excluded
+10.1016/j.jallcom.2011.11.073,title,Al-Ni-Zr,Zr-Ni-Al,excluded
+10.1016/j.jallcom.2012.04.111,title,Cu-Ti-Zr,Cu-Zr-Ti,excluded
+10.1016/j.jallcom.2012.07.028,abstract,Ag-Cu-Mg,"Mg - 38-76, Ag - 0-38, Cu",excluded
+10.1016/j.jallcom.2014.09.154,title,B-Fe-P,Fe-P-B,excluded
+10.1016/j.jallcom.2014.12.007,title,Ge-Sb-Se,Ge2Sb2Se,lead
+10.1016/j.jallcom.2015.03.181,title,Nb-Ta-Zr,"Nb-Ta, Nb-Zr",excluded
+10.1016/j.jallcom.2015.03.181,abstract,Nb-Ta-Zr,"Nb, Ta, Zr",excluded
+10.1016/j.jallcom.2015.03.181,abstract,Nb-Ta-Zr,"Nb-Ta, Nb-Zr",excluded
+10.1016/j.jallcom.2015.11.161,title,Se-Sn-Te,Se-Te-Sn,lead
+10.1016/j.jallcom.2015.12.187,title,B-Cu-Zr,B2 CuZr,excluded
+10.1016/j.jallcom.2015.12.187,title,Cu-Zn-Zr,Cu-Zr-Zn,lead
+10.1016/j.jallcom.2017.01.221,title,La-Mg-Ni,Mg-5Ni-3La,excluded
+10.1016/j.jallcom.2018.09.346,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.1016/j.jallcom.2018.09.346,abstract,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.1016/j.jallcom.2018.10.375,title,Ge-S-Tl,Tl2S-GeS-GeS,lead
+10.1016/j.jallcom.2018.10.375,abstract,Ge-S-Tl,Tl2S)10(GeS)x(GeS,lead
+10.1016/j.jallcom.2018.10.375,abstract,Ge-S-Tl,Tl2S)50(GeS,lead
+10.1016/j.jallcom.2018.10.375,abstract,Ge-S-Tl,Tl2S)x(GeS,lead
+10.1016/j.jallcom.2018.10.375,abstract,Ge-S-Tl,Tl2S)x(GeS)50-x/2(GeS,lead
+10.1016/j.jallcom.2018.10.375,abstract,Ge-S-Tl,Tl2S)x(GeS)60(GeS,lead
+10.1016/j.jallcom.2018.10.375,abstract,Ge-S-Tl,Tl2S-GeS,lead
+10.1016/j.jallcom.2018.10.375,abstract,Ge-S-Tl,Tl2S-GeS-GeS,lead
+10.1016/j.jallcom.2018.10.375,abstract,Ge-S-Tl,"Tl4Ge4S10, Tl4Ge2S",lead
+10.1016/j.jallcom.2018.10.375,abstract,Ge-S-Tl,Tl4GeS,lead
+10.1016/j.jallcom.2019.01.339,abstract,Al-La-Ni,La Al Ni,excluded
+10.1016/j.jallcom.2019.01.339,abstract,Al-La-Ni,La62Al14Ni,excluded
+10.1016/j.jallcom.2019.01.339,abstract,F-K-P,KP -2KF,lead
+10.1016/j.jallcom.2020.154513,abstract,Al-Pd-Zr,Zr7 + ZrAl2 + PdZr,excluded
+10.1016/j.jallcom.2020.154513,abstract,Co-Fe-Ni,"Fe, Co, Ni",lead
+10.1016/j.jallcom.2020.154544,abstract,Nb-Ni-Ti,NiTi(Nb)+β-Nb,excluded
+10.1016/j.jallcom.2020.157803,abstract,Ag-Mg-Y,Mg-Ag-Y,excluded
+10.1016/j.jallcom.2020.158279,title,Bi-O-Pb,Bi2O3-Pb,lead
+10.1016/j.jallcom.2020.158279,abstract,Bi-O-Pb,Bi2O3-Pb,lead
+10.1016/j.jfoodeng.2020.109966,abstract,I-P-W,WPI,lead
+10.1016/j.jmmm.2005.04.013,title,Al-Fe-Nd,Nd-Fe-Al,excluded
+10.1016/j.jmmm.2012.07.018,title,Al-Co-Ho,Ho-Al-Co,strict
+10.1016/j.jmrt.2022.05.004,title,Cu-Mg-Y,MgCuY,excluded
+10.1016/j.jmst.2020.11.024,title,Al-Co-Gd,Gd55Co20Al,excluded
+10.1016/j.jmst.2020.11.024,abstract,Al-Co-Gd,Gd55Co20Al,excluded
+10.1016/j.jnoncrysol.2006.01.083,title,Cu-Ni-Zr,Zr-Zr2Cu-Zr2Ni,excluded
+10.1016/j.jnoncrysol.2006.02.041,title,Sb-Se-Sn,Sn-Sb-Se,lead
+10.1016/j.jnoncrysol.2006.05.030,title,C-K-N,KCN,lead
+10.1016/j.jnoncrysol.2006.12.068,title,Cu-Hf-Ti,Cu-Hf-Ti,excluded
+10.1016/j.jnoncrysol.2008.04.013,title,Cu-Ti-Zr,Cu-Zr-Ti,excluded
+10.1016/j.jnoncrysol.2008.09.016,title,Ni-Sn-Ti,Ti-Ni-Sn,excluded
+10.1016/j.jnoncrysol.2008.09.016,title,Ni-Sn-Ti,TiNi-Ti3Sn,excluded
+10.1016/j.jnoncrysol.2009.05.068,title,As-Ge-Te,Ge-As-Te,lead
+10.1016/j.jnoncrysol.2010.12.040,title,Al-Cu-Zr,Zr50Cu48Al,excluded
+10.1016/j.jnoncrysol.2012.08.007,title,B-Co-Nb,Co-Nb-B,excluded
+10.1016/j.jnoncrysol.2013.11.011,title,Mg-O-Si,MgO) 100 - x(SiO,lead
+10.1016/j.jnoncrysol.2013.12.026,title,Ba-O-Si,BaO-SiO,lead
+10.1016/j.jnoncrysol.2016.11.011,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.1016/j.jnoncrysol.2017.09.037,title,Ge-I-S,Ge-S-I,lead
+10.1016/j.jnoncrysol.2018.02.030,title,Al-Co-Zr,Zr-Co-Al,excluded
+10.1016/j.jnoncrysol.2018.03.028,abstract,Ca-O-P,O3-(50-x)CaO-50P2O,lead
+10.1016/j.jnoncrysol.2018.03.028,abstract,In-O-P,InPO,lead
+10.1016/j.jnoncrysol.2018.11.006,abstract,Co-Cr-Mo,Co65Cr13Mo,excluded
+10.1016/j.jnoncrysol.2019.01.013,title,S-Se-Te,S-Se-Te,lead
+10.1016/j.jnoncrysol.2019.01.013,abstract,N-P-S,NSP,lead
+10.1016/j.jnoncrysol.2019.01.034,title,Ga-Ge-Se,GexGaySe,lead
+10.1016/j.jnoncrysol.2019.01.034,abstract,Ga-Ge-Se,Ge(Ga)Se,lead
+10.1016/j.jnoncrysol.2019.01.034,abstract,Ga-Ge-Se,GexGaySe,lead
+10.1016/j.jnoncrysol.2019.04.018,title,Al-Cu-Zr,Zr48Cu36Al,excluded
+10.1016/j.jnoncrysol.2019.04.018,abstract,Al-Cu-Zr,Zr48Cu36Al,excluded
+10.1016/j.jnoncrysol.2019.119531,title,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.1016/j.jnoncrysol.2019.119531,abstract,Al-Cu-Zr,Cu 47.5 Zr 45.1 Al,excluded
+10.1016/j.jnoncrysol.2019.119531,abstract,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.1016/j.jnoncrysol.2019.119657,title,B-Co-Mo,Co-Mo-B,excluded
+10.1016/j.jnoncrysol.2019.119657,abstract,B-Co-Mo,Co-Mo-B,excluded
+10.1016/j.jnoncrysol.2019.119657,abstract,B-Co-Mo,Co64Mo22B,excluded
+10.1016/j.jnoncrysol.2019.119855,abstract,Ga-O-Te,"TeO2, 0-20 Ga2O",lead
+10.1016/j.jnoncrysol.2020.120194,title,B-Co-W,Co-W-B,strict
+10.1016/j.jnoncrysol.2020.120194,abstract,B-Co-W,Co-W-B B,strict
+10.1016/j.jnoncrysol.2020.120240,abstract,Ga-Se-Sn,Ga-Sn-Se,lead
+10.1016/j.jnoncrysol.2021.120660,title,Ca-Mg-Zn,Mg66Zn30Ca,excluded
+10.1016/j.jnoncrysol.2021.120660,abstract,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.1016/j.jnoncrysol.2021.120660,abstract,Ca-Mg-Zn,Mg66Zn30Ca,excluded
+10.1016/j.jnoncrysol.2021.120831,title,B-Fe-Si,Fe78Si9B,excluded
+10.1016/j.jnoncrysol.2021.120831,abstract,B-Fe-Si,Fe78Si9B,excluded
+10.1016/j.jpowsour.2008.12.001,title,Mg-Nd-Ni,Mg63Ni27Nd,excluded
+10.1016/j.matchar.2017.09.037,title,Al-Ce-Ga,Ce75Al21Ga,lead
+10.1016/j.matchemphys.2012.10.042,title,B-O-Te,TeO2 B2O,lead
+10.1016/j.matchemphys.2012.10.042,abstract,B-O-Te,TeO 2 - x B 2 O,lead
+10.1016/j.matchemphys.2012.10.042,abstract,B-O-Te,TeO 2 -B 2 O,lead
+10.1016/j.matchemphys.2020.123555,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.1016/j.matchemphys.2020.123555,abstract,Ca-Mg-Zn,Mg66Zn30Ca,excluded
+10.1016/j.matdes.2015.06.033,title,B-Ni-Ti,B2-NiTi,excluded
+10.1016/j.matdes.2022.110691,title,Al-Ti-V,Ti-6Al-4V,lead
+10.1016/j.matdes.2022.110691,abstract,Al-Ti-V,Ti-6Al-4V,lead
+10.1016/j.matdes.2022.110691,abstract,C-F-V,FCV,lead
+10.1016/j.matlet.2004.09.049,title,Mg-Ni-Pr,MgNiPr,excluded
+10.1016/j.matlet.2019.126628,title,Mg-Sr-Zn,Mg-Zn-Sr,lead
+10.1016/j.matlet.2019.126628,abstract,Mg-Sr-Zn,Mg60Zn35Sr,lead
+10.1016/j.matlet.2019.126628,abstract,Mg-Sr-Zn,Mg64Zn34Sr,lead
+10.1016/j.matlet.2019.126628,abstract,Mg-Sr-Zn,Mg68Zn27Sr,lead
+10.1016/j.matlet.2019.126628,abstract,Mg-Sr-Zn,Mg68Zn30Sr,lead
+10.1016/j.matlet.2019.126628,abstract,Mg-Sr-Zn,Mg95-xZnxSr,lead
+10.1016/j.matlet.2019.126628,abstract,Mg-Sr-Zn,Mg98-xZnxSr,lead
+10.1016/j.matlet.2021.129383,abstract,Al-Cu-Zr,Al-Al2Zr8 + Cu-Cu7Zr,excluded
+10.1016/j.matlet.2021.129383,abstract,Al-Cu-Zr,Zr-Al-Cu,excluded
+10.1016/j.matlet.2021.129383,abstract,Al-Cu-Zr,Zr48.65Cu43.24Al,excluded
+10.1016/j.matlet.2021.129383,abstract,Al-Cu-Zr,Zr50Cu40Al,excluded
+10.1016/j.matpr.2020.05.050,abstract,B-Cu-Fe,Fe79B20Cu,excluded
+10.1016/j.msea.2006.02.271,title,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.1016/j.msea.2006.02.343,title,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.1016/j.msea.2006.12.028,title,Al-Co-Gd,Gd-Co-Al,excluded
+10.1016/j.msea.2006.12.028,title,Al-Gd-Ni,Gd-Ni-Al,excluded
+10.1016/j.msea.2007.09.079,title,Cu-Gd-Mg,Mg-Cu-Gd,excluded
+10.1016/j.msea.2011.07.077,title,Al-Cu-Zr,Zr-Cu-Al,excluded
+10.1016/j.mseb.2007.09.002,title,Al-Cu-La,La-Al-Cu,excluded
+10.1016/j.mseb.2007.09.036,title,Nb-Ni-Zr,Ni60Nb20Zr,excluded
+10.1016/j.mspro.2015.05.013,title,Ca-Cu-Mg,Mg-Cu-Ca,excluded
+10.1016/j.mspro.2015.05.013,title,Ca-Mg-Ni,Mg-Ni-Ca,lead
+10.1016/j.mspro.2015.05.013,abstract,Ca-Cu-Mg,Mg-Cu-Ca,excluded
+10.1016/j.mspro.2015.05.013,abstract,Ca-Cu-Mg,Mg85Cu10Ca,excluded
+10.1016/j.mspro.2015.05.013,abstract,Ca-Mg-Ni,Mg-Ni-Ca,lead
+10.1016/j.mspro.2015.05.013,abstract,Ca-Mg-Ni,Mg70Ni10Ca,lead
+10.1016/j.mtla.2019.100419,title,Al-Co-Gd,GdCoAl,excluded
+10.1016/j.mtla.2019.100419,abstract,Al-Co-Gd,Gd55Co17.5Al,excluded
+10.1016/j.mtla.2019.100419,abstract,Al-Co-Gd,GdCoAl,excluded
+10.1016/j.mtla.2019.100561,abstract,Co-Fe-Ni,"Co, Fe, Ni",lead
+10.1016/j.nimb.2012.06.006,title,Fe-Nb-Zr,Fe-Zr-Nb,excluded
+10.1016/j.nimb.2012.10.018,title,Cu-Ni-Zr,Cu-Zr-Ni,excluded
+10.1016/j.rinma.2019.100051,title,Be-Cu-Ti,Ti-Cu-Be,excluded
+10.1016/j.scriptamat.2006.01.023,title,Cu-Ti-Zr,Cu60Zr30Ti,excluded
+10.1016/j.scriptamat.2006.05.012,title,Ag-Cu-Zr,Ag-Cu-Zr,excluded
+10.1016/j.scriptamat.2006.09.023,title,Cu-Gd-Mg,Mg-Cu-Gd,excluded
+10.1016/j.scriptamat.2014.06.002,title,Ca-Mg-Ni,Mg-Ni-Ca,lead
+10.1016/j.scriptamat.2014.06.002,abstract,Ca-Mg-Ni,Mg-Ni-Ca,lead
+10.1016/j.scriptamat.2018.02.026,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.1016/j.stam.2003.09.003,abstract,Cu-Ti-Zr,Cu-Zr-Ti,excluded
+10.1016/j.stam.2003.09.003,abstract,Cu-Ti-Zr,Cu60Zr30Ti,excluded
+10.1016/j.surfcoat.2019.02.051,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.1016/j.surfcoat.2019.02.051,abstract,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.1016/j.surfcoat.2019.02.051,abstract,Ca-Mg-Zn,Mg65Zn30Ca,excluded
+10.1016/j.vacuum.2020.109223,title,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.1016/j.vacuum.2020.109223,abstract,Al-Cu-Zr,Cu50Zr43Al,excluded
+10.1016/j.vacuum.2021.110078,abstract,Al-Cu-Zr,Cu43Zr48Al,excluded
+10.1016/s0022-3093(87)80161-8,title,Ba-F-Zr,ZrF4 - BaF2 - Ba,lead
+10.1016/s0022-3093(87)80161-8,title,Ca-Mg-Sr,"Mg, Ca, Sr",lead
+10.1016/s0022-3093(97)00306-2,title,Bi-O-Ti,Bi4Ti3O,lead
+10.1016/s0921-5093(00)01523-9,title,Al-Ni-Sm,Al88Ni4Sm,excluded
+10.1016/s0921-5093(00)01596-3,title,Fe-Nd-Si,Nd50Fe40(Si,lead
+10.1016/s0925-8388(02)00328-6,title,Mg-Ni-Y,Mg-Ni-Y,excluded
+10.1016/s0925-8388(99)00234-0,title,Al-Fe-Nd,Nd-Fe-Al,excluded
+10.1016/s1003-6326(07)60252-0,title,Al-Co-Gd,Gd-Co-Al,excluded
+10.1016/s1005-8850(07)60100-5,title,Cu-Ti-Zr,Cu-Zr-Ti,excluded
+10.1016/s1359-6454(01)00181-1,title,Cu-Hf-Ti,Cu-Hf-Ti,excluded
+10.1016/s1359-6454(01)00181-1,title,Cu-Ti-Zr,Cu-Zr-Ti,excluded
+10.1016/s1359-6454(02)00156-8,title,Al-Fe-Nd,Nd70-xFe20Al,excluded
+10.1016/s1875-5372(13)60045-4,title,Nb-Ni-Sb,Ni8Nb5)99.5Sb,lead
+10.1021/acs.jpclett.4c00632,abstract,C-F-S,FSC,lead
+10.1021/cm403185h,title,Ni-P-Pd,Pd-Ni-P,excluded
+10.1021/jp100690r,title,Cu-Hf-Ti,Cu-Ti-Hf,excluded
+10.1023/a:1026146413849,title,Ge-Sb-Te,GexSb20-xTe,lead
+10.1038/s41467-021-23028-9,abstract,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.1038/s41467-021-23028-9,abstract,B-Cu-Zr,B2 CuZr,excluded
+10.1038/s41467-026-73008-0,abstract,B-I-V,VIB,lead
+10.1038/s41598-017-03643-7,abstract,Ca-Mg-Pd,Mg-Pd-Ca,strict
+10.1038/s41598-017-03643-7,abstract,Mg-Pd-Yb,Mg-Pd-Yb,strict
+10.1038/s42005-018-0076-6,abstract,O-Sr-Ti,SrTiO,lead
+10.1038/srep45600,title,Ga-La-O,La2O3-Ga2O,lead
+10.1038/srep45600,abstract,Ga-La-O,La2O3-Ga2O,lead
+10.1039/c0cp01722a,title,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.1039/c4ra08852b,title,Nb-Ni-Ti,Ni-Nb-Ti,excluded
+10.1039/c7cp00466d,title,Ca-Mg-Ni,Ca-Mg-Ni,lead
+10.1051/jphyscol:19786434,title,F-O-S,OF SO,lead
+10.1063/1.117458,title,Ni-P-Pd,Pd-Ni-P,excluded
+10.1063/1.1544434,title,B-Cu-Fe,"B,Fe,Cu",excluded
+10.1063/1.1544434,title,Nb-Ni-Sn,Ni-Nb-Sn,excluded
+10.1063/1.2407268,title,Co-Cr-Fe,Fe-Cr-Co,excluded
+10.1063/1.2800313,title,Cu-Gd-Mg,Mg65Cu25Gd,excluded
+10.1063/1.3137778,title,Al-Cu-Hf,Cu48Hf43Al,excluded
+10.1063/1.3446131,title,Al-Ni-Zr,Zr-Ni-Al,excluded
+10.1063/1.3563099,title,Al-Gd-Ni,Al-Ni-Gd,excluded
+10.1063/1.3563099,title,Al-La-Ni,Al-Ni-La,excluded
+10.1063/1.434375,title,B-O-Tl,Tl2O-B2O,lead
+10.1063/1.4986532,abstract,Cu-Pd-Si,Pd-Cu-Si,excluded
+10.1063/1.4986532,abstract,Cu-Pd-Si,Pd83.5-xCuxSi,excluded
+10.1063/1.5066554,title,Al-Fe-Zr,Zr-Fe-Al,excluded
+10.1063/1.5066554,abstract,Al-Fe-Zr,Zr-Fe-Al,excluded
+10.1063/5.0254095,abstract,Al-O-Yb,Yb3Al5O,lead
+10.1080/00986440302120,abstract,B-Fe-Zr,Fe-Zr-B,excluded
+10.1080/00986440302120,abstract,B-Fe-Zr,Fe70Zr10B,excluded
+10.1080/09500830801968583,title,Cu-Ni-Ti,TiCu-TiNi,excluded
+10.1080/09500839.2024.2376614,abstract,Cu-Ti-Zr,"Ti, Zr)2Cu",excluded
+10.1080/13642819208217915,title,Cu-Ti-Zr,Cu-Ti-Zr,excluded
+10.1080/21870764.2020.1832716,title,Ge-Sb-Se,Ge-Sb-Se,lead
+10.1080/21870764.2020.1832716,abstract,Ge-Sb-Se,Ge-Sb-Se,lead
+10.1088/0022-3719/19/30/006,title,Ge-S-Sb,Ge-Sb-S,lead
+10.1088/0305-4608/14/5/014,title,Mg-Si-Sn,"Mg, Si, Sn",lead
+10.1088/0953-8984/20/20/205103,title,Al-O-Y,Y2O3-Al2O,lead
+10.1088/1361-648x/ab7c15,abstract,Cu-Ni-Ti,Ti65.5Ni22.5Cu,excluded
+10.1088/1361-651x/ac1774,abstract,Cr-Ni-Y,"Y, Ni, Cr",lead
+10.1088/1402-4896/ae8ac8,abstract,Al-Cu-Zr,Al-Cu-Zr,excluded
+10.1088/1402-4896/ae8ac8,abstract,Ca-Cu-Mg,Ca-Cu-Mg,excluded
+10.1088/1674-1056/28/8/087502,abstract,B-Fe-Ni,"Fe,Ni)23B",excluded
+10.1088/1742-6596/144/1/012052,title,Nb-Ni-Sb,Ni8Nb5)99.8Sb,lead
+10.1088/1742-6596/144/1/012052,abstract,Nb-Ni-O,"Nb2O5, Ni3Nb",lead
+10.1088/1742-6596/144/1/012052,abstract,Nb-Ni-Sb,Ni-Nb-Sb,lead
+10.1088/1742-6596/98/00/001001,abstract,B-Fe-Mo,Fe-Mo-B,excluded
+10.1088/1742-6596/98/00/001001,abstract,I-O-P,IOP,lead
+10.1088/1742-6596/98/00/001001,abstract,P-S-U,USPU,lead
+10.1088/1742-6596/98/1/012017,abstract,B-Co-Si,Co-B-Si,excluded
+10.1103/physrevb.59.4119,title,B-I-V,VIB,lead
+10.1103/physrevb.59.4119,title,F-O-S,OF S,lead
+10.1103/physrevb.73.012205,title,Ni-P-Pd,Pd-Ni-P,excluded
+10.1103/physrevb.85.064201,title,Al-Ba-O,Ba-Al-O,lead
+10.1109/inec.2010.5425131,title,Nb-Ni-Sb,Ni-Nb-Sb,lead
+10.1109/intermagshortpapers68882.2026.11596518,title,B-Fe-Nd,Nd-Fe-B,excluded
+10.1109/intermagshortpapers68882.2026.11596518,abstract,B-Fe-Nd,Nd-Fe-B,excluded
+10.1111/ijag.12190,title,As-Ge-Se,Ge-As-Se,lead
+10.1111/j.1151-2916.1988.tb05832.x,title,Li-O-Te,Li2O-TeO,lead
+10.1111/j.1551-2916.2005.00297.x,title,O-Pb-Si,PbO-SiO,lead
+10.1134/1.1417170,title,Al-Ni-Yb,Al86Ni11Yb,lead
+10.1134/s1068337226700684,title,Al-B-O,B2O3-Al2O,lead
+10.1134/s1068337226700684,title,K-Li-Na,"Li, Na, K",lead
+10.1134/s1087659619050146,title,Ge-O-Pb,PbO-GeO,lead
+10.1142/s0217979206040088,title,I-O-S,ISOS,lead
+10.1142/s0217984904007220,title,F-O-P,OF P,lead
+10.1142/s0217984904007220,title,I-K-N,KIN,lead
+10.1155/2013/575640,title,Al-Ni-Zr,Ni-Zr-(Al,excluded
+10.1155/2014/192187,abstract,Be-Ti-Zr,Ti-Zr-Be,excluded
+10.1155/2014/192187,abstract,Be-Ti-Zr,Ti41Zr25Be,excluded
+10.1155/2014/827191,abstract,Al-Cu-Zr,"Zr38.2Cu61.8, Zr51Al",excluded
+10.1177/09544089261445663,abstract,Co-Fe-Ni,Fe-Co-Ni,lead
+10.1179/143307511x13109310554562,title,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.1179/cmq.1990.29.3.227,title,B-Fe-Si,Fe-Si-B,excluded
+10.12783/dteees/peems2019/33961,abstract,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.12783/dteees/peems2019/33961,abstract,Al-Cu-Zr,Cu45Zr47Al,excluded
+10.12783/dteees/peems2019/33961,abstract,Al-Cu-Zr,Cu46Zr47-xAl,excluded
+10.12783/dteees/peems2019/33961,abstract,Al-Cu-Zr,Cu49Zr45Al,excluded
+10.12783/dteees/peems2019/33961,abstract,Al-Cu-Zr,Cu50-xZr42Al,excluded
+10.12783/dteees/peems2019/33961,abstract,Al-Cu-Zr,Cu50Zr42Al,excluded
+10.12783/dteees/peems2019/33961,abstract,Cu-Fe-Zr,Zr71Fe15Cu,excluded
+10.13036/17533562.66.4.am16,abstract,B-N-Os,NBOs,lead
+10.13036/17533562.66.4.am16,abstract,C-Ge-O,CO3+(1-x)GeO,lead
+10.13036/17533562.66.4.am16,abstract,C-Ge-O,O.(1-x)GeO2+xCO,lead
+10.1364/ol.45.000029,title,Ga-Sb-Se,Ga-Sb-Se,lead
+10.1364/ol.45.000029,abstract,Ga-Sb-Se,Ga-Sb-Se,lead
+10.1364/ome.4.000710,title,La-Nb-O,La_2O_3-Nb_2O,lead
+10.1364/ome.4.000710,abstract,La-Nb-O,La2O3-xNb2O,lead
+10.1504/ijnt.2020.111327,title,Mg-Sr-Zn,Mg-Zn-Sr,lead
+10.1504/ijnt.2020.111327,abstract,Mg-Sr-Zn,Mg-Zn-Sr,lead
+10.1515/ijmr-2000-910808,title,Mg-Ni-Y,Mg-Ni-(Y,excluded
+10.1515/ijmr-2000-910808,abstract,Mg-Ni-Y,Mg 87 Ni 12 Y,excluded
+10.1515/ijmr-2000-910808,abstract,Mg-Ni-Y,Mg-Ni-(Y,excluded
+10.1515/ijmr-2000-910808,abstract,Mg-Ni-Y,Mg-Ni-Y,excluded
+10.1557/adv.2019.99,title,K-S-U,US-UK,lead
+10.1557/adv.2019.99,abstract,K-S-U,US-UK,lead
+10.1557/adv.2019.99,abstract,P-Ru-Zr,"Zr, Ru, P",lead
+10.1557/jmr.1996.0302,title,Cu-Mg-Y,Mg-Cu-Y,excluded
+10.1557/jmr.2003.0197,title,Al-Cu-Hf,Cu-Hf-Al,excluded
+10.1557/jmr.2003.0207,title,Cu-Gd-Mg,Mg-Cu-Gd,excluded
+10.1557/jmr.2004.19.3.685,title,Ca-Mg-Zn,Ca-Mg-Zn,excluded
+10.1557/jmr.2005.0058,title,Al-Cu-Zr,Zr_65Al_7.5Cu,excluded
+10.1557/jmr.2005.0245,title,Ca-Mg-Zn,Mg-Ca-Zn,excluded
+10.1557/jmr.2005.0307,title,Cu-Mg-Y,Mg-Cu-Y,excluded
+10.1557/jmr.2006.0020,title,Ag-Cu-Zr,Cu-Zr-Ag,excluded
+10.1557/jmr.2006.0294,title,Cu-Mg-Y,Mg-Cu-Y,excluded
+10.1557/jmr.2007.0034,title,Gd-Mg-Ni,Mg-Ni-Gd,excluded
+10.1557/jmr.2008.0084,title,Nb-Ni-Sn,Ni-Nb-Sn,excluded
+10.1557/jmr.2008.0178,title,Cu-Ti-Zr,Cu-Zr-Ti,excluded
+10.1557/jmr.2009.0188,title,Al-Cu-Zr,Zr-Cu-Al,excluded
+10.1557/jmr.2009.0348,title,Al-Co-Zr,Zr-Al-Co,excluded
+10.1557/jmr.2010.54,title,Al-Ni-Zr,Zr_75-xNi_25Al,excluded
+10.1557/mrs.2019.253,abstract,Co-Fe-Ni,"Fe, Co, Ni",lead
+10.1557/mrs.2019.253,abstract,Cr-Fe-Mo,"Fe-(Cr, Mo",excluded
+10.1557/proc-455-495,title,Cu-P-Pd,Pd-Cu-P,excluded
+10.1557/proc-455-495,title,Ni-P-Pd,Pd-Ni-P,excluded
+10.1557/proc-674-u2.7,title,Al-Fe-Nd,Nd(1-x)Fe(x))90Al,excluded
+10.1590/1516-1439.335014,title,B-Fe-Si,Fe-B-Si,excluded
+10.1590/1980-5373-mr-2017-1139,abstract,Al-Cu-Zr,"AlCu2Zr, CuZr",excluded
+10.1590/s1516-14392012005000094,abstract,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.17721/fujcv7i2p68-79,title,Gd-Ge-Mn,Ge-Mn-Gd,lead
+10.17721/fujcv7i2p68-79,abstract,Gd-Ge-Mn,Ge-Mn-Gd,lead
+10.2109/jcersj1950.94.1089_464,title,B-Li-O,Li2O-B2O,lead
+10.2109/jcersj2.18014,title,Ga-S-Sb,Ga2S3-Sb2S,lead
+10.2139/ssrn.3592006,abstract,Ag-Au-Cu,"Au,Ag)8Cu2, AuCu",excluded
+10.2139/ssrn.3592006,abstract,Ag-Pd-Si,"Pd,Ag)Si",excluded
+10.2139/ssrn.3592006,abstract,Au-Cu-Si,"Au,Cu)7Si",excluded
+10.2139/ssrn.3873676,title,Ca-Mg-Pd,Mg-Pd-Ca,strict
+10.2139/ssrn.3873676,title,Mg-Pd-Yb,Mg-Pd-Yb,strict
+10.2139/ssrn.3873676,abstract,Ca-Mg-Pd,Mg-Pd-Ca,strict
+10.2139/ssrn.3873676,abstract,Mg-Pd-Yb,Mg-Pd-Yb,strict
+10.2139/ssrn.3873676,abstract,Mg-Pd-Yb,Mg86.43Pd7.69Yb,strict
+10.21608/amme.2018.34965,title,N-S-Y,SYN,lead
+10.2298/pac1501061k,title,Ge-Se-Sn,Ge-Se-Sn,lead
+10.2298/pac1501061k,abstract,Ge-Se-Sn,Ge 30-x Se 70 Sn,lead
+10.2320/matertrans.43.1992,title,Al-Fe-Nd,Nd90-xFexAl,excluded
+10.2320/matertrans.43.2502,title,Al-Ni-Zr,Zr-Ni-Al,excluded
+10.2320/matertrans.43.267,title,Al-Co-Zr,Zr-Al-Co,excluded
+10.2320/matertrans.43.267,title,Al-Fe-Zr,Zr-Al-Fe,excluded
+10.2320/matertrans.43.2843,title,Al-Co-Zr,Zr-Al-Co,excluded
+10.2320/matertrans.43.2921,title,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.2320/matertrans.44.1143,title,Cu-P-Pt,Pt-Cu-P,excluded
+10.2320/matertrans.44.1425,title,B-Ni-Si,Ni-Si-B,excluded
+10.2320/matertrans.44.2346,title,Al-Cu-Hf,Cu-Hf-Al,excluded
+10.2320/matertrans.45.532,title,Cu-Ga-Zr,Cu-Zr-Ga,excluded
+10.2320/matertrans.47.1922,title,Ag-Cu-Zr,Cu-Zr-Ag,excluded
+10.2320/matertrans.mbw200928,title,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.2320/matertrans.mj200704,title,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.2320/matertrans.mj200731,title,Al-Ca-Mg,Ca-Mg-Al,excluded
+10.2320/matertrans1989.33.937,title,Cu-Mg-Y,Mg-Cu-Y,excluded
+10.2320/matertrans1989.33.937,abstract,Cu-Mg-Y,Mg 65 Cu 25 Y,excluded
+10.2320/matertrans1989.33.937,abstract,Cu-Mg-Y,Mg-Cu-Y,excluded
+10.2320/matertrans1989.36.1176,title,Ce-Cu-Mg,Cu-Mg-Ce,excluded
+10.2320/matertrans1989.36.1176,abstract,Ce-Cu-Mg,Cu+Cu 6 Ce+Cu 2 Mg,excluded
+10.2320/matertrans1989.36.1176,abstract,Ce-Cu-Mg,Cu-Mg-Ce,excluded
+10.2320/matertrans1989.36.1176,abstract,Ce-Cu-Mg,Mg 2 Ce+Cu+Cu 6 Ce+Cu 2 Mg,excluded
+10.2320/matertrans1989.36.1411,title,Co-Cu-Ni,"Co, Ni, Cu",excluded
+10.2320/matertrans1989.36.1411,abstract,Al-Cu-Zr,"Zr 2 (Cu, Al",excluded
+10.2320/matertrans1989.36.1411,abstract,Al-Cu-Zr,Zr-Cu-Al,excluded
+10.2320/matertrans1989.36.1411,abstract,Al-Ni-Zr,"Zr 2 (Ni, Al",excluded
+10.2320/matertrans1989.36.1411,abstract,B-Cu-Zr,Zr-Cu-B,excluded
+10.2320/matertrans1989.36.1411,abstract,Co-Cu-Ni,"Co, Ni, Cu",excluded
+10.2320/matertrans1989.36.1411,abstract,Cu-Ga-Zr,Zr-Cu-Ga,excluded
+10.2320/matertrans1989.36.391,abstract,Co-Cu-Ni,"Co, Ni, Cu",excluded
+10.2320/matertrans1989.37.1731,title,Al-Fe-Pr,Pr-Fe-Al,excluded
+10.2320/matertrans1989.37.1731,abstract,Al-Fe-Pr,Pr 60 Fe 30 Al,excluded
+10.2320/matertrans1989.37.1731,abstract,Al-Fe-Pr,Pr 90-x Fe x Al,excluded
+10.2320/matertrans1989.37.1731,abstract,Al-Fe-Pr,Pr-Fe-Al,excluded
+10.2320/matertrans1989.37.99,title,Al-Fe-Nd,Nd-Fe-Al,excluded
+10.2320/matertrans1989.37.99,abstract,Al-Fe-Nd,Nd 60 Fe 30 Al,excluded
+10.2320/matertrans1989.37.99,abstract,Al-Fe-Nd,Nd 70 Fe 20 Al,excluded
+10.2320/matertrans1989.37.99,abstract,Al-Fe-Nd,Nd 90-x Fe x Al,excluded
+10.2320/matertrans1989.37.99,abstract,Al-Fe-Nd,Nd-Fe-Al,excluded
+10.2320/matertrans1989.38.1027,title,Fe-Nd-Si,Nd-Fe-Si,lead
+10.2320/matertrans1989.38.1027,abstract,Fe-Nd-Si,Nd 60 Fe 30 Si,lead
+10.2320/matertrans1989.39.245,title,Al-Ge-Si,Si-Al-Ge,lead
+10.2320/matertrans1989.39.327,abstract,B-Fe-Nd,Nd 2 Fe 14 B,excluded
+10.2320/matertrans1989.39.327,abstract,B-Fe-Zr,"Fe 2 Zr, Fe 3 Zr, Fe 2 B",excluded
+10.2320/matertrans1989.40.1123,abstract,B-Fe-Nd,"Fe 3 B, Nd 2 Fe 14 B, α-Fe",excluded
+10.2320/matertrans1989.40.1123,abstract,B-Fe-Nd,Nd 2 Fe 14 B,excluded
+10.2320/matertrans1989.40.1123,abstract,B-Fe-Nd,"Nd 2 Fe 14 B, Fe 3 B",excluded
+10.2320/matertrans1989.40.1123,abstract,B-Fe-Nd,Nd 2 Fe 23 B,excluded
+10.2320/matertrans1989.40.258,abstract,Hf-Ti-Zr,"Ti, Zr, Hf",excluded
+10.2320/matertrans1989.40.301,abstract,Cu-Ni-Ti,"Cu 4 Ti 3 , CuTi, NiTi",excluded
+10.2320/matertrans1989.40.42,abstract,Al-Cu-Zr,Zr 60 Al 10 Cu,excluded
+10.2320/matertrans1989.40.42,abstract,Cu-Pd-Zr,"Zr 2 (Cu, Pd",excluded
+10.2320/matertrans1989.41.1435,abstract,Cu-Mg-Y,Mg 60 Cu 30 Y,excluded
+10.2320/matertrans1989.41.846,abstract,Ag-Cu-Mg,Mg 65 Cu 25 Ag,excluded
+10.2497/jjspm.51.211,title,Ge-Li-S,Li2S-GeS,lead
+10.2497/jjspm.51.211,abstract,Ge-Li-S,Li2S-GeS,lead
+10.2497/jjspm.53.79,abstract,Nb-Ni-Zr,Ni-Nb-Zr,excluded
+10.2497/jjspm.53.79,abstract,Nb-Ni-Zr,Ni0.6Nb0.4)70Zr,excluded
+10.2497/jjspm.53.79,abstract,Nb-Ni-Zr,Ni42Nb28Zr,excluded
+10.2497/jjspm.53.79,abstract,Nb-Ni-Zr,Ni60Nb20Zr,excluded
+10.30574/ijsra.2025.14.3.0704,abstract,C-Mg-Ti,Mg-TiC,lead
+10.3139/ijmr-1997-0158,title,Co-Ni-Ta,"Ta-Co, Ta-Ni",lead
+10.31613/ceramist.2020.23.3.04,abstract,Ge-Sb-Se,Ge-Sb-Se,lead
+10.3363/prb1992.10.0_521,title,I-K-N,KIN,lead
+10.3363/prb1992.10.0_521,title,N-O-S,ON S,lead
+10.3365/kjmm.2019.57.10.617,title,B-Fe-Nd,NdFeB,excluded
+10.3365/kjmm.2019.57.10.617,abstract,B-Fe-Nd,NdFeB,excluded
+10.3365/kjmm.2021.59.3.168,abstract,B-Fe-Si,Fe-Si-B,excluded
+10.3389/fmats.2019.00173,abstract,As-Ge-Se,Ge x As x Se,lead
+10.3390/app15137078,abstract,C-O-Si,Si-O/Si-O-C,lead
+10.3390/coatings10060515,abstract,Cu-Ta-Zr,Cu-Zr-Ta,lead
+10.3390/ma12091419,abstract,B-Cu-Zr,B2 CuZr,excluded
+10.3390/ma13010223,abstract,Be-Ti-Zr,Ti-Zr-Be,excluded
+10.3390/ma13010223,abstract,Be-Ti-Zr,Ti45Zr20Be,excluded
+10.3390/ma15062172,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.3390/ma15062172,abstract,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.3390/ma16062201,abstract,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+10.3390/met13030532,title,Ga-Sn-Te,Sn-Ga2Te3-SnTe,lead
+10.3390/met13030532,abstract,Ga-Sn-Te,Ga2Te3)34(SnTe,lead
+10.3390/met13030532,abstract,Ga-Sn-Te,Ga6SnTe,lead
+10.3390/met13071317,title,Cu-Mg-Y,Mg-Cu-Y,excluded
+10.3390/met13071317,abstract,Cu-Mg-Y,Mg-Cu-Y,excluded
+10.3390/met15090943,abstract,B-Co-Nb,Co61Nb8B,excluded
+10.3390/met5042134,title,Cu-Zn-Zr,Cu-Zr-Zn,lead
+10.3390/met5042134,abstract,B-Cu-Zr,B2 CuZr,excluded
+10.3390/nano11020488,title,Al-Fe-V,Al70Fe12.5V,lead
+10.3390/nano11020488,title,Nb-Ni-Zr,"Zr, Nb, Ni",excluded
+10.3390/nano11020488,abstract,Al-Fe-V,Al-Fe-V,lead
+10.37190/abb-02338-2023-03,abstract,Ca-Mg-Zn,Ca-Mg-Zn,excluded
+10.37190/abb-02338-2023-03,abstract,Ca-Mg-Zn,Ca53+xMg20Zn,excluded
+10.37190/abb-02338-2023-03,abstract,Ca-Mg-Zn,Ca59Mg20Zn,excluded
+10.37190/abb-02338-2023-03,abstract,Ca-Mg-Zn,Ca63Mg20Zn,excluded
+10.4028/www.scientific.net/amr.26-28.743,title,Al-Mo-V,"Al, V, Mo",lead
+10.4028/www.scientific.net/amr.490-495.3868,title,Al-Cu-Zr,Cu45Zr48Al,excluded
+10.4028/www.scientific.net/jmnm.20-21.127,title,Al-Ti-V,TiAl-V,lead
+10.4028/www.scientific.net/jmnm.20-21.29,title,Nb-Ni-Sn,Ni-Nb-Sn,excluded
+10.4028/www.scientific.net/jmnm.22.11,abstract,Cu-Hf-Ti,Cu-Hf-Ti,excluded
+10.4028/www.scientific.net/jmnm.22.11,abstract,Cu-Hf-Ti,Cu60Hf25Ti,excluded
+10.4028/www.scientific.net/jmnm.22.11,abstract,Cu-Hf-Ti,Cu60Hf30Ti,excluded
+10.4028/www.scientific.net/jmnm.22.11,abstract,Cu-Ti-Zr,Cu-Zr-Ti,excluded
+10.4028/www.scientific.net/jmnm.22.11,abstract,Cu-Ti-Zr,Cu60Zr30Ti,excluded
+10.4028/www.scientific.net/jmnm.22.11,abstract,I-N-S,ISSN,lead
+10.4028/www.scientific.net/kem.796.123,abstract,C-Ti-Zr,"ZrC, TiC",excluded
+10.4028/www.scientific.net/kem.796.123,abstract,Ca-O-P,"Ca, P, O",lead
+10.4028/www.scientific.net/kem.796.123,abstract,Ca-O-Zr,"ZrO, CaZrO",lead
+10.4028/www.scientific.net/msf.729.373,title,Ag-Cu-Zr,Cu-Zr-Ag,excluded
+10.4028/www.scientific.net/msf.750.306,title,Al-Ni-Zr,Zr-Ni-Al,excluded
+10.4028/www.scientific.net/msf.752.30,title,Al-Cu-Zr,Cu-Zr-Al,excluded
+10.4236/wjnse.2015.54013,abstract,F-I-N,FIN,lead
+10.52825/glass-europe.v3i.2575,title,Na-O-Te,TeO2 - Na2O - Na,lead
+10.52825/glass-europe.v3i.2575,abstract,Na-O-Te,"Te, Na, O",lead
+10.52825/glass-europe.v3i.2575,abstract,Na-O-Te,TeO2 - Na2O - Na,lead
+10.5772/22747,abstract,Al-La-Ni,La55Al25Ni,excluded
+10.5772/22747,abstract,Cu-Pd-Si,Pd-Cu-Si,excluded
+10.5772/22747,abstract,Mg-Pd-Zr,"Pd-, Zr-, Mg",lead
+10.5772/36304,abstract,Al-La-Ni,La55Al25Ni,excluded
+10.5772/36304,abstract,Cu-Pd-Si,Pd-Cu-Si,excluded
+10.5772/36304,abstract,Mg-Pd-Zr,"Pd-, Zr-, Mg",lead
+10.6841/ntut.2011.00424,title,Al-Ni-Y,Al-Y-Ni,excluded
+10.7498/aps.55.2730,abstract,Al-Ce-Cu,Ce-Al-Cu,excluded
+10.7498/aps.55.378,title,Cu-Ti-Zr,Cu-Zr-Ti,excluded
+10.7498/aps.55.378,abstract,Cu-Ti-Zr,Cu-Zr-Ti,excluded
+10.7498/aps.55.378,abstract,Cu-Ti-Zr,Cu0.56Zr0.44)(100-x)Ti,excluded
+10.7498/aps.55.378,abstract,Cu-Ti-Zr,Cu60Zr30 Ti,excluded
+10.7498/aps.55.378,abstract,Cu-Ti-Zr,Cu64Zr28.5Ti,excluded
+10.7498/aps.55.378,abstract,Cu-Ti-Zr,Cu9/13Zr4/13)(100-x)Ti,excluded
+10.7498/aps.55.378,abstract,Cu-Ti-Zr,"Cu9/13Zr4/13)(100-x)Ti-x, (Cu0.618Zr0.382)(100-x)Ti",excluded
+10.7566/jpsj.82.124603,title,Ag-Nb-Ni,Ni-Nb-Ag,lead
+10.7868/s3034571525050085,title,B-S-Y,SB SYS,lead
+10.83906/s3034571526060037,title,Al-Co-Gd,Co-Gd-Al,excluded
+10.83906/s3034571526060037,abstract,Al-Co-Gd,Gd-Co-Al,excluded
+10.83906/s3034571526060037,abstract,Al-Co-Gd,GdCoAl,excluded
+10.83906/s3034571526060037,abstract,Al-Gd-N,"Gd-AlGd (GdAl, N",lead
+10.83906/s3034571526060037,abstract,Co-Gd-N,"Gd-CoGd (GdCo, N",lead
+121d2b7b397dec8e106302eb8694ababc6424e09,title,Cu-Mg-Y,Mg65Cu25Y,excluded
+13d54ec539c91c7042935d2639444c0d77f18335,title,Cu-Ti-Zr,Cu_(55)Zr_(30)Ti,excluded
+1662d5229d70bf3002362d008bef46d6c1c5e5d5,title,B-Co-Er,Co-Er-B,excluded
+1c2ecb7e115ecb22e713c0b1501c78399d1344f0,title,As-Si-Te,Si-As-Te,lead
+2577a9f3c54babb1ffefea9de6d0307e627a6443,title,Hf-Nb-Y,Nb_4Hf_3Y,lead
+28151b34f95af5ee1f7b9b3bf316bc03a60c7c08,title,Ge-Sb-Te,GexSb20-xTe,lead
+2c14d10e8c19fce87ac0ad8bce62f8bb35ffb38a,title,C-I-S,ICS,lead
+3140f3cd1057a706bec87ced79d8f673ba014f2c,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+36bb3f06622ed061c067cc40a7ead77323a0a494,title,Ga-La-S,Ga-La-S,lead
+3e7053bd2df2c07348aaffdf0faa808de3c972fe,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+44675b5903ac65dcc181b1fdd5473df98da31a6a,title,Al-Co-Y,Al-Co-Y,excluded
+46e144e885ebc2130f410a91bacd0b5aff7dbd41,title,Cu-Si-Y,CuYSi,lead
+490174fa1bb988ec8b1f126b2813655895f080f7,title,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+491207ebc7e1f171109938c79d39af79038060a8,title,B-Mo-W,Mo5W2B,lead
+4c9d5c47ba659118b2ab64d9b4ef2817df37c075,title,Ca-Mg-Zn,Ca-Mg-Zn,excluded
+5144ebccdbee23d8cd657d14d2bc61bec98d622b,title,B-I-V,VIB,lead
+546bfcce269f7d9fef55a22aeae2bb3358752990,title,C-F-O,OF C,lead
+546bfcce269f7d9fef55a22aeae2bb3358752990,title,C-N-O,CON,lead
+59dc508b089ee6b74403c4c459128fd58ceda6cf,title,B-Fe-Nd,Nd-Fe-B,excluded
+690a4cac56d5004a9c38a1ca372d73ae97b40cc0,abstract,Al-Ca-Mg,"Mg, ,Ca ..Al",excluded
+690a4cac56d5004a9c38a1ca372d73ae97b40cc0,abstract,Cu-Mg-Y,Mg24Y5+Mg2Cu,excluded
+690a4cac56d5004a9c38a1ca372d73ae97b40cc0,abstract,Cu-Mg-Y,Mg75Cu5Y,excluded
+7539b604c787b4133e40c34feebda0a2edf6e1e0,title,F-O-Ti,OF Ti,lead
+776249e47afe96b50e2258e70dbe43e2d55d86a9,title,Al-Fe-Nd,Nd 90 - x Fe x Al,excluded
+7d19066a10917741fafa9095589ba90b6dd0d267,title,As-Ge-Se,Se-As-Ge,lead
+88f6eb7c88381d0d14cca45d24aaa4eedca22735,title,C-N-O,CON,lead
+89e63f3404ad4ca7ecfa156bc7d38c0c61b6d24f,title,F-Gd-O,OF Gd,lead
+8adf6e20241ee7e9c03431ae84fdd08f9950e99a,title,C-S-U,SUC,lead
+8adf6e20241ee7e9c03431ae84fdd08f9950e99a,title,I-N-V,INV,lead
+8b3a52295af3f0722b48049701de7ee0c6060590,title,C-N-O,CON,lead
+8b3a52295af3f0722b48049701de7ee0c6060590,title,I-O-S,ISO,lead
+8d7061641fc6337e224600fa4135fda801a6ed35,title,La-Mg-Ni,Mg-Ni-La,excluded
+97a8da012d0b75d5a7aaf455f937eb7564268081,title,Al-Cu-Zr,Zr-Cu-Al,excluded
+9bc4a0294f81c1f25bbfeddd70474beef1bd490b,title,B-Bi-O,Bi2O3 - B2O,lead
+9d1c6c28ca61ac52de47596996f2fafc1e553482,title,Al-Fe-Nd,Nd90-xFexAl,excluded
+9f2a0cb81a3e24029962953880348bebfb9f2189,title,B-Fe-Nd,NdFeB,excluded
+a18b1278fb4d7f9078bdd33671fbfa47b33a4236,title,Al-Co-Sm,Sm-Al-Co,lead
+a2cc6255c9760177e2d7f4ed795f64b617538c15,title,Ga-Ge-Se,GexGaySe,lead
+a86504434c91dfbafc444f93ea58e28e5977c92a,abstract,Cs-F-I,FICs,lead
+ace6dd3351fb9105e70b715db0b0df4cc136dead,title,F-I-N,INF,lead
+ace6dd3351fb9105e70b715db0b0df4cc136dead,title,F-O-S,SOF,lead
+b82ef06a76d1c80162129c9cad40cf3b8e7134df,abstract,Ca-Mg-Zn,Mg-Zn-Ca,excluded
+b82ef06a76d1c80162129c9cad40cf3b8e7134df,abstract,Ca-Mg-Zn,Mg65Zn30Ca,excluded
+b82ef06a76d1c80162129c9cad40cf3b8e7134df,abstract,Ca-Mn-Zn,"Ca, Zn, Mn",lead
+bf7056dbdd58bd4fea2a670daf3ea884280dfcad,title,F-N-O,OF N,lead
+ca2a3e99c5417a1d237befff91d1ee119d664272,title,Nb-Ta-Zr,"Nb-Ta, Nb-Zr",excluded
+d8a466849818e9f450309c1b39772ff141b1455e,title,B-F-O,OF B,lead
+dba1c632fcce0ef7b502f5c3959e8fba5420d38c,title,C-F-O,OF CO,lead
+dba1c632fcce0ef7b502f5c3959e8fba5420d38c,title,P-S-U,SUSP,lead
+ddcb0e56639d6a328b877d62c89a9ba711edc07c,title,Al-Fe-Nd,Nd_(60)Fe_(30)Al,excluded
+e8ed8d2cf38c07f594ab899d66dc0ded22461dcf,title,Mg-Ni-Pr,Mg_(65-x)Ni_(21)Pr,excluded
+ec46b306063cf6feeac020de2a0a95bdaa909715,title,C-F-O,OF C,lead
+f7b7457fdf08c5175d542a7073dc165aa0b5ea49,title,C-N-O,CONC,lead
+f7dcdb0e83a07e976441de181b98ba78d778f15d,title,I-N-U,UNI,lead

@@ -1,0 +1,5 @@
+source,paper_doi,figure,formula,thickness_um,sign,process,D13_related_id,D13_formula,conflict
+D16,10.1038/s41598-021-83384-w,3b,Al51Ge35Ni14,54.0,=,meltspin,8888,Al51Ge35Ni14,
+D16,10.1038/s41598-021-83384-w,3b,Al58Ge30Ni12,26.0,=,meltspin,8889,Al58Ge30Ni12,
+D16,10.1038/s41598-021-83384-w,3b,Al66Ge25Ni9,16.5,=,meltspin,8890,Al66Ge25Ni9,
+D16,10.1038/s41598-021-83384-w,3b,Al69Ge22.5Ni8.5,16.0,<,meltspin,8891,Al69Ge24Ni7,formula_in_text_vs_figure

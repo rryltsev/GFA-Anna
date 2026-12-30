@@ -1,0 +1,9 @@
+{
+ "sha256": "cac2b61dea2b458d8f542be6fcb865bb1674ccb1910f42348f7192ee269f243a",
+ "systems": [
+  "Cu-Mg-Yb",
+  "Mg-Yb-Zn"
+ ],
+ "source": "round4\\phases\\partial.csv",
+ "eligibility": "round4\\phases\\partial_allowlist.csv"
+}

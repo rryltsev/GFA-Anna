@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "seed_rows": 1440,
+  "finite": 1440,
+  "map_arrays": 54,
+  "train_lists": 60,
+  "distinct_fits": 27,
+  "distinct_removed_obs": 6,
+  "max_reorder_difference": 0.0,
+  "eager_refits": [
+    {
+      "fold": "Ag-Mg-Yb",
+      "seed": 20261228,
+      "max_parameter_difference": 0.0
+    },
+    {
+      "fold": "blocked",
+      "seed": 20261228,
+      "max_parameter_difference": 0.0
+    }
+  ]
+}

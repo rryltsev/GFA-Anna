@@ -1,0 +1,120 @@
+{
+  "base": "literature_models\\runs\\R9\\lit01",
+  "base_manifest": "a9764c97b8131fcb1fba3d0bd51a0613fc3d87ef5ffb96d2023909c9e544be21",
+  "config": {
+    "snapshot": "R9",
+    "new_csv": null,
+    "previous": null,
+    "supersede": [],
+    "exclude_sources": [],
+    "source_aliases": {},
+    "phase_csv": null,
+    "seeds": [
+      20261228,
+      20261229,
+      20261230
+    ],
+    "grids": [
+      100,
+      200,
+      400
+    ],
+    "budgets": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      1
+    ],
+    "thresholds_mm": [
+      2,
+      5,
+      10
+    ],
+    "primary": [
+      0.2,
+      5
+    ],
+    "workers": 4,
+    "tie": 1e-09,
+    "status": "retrospective",
+    "contrasts": {
+      "C": [
+        "negP",
+        "B_delta_Hmix",
+        "RF",
+        "X20_RF"
+      ],
+      "hit2": [
+        "negP",
+        "B_delta_Hmix",
+        "RF",
+        "X20_RF"
+      ],
+      "mae": [
+        "Median",
+        "X20_RF"
+      ],
+      "R": [
+        "B_delta_Hmix",
+        "X21_C"
+      ]
+    }
+  },
+  "files": {
+    "run.py": "c71a0a390a8727b8fd7aa04774ef2381bc34659645b5a1cd6d8de60ebc19f110",
+    "README.md": "a89c46e67457b2cc373a8536676ec2459909f4a502a5b8753acfb8ae3553d0e1",
+    "m08/LICENSE_crabnet.md": "fa5ec26308b1458d0480f897d9fa8be3afe8e436b81aa5e1d94f890864e0169b",
+    "m08/onehot.csv": "8841d94296d53ed52521969914839c2f19078aaa06ca387ee7c8307059c35840",
+    "m08/README.md": "83b7f3750f558029200f4548a35e49995d454d3cf064dc5331b9015acc3e44c1",
+    "m08/train.py": "dcbdf1208a1742c9ea84f964f1ce11f5623dda2d0c1f93fe7ca8c665c9284497",
+    "m08/utils.py.data": "e845eb360c579ca79d2afd2e63193c3b48f744f69241c9796d9c0670e7fd1f2b",
+    "m08/verify.py": "e0ba25c1de75a5b31614b91fd333d6c834e3c8a56d891165671c026dc15215c1",
+    "m08/workbook2.mjs": "f8c0b0c98ad9feca1f2eb0236329afb1cecd8fa39eadcd0da5d8ba14b2bcf31e",
+    "m08/zenodo.json": "aac1633e9eaa69afb7be8d5fdb8bd2d02b4b98693be05a456f165eb381232b54",
+    "m10/augment.py.txt": "e6f60349ff748afe6a7e36544eb03e5fab67d4a96dad3b26675621d54522b248",
+    "m10/network.py": "07bf57468e853b5288a9d2efca4c501da0a9964ec34b95aad2d43700d5bc67b2",
+    "m10/offline_argument.py.txt": "ab49b963f384abfc71058007b0078df858848ce6fa77a3a64c6074dd90beb577",
+    "m10/RandomForest.py.txt": "95cf5e0486a9898ab520a38526d7a4b178d1b6b587d251858bbc88e8748e34f3",
+    "m10/README.md": "a875ebeed73771b131c4483d67bdf8cbde3086f9b7eff1a0fd351a9fa4657012",
+    "m10/reference_rf.csv": "1ffb16403f2f4b5b1955885d2fee0edd1166ecc4a2e65e92a5c8a71e7ac3bbc9",
+    "m10/reference_rf_1.10.0.csv": "896f949c3539fa1a7ffe7d9a815be25ff75711b93f3dc616ea157885759e37ac",
+    "m10/reference_rf_1.7.2.csv": "4c72b327bccf9ebbaabefb84bd2c6b28e1e9030a0d98a1193ff04187827f34ca",
+    "m10/reference_rf_1.8.0.csv": "7f076d2b13a270155ea1871bab2146ca247f1b71cbf69d01fdf611d0203e1aca",
+    "m10/RF.txt": "55d8b4ba860c6875ead93717674f3860670d24382e2e2637bce4096afe84253b",
+    "m10/rf_control.py": "fe4187e7cc818313153a1456d23a28fd49f8db23a43c898a95ebdd2869044a3b",
+    "m10/source_urls.csv": "028e3e88cb91e99882639fdf3514b2f8861ef9b8403011da9efe260c286b22a1",
+    "m10/train.py": "8dba69a49702d289fe523f427a24fcef3cf120967ed025f1390af234e51deec4",
+    "m10/utils_augment.py.txt": "fe76ddb7a75c303e5d8874b959573bdfac7a4dfec113f0b0d86fd216e92eb6a0",
+    "m10/verify.py": "f60697d7538dff5364512e7371aeb5ad8776f2954c0b4463d9a6756a5c4024e3",
+    "d20/audit.py": "61c6f438d1fae659bf288e66fc2600e8e3119d100c7c3126f912399e13f36e03",
+    "d20/elementy.json": "9f4ba07f22de266b35a16f7acacfe7868c34375809f2e377476b8d1e8f9628b0",
+    "d20/elementy.whl": "bbfc897f626abc8b598822221e30ba5d4e1943add806acb1366a729ca3d6a9ca",
+    "d20/features_d20.py": "366cb4c5f4f4af56b4862864a6ad4c36ada7d2b59253f838fbe91a13add6a3da",
+    "d20/fig5.jpg": "c0ec39b5166e03af2605fff67f429a19d395291631e2e360d653d166e504823f",
+    "d20/GFA.zip": "e7a6252e96ac0347fd601c54bbcfeb4ef888315930a5dba173df73c8e025d78b",
+    "d20/github.json": "168690b4cb6e7d630138b6efb88e5525f55a8a77767073327f9d4cb9a60fb677",
+    "d20/metallurgy.json": "e68c58be434134650bfaf58b936e72b090f69391addbe3cea1426dfb97b682f9",
+    "d20/metallurgy.whl": "ff5400dc5bfbde8f176f5058ea93efa8585bd2e452519d3087a2d86f090d830b",
+    "d20/p2.png": "ea233b116f0d907bdeec8e5325fedc64d887f3843fb6f8039a338cdbc0aa290f",
+    "d20/p3.png": "ef1702bd6a5f89dd0427520b565525bcf703f4d13e019905db44631e445aa3cc",
+    "d20/p4.png": "97a1e0fc08f5ab73caa1ae31fbbe3c28a520d0419c0bb0050c17e0497ad698c7",
+    "d20/p5.png": "fd593243926ba5613191d1a264f5d963134486846a372d73b0ed326ee124bafa",
+    "d20/p6.png": "66f564d713167fee5f8abe23153b601b057cfd1c8386d3908ad425a0d339f065",
+    "d20/pdf_blocks.jsonl": "482926324027ad8fbbf5b7323a527dc24003309606957a7b3203870dab08be1c",
+    "d20/pdf_blocks.md": "98592c4641b162f74b4e734a59d97c2883d22130dc39077c167ea1a9b30a9a58",
+    "d20/pdf_sources.json": "382645ec58fa67aa04a17ba1df3f55d3c44f922fc9fb1579e89a73f7c7fea862",
+    "d20/README.md": "5ed0709c05e8badb1e4ff2e539b77b7b71b1fd776762f5d0288b5bcce937d754",
+    "d20/sources.sha256": "93980910e6d2e422388f3eb50db04bd1876b5290473d978d4de1590e56491fcf",
+    "d20/train.py": "b49f45dec9ec61ff2bf38a5d95b3490329a37c312a6f49197bf8381e67927e6f",
+    "src/catalog2.py": "1cb890f981675ba785a49a05cadd068b9059b619ba4ed124fb758d40c946972f",
+    "src/cnn_control.py": "be7f71791872893e4770ca425a8a6d52dad4749504715b22a216adfda1e6be13",
+    "src/complements.py": "e6df9f3c569647ca341bd3f881529365948ae45547c6d0bf8147af0ccac712f7",
+    "src/documents2.py": "c1fa232685f9e5a92e9eeff922ffdcedaf352138b097f50569c2c8d2ae2362a5",
+    "src/evaluate.py": "bbb0ca31463be9b5eea5091b26fe964fc26118123dadb11999efaba2caac8a22",
+    "src/independent.py": "33cb6aa74429c2775615052cd06756d290c5a0f0fcd452493bb585cdce05b2fd",
+    "src/torch_env.py": "68f577ee7dfd49c45ae3473df114e383ae3eefe0e15c2b2c72957ad55a06529c",
+    "src/z23_replay.py": "554b2c5675361a245675588ed972e0248dc2e711a5db21720fcbc7d8ff8a5d58"
+  }
+}

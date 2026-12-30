@@ -1,0 +1,98 @@
+{
+  "checks": "Gallego distances in at.% (Ni, Co, Cu) [3.0, 0.0, 9.0]\nToop distances in at.% (Ni, Co, Cu) [5.0, 3.0, 8.0]\nPd40Ni40P20 Rc = 7.116249392123492 K/s\nShindo / Zr-Ni-Al, rank 2 [55.0855 30.2803 14.6342]\n{'raw': 998, 'chemistry_rows': {'Ni/Zr': 0, 'Co/Zr': 10, 'Cu/Zr': 11, 'Cu/Mg': 14}, 'excluded_by_chem': 35, 'excluded_by_doi_only': 118, 'before_dedup': 845, 'after_dedup': 825, 'features': 45, 'strict': False}\nRandom forest OK\nOK",
+  "run_all": "predictions.csv  SHA-256 170299ded28fafe638339f3dc46b5acf4bfb1f056a513085eebb47ef16bd889e\nmetrics.csv  SHA-256 68a9f98c09757d1a2749c334be37993bee98bbf8b04cc45bb91b5fe40281093f",
+  "reevaluate": "metrics.csv  SHA-256 68a9f98c09757d1a2749c334be37993bee98bbf8b04cc45bb91b5fe40281093f",
+  "verification": "OK. 432 location and 592 selection rows. All maps, 108 valid roots, exclusions, intervals, ties and independent evaluation passed.",
+  "identical": 22,
+  "differences": [],
+  "hashes": {
+    "candidate_list.csv": {
+      "original": "9b002cc816e16b292436b46e0a2aa13c2b07c6dc0c3cdce0274d76948c07fd2f",
+      "clean": "9b002cc816e16b292436b46e0a2aa13c2b07c6dc0c3cdce0274d76948c07fd2f"
+    },
+    "contrasts.csv": {
+      "original": "6a9b8c289fe21d336cd50da08264b685a5ea7e5311039dba9d1b8714899e50dc",
+      "clean": "6a9b8c289fe21d336cd50da08264b685a5ea7e5311039dba9d1b8714899e50dc"
+    },
+    "data_audit.csv": {
+      "original": "1ec81364aaf6fd6e3ae60db3f3f72b515c2c1379a21de421594f6879a334b237",
+      "clean": "1ec81364aaf6fd6e3ae60db3f3f72b515c2c1379a21de421594f6879a334b237"
+    },
+    "fig1_compositions.png": {
+      "original": "b9d7c9ceceee8920ed1bd611dc45158048953eb6c08d79f2a4c67d509b6b3555",
+      "clean": "b9d7c9ceceee8920ed1bd611dc45158048953eb6c08d79f2a4c67d509b6b3555"
+    },
+    "fig2_loss.png": {
+      "original": "4b8fef726eb3e759edf34a6bb8e276bf010a6951e4fbd5765571bfd0b9918cb6",
+      "clean": "4b8fef726eb3e759edf34a6bb8e276bf010a6951e4fbd5765571bfd0b9918cb6"
+    },
+    "location_summary.csv": {
+      "original": "ab3a70c4b0f24fc9f625f96c489a239689459b2c9675eef81592f1bc12eb86ed",
+      "clean": "ab3a70c4b0f24fc9f625f96c489a239689459b2c9675eef81592f1bc12eb86ed"
+    },
+    "loss_contrasts.csv": {
+      "original": "b206633a77b8d0ad8087eaa2efd169bc2879947587446c52479a44c43c7c0d14",
+      "clean": "b206633a77b8d0ad8087eaa2efd169bc2879947587446c52479a44c43c7c0d14"
+    },
+    "maps.npz": {
+      "original": "6fe688a877b07178bef5e746162039440f690ff6ac2e97cdc58bbd8dcea6b6ee",
+      "clean": "6fe688a877b07178bef5e746162039440f690ff6ac2e97cdc58bbd8dcea6b6ee"
+    },
+    "metrics.csv": {
+      "original": "68a9f98c09757d1a2749c334be37993bee98bbf8b04cc45bb91b5fe40281093f",
+      "clean": "68a9f98c09757d1a2749c334be37993bee98bbf8b04cc45bb91b5fe40281093f"
+    },
+    "nearest.csv": {
+      "original": "bfa93e7ce94b0c706163f55de6f33c1c6335339ba110eade497aeed1d68ddaa9",
+      "clean": "bfa93e7ce94b0c706163f55de6f33c1c6335339ba110eade497aeed1d68ddaa9"
+    },
+    "prediction_hashes.json": {
+      "original": "d735d560c1a560d68a3feff64732d4b2e25801c9bfcb8e8b47704db68e478f1a",
+      "clean": "d735d560c1a560d68a3feff64732d4b2e25801c9bfcb8e8b47704db68e478f1a"
+    },
+    "predictions.csv": {
+      "original": "170299ded28fafe638339f3dc46b5acf4bfb1f056a513085eebb47ef16bd889e",
+      "clean": "170299ded28fafe638339f3dc46b5acf4bfb1f056a513085eebb47ef16bd889e"
+    },
+    "rank_draws.csv": {
+      "original": "8391ca902f59508d22b3bc105ff5df48ef8d97dca2c497486331bbe0843b2fc4",
+      "clean": "8391ca902f59508d22b3bc105ff5df48ef8d97dca2c497486331bbe0843b2fc4"
+    },
+    "rank_positions.csv": {
+      "original": "807ec95f1169ed640bb8e7d25d3dc87f0a16e0155d0608274b8c7bba1c10ada1",
+      "clean": "807ec95f1169ed640bb8e7d25d3dc87f0a16e0155d0608274b8c7bba1c10ada1"
+    },
+    "rank_summary.csv": {
+      "original": "a9bf8bb090e043f7b3d9a1692bacacfea2339b4b3aaf0a1b59a4d37eab70417e",
+      "clean": "a9bf8bb090e043f7b3d9a1692bacacfea2339b4b3aaf0a1b59a4d37eab70417e"
+    },
+    "rankings.csv": {
+      "original": "20f0cf2bcdafdf413890535bde2cbbdec2312faf159ec98b8d711d51e8d6a0df",
+      "clean": "20f0cf2bcdafdf413890535bde2cbbdec2312faf159ec98b8d711d51e8d6a0df"
+    },
+    "rf_filter.csv": {
+      "original": "14ff2bab8ac56f5a3462e14ff8cd335986eb47e6c6b467e0109aa2bd4b64e93d",
+      "clean": "14ff2bab8ac56f5a3462e14ff8cd335986eb47e6c6b467e0109aa2bd4b64e93d"
+    },
+    "rf_training.json": {
+      "original": "8cd9a4d7b6c39953480a4f6190f4b3a068e7e64b1779e4b9a4773f305dddb926",
+      "clean": "8cd9a4d7b6c39953480a4f6190f4b3a068e7e64b1779e4b9a4773f305dddb926"
+    },
+    "roots.csv": {
+      "original": "54451cf12aa0596f35757f52c8cd0629beca7824abbb6b11898a04006f64d142",
+      "clean": "54451cf12aa0596f35757f52c8cd0629beca7824abbb6b11898a04006f64d142"
+    },
+    "scores.csv": {
+      "original": "c61683a1a4e055d675128330bd41b49414616af190f8c8b9e20e931a2699c087",
+      "clean": "c61683a1a4e055d675128330bd41b49414616af190f8c8b9e20e931a2699c087"
+    },
+    "selections.csv": {
+      "original": "0e0d93f368f3acc98a68c902751bd986f4fd5f243bef2b771df1729866838fea",
+      "clean": "0e0d93f368f3acc98a68c902751bd986f4fd5f243bef2b771df1729866838fea"
+    },
+    "wada.csv": {
+      "original": "81830070c4fb0f6da81c59ed923965ecfff2992181f913bbcbbfbf0677388d8b",
+      "clean": "81830070c4fb0f6da81c59ed923965ecfff2992181f913bbcbbfbf0677388d8b"
+    }
+  }
+}

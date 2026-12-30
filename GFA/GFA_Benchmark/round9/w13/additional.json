@@ -1,0 +1,24 @@
+{
+ "utc": "2026-12-29T01:31:32.961055+00:00",
+ "note": "Retrospective expansion based on W13 literature. R8 and single-coordinate ranks already inspected. No replacements in the strict list.",
+ "changes": [
+  "Hold W3CoB6 as map reading, omit it, or substitute the reported W3CoB3 structure (no joint count).",
+  "Co-W measured 1273 K endpoints Co90.9W9.1 and Co77.5W22.5 replacing WCo3, pure Co mandatory.",
+  "W2B5 nominal or W2B3.58, W2B3.60, W2B3.62 by structural sensitivity only. Not an interpretation as homogeneity limits."
+ ],
+ "design": "All 3 x 2 x 4 combinations in core with no mixing of original and substitute entries. Keep f=.15, hold input centres. Use circle intersections in the q metric for envelope of any additions retaining mandatory phase subset. Consider pure vertices only, binaries, core, extended, core without W3CoB6, core replacing it, and core without WB. Mathematical stress, no fitting to scores.",
+ "sha256": {
+  "round9/w13/maps/CoWB_2.png": "8abb08f63f866c4ef033ad79d03bc19a6a5a4195abe7c850a6d662bc304f5e41",
+  "round9/w13/maps/CoWB2_1.png": "ec892e32cc9dd995f4c549e39fe25bdefb3a1b8ca2846303b0553bc4675fbb7b",
+  "round9/w13/maps/1510898.cif": "aaecf72a720d0918cce2aaae380c1c53ccece436f9cf396d122e9d7989761a54",
+  "round9/w13/maps/1511587.cif": "95cade3e62535bef7bec4f77aaab0502ef2caf2517d1dfb82ca152fc5a72c7a6",
+  "round9/w13/maps/Has_c.json": "5e8b2c7c62d96a60d750a6567b96732d9588af788de6d980c353d5547cb273be",
+  "round9/w13/maps/Jed_c.json": "00f20f0109a8af608586b9698a9a5b5fed5448245f9e55b5e58b036f85c0f5ea",
+  "round9/w13/maps/CoW05.pdf": "19d2b39bd07df46e41a18c3c354037a93888838af04bdd2eb2c67db3b82dfe5c",
+  "round9/w13/maps/epsilon.pdf": "19c963904d5126d87cbfb05631abc04d282ddf80f0d2ee098528ddfbf3777899",
+  "round9/w13/additional.py": "cc81c14daae88046bbc130fae75383e1670a3cd3c5ca40046a0e3fe3d424fc0f",
+  "round9/w13/protocol.json": "9c72bf4f56b28cf74f212b5f1f9d03dc704f83c38870244fd5c3c1c971d0db57",
+  "round9/w13/phase_models.json": "17325cf827dfe0668a89d60499cf2688563d0812aee90192b680be0373e0c963",
+  "round9/w12/B-Co-W_fixed.csv": "1d619c9a0810c273c93eadc028d4a50f4f3a66210b4a8c0ec2176ea4b14ad3e7"
+ }
+}

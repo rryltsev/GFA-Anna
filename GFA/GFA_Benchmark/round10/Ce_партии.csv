@@ -1,0 +1,12 @@
+﻿sample;nominal;Ce_XRF_wt;O_XPS_wt;type;Dc_mm;fail_mm;ref
+1;Ce70Ga8Cu22;96,15;1,01;нижняя граница;20;;82, PDF 2–3 Table 1 Fig. 1, PDF 5 Table 2
+2;Ce70Ga8Cu22;97,52;1,29;нижняя граница;20;;82, PDF 2–3 Table 1 Fig. 1, PDF 5 Table 2
+3;Ce70Ga8Cu22;98,13;;число;1,5;2;82, PDF 2–3 Table 1 Fig. 1, PDF 5 Table 2
+4;Ce70Ga8Cu22;98,51;;число;10;12;82, PDF 2–3 Table 1 Fig. 1, PDF 5 Table 2
+5;Ce70Ga8Cu22;98,62;0,68;число;1;1,5;82, PDF 2–3 Table 1 Fig. 1, PDF 5 Table 2
+6;Ce70Ga8Cu22;98,79;0,84;число;10;12;82, PDF 2–3 Table 1 Fig. 1, PDF 5 Table 2
+7;Ce70Ga8Cu22;98,87;;число;2;3;82, PDF 2–3 Table 1 Fig. 1, PDF 5 Table 2
+8;Ce70Ga8Cu22;99,04;;число;2;3;82, PDF 2–3 Table 1 Fig. 1, PDF 5 Table 2
+9;Ce70Ga8Cu22;99,27;;число;6;8;82, PDF 2–3 Table 1 Fig. 1, PDF 5 Table 2
+10;Ce70Ga8Cu22;99,43;1,22;число;3;4;82, PDF 2–3 Table 1 Fig. 1, PDF 5 Table 2
+11;Ce70Ga8Cu22;99,87;1,09;число;1;1,5;82, PDF 2–3 Table 1 Fig. 1, PDF 5 Table 2

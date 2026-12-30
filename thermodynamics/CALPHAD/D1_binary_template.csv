@@ -1,0 +1,1 @@
+sample_id,appendix_idx,source_doi,source_locator,series_id,system,component_order,mole_fractions,T_K,T_star_K,pressure_Pa,phase,source_kind,H_ref,uncertainty_H,status,exclusion_reason,model_version,in_375,inside_supported_range,transition_count,rare_earth,sign_class,magnitude_class,H_M,H_M_article,H_RK,e_M,e_M_article,implementation_delta,x_ext_ref,x_ext_M

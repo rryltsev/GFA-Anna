@@ -1,0 +1,27 @@
+﻿model_id,doi,url,request,for_result
+X20_SR,10.1016/j.matdes.2019.108378,https://ira.lib.polyu.edu.hk/bitstream/10397/87955/1/Xiong_machine-learning_approach.pdf#page=8,Таблица исходных Hmix для всех пар и исходные регрессионные строки по экспериментам.,Xiong 2020 gamma1/2/3
+X20_RF,10.1016/j.matdes.2019.108378,https://ira.lib.polyu.edu.hk/bitstream/10397/87955/1/Xiong_machine-learning_approach.pdf#page=6,"Полная командная строка WEKA 3.8.3, исходные обучающие метки и прогнозы для рис. 5.",Xiong 2020 SFS6
+X21_C,10.1016/j.commatsci.2021.110362,https://ira.lib.polyu.edu.hk/bitstream/10397/94236/1/Xiong_Machine_Learning_Prediction.pdf#page=6,"Штатные индексы и seed разбиения 695 строк, таблица констант именно 2021 года.",Xiong 2021 XGBC
+X21_R,10.1016/j.commatsci.2021.110362,https://ira.lib.polyu.edu.hk/bitstream/10397/94236/1/Xiong_Machine_Learning_Prediction.pdf#page=8,Определение Cm из табл. 3 и таблица значений.,Xiong 2021 XGBR
+D05,10.1016/j.actamat.2018.08.002,https://doi.org/10.18126/M2662X,"MDF M2662X, publication_1106, training_data.json и параметры WEKA AdditiveRegression.",Ward 2018 BMG
+M13,10.1016/j.commatsci.2020.110025,https://doi.org/10.1016/j.commatsci.2020.110025,"Явная таблица парных энтальпий SI3, происхождение строки 7881, разметка классификатора.",Samavatian 2021 CBNN
+M09,10.1103/PhysRevMaterials.8.055602,https://github.com/xuhegg/ML_BMG_GFA,"Таблицы всех 29 признаков для других составов, исходные DOI и состояния ансамбля.",Gong 2024
+M05,10.1038/s41524-021-00607-4,https://github.com/ZHOU-Ziqing/ML_Metallicglass_GFA,"Регрессионные объекты MATLAB ANN, GPR, SVR, RF, нормировка и штатные примеры ансамбля.",Zhou 2021
+DU22,10.1039/D2DD00039C,https://github.com/lrcfmd/KernelisedLOCO-CV,Версии CBFV и исходных масок для полной сверки Table S13.,Durdy 2022
+D20,10.1039/D2DD00026A,https://github.com/Robert-Forrest/GFA,"Зафиксированная версия cerebral, маски потерь, контрольные веса и независимая родословная меток.",Forrest and Greer 2022
+Z22,10.1016/j.jnoncrysol.2022.121846,https://doi.org/10.1016/j.jnoncrysol.2022.121846,"Порядок 100 ячеек CNN, препроцессинг, SI, разбиения и пример кодирования.",Zhang 2022 CNN
+Z23,10.1016/j.jnoncrysol.2023.122693,https://doi.org/10.1016/j.jnoncrysol.2023.122693,"Авторский код, порядок и энкодер признаков, согласование формулы 2 с приложением.",Zeng 2023 Stack-Dmax
+M10,10.1088/1402-4896/ae8ac8,https://github.com/YongChaoLiang/Dmax-ProtoNet,"Независимые веса, таблица с Yb и DOI первичных экспериментов.",Dmax-ProtoNet 2026
+M11,10.1016/j.jnoncrysol.2026.124254,https://www.sciencedirect.com/science/article/pii/S0022309326003133,"Код построения PMI, физических рёбер и обучения Mamba с остатками.",GMR-Net 2026
+M08,10.5281/zenodo.4633866,https://github.com/anthony-wang/CrabNet,Отдельное обучение архитектуры с контролем валидации по источникам и системам.,CrabNet
+PHS,10.1016/j.intermet.2006.10.018,https://doi.org/10.1016/j.intermet.2006.10.018,"Полный текст Bhatt и исходная таблица энтальпий, параметр упаковки.",Bhatt 2007
+PHSS,10.1007/s12666-012-0215-9,https://doi.org/10.1007/s12666-012-0209-7,"Rao и Vincent, уравнения энтальпии, плотность упаковки и ограничения.",Rao 2012
+LMF15,10.1038/ncomms9123,https://www.nature.com/articles/ncomms9123,"Неокруглённые R*, маски бинарных ограничений для девяти систем, рис. 2.",Laws Miracle Ferry 2015
+W14,10.3390/met4040519,https://www.mdpi.com/2075-4701/4/4/519,"Табличные объёмы и структурный вклад, код фазового ограничения для Al–Cu–Y.",Wang 2014
+G20,10.3390/e22030292,https://doi.org/10.3390/e22030292,Полный авторский справочник для отсутствующих элементов и пар в системах без прогноза.,Gabski 2020
+KIM,10.2320/matertrans.MJ200745,https://doi.org/10.2320/matertrans.MJ200745,"Молярные объёмы фаз, полные проверенные сечения остальных систем.",Kiminami et al.
+D07,10.1038/s41598-022-15981-2,https://github.com/aha079/GFA-predicting,"Согласование 714 и 715 строк, сырой вход, 13 признаков рис. 3a, индексы проверок.",Ghorbani 2022
+D08,10.1016/j.matdes.2026.116466,https://github.com/fanlangtao/Computational-Materials-Science---20251127,"Реальный протокол Appendix B, строки с DOI и Tg,Tx,Tl того же опыта.",Fan 2026
+M07,,https://github.com/leschultz/Molecular-Dynamic-Characteristic-Temperatures-for-Predicting-Metallic-Glass-Forming-Ability,"МД-траектории, потенциал и температурные признаки в протоколе Schultz.",Schultz
+D11,10.3390/met15070763,https://github.com/mauropalumbo75/ML_BMGs,"Строгие серии с железом, совместимые с областью модели.",Palumbo 2025
+M04,,https://huggingface.co/Rtx09x/TRIADS,"Разбиения, нормировка и веса классификатора, отдельно от диаметра.",TRIADS

@@ -1,0 +1,36 @@
+{
+  "stage": "model_selection",
+  "version": 1,
+  "study": "TLS_Zr_MD_Codex",
+  "protocol_sha256": "0ad6f82a2ab4d3643cb05385b99252db0f151d7f2f31a581095e7a12ccd96721",
+  "pilot_candidate": {
+    "name": "mat-pro-omat",
+    "package": "hyff",
+    "version": "1.5.0",
+    "weights_sha256": "58e3945bf223e5943722dcd57ff06c8ae7e9ea4e575a7aeb3917c84a945df730",
+    "static": "eager FP32",
+    "screening_md": "fast",
+    "status": "pilot_only"
+  },
+  "control": "DPA4-Neo-OMat24-v20260805",
+  "runtime_validation": "results/acceptance.json",
+  "approved_for_kinetics": false,
+  "development_parents_started": 0,
+  "validation_parents_started": 0,
+  "scope": [
+    "Cu_P2_nearby_ternary_AIMD",
+    "Cu_P2_short_density",
+    "Ni_nearby_ternary_short_density",
+    "Ni_binary_forces",
+    "Cu_binary_forces",
+    "Al_binary_forces",
+    "Cu_ternary_auxiliary"
+  ],
+  "limitations": [
+    "no_Ni_ternary_DFT_forces",
+    "no_converged_thermodynamic_windows",
+    "no_5ps_NVE_timestep_test",
+    "no_resolution_test",
+    "no_TLS_decision"
+  ]
+}

@@ -1,0 +1,70 @@
+﻿file,query,rows
+cross00,bulk glassy alloy,500
+cross01,glass forming ability,500
+cross02,bulk metallic glass,500
+cross03,bulk amorphous alloy,500
+cross04,microalloying metallic glass,500
+cross05,critical casting thickness diameter metallic glasses,500
+cross06,marginal glass forming alloys,500
+cross07,minor additions binary glassy alloy,500
+cross08,minor alloying glass formation copper mold,500
+cross09,glassy rods suction casting,500
+cross10,bulk amorphous metals injection casting,500
+cross11,non crystalline bulk alloy formation,500
+cross12,metallic glass composition dependence fluxing,500
+cross13,metallic glass minor alloying ternary metal metalloid,500
+cross14,minor elements bulk glass forming ternary,500
+cross15,bulk metallic glass metalloids doping,500
+cross16,bulk metallic glasses oxygen nitrogen sulfur addition,500
+cross17,alloying effect amorphous forming ability,500
+cross18,glass formation ternary Hf Pd Ni glassy,500
+cross19,bulk metallic glass supercooled liquid region ternary melt casting,500
+cross20,块状非晶合金 玻璃形成能力,500
+cross21,バルク金属ガラス ガラス形成能,500
+cross22,벌크 비정질 합금 유리형성능,3
+half2_11,"""bulk amorphous alloys""",25
+missing2_1_297,"""bulk amorphous alloys""",1
+missing2_1_298,"""bulk amorphous alloys""",1
+missing2_1_299,"""bulk amorphous alloys""",1
+missing2_1_300,"""bulk amorphous alloys""",1
+missing2_5_56,"""bulk amorphous alloys""",5
+missing2_5_57,"""bulk amorphous alloys""",5
+missing2_5_58,"""bulk amorphous alloys""",5
+missing2_5_59,"""bulk amorphous alloys""",5
+oaire0,"""bulk glassy alloys""",50
+oaire0_2,"""bulk glassy alloys""",50
+oaire0_3,"""bulk glassy alloys""",50
+oaire0_4,"""bulk glassy alloys""",50
+oaire0_5,"""bulk glassy alloys""",50
+oaire0_6,"""bulk glassy alloys""",50
+oaire0_7,"""bulk glassy alloys""",12
+oaire1,"""bulk metallic glasses""",50
+oaire10,"""casting diameter"" AND ""glass""",3
+oaire2,"""bulk amorphous alloys""",50
+oaire2_10,"""bulk amorphous alloys""",26
+oaire2_2,"""bulk amorphous alloys""",50
+oaire2_3,"""bulk amorphous alloys""",50
+oaire2_4,"""bulk amorphous alloys""",50
+oaire2_5,"""bulk amorphous alloys""",50
+oaire2_7,"""bulk amorphous alloys""",50
+oaire2_8,"""bulk amorphous alloys""",50
+oaire2_9,"""bulk amorphous alloys""",50
+oaire3,"""glass-forming ability""",50
+oaire4,"""ternary"" AND ""bulk metallic""",50
+oaire4_2,"""ternary"" AND ""bulk metallic""",14
+oaire5,"""minor"" AND ""bulk metallic""",50
+oaire5_2,"""minor"" AND ""bulk metallic""",23
+oaire6,"""microalloying"" AND ""glass""",50
+oaire6_2,"""microalloying"" AND ""glass""",30
+oaire7,"""glass forming"" AND ""addition""",50
+oaire7_2,"""glass forming"" AND ""addition""",50
+oaire7_3,"""glass forming"" AND ""addition""",50
+oaire7_4,"""glass forming"" AND ""addition""",50
+oaire7_5,"""glass forming"" AND ""addition""",38
+oaire8,"""bulk glassy alloy""",50
+oaire9,"""bulk amorphous alloy""",50
+phrase1,bulk glassy alloys,500
+phrase2,bulk amorphous alloy,500
+phrase3,glass forming ability,500
+phrase4,bulk metallic glass,500
+record296,"""bulk amorphous alloys""",1

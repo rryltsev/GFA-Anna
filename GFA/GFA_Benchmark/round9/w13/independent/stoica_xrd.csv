@@ -1,0 +1,10 @@
+﻿formula,x,Ga_at_pct,D_test_mm,cooling_estimate_author_K_s,figure,XRD,asset
+Nd76Ga4Fe20,5,4,3,150,2b,peaks,stoica_5.png
+Nd76Ga4Fe20,5,4,5,100,2c,peaks,stoica_5.png
+Nd76Ga4Fe20,5,4,7,50,2d,peaks,stoica_5.png
+Nd72Ga8Fe20,10,8,3,150,2b,peaks,stoica_5.png
+Nd72Ga8Fe20,10,8,5,100,2c,peaks,stoica_5.png
+Nd72Ga8Fe20,10,8,7,50,2d,peaks,stoica_5.png
+Nd68Ga12Fe20,15,12,3,150,2b,peaks,stoica_5.png
+Nd68Ga12Fe20,15,12,5,100,2c,peaks,stoica_5.png
+Nd68Ga12Fe20,15,12,7,50,2d,peaks,stoica_5.png

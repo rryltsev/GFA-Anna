@@ -1,0 +1,70 @@
+﻿source,sheet,row,system,raw,diameter,ref,qc,obs_id,low,originating_doi,location,same_mm,same_provenance
+2247,mmc1 T1,167,Al-Co-Ho,Ho55Al25Co20,3,,,3000d8d117419cbbd4,5.0,10.1016/j.jmmm.2012.07.018,Fig1.12,False,unspecified
+2299,mmc1 T1,244,Al-Co-Ho,Ho55Al25Co20,3,,,3000d8d117419cbbd4,5.0,10.1016/j.jmmm.2012.07.018,Fig1.12,False,unspecified
+4691,mmc1 Data set,39,Ce-Cu-Ga,Ce70Ga4Cu26,3,10.1063/1.4996269,,d1ba5f3323014a468b,3.0,10.1016/j.intermet.2012.09.015,F3a+F1.x4,True,different reference
+4691,mmc1 Data set,40,Ce-Cu-Ga,Ce70Ga6Cu24,10,10.1063/1.4996269,merged B39,39c9ca51a29e4241e9,10.0,10.1016/j.intermet.2012.09.015,F3a+F1.x6,True,different reference
+4691,mmc1 Data set,41,Ce-Cu-Ga,Ce70Ga10Cu20,10,10.1063/1.4996269,merged B39,58b9d322fb2ee10eac,10.0,10.1016/j.intermet.2012.09.015,F3a+F1.x10,True,different reference
+4691,mmc1 Data set,42,Ce-Cu-Ga,Ce70Ga12Cu18,8,10.1063/1.4996269,merged B39,15aa7b18e90c890d4d,8.0,10.1016/j.intermet.2012.09.015,F3a+F1.x12,True,different reference
+4691,mmc1 Data set,43,Ce-Cu-Ga,Ce70Ga15Cu15,3,10.1063/1.4996269,merged B39,d39618314d924c6226,2.0,10.1016/j.intermet.2012.09.015,F3a+F1.x15,False,different reference
+4691,mmc1 Data set,483,B-Co-W,Co69W17B14,1,10.1016/j.jnoncrysol.2020.120194,,022b570a2fe69c724e,1.0,10.1016/j.jnoncrysol.2020.120194,Table 1 / 1,True,same reference
+4691,mmc1 Data set,484,B-Co-W,Co66W19B15,1.5,10.1016/j.jnoncrysol.2020.120194,merged B483,1de431efae169ab942,1.5,10.1016/j.jnoncrysol.2020.120194,Table 1 / 2,True,same reference
+4691,mmc1 Data set,485,B-Co-W,Co62W24B14,1.5,10.1016/j.jnoncrysol.2020.120194,merged B483,59a17edfe4b3859048,1.5,10.1016/j.jnoncrysol.2020.120194,Table 1 / 3,True,same reference
+4691,mmc1 Data set,486,B-Co-W,Co63W21B16,2,10.1016/j.jnoncrysol.2020.120194,merged B483,f7dcd94e3dbc599060,2.0,10.1016/j.jnoncrysol.2020.120194,Table 1 / 4,True,same reference
+4691,mmc1 Data set,487,B-Co-W,Co59W26B15,2,10.1016/j.jnoncrysol.2020.120194,merged B483,2c61ed362d91405c85,2.0,10.1016/j.jnoncrysol.2020.120194,Table 1 / 5,True,same reference
+4691,mmc1 Data set,488,B-Co-W,Co56W28B16,2,10.1016/j.jnoncrysol.2020.120194,merged B483,92a4de23176f10f79c,2.0,10.1016/j.jnoncrysol.2020.120194,Table 1 / 6,True,same reference
+4691,mmc1 Data set,489,B-Co-W,Co54W27B19,1,10.1016/j.jnoncrysol.2020.120194,merged B483,4e949d9be286daec9a,1.0,10.1016/j.jnoncrysol.2020.120194,Table 1 / 7,True,same reference
+4691,mmc1 Data set,1477,Cu-Mg-Yb,Mg55Cu36Yb9,2,10.1016/j.actamat.2017.02.013,,2d056e2f09f4a045cb,2.0,10.1016/j.actamat.2017.02.013,T1.1,True,same reference
+4691,mmc1 Data set,1478,Cu-Mg-Yb,Mg54.5Cu27.3Yb18.2,1,10.1016/j.actamat.2017.02.013,merged B1477,b38ed09b1af3614f78,1.0,10.1016/j.actamat.2017.02.013,T1.2,True,same reference
+4691,mmc1 Data set,1479,Cu-Mg-Yb,Mg50Cu36.4Yb13.6,2.5,10.1016/j.actamat.2017.02.013,merged B1477,bb41b001e18b87c575,2.5,10.1016/j.actamat.2017.02.013,T1.3,True,same reference
+4691,mmc1 Data set,1480,Cu-Mg-Yb,Mg50Cu30Yb20,1.5,10.1016/j.actamat.2017.02.013,merged B1477,e745b43b21f42c9eff,1.5,10.1016/j.actamat.2017.02.013,T1.4,True,same reference
+4691,mmc1 Data set,1481,Cu-Mg-Yb,Mg45.5Cu36.4Yb18.2,1.5,10.1016/j.actamat.2017.02.013,merged B1477,73d0d3f4b737b53cdf,1.5,10.1016/j.actamat.2017.02.013,T1.5,True,same reference
+4691,mmc1 Data set,1482,Cu-Mg-Yb,Mg44Cu40.5Yb15.5,2,10.1016/j.actamat.2017.02.013,merged B1477,d0b6194d2175be232c,2.0,10.1016/j.actamat.2017.02.013,T1.6,True,same reference
+4691,mmc1 Data set,1483,Cu-Mg-Yb,Mg43Cu30Yb27,2,10.1016/j.actamat.2017.02.013,merged B1477,92c29011360b3f17d7,2.0,10.1016/j.actamat.2017.02.013,T1.7,True,same reference
+4691,mmc1 Data set,1484,Cu-Mg-Yb,Mg40.8Cu36.4Yb22.9,3.5,10.1016/j.actamat.2017.02.013,merged B1477,a4c5b44c6550a74936,3.5,10.1016/j.actamat.2017.02.013,T1.8,True,same reference
+4691,mmc1 Data set,1485,Cu-Mg-Yb,Mg36.4Cu27.3Yb36.4,3,10.1016/j.actamat.2017.02.013,merged B1477,4dd04167bc58fdf1ce,3.0,10.1016/j.actamat.2017.02.013,T1.9,True,same reference
+4691,mmc1 Data set,1486,Cu-Mg-Yb,Mg33.4Cu33.3Yb33.3,2.5,10.1016/j.actamat.2017.02.013,merged B1477,dd728346d9ae07d020,2.5,10.1016/j.actamat.2017.02.013,T1.10,True,same reference
+4691,mmc1 Data set,1487,Cu-Mg-Yb,Cu45.5Mg36.4Yb18.1,3,10.1016/j.actamat.2017.02.013,merged B1477,cc7ef64d5d191d972a,3.0,10.1016/j.actamat.2017.02.013,T2.1,True,same reference
+4691,mmc1 Data set,1488,Cu-Mg-Yb,Cu45.5Mg27.25Yb27.25,2.5,10.1016/j.actamat.2017.02.013,merged B1477,c269e650ed3fc429a5,2.5,10.1016/j.actamat.2017.02.013,T2.2,True,same reference
+4691,mmc1 Data set,1489,Cu-Mg-Yb,Cu45.5Mg22.7Yb31.8,1,10.1016/j.actamat.2017.02.013,merged B1477,97e42efb71c1949170,1.0,10.1016/j.actamat.2017.02.013,T2.3,True,same reference
+4691,mmc1 Data set,1490,Cu-Mg-Yb,Cu40.9Mg36.4Yb22.7,3,10.1016/j.actamat.2017.02.013,merged B1477,60cb9200a53608bd17,3.0,10.1016/j.actamat.2017.02.013,T2.4,True,same reference
+4691,mmc1 Data set,1491,Cu-Mg-Yb,Cu40.9Mg31.8Yb27.3,3,10.1016/j.actamat.2017.02.013,merged B1477,3b888ca63c97f1c874,3.0,10.1016/j.actamat.2017.02.013,T2.5,True,same reference
+4691,mmc1 Data set,1493,Cu-Mg-Yb,Cu36.4Mg36.4Yb27.2,3,10.1016/j.actamat.2017.02.013,merged B1477,7a9ffd594dbd1b08bf,3.0,10.1016/j.actamat.2017.02.013,T2.7,True,same reference
+4691,mmc1 Data set,1494,Cu-Mg-Yb,Cu36.4Mg31.8Yb31.8,1.5,10.1016/j.actamat.2017.02.013,merged B1477,b7c516b075e4341a95,1.5,10.1016/j.actamat.2017.02.013,T2.8,True,same reference
+4691,mmc1 Data set,1495,Cu-Mg-Yb,Cu36.4Mg27.2Yb36.4,1,10.1016/j.actamat.2017.02.013,merged B1477,e4d9beffa27f0a071b,1.0,10.1016/j.actamat.2017.02.013,T2.9,True,same reference
+4691,mmc1 Data set,1496,Cu-Mg-Yb,Yb65Mg17.5Cu17.5,1.5,10.1016/j.actamat.2017.02.013,merged B1477,028fe92b4c30a968f8,1.5,10.1016/j.actamat.2017.02.013,T3.2,True,same reference
+4691,mmc1 Data set,1497,Cu-Mg-Yb,Yb60Mg20Cu20,2.5,10.1016/j.actamat.2017.02.013,merged B1477,44db7d9fe0946375d2,2.5,10.1016/j.actamat.2017.02.013,T3.3,True,same reference
+4691,mmc1 Data set,1498,Cu-Mg-Yb,Yb60Mg15Cu25,1,10.1016/j.actamat.2017.02.013,merged B1477,f7f5fe27889b82ef23,1.0,10.1016/j.actamat.2017.02.013,T3.4,True,same reference
+4691,mmc1 Data set,1499,Cu-Mg-Yb,Yb60Mg13Cu27,1,10.1016/j.actamat.2017.02.013,merged B1477,60fbf80b029ad5cbdb,1.0,10.1016/j.actamat.2017.02.013,T3.5,True,same reference
+4691,mmc1 Data set,1500,Cu-Mg-Yb,Yb55Mg30Cu15,1.5,10.1016/j.actamat.2017.02.013,merged B1477,96ae8d40a7cd185eb7,1.5,10.1016/j.actamat.2017.02.013,T3.6,True,same reference
+4691,mmc1 Data set,1501,Cu-Mg-Yb,Yb55Mg25Cu20,1.5,10.1016/j.actamat.2017.02.013,merged B1477,5cb633d8a01c28bb78,1.5,10.1016/j.actamat.2017.02.013,T3.7,True,same reference
+4691,mmc1 Data set,1502,Cu-Mg-Yb,Yb55Mg20Cu25,1.5,10.1016/j.actamat.2017.02.013,merged B1477,61736f771a493f53de,1.5,10.1016/j.actamat.2017.02.013,T3.8,True,same reference
+4691,mmc1 Data set,1503,Cu-Mg-Yb,Yb50Mg30Cu20,1,10.1016/j.actamat.2017.02.013,merged B1477,a900c3944cc9032fd2,1.0,10.1016/j.actamat.2017.02.013,T3.10,True,same reference
+4691,mmc1 Data set,1504,Cu-Mg-Yb,Yb50Mg25Cu25,1,10.1016/j.actamat.2017.02.013,merged B1477,17d5dcd786919f817f,1.0,10.1016/j.actamat.2017.02.013,T3.11,True,same reference
+4691,mmc1 Data set,1505,Cu-Mg-Yb,Yb40Mg30Cu30,1,10.1016/j.actamat.2017.02.013,merged B1477,7a485ab8ce5740827b,1.0,10.1016/j.actamat.2017.02.013,T3.13,True,same reference
+4691,mmc1 Data set,1668,Al-C-La,La60Al30C10,3,10.1016/j.jnoncrysol.2014.05.002,,d5ebdff4b64edcef8f,3.0,10.1016/j.intermet.2014.03.020,Table 1 / 2,True,different reference
+4691,mmc1 Data set,1727,Al-Co-Ho,Ho55Al25Co20,3,10.1016/j.commatsci.2021.110480,merged B1709,3000d8d117419cbbd4,5.0,10.1016/j.jmmm.2012.07.018,Fig1.12,False,different reference
+4445,mmc1 Sheet1,5673,Al-Co-Ho,Ho55Al25Co20,3.000000001,,,3000d8d117419cbbd4,5.0,10.1016/j.jmmm.2012.07.018,Fig1.12,False,unspecified
+4703,mmc2 Appendix A,390,Al-Co-Ho,Ho55Al25Co20,3,,,3000d8d117419cbbd4,5.0,10.1016/j.jmmm.2012.07.018,Fig1.12,False,unspecified
+4703,mmc2 Dataset S1,355,Al-Co-Ho,Ho55Al25Co20,3,,,3000d8d117419cbbd4,5.0,10.1016/j.jmmm.2012.07.018,Fig1.12,False,unspecified
+4703,mmc2 Dataset S2,168,Al-Co-Ho,Ho55Al25Co20,3,,,3000d8d117419cbbd4,5.0,10.1016/j.jmmm.2012.07.018,Fig1.12,False,unspecified
+4703,mmc2 Table S2,390,Al-Co-Ho,Ho55Al25Co20,3,Deng et al.; Xiong et al. Chemical Physics 538 (2020) 110898; Materials & Design 187 (2020) 108378,,3000d8d117419cbbd4,5.0,10.1016/j.jmmm.2012.07.018,Fig1.12,False,different reference
+6736,6736aws T1,618,Ce-Cu-Ga,Ce70Ga4Cu26,3.0,,,d1ba5f3323014a468b,3.0,10.1016/j.intermet.2012.09.015,F3a+F1.x4,True,unspecified
+6736,6736aws T1,619,Ce-Cu-Ga,Ce70Ga6Cu24,10.0,,,39c9ca51a29e4241e9,10.0,10.1016/j.intermet.2012.09.015,F3a+F1.x6,True,unspecified
+6736,6736aws T1,620,Ce-Cu-Ga,Ce70Ga10Cu20,10.0,,,58b9d322fb2ee10eac,10.0,10.1016/j.intermet.2012.09.015,F3a+F1.x10,True,unspecified
+6736,6736aws T1,621,Ce-Cu-Ga,Ce70Ga12Cu18,8.0,,,15aa7b18e90c890d4d,8.0,10.1016/j.intermet.2012.09.015,F3a+F1.x12,True,unspecified
+6736,6736aws T1,622,Ce-Cu-Ga,Ce70Ga15Cu15,3.0,,,d39618314d924c6226,2.0,10.1016/j.intermet.2012.09.015,F3a+F1.x15,False,unspecified
+6736,6736aws Sheet1,619,Ce-Cu-Ga,Ce70Ga4Cu26,3,,,d1ba5f3323014a468b,3.0,10.1016/j.intermet.2012.09.015,F3a+F1.x4,True,unspecified
+6736,6736aws Sheet1,620,Ce-Cu-Ga,Ce70Ga6Cu24,10,,,39c9ca51a29e4241e9,10.0,10.1016/j.intermet.2012.09.015,F3a+F1.x6,True,unspecified
+6736,6736aws Sheet1,621,Ce-Cu-Ga,Ce70Ga10Cu20,10,,,58b9d322fb2ee10eac,10.0,10.1016/j.intermet.2012.09.015,F3a+F1.x10,True,unspecified
+6736,6736aws Sheet1,622,Ce-Cu-Ga,Ce70Ga12Cu18,8,,,15aa7b18e90c890d4d,8.0,10.1016/j.intermet.2012.09.015,F3a+F1.x12,True,unspecified
+6736,6736aws Sheet1,623,Ce-Cu-Ga,Ce70Ga15Cu15,3,,,d39618314d924c6226,2.0,10.1016/j.intermet.2012.09.015,F3a+F1.x15,False,unspecified
+6736,6736g T1,618,Ce-Cu-Ga,Ce70Ga4Cu26,3.0,,,d1ba5f3323014a468b,3.0,10.1016/j.intermet.2012.09.015,F3a+F1.x4,True,unspecified
+6736,6736g T1,619,Ce-Cu-Ga,Ce70Ga6Cu24,10.0,,,39c9ca51a29e4241e9,10.0,10.1016/j.intermet.2012.09.015,F3a+F1.x6,True,unspecified
+6736,6736g T1,620,Ce-Cu-Ga,Ce70Ga10Cu20,10.0,,,58b9d322fb2ee10eac,10.0,10.1016/j.intermet.2012.09.015,F3a+F1.x10,True,unspecified
+6736,6736g T1,621,Ce-Cu-Ga,Ce70Ga12Cu18,8.0,,,15aa7b18e90c890d4d,8.0,10.1016/j.intermet.2012.09.015,F3a+F1.x12,True,unspecified
+6736,6736g T1,622,Ce-Cu-Ga,Ce70Ga15Cu15,3.0,,,d39618314d924c6226,2.0,10.1016/j.intermet.2012.09.015,F3a+F1.x15,False,unspecified
+6736,6736g Sheet1,619,Ce-Cu-Ga,Ce70Ga4Cu26,3,,,d1ba5f3323014a468b,3.0,10.1016/j.intermet.2012.09.015,F3a+F1.x4,True,unspecified
+6736,6736g Sheet1,620,Ce-Cu-Ga,Ce70Ga6Cu24,10,,,39c9ca51a29e4241e9,10.0,10.1016/j.intermet.2012.09.015,F3a+F1.x6,True,unspecified
+6736,6736g Sheet1,621,Ce-Cu-Ga,Ce70Ga10Cu20,10,,,58b9d322fb2ee10eac,10.0,10.1016/j.intermet.2012.09.015,F3a+F1.x10,True,unspecified
+6736,6736g Sheet1,622,Ce-Cu-Ga,Ce70Ga12Cu18,8,,,15aa7b18e90c890d4d,8.0,10.1016/j.intermet.2012.09.015,F3a+F1.x12,True,unspecified
+6736,6736g Sheet1,623,Ce-Cu-Ga,Ce70Ga15Cu15,3,,,d39618314d924c6226,2.0,10.1016/j.intermet.2012.09.015,F3a+F1.x15,False,unspecified

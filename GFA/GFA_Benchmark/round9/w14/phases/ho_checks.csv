@@ -1,0 +1,6 @@
+﻿target,edge,formula,source_system,authors,T,unit,status,target_equilibrium,doi,source,locator,asset,sha256
+Al-Co-Ho,Al-Ho,Ho2Al17,Al-Ho,Andrecut et al. 1993,,,structure,0,10.1088/0022-3727/26/10/043,https://doi.org/10.1088/0022-3727/26/10/043,"abstract, pp. 1810-1813",Ho_Al_o.json,46e24907b4cb01cd40559e551442f1a43eed749e3fc1614c816f6f7562bc5073
+Al-Co-Ho,Al-Ho,Ho2Al17,Al-Ho-Ti,Huang et al. 2000,773,K,reported_present,0,10.1016/s0925-8388(00)00800-8,https://doi.org/10.1016/s0925-8388(00)00800-8,"abstract, pp. 199-201",Hua_o.json,9d3d87ea941a63935f94002f9ccf7b37fc61ca7d3c0eff24271e9b1f4d1898ea
+Al-Co-Ho,Al-Ho,Ho2Al17,Al-Ho-Zr,Pang et al. 2010,773,K,reported_absent,0,10.1016/j.jallcom.2010.08.058,https://doi.org/10.1016/j.jallcom.2010.08.058,"abstract, pp. 79-84",Pang_o.json,e75681c17d1fcafba0cf37d3ff47af454f52665bdf79e8e4460743711521934f
+Al-Co-Ho,Al-Ho,Ho2Al17,Al-Ho-V,Zhan et al. 2012,773,K,reported_absent,0,10.1007/s11661-011-0842-5,https://doi.org/10.1007/s11661-011-0842-5,"abstract, pp. 29-36",HoV_o.json,e9581fc63581d1003f5fd09f894082b9dc7bd7f064aad46ec168f21c041c481b
+Al-Co-Ho,Al-Ho,Ho2Al17,Al-Cr-Ho,Pang et al. 2013,500,C,reported_absent,0,10.1016/j.jssc.2012.10.020,https://doi.org/10.1016/j.jssc.2012.10.020,"abstract, pp. 344-356",PangCr_o.json,18b55edb93c2a16b75c33186d7f853ca6174f47e263cf866dd10ae7371640c29

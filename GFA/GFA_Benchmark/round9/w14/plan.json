@@ -1,0 +1,58 @@
+{
+  "utc": "2026-12-29T02:17:06.774783+00:00",
+  "status": "Retrospective. R8 and w13 results known, additional risks identified at secondary verification of primary sources. No changes to primary labels, selections, algorithms or thresholds.",
+  "selection": "Recover 762 exclusions independently, compare all 120 readings with exact normalized compositions. Verify six PDFs and printed limits without pooling protocols or upgrading bounds. Preserve the separate control at 4 mm in Laws.",
+  "flags": {
+    "xrd": [
+      "Yb50Mg30Cu20"
+    ],
+    "published": [
+      "Ho55Al25Co20",
+      "Ce70Ga15Cu15"
+    ],
+    "ten": [
+      "Ce70Ga6Cu24",
+      "Ce70Ga8Cu22",
+      "Ce70Ga10Cu20"
+    ],
+    "boride": [
+      "Co63W21B16",
+      "Co56W28B16",
+      "Co65W15B20"
+    ],
+    "rounding": [
+      "Mg45.5Cu36.4Yb18.2",
+      "Mg40.8Cu36.4Yb22.9",
+      "Mg36.4Cu27.3Yb36.4"
+    ],
+    "ho_range": [
+      "Ho50Al35Co15",
+      "Ho50Al30Co20"
+    ]
+  },
+  "sensitivity": "Remove each block separately and then their union, with and without removing the patent and also only the patent. If a chemistry then fails either minimum, remove entire chemistry including from fitting. Refit RF following R8 settings and full publication separation. Fixed W, H and negP. Report remaining scores on identical rods, compare H15 with H on B-Co-W. Keep individual sources and explicit omission lists. No use of method outcomes to guide selection. Additional author-conservative reading of 10 mm as a lower limit and the 14-mm failure solely at x=8 is documented separately.",
+  "hashes": {
+    "round7/observations.csv": "a353109da4a4afb7549bcaf1d14d8567599d81c8cc1837509ec72d12af2e737e",
+    "round7/tables.csv": "17c221ec013423a840123d70487b3440022d56e4b20519aa1b7ec65bb31d86e5",
+    "round8/protocol.json": "468f1fa945af3d539f7f815457f68e554c1411f57369bce3b94c4c3ac4c53d58",
+    "round8/observations.csv": "301703effbae93ee1248f277876aef9df74481ccdbbb8bdb4cc9aca1f69bdcf1",
+    "round8/mining/excluded.txt": "4175d2950b5f05c6f00b3f0abd1c2ba37662d4f6528e0ced5cf1d69f904d6920",
+    "data/bulk.csv": "3c22467c9e0571010ddc4c4e5d3b9d498ae35a28e4ae29da8bf0c8c06a383ca8",
+    "registration.json": "ccd0fdf4f5646fb1e5599e931399371e8e2566339af51013ef76924e22085289",
+    "expansion/coverage.csv": "172041e84e951d5353668b5b3fb905efa0afc224f8985436eadbb11a63bb0bf2",
+    "round9/w13/manifest.json": "a04c36d7779720b1a66864d54d80df61c2615a6fd737ae7d2c136078fe6c9b73",
+    "round9/w13/predictions.csv": "e40581d490320eff07b850a9c10be010b0958749dca5cf4a87416649426faf9c",
+    "round9/w13/rf_raw.csv": "1f526ac2ea1390c47f5861182dcd33af415c625e7bd87b668f3af189f75a00ca",
+    "round9/w13/series.csv": "fc972902f6fadd3184ad349b1cb31dfcba2ba10fc4ef8c80b8178a38bb3c80b2",
+    "round9/w13/phase_models.json": "17325cf827dfe0668a89d60499cf2688563d0812aee90192b680be0373e0c963",
+    "round9/w13/models.json": "02f8a3b4c8743487bce4fe7be2f5e816da18185f2842c3755c4c3d50e60fd49f",
+    "round9/w13/physics_inputs.csv": "a5301bf4f220d7f51bf9cef70423eb2593cb49ca5632dc40d97ab26d25649962",
+    "round9/w13/common.py": "c59a637fa6fe893b325dd8df48333cb5433e5ed9f99514abe4aaa99ee7505bb0",
+    "round9/w14/plan.py": "9851c9fa76942b39b174f566c5983c2deb242a8fd3a25d218985743ec2da8af1",
+    "round9/w14/patent/input.json": "c9b6f37d81a140e5bb74db47f87d8783fd780e80832b75c35f3a683959ad6fba",
+    "round9/w14/patent/readings.csv": "c615c9b1d7cbbc6c4e1e26701c4adaa8ddafc322e3d9fef0fcad9fe9f7e4ea5f",
+    "round9/w14/light/readings.csv": "9eab99bda94cf6e8189e74767ad137150a55d6bd85ce34eff51ae90ea41157cc",
+    "round9/w14/phases/readings.csv": "dcf40af475a8c27f70f54f72ef3ee060204b91fe902934ad2b5673b174d7a6da",
+    "round9/w14/rare/readings.csv": "b1c2cdad114ff35ca5d397b25670f8782fe27356fe72c3c7f6ea5eeb6f24c155"
+  }
+}

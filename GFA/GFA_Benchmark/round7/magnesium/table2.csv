@@ -1,0 +1,7 @@
+formula,Dc_mm,sum_at_pct,reason
+Mg65Ni20Nd15,3.5,100,"Mg-Nd-Ni, different ternary"
+Mg65Ni20La5Nd10,2.5,100,four or more elements
+Mg65Ni20La9.29Nd5.71,1,100.00,four or more elements
+Mg65Ni20La8.91Nd5.45Ce0.59,2,99.95,four or more elements
+Mg65Ni20La8.38Nd5.17Pr0.89Ce0.56,2,100.00,four or more elements
+Mg65Ni20La14.06Ce0.94,<1,100.00,four or more elements

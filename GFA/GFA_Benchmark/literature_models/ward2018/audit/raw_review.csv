@@ -1,0 +1,10 @@
+﻿dataset,index1,formula,note
+bmg,7299,(Zr41Ti14Cu12.5Ni10Be22.,unmatched_open
+bmg,7567,2.556,syntax
+bmg,7568,1.559,syntax
+bmg,7611,[(Fe0.8Co0.2)0.75B0.2Si0.,unmatched_open
+bmg,7671,Nd60Fe20Co10Al10,wrong_column_count
+bmg,7711,Mo52Cr14Fel4P12B8,syntax
+bmg,8199,Pd42.5Ni7. 5Cu30P20,spacing
+bmg,8226,Fe56Co7Nu7Zr8Nb2B20,element_Nu
+bmg,8375,Fe72Mo4B24)96Dy4,unmatched_close

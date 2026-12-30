@@ -1,0 +1,33 @@
+{
+ "exclusions_base": 762,
+ "exclusions_adjusted": 772,
+ "verified_systems": 0,
+ "reserve_exact": 1,
+ "reserve_bound": 0,
+ "reserve_sample": 0,
+ "strict_pairs": 0,
+ "unclear_geometry": 1,
+ "pd_catalog_rows": 97,
+ "distinct_catalogue_formulas": 50,
+ "unique_triples": 14,
+ "co_pd_si_catalogue": 7,
+ "sha256": {
+  "..\\..\\..\\round8\\mining\\excluded.txt": "4175d2950b5f05c6f00b3f0abd1c2ba37662d4f6528e0ced5cf1d69f904d6920",
+  "blocked.json": "ac5c992df68db5a4d136eb9f9eb4a78b4bbc7d21cc8c34440f2cf21d22625075",
+  "..\\..\\catalog\\leads.csv": "82cf57509dfe8fbe8e69df1c21261b972589d49b89b3680febdeb91fd7cec2b6",
+  "..\\..\\catalog\\r11_Alloys_Dataset_Supplementary_filesA_.csv": "4a8875d8338050cb614aaa2a6460d021e595b48b09cee1b49932c96756198249",
+  "..\\..\\catalog\\r21_features_trainset_all.csv": "a95970ab7f9cca4fccc79c3a62f7827b20a492bb826b640a92e8f6df1b969543",
+  "..\\..\\..\\raw\\glass_ternary_landolt.json.gz": "748efd0bd85da497ebcb894b2681bc7c16aed52295344432ca501216832aa260",
+  "..\\..\\..\\round8\\Резерв.csv": "85ba4600ea8c6d5259895dad60346679056807901d219d76d4dae9c496b96d50",
+  "..\\..\\Резерв_01.csv": "85f1e1dd81aa06c40bafcc60d80e1cca1d1672e68a1be1ff84bbd5a472db1be9",
+  "..\\..\\w03\\Резерв_03.csv": "7ae6b3b1c818466ac548252485b7bcae37171a9b62643afb0aa2dc048348c86c",
+  "..\\..\\..\\round8\\precious\\CN103911562A.pdf": "0018c28f35d81d688cd5bfe7816b39dfd9c2ad21b807623b95d517e322113452",
+  "..\\..\\..\\round8\\precious\\CN107779790B.pdf": "f54d32eb3faad0bf7bafd366a0308b2beb81eb2dedbf9204ece2a227789aa01f",
+  "CN103911562B.pdf": "423a921e1d20274f8087176ee0ccc447b282d7a48cd887a77f804afc6a829e2d",
+  "CN107779790A.pdf": "776057dc78a4f12a1e03988ea10225bc1474f0f7fc27a2c69075668f3c1363c2",
+  "meltspin.csv": "9cc2c5a185c6bbd09e63c66e4978d3d161ff5867c530bbe42accf6c46c7c87a5",
+  "physical.csv": "59f0139dd8a0cab3589351e5cfaf99da36a252d7566897dd5c8f53bd8a4433dc",
+  "reserve.csv": "fb1b1616a294ea7ac15b87212b7248ee9522163a22a33974e688ba9ab6114152",
+  "unverified.csv": "eafaeec78a0dde37a9f3750a73aeb4534ffadc6cf5444f6dcf3f420419afe2ba"
+ }
+}

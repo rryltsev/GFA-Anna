@@ -1,0 +1,30 @@
+{
+ "config": {
+  "width": 512,
+  "heads": 4,
+  "blocks": 3,
+  "inner": 2048,
+  "hidden": [
+   1024,
+   512,
+   256,
+   128
+  ],
+  "dropout": 0.1,
+  "batch": 512,
+  "epochs": 24,
+  "lr": 0.0003,
+  "decay": 0.01,
+  "step": "cosine",
+  "clip": 1.0,
+  "objective": "system-balanced binary cross entropy",
+  "dtype": "TF32 matmul training; full float32 prediction",
+  "train": "fresh per fold, no validation or hyperparameter search",
+  "created_utc": "2026-12-28"
+ },
+ "sha256": {
+  "splits\\meltspin.json": "c71e2d48edef01d7a9a784b60ab247b41e8cf648538785ab2e7227529d97d435",
+  "data\\M08_input.csv": "16f8c72b88b85b1407d371022582a1ca70ccfe56ffd482ee4c063cea05edaf49",
+  "raw\\access\\M08-mat2vec.dat": "5dcde1a0fe13040af99dbcb7b3d73eb022ffd085e7f598dce70844d0af83b137"
+ }
+}

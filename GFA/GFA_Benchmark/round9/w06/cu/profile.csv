@@ -1,0 +1,5 @@
+﻿batch,source,reported,fetched,glass_related,more
+apiCuZrM,"https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=(%22Cu%20Zr%20M%22%20%7C%20%22Cu-Zr-X%22%20%7C%20%22CuZr%20M%22%20%7C%20%22Zr%20Cu%20M%22)%20%2B%20(glass*%20%7C%20amorphous)&fields=title,year,externalIds,openAccessPdf&year=1992-",6,6,5,False
+apiHf,"https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22Cu%20Hf%22%20(alloy*%20%7C%20bulk)&fields=title,year,externalIds,openAccessPdf&year=1992-",176,176,90,False
+apiZrDoped,"https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22Cu%20Zr%22%20(alloying%20%7C%20addition%20%7C%20microalloying)&fields=title,year,externalIds,openAccessPdf&year=1992-",1798,1000,395,True
+apiZrDoped2,"https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22Cu%20Zr%22%20(alloying%20%7C%20addition%20%7C%20microalloying)&fields=title,year,externalIds,openAccessPdf&year=1992-",1798,798,311,False

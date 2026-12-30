@@ -1,0 +1,4 @@
+process_group,n,positive,raw,conflicting_am,diff_from_meltspin_label,nonstandard_total
+both,26,22,94,3,2,3
+only_meltspin,5287,3775,6716,63,0,2
+only_sputter,367,238,381,0,0,3

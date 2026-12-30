@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-28T22:55:54+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " Ca[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Pd[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 2 AND 2 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1527060","5.147","","5.147","","4.224","","90","","90","","120","","96.909","","","","","","","","","","","","","2","P 6/m m m","-P 6 2","191","","","","- Ca Pd5 -","- Ca Pd5 -","- Ca Pd5 -","1","0.0416667","","Mejbar, J.; Notin, M.","A new Ca Cu~5~-structure in the (Ca,Pd) system","Scripta Metallurgica et Materialia","1990","24","9","1697","1700","10.1016/0956-716X(90)90531-K","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"1542006","4.147","","4.147","","9.656","","90","","90","","90","","166.06","","","","","","","","","","","","","2","I 4/m m m","-I 4 2","139","","Ca Pd2 P2","","- Ca Pd2 -","- Ca Pd2 -","- Ca2 Pd4 -","2","0.0625","","Jeitschko, W.; Hofmann, W.K.","Ternary Alkaline Earth and Rare Earth Metal Palladium Phosphides with Th Cr2 Si2- and La6 Ni6 P17-Type Structures","Journal of the Less-Common Metals","1983","95","","317","322","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"4344883","5.1604","0.0011","9.1488","0.0018","17.745","0.003","90","","90","","90","","837.8","0.3","293","","293","","","","","","","","","2","C m c m","-C 2c 2","63","","","","- Ca Pd5.219 -","- Ca Pd5.219 -","- Ca8 Pd41.752 -","8","0.5","","Kilduff, Brandon J.; Fredrickson, Daniel C.","Chemical Pressure-Driven Incommensurability in CaPd5: Clues to High-Pressure Chemistry Offered by Complex Intermetallics.","Inorganic chemistry","2016","55","13","6781","6793","10.1021/acs.inorgchem.6b01124","","x-ray","0.71073","MoKα","","0.0832","0.0294","","","0.0721","0.095","","","","1.71","1.71","1.28","","","","has coordinates","184820","2020-10-21","18:00:00",""

@@ -1,0 +1,29 @@
+{
+ "utc": "2026-12-28T10:09:27.903121+00:00",
+ "sha256": {
+  "round4/phases/phases.csv": "00204783c789d7d1cff021d3d2ac61c7f32df60201aca02bd769c3b369fefd97",
+  "round4/phases/allowlist.csv": "836b1c79c6210db653d9c45f174bb82e1cb5adb7744c71b4080ad4538e0540aa",
+  "round4/phases/structural.csv": "b9a62f6f5e4737cb32c9eeaa744ed3557e287c74f8102bdaddacdfe341b7db03",
+  "round4/phases/structural_allowlist.csv": "d60c70008dcc7f9d7a419100ae3557d958d5bf570dcf0d39c20579c6d1588bb7",
+  "round4/phases/partial.csv": "c8ccb5b3ade7b70731bbc4ef930b6ab9791152e962074f18433ba5c99c35f910",
+  "round4/phases/partial_allowlist.csv": "21eac94388a441fa8bbb7121ebfd201d3e91ef72c8006f34d43612d3ba3cb241",
+  "round4/locked.json": "b7d7d1ac076506b6ef672fab5a19f691134b144222f8ce40cd047d359232a390",
+  "branch_H/method/hphase.py": "c6bc93d7a6d999ceacf7e637a2501dbc56ef9865b76c75fff98e049cb3199683",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "round4/phasefit.py": "33d6ebcac544d1829d257e896589dfcb984795cc633a1cbe6e282b20b250d32d"
+ },
+ "files": {
+  "h15": [
+   "phases.csv",
+   "allowlist.csv"
+  ],
+  "structural": [
+   "structural.csv",
+   "structural_allowlist.csv"
+  ],
+  "partial": [
+   "partial.csv",
+   "partial_allowlist.csv"
+  ]
+ }
+}

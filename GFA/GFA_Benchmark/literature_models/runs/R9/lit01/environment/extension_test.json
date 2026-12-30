@@ -1,0 +1,40 @@
+{
+  "test_only": true,
+  "status": "pass",
+  "observations": 135,
+  "systems": 10,
+  "added_test_ids": 15,
+  "R7_pool_before": 41,
+  "R7_pool_after": 26,
+  "blocked_unique_rows": 161,
+  "predictions": 12420,
+  "model_variants": 92,
+  "status_counts": {
+    "ok": 12238,
+    "missing": 182
+  },
+  "excluded_R7_IDs": [
+    "37bfaf651cff55f651",
+    "38740ed355c05978ef",
+    "437b1fdf3729ba00ad",
+    "6b70ef227e8185cc05",
+    "6ea518827e10ce7683",
+    "8a176735a96ff695ad",
+    "9cdfd0acc713454db0",
+    "a854a21e6f4da6f048",
+    "abccd9708390c8195c",
+    "b5496b168b17754cc1",
+    "c0619e99a33d917582",
+    "cd19c365e74b309656",
+    "cf8f1577c3ab7b1d18",
+    "e59c90aabf179b479b",
+    "f257712317229fd4a5"
+  ],
+  "stages": [
+    "load",
+    "audit",
+    "predict_no_maps",
+    "extended",
+    "score"
+  ]
+}

@@ -1,0 +1,11 @@
+patent	page	locator	formula	dmax_as_printed_mm	DeltaTx_K	Trg	decision
+KR100638341B1	5	T1.1	Ca80Mg15Ni5	≥2	42	0.601	out_geometry_unresolved
+KR100638341B1	5	T1.2	Ca70Mg15Ni15	≥5	31	0.627	out_geometry_unresolved
+KR100638341B1	5	T1.3	Ca60Mg15Ni25	≥7	28	0.634	out_conical
+KR100638341B1	5	T1.4	Ca50Mg15Ni35	≥4	35	0.612	out_geometry_unresolved
+KR100638341B1	5	T1.5	Ca70Mg25Ni5	≥3	21	0.608	out_geometry_unresolved
+KR100638341B1	5	T1.6	Ca60Mg25Ni15	≥13	42	0.631	out_conical
+KR100638341B1	5	T1.7	Ca50Mg25Ni25	≥9	34	0.638	out_beyond_injection_range
+KR100638341B1	5	T1.8	Ca40Mg25Ni35	≥2	20	0.611	out_geometry_unresolved
+KR100638341B1	5	T1.comparator1	Ca72.5Mg25Ni2.5	<1			out_no_matched_exact_rods
+KR100638341B1	5	T1.comparator2	Ca45Mg15Ni40	<1			out_no_matched_exact_rods

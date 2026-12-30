@@ -1,0 +1,52 @@
+{
+ "utc": "2026-12-29T01:07:21.831380+00:00",
+ "spec": {
+  "included": [
+   "B-Co-W"
+  ],
+  "temperature_K": 1273,
+  "geometry": "reviewed_nominal",
+  "observations": 17,
+  "f": 0.15,
+  "selection": "No new reviewed sections among the nine. Keep all incomplete maps, structural replacements, line segments, thermal, reserve and calculated information separate. Compare H and H15 on the same 17 R8 points only in the main test."
+ },
+ "sha256": {
+  "branch_H/method/hphase.py": "c6bc93d7a6d999ceacf7e637a2501dbc56ef9865b76c75fff98e049cb3199683",
+  "gfa_bench/metrics.py": "52720750ca2414bd7f61e7c1754220c6cd530e22a9b068f8d7acfc1710f3571a",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "round4/phases/partial.csv": "c8ccb5b3ade7b70731bbc4ef930b6ab9791152e962074f18433ba5c99c35f910",
+  "round4/phases/partial_allowlist.csv": "21eac94388a441fa8bbb7121ebfd201d3e91ef72c8006f34d43612d3ba3cb241",
+  "round5/phases/allowlist.csv": "2886ea5f7e11ea0ea2dfdacff2e56d31a8a5a574411698461d1443d04c07ff97",
+  "round5/phases/phases.csv": "a15dc81d974a2413384dd4c1d57786ac559317ee0bf1fa60e23c9cf7cd96549f",
+  "round6/phases/structural.csv": "c4738e2103965c31308709e394eee0701a005859696573cf11ae4273720c72f3",
+  "round6/phases/structural_allowlist.csv": "276aad4cf5ab841fbd74a928862ebbb9a4c3e9559c43eb23647a760f6910eda3",
+  "round7/h15/inputs.json": "4eae7c02d731f81e9fd547368c1054cae221c20cba9f0c4fa5baeb80ad48dd43",
+  "round7/h15/models.json": "573b3c35a135b3ba17f7d3cd72455cd08e6f320a1f47ff3a8b0120ccd5290461",
+  "round7/locked.json": "185a5fdf9493b4affab0927d501250b1ad0e7875d98591869ae6a743b7d9cb07",
+  "round7/partial/models.json": "ba0803f1cc46cb6b5ebbb6c92dd01cb3a2f06a94eed146d5ae0f6876b059d5dd",
+  "round7/phase_inputs.json": "4942f6b8d7acc1e85d812fc87b33574e30ee7f8d1e6645b06b98246f09d40f6e",
+  "round7/phasefit.py": "0c16431aeb04589983b1900fd80a5351f540d974ec6959b481744fb94d87e449",
+  "round7/structural/models.json": "976d194ca9e4cb3ff959f859f04299c0af368ea8c5e496e3da9168147c12d92a",
+  "round8/observations.csv": "301703effbae93ee1248f277876aef9df74481ccdbbb8bdb4cc9aca1f69bdcf1",
+  "round8/phase_points.csv": "3ee0484e22071576726ba9c5e11a7e57a2b3c0c4d6f87d988ffb3356a92bc6ef",
+  "round8/structure_protocol.json": "64b1003746d41f424c16331cccc50572e814aa95c0803d389085a1ffd0655b1d",
+  "round9/w02/phase/notes.md": "cd24140bd01daff5be52d190f1e99cab21cd8f12b4f17f5653faa1e1a43e117f",
+  "round9/w03/phase/notes.md": "016f9025b63613244d6931b425aba57de0fc9c335fddd8bc69cfb83e9e520b82",
+  "round9/w04/phase/notes.md": "43fcbb66248c0032e97c3996ca57fd5febc029f820c65f2d6a137e242a2769e7",
+  "round9/w05/phase/notes.md": "d54a179a40593eb42033a5c56c8681e954668398438eb02c0327cb440d3659a6",
+  "round9/w06/phase/notes.md": "de3b546f4ba10a2bf4fc1dbeba14b9e2fc601657640eb779378558ee9cc8e65c",
+  "round9/w07/phase/notes.md": "66454bd15e0f35896f93146e5baa27ab613e9a7eda473d64716e81d279647c06",
+  "round9/w08/phase/notes.md": "d5ef951ba4de413a060278df3bf4d8d41a09092ab8517d35ece6b15fa9926413",
+  "round9/w12/B-Co-W_fixed.csv": "1d619c9a0810c273c93eadc028d4a50f4f3a66210b4a8c0ec2176ea4b14ad3e7",
+  "round9/w12/Ce_certificate.csv": "4a1a98ad7a0673b596ed6f7fd4392a7fd4dcb4b0c3f919b62acc2055b8fefa83",
+  "round9/w12/Ce_temperatures.csv": "197e2b57f6525d6a3624b8d47dad71459dee6eb4c5c582e61dda40aed3691c27",
+  "round9/w12/design.json": "277f517bd5621db2cf981d1693935879a066ae9db9d61b23ae998dc5ad4187d8",
+  "round9/w12/freeze.py": "8887906722906db91dfa1c2720c225984b32c43ec9a21c220da14932e34d8a8e",
+  "round9/w12/La_x0.csv": "699be2b377213d5e09d9dcb2a96c1a2074d0b338682579c931fb3dcf5e5aa51f",
+  "round9/w12/Nd_773.csv": "98f42c9abfb2518450bac84fba92df6a71c5ebbc9b0887e39432c1265eebb6e3",
+  "round9/w12/phase/Ce_segment.csv": "b87536dc5c1ea984628e36872c92fd71eb3a91fe64ca2a72933d972f8e75cfcf",
+  "round9/w12/phase/Ce_segment600.csv": "3ff9cd3b35f2e109be69d22065e87ed9e140de358529eeefbec0174ec171c3d7",
+  "round9/w12/phase/requests.csv": "c4ba6210e765ef468e1e17b3713fe72bb3141cf40ef51619a392292dbb3388ec",
+  "round9/w12/Системы_12.csv": "faa5fd4e99abc08353a9a9125a92c11bf19d12439c46b4e561c31f0c173a89d3"
+ }
+}

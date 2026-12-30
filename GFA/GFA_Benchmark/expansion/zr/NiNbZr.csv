@@ -1,0 +1,21 @@
+Nb,Zr,Ni,Dmm,x,y,note
+32.5,5.0,62.5,3,268,308,
+33.0,5.0,62.0,3,297,308,
+32.0,6.0,62.0,triangle,268,254,triangle ambiguous 1.5/2.5
+32.0,5.5,62.5,triangle,255,280,triangle ambiguous 1.5/2.5
+32.5,5.5,62.0,triangle,284,280,triangle ambiguous 1.5/2.5
+33.0,5.5,61.5,triangle,312,280,triangle ambiguous 1.5/2.5
+32.0,5.0,63.0,triangle,240,309,triangle ambiguous 1.5/2.5
+33.5,5.0,61.5,triangle,326,309,triangle ambiguous 1.5/2.5
+32.5,4.5,63.0,triangle,255,334,triangle ambiguous 1.5/2.5
+33.0,4.5,62.5,triangle,284,334,triangle ambiguous 1.5/2.5
+33.5,4.5,62.0,triangle,312,334,triangle ambiguous 1.5/2.5
+33.0,4.0,63.0,triangle,268,360,triangle ambiguous 1.5/2.5
+34.0,4.0,62.0,triangle,326,360,triangle ambiguous 1.5/2.5
+33.0,6.0,61.0,2,325,257,
+34.0,5.0,61.0,2,354,309,
+38.0,1.0,61.0,2,469,510,
+36.0,2.0,62.0,2-2.5,384,461,
+37.0,1.0,62.0,<1.5,413,510,
+39.0,1.0,60.0,<1.5,529,510,
+40.0,1.0,59.0,<1,588,510,

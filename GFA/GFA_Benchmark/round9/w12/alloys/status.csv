@@ -1,0 +1,45 @@
+﻿index,url,level,locator,note,asset
+0,https://doi.org/10.1016/j.jallcom.2018.06.200,figure,Fig. 1,"Изотермическая кристаллизация и сжатие, кривые S(Q) без диаметров.",Ca0_gr1.jpg
+1,https://doi.org/10.1038/srep46762,abstract,Abstract,"Yb62.5Zn15Mg17.5Cu5 под давлением, четыре элемента.",cr_1.json
+2,https://doi.org/10.1016/j.scriptamat.2009.04.044,figure,Fig. 1a,"Yb62.5Zn15Mg17.5Cu5, изменения объёма.",Yb2_gr1.jpg
+3,https://doi.org/10.1016/j.msea.2011.06.012,figure,Fig. 1 a–c,"Mg65Li2Cu18Ni5Y10, D=2 мм, пять элементов.",Li3_gr1.jpg
+4,https://doi.org/10.1007/s11661-006-1075-x,metadata,Title and citation graph,Электрохимия. По индексам новый ряд диаметров не обнаружен.,s2_4.json
+5,https://doi.org/10.1080/14786430600857353,metadata,Title and citation graph,Колебательные моды. По индексам не подтверждены стержни с численными пределами.,s2_5.json
+6,https://doi.org/10.1016/j.jnoncrysol.2011.02.043,figure,Figs. 1a–b and 2,"Два РЗМ и x=3, 5, 8, во всех шести Mg, Li, Cu и один РЗМ, Ø2 как испытание.",Li6_gr2.jpg
+7,https://doi.org/10.1016/j.jallcom.2010.02.141,figure,Fig. 1,"Mg–Li–Cu–Y — четыре элемента. Подписи x=9,14,19. Есть пики кристаллов.",Li7_gr1.jpg
+8,https://doi.org/10.1557/jmr.2008.0084,abstract,Abstract,"Частичная замена, в показанном стержне 4 мм Ni56Co3Nb28Hf8Sn5. База Nb–Ni–Sn исключена.",
+9,https://doi.org/10.1016/j.scriptamat.2008.06.055,figure,Fig. 1,"Цилиндры из меди, между ними припой. Диаметр подложки не относится к стеклу.",Sn_gr1.jpg
+10,https://doi.org/10.1016/j.matlet.2013.07.091,figure,Fig. 1,"Yb60Ca2.5Zn20Mg17.5, четыре компонента, давление.",Yb10_gr1.jpg
+11,https://doi.org/10.1016/j.jnoncrysol.2025.123677,methods,"Experiment, Fig. 1a,b","По (Ca63Mg20Zn17)100−xMх, M=Sr или Cu, стержни Ø3 мм. x=0 общая исключённая контрольная точка, при x>0 четыре компонента.",SrCu_gr1.jpg
+12,https://doi.org/10.1016/j.jnoncrysol.2024.122823,abstract,Abstract,"Zn40Mg11Ca31+xYb18−x, x=0…4. Везде четыре элемента.",
+13,https://doi.org/10.1016/j.jnoncrysol.2013.07.026,figure,"Fig. 1 a,b","Треугольник Ag–M–Mg в сечении, M содержит четыре элемента.",Ag_gr1.jpg
+14,https://doi.org/10.1016/j.intermet.2025.108791,methods,"Experimental, preparation","Матричный порошок Mg66Zn30Ca4 в ат.%, припой Sn91Zn9 в масс.%. Смесь порошков.",
+15,https://doi.org/10.1016/j.jnoncrysol.2011.07.035,prior,w07 light,"Mg–Li–Cu–Zn–RE, ранее отмечено как многокомпонентное.",
+16,https://doi.org/10.1016/j.jnoncrysol.2010.09.041,pdf,"pp. 236–237, Fig. 1a","Проверка массовой доли лигатуры и геометрии. Ca65Li9.96Mg8.54Zn16.5, снимок стержня Ø3 и пластины. В статье нет утверждения о пределе 3 мм.",CaLi10_cap.jpg
+17,https://doi.org/10.1016/j.jnoncrysol.2024.123157,prior,w07 light,"Mg82Ca8Au10, лента, использованы только новые цитирования.",
+18,https://doi.org/10.1007/s11433-010-0142-x,metadata,Title and citation graph,"Al–(Ni)–Yb, вязкость. Геометрия и значения D не установлены.",s2_18.json
+19,https://doi.org/10.1016/j.jallcom.2024.176070,prior,"§2, Fig. 1, w05 catalog",Ce60Ni25Ga15 соответствует x=15. Структура ленты. Контроль другого тройного окончания.,CeGa_gr1.jpg
+20,https://doi.org/10.1063/1.4937458,pdf,"241902-1,2 Table I","12 составов из двух свободных троек, все ленты.",LaRE_3.jpg
+21,https://doi.org/10.1016/j.msea.2008.09.079,withdrawn,Crossref title,"Al–Mn–Zn, пометка WITHDRAWN. Числа не извлекались.",cr_21.json
+22,https://doi.org/10.1080/17452759.2024.2405636,methods,Title and Methods,"ZnZrCu механическое легирование, лазерное плавление порошка, сочетание аморфной и кристаллической структур.",
+23,https://doi.org/10.1016/j.msea.2006.02.429,methods,"Abstract, Introduction",Коническая форма переменного диаметра. Mg–Cu–Gd и Mg–Cu–Y исключены.,
+24,https://doi.org/10.3390/met8100856,pdf,"pp. 2–3, Table 1","Тройная контрольная Mg–Zn–Ca исключена, остальные с Ag/Nd/Yb четверные.",MDPIAg_3.jpg
+25,https://doi.org/10.1016/j.jnoncrysol.2017.11.024,figure,"Abstract, Fig.1 and Fig.2","Mg(85−x)Ca(8+x)Au7 при x=0,2,4. Ленты и XRD.",ZnYbMed_gr2.jpg
+26,https://doi.org/10.1016/j.intermet.2018.04.020,figure,Fig. 1,"La70M15Al15, M=Cu, Co, Ni, все три исключены.",La26_gr1.jpg
+27,https://doi.org/10.1007/s11661-007-9334-z,review,"Overview, Table I",Для составов из массовых и дробных обозначений проверены единицы. Максимальная толщина не становится диаметром.,
+28,https://doi.org/10.1016/j.matchemphys.2020.123555,figure,Abstract and Fig. 1,(Mg66Zn30Ca4)100−xGax. Единственная тройка при x=0 маскирована. Остальные четыре элемента.,Ga25_gr1.jpg
+29,https://doi.org/10.1063/1.3575562,pdf,141913-1,"Zn20Ca20Sr20Yb20(Li0.55Mg0.45)20, шесть элементов, стержень ≥3 мм.",Tr0_1.jpg
+30,https://doi.org/10.1007/s11433-010-0138-6,pdf,"pp. 410–411, §2 Table 1",Полный разбор 34 позиций и контроль 6 строк с Mg и Li. Yb-составы повторяют старые.,Tr1_3.jpg
+31,https://doi.org/10.1016/j.intermet.2017.01.002,metadata,Title and citing papers,"Fe, β-релаксация, экспериментальный ряд диаметров не установлен.",s2_31.json
+32,https://doi.org/10.1063/1.4996269,metadata,Title and citing papers,"Корреляция хрупкости жидкостей, дополнительного ряда не установлено.",s2_32.json
+33,https://doi.org/10.1016/j.intermet.2018.06.011,figure,Fig. 2 and 3c,"Fe, B, Y, Nb. Не источник по Ce, но вывел на цитирующую работу №41.",Ce33_gr3.jpg
+34,https://doi.org/10.1016/j.physb.2016.12.035,metadata,Title and citing papers,"Влияние размера на релаксацию, связь размеров с критическим диаметром не установлена.",s2_34.json
+35,https://doi.org/10.3390/ma17020408,pdf,"p. 3, §2","Mg72Zn27Pt1 и Mg72Zn27Ag1, ленты 150 мкм.",MgZnPt24_3.jpg
+36,https://doi.org/10.3390/ma18030694,pdf,"p. 2, §2","Mg72Zn27Pt1 и Mg72Zn27Cu1, аморфные ленты. Литьё в цилиндрическую форму только для исходных слитков.",MgZnPt25_2.jpg
+37,https://doi.org/10.3390/ma19214654,pdf,"p. 3, §2.1, Fig. 1",Лента Mg65Ca28Au7 до 40 мкм. Отличена подпись по EDX.,MgAu26_3.jpg
+38,https://doi.org/10.1038/s41529-025-00601-x,methods,"Methods, sample preparation",Лента Mg72Zn27Pt1. Сравнение со слитком.,
+39,https://doi.org/10.1016/j.jmrt.2026.06.022,abstract,Abstract,"Zn–Li–Mg, кристаллические зерна с Mg2Zn11 и LiZn4.",
+40,https://doi.org/10.1063/1.5038626,metadata,"Title, citations",Электросопротивление и магнитные свойства. Подтверждения D нет.,s2_40.json
+41,https://doi.org/10.1016/j.intermet.2019.106603,figure,"Fig. 3,4","Ce70Ga8.5Ni21.5, графическая отметка ноль, вне резерва, интерпретация нуля не установлена.",Ce41_gr4_lrg.jpg
+42,https://doi.org/10.1063/5.0260846,abstract,Abstract,"Микролегирование и естественное старение, по аннотации не подтверждён дополнительный ряд D.",cr_42.json
+43,https://doi.org/10.7567/JJAPCP.7.011103,metadata,DOI metadata,Время жизни позитрона. Идентичное название при альтернативном DOI Crossref.,cr_43.json

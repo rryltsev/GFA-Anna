@@ -1,0 +1,2 @@
+﻿filename,phase,T_K,index,reason,source,URL,sha256
+Nb-Ni-Sb_options.csv,mu_Nb_rich,1070,0,Sun p.23 cites 1070 K but Table 2 of [26] starts at 900 C (1173.15 K) for mu. Exclude from 1070 K.,Muramatsu75.pdf,https://www.jstage.jst.go.jp/article/matertrans1960/16/2/16_2_61/_pdf/-char/en#page=6,c3baa62a32ad010f29b0e3368f98ebb24ccd6462adf427a508d71a652b1b114a

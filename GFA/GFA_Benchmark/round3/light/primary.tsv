@@ -1,0 +1,29 @@
+source	file	doi	page	location	method	formula	Dmm	Tg	Tx	Tl	temperature_unit
+Shamlaye21	MgAgY.pdf	10.1016/j.jallcom.2020.157803	3	T1.1	cylindrical_Cu_mold_XRD	Mg76.9Ag15.4Y7.7	1.5	137	183	469	C
+Shamlaye21	MgAgY.pdf	10.1016/j.jallcom.2020.157803	3	T1.2	cylindrical_Cu_mold_XRD	Mg75.0Ag17.3Y7.7	1.5	141	177	466	C
+Shamlaye21	MgAgY.pdf	10.1016/j.jallcom.2020.157803	3	T1.3	cylindrical_Cu_mold_XRD	Mg73.1Ag19.2Y7.7	2.5	143	173	456	C
+Shamlaye21	MgAgY.pdf	10.1016/j.jallcom.2020.157803	3	T1.4	cylindrical_Cu_mold_XRD	Mg72.7Ag18.2Y9.1	1.0	139	168	466	C
+Shamlaye21	MgAgY.pdf	10.1016/j.jallcom.2020.157803	3	T1.5	cylindrical_Cu_mold_XRD	Mg70.0Ag20.9Y9.1	1.0	144	186	473	C
+Shamlaye21	MgAgY.pdf	10.1016/j.jallcom.2020.157803	3	T1.6	cylindrical_Cu_mold_XRD	Mg69.2Ag23.1Y7.7	2.0	146	185	456	C
+Shamlaye21	MgAgY.pdf	10.1016/j.jallcom.2020.157803	3	T1.7	cylindrical_Cu_mold_XRD	Mg67.3Ag23.6Y9.1	1.5	146	177	464	C
+Shamlaye21	MgAgY.pdf	10.1016/j.jallcom.2020.157803	3	T1.8	cylindrical_Cu_mold_XRD	Mg67.3Ag25.0Y7.7	2.0	148	184	484	C
+Shamlaye21	MgAgY.pdf	10.1016/j.jallcom.2020.157803	3	T1.9	cylindrical_Cu_mold_XRD	Mg65.0Ag26.6Y8.4	1.5	148	181	511	C
+Shamlaye21	MgAgY.pdf	10.1016/j.jallcom.2020.157803	3	T1.10	cylindrical_Cu_mold_XRD	Mg63.6Ag27.3Y9.1	1.5	150	177	515	C
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.1	injection_Cu_XRD	Ho50Al35Co15	2				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.2	injection_Cu_XRD	Ho52.5Al32.5Co15	4				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.3	injection_Cu_XRD	Ho55Al32.5Co12.5	2				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.4	injection_Cu_XRD	Ho50Al30Co20	3				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.5	injection_Cu_XRD	Ho52.5Al30Co17.5	7				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.6	injection_Cu_XRD	Ho55Al30Co15	4				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.7	injection_Cu_XRD	Ho52.5Al27.5Co20	5				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.8.Fig2	injection_Cu_XRD	Ho55Al27.5Co17.5	>=8				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.9	injection_Cu_XRD	Ho57.5Al27.5Co15	2				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.10	injection_Cu_XRD	Ho60Al27.5Co12.5	1				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.11	injection_Cu_XRD	Ho52.5Al25Co22.5	4				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.12	injection_Cu_XRD	Ho55Al25Co20	5				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.13	injection_Cu_XRD	Ho57.5Al25Co17.5	5				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.14	injection_Cu_XRD	Ho60Al25Co15	1				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.15	injection_Cu_XRD	Ho55Al22.5Co22.5	2				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.16	injection_Cu_XRD	Ho57.5Al22.5Co20	2				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.17	injection_Cu_XRD	Ho60Al22.5Co17.5	2				
+Zhang12Ho	Ho–Al–Co bulk metallic glass.pdf	10.1016/j.jmmm.2012.07.018	4065	Fig1.18	injection_Cu_XRD	Ho60Al20Co20	2				

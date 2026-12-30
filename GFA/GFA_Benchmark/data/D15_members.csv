@@ -1,0 +1,9 @@
+range_file,offset_in_range,bit_shift,member,member_sha256,n,column,tar_checksum,dictionary_independence
+D15.sample470.bin,81352,0,data_upload/rc_database_ml_177_materials/jobs/all/leave_out_system/job/split_69/X_extra_train.csv,f66eb254b025c0cf6d5ca01f65b6efbccbf77cdd576e414703038d077340fc2b,172,Composition,pass,pass
+D15.sample470.bin,81352,0,data_upload/rc_database_ml_177_materials/jobs/all/leave_out_system/job/split_69/y_train.csv,a7638203cfbcdcdf261cd693265bac0e0cf158e1b7b3203cd795fab8b82b9081,172,y_train,pass,pass
+D15.sample470.bin,81352,0,data_upload/rc_database_ml_177_materials/jobs/all/leave_out_system/job/split_69/X_extra_test.csv,d97526de803c782791cbe6b853fc9d9d81ec4c3988370429c1164bd983b670c9,5,Composition,pass,pass
+D15.sample470.bin,81352,0,data_upload/rc_database_ml_177_materials/jobs/all/leave_out_system/job/split_69/y_test.csv,177d471df92e26a2a5464023ef82eff12a9595c124c9aa66b53e1a1b581590b6,5,y_test,pass,pass
+D15.sample600.bin,43072,2,data_upload/rc_database_ml_177_materials/jobs/mastml/leave_out_system/job/split_22/X_extra_train.csv,1b5ffdb38d77f6576aa91b194e66649f6c80ee11bd875032502a4f727f028f8a,176,Composition,pass,pass
+D15.sample600.bin,43072,2,data_upload/rc_database_ml_177_materials/jobs/mastml/leave_out_system/job/split_22/y_train.csv,48de1730f59cddc529e9e6acef76531085acb1a4475bad068695eebdbdef8a30,176,y_train,pass,pass
+D15.sample600.bin,43072,2,data_upload/rc_database_ml_177_materials/jobs/mastml/leave_out_system/job/split_22/X_extra_test.csv,e414659467d959edf953a6cd92c040ddc787e700dc5f2a65201a948ae639dd61,1,Composition,pass,pass
+D15.sample600.bin,43072,2,data_upload/rc_database_ml_177_materials/jobs/mastml/leave_out_system/job/split_22/y_test.csv,5ac768729904ed73b72da310ceaa12aa3c8731747424b942e3e12011fdda05a4,1,y_test,pass,pass

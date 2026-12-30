@@ -1,0 +1,25 @@
+{
+  "task_patents": 4,
+  "mask762": 762,
+  "mask772": 772,
+  "old_reserve_rows": 80,
+  "mask_with_old_reserves": 796,
+  "reserve_compositions": 8,
+  "earlier_proxy": 0,
+  "exact": 0,
+  "eligible_series": 0,
+  "bounds": {
+    "<0.5": 6,
+    ">=2": 1,
+    ">=1": 1
+  },
+  "table5_rows_cn": 18,
+  "table5_rows_us": 17,
+  "lin_forward": 130,
+  "metadata": 1196,
+  "search_groups": 104,
+  "web_strings": 313,
+  "publications_in_screen": 34,
+  "bulk_hits": 928,
+  "indexed_previous": 308
+}

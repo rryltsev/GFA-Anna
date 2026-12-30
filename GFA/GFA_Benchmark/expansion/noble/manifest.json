@@ -1,0 +1,572 @@
+[
+ {
+  "source": "https://www.osti.gov/api/v1/records/460768",
+  "name": "460768.osti.json",
+  "time": "2026-12-28T07:23:46.689079+00:00",
+  "use": "local research only",
+  "size": 2106,
+  "sha256": "2ce3912532e88caaa8107ceca1aca81e069dbfcb66b044594c913e71e4ccbb80",
+  "final": "https://www.osti.gov/api/v1/records/460768",
+  "status": 200
+ },
+ {
+  "source": "https://www.osti.gov/servlets/purl/460768",
+  "name": "460768.pdf",
+  "time": "2026-12-28T07:20:54.596221+00:00",
+  "use": "local research only",
+  "size": 514879,
+  "sha256": "01aea4b032bfb31e97af13067ec806b75a1ad912b2a056bfb6da2729005054e9",
+  "final": "https://www.osti.gov/servlets/purl/460768",
+  "status": 200,
+  "pages": 8
+ },
+ {
+  "source": "https://www.osti.gov/api/v1/records/474905",
+  "name": "474905.osti.json",
+  "time": "2026-12-28T07:23:46.689079+00:00",
+  "use": "local research only",
+  "size": 2869,
+  "sha256": "47f8a9f3fc3315c3e8afa269f776512cee707b0a9b4632f3f59476224e933253",
+  "final": "https://www.osti.gov/api/v1/records/474905",
+  "status": 200
+ },
+ {
+  "source": "https://www.osti.gov/servlets/purl/474905",
+  "name": "474905.pdf",
+  "time": "2026-12-28T07:20:54.596221+00:00",
+  "use": "local research only",
+  "size": 917569,
+  "sha256": "1da12000f97e5e01bf5d99063bbeb7e2cdcfbdbbfbc379f7434d312c2b00a044",
+  "final": "https://www.osti.gov/servlets/purl/474905",
+  "status": 200,
+  "pages": 18
+ },
+ {
+  "source": "https://www.scielo.br/j/mr/a/xxW6swMWpVPp8vVLV4czZvy/?format=pdf&lang=en",
+  "name": "bNiNb.pdf",
+  "time": "2026-12-28T07:32:40.552960+00:00",
+  "use": "local research only",
+  "size": 1400160,
+  "sha256": "af7323ee7603360611a5dc781c1eb1dae252224b74e358cb9df00fedc5e3c5bb",
+  "final": "https://www.scielo.br/j/mr/a/xxW6swMWpVPp8vVLV4czZvy/",
+  "status": 200,
+  "pages": 5
+ },
+ {
+  "source": "https://new.scielo.br/j/mr/a/xxW6swMWpVPp8vVLV4czZvy/?format=pdf&ilang=es&lang=en",
+  "name": "bscielo.pdf",
+  "time": "2026-12-28T07:32:40.551950+00:00",
+  "use": "local research only",
+  "size": 1400160,
+  "sha256": "af7323ee7603360611a5dc781c1eb1dae252224b74e358cb9df00fedc5e3c5bb",
+  "final": "https://new.scielo.br/j/mr/a/xxW6swMWpVPp8vVLV4czZvy/",
+  "status": 200,
+  "pages": 5
+ },
+ {
+  "source": "https://elib.dlr.de/214389/1/Chegeni_ActaMater_294_2025.pdf",
+  "name": "Chegeni_ActaMater_294_2025.pdf",
+  "time": "2026-12-28T07:21:10.352582+00:00",
+  "use": "local research only",
+  "size": 5402931,
+  "sha256": "82c5f1fd22783ab5ee8d686dc4ef762744bcc2b78f77f076c785d81b6218d977",
+  "final": "https://elib.dlr.de/214389/1/Chegeni_ActaMater_294_2025.pdf",
+  "status": 200,
+  "pages": 16
+ },
+ {
+  "source": "https://patentimages.storage.googleapis.com/57/89/fb/ad45833810eda5/EP3149215B1.pdf",
+  "name": "EP3149215B1.pdf",
+  "time": "2026-12-28T07:21:10.353088+00:00",
+  "use": "local research only",
+  "size": 1002370,
+  "sha256": "93e80aa15a5a7e22c7590b71c5562d3cb358b7365177893b104a640038c0e5e3",
+  "final": "https://patentimages.storage.googleapis.com/57/89/fb/ad45833810eda5/EP3149215B1.pdf",
+  "status": 200,
+  "pages": 57
+ },
+ {
+  "source": "https://www.sciengine.com/doi/pdf/b41052ccd44d47c2accfc5d1d796f685",
+  "name": "he17GFA.pdf",
+  "time": "2026-12-28T07:29:08.852206+00:00",
+  "use": "local research only",
+  "size": 734531,
+  "sha256": "72eafe97341e5f19a158f5fb0b28c4cf72c116a559e337d077c95db14d6dda34",
+  "final": "https://files.sciengine.com/pdfs/1674-7348/cqpsHEmrTHuKzahiX.pdf",
+  "status": 200,
+  "pages": 6
+ },
+ {
+  "source": "https://api.crossref.org/works/10.1016/j.intermet.2017.05.005",
+  "name": "intermet17meta.json",
+  "time": "2026-12-28T07:29:56.287896+00:00",
+  "use": "local research only",
+  "size": 11019,
+  "sha256": "0fb77b3e87947200d9260900e38f987b724dba5a8ea1d616b3d0b35c8f498260",
+  "final": "https://api.crossref.org/works/10.1016/j.intermet.2017.05.005",
+  "status": 200
+ },
+ {
+  "source": "https://api.crossref.org/works/10.1016/j.jnoncrysol.2017.07.004",
+  "name": "jncs17meta.json",
+  "time": "2026-12-28T07:29:56.288896+00:00",
+  "use": "local research only",
+  "size": 14604,
+  "sha256": "3130bc33c6b7a1177b1a1197f5cb9105318a68f37ba34caffbd41ddf02ff08ac",
+  "final": "https://api.crossref.org/works/10.1016/j.jnoncrysol.2017.07.004",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr1.jpg",
+  "name": "kub1.jpg",
+  "time": "2026-12-28T07:24:32.213559+00:00",
+  "use": "local research only",
+  "size": 31353,
+  "sha256": "e5f4f25ff601f9d5ce5e700ab63dd22708cb49dce87e97172d0dfc15933c58b7",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr1.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr2.jpg",
+  "name": "kub2.jpg",
+  "time": "2026-12-28T07:24:33.544171+00:00",
+  "use": "local research only",
+  "size": 48705,
+  "sha256": "9e6305d8d3bb5bf1fb5d65280327ead3d2af51d69eefeca502735ba337f6ef5a",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr2.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr3.jpg",
+  "name": "kub3.jpg",
+  "time": "2026-12-28T07:24:33.888529+00:00",
+  "use": "local research only",
+  "size": 91661,
+  "sha256": "f1afb60388a0249e1b8942f67b2dee2360096b55d2d1ed5a790609d51bf0dbb5",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr3.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr4.jpg",
+  "name": "kub4.jpg",
+  "time": "2026-12-28T07:24:34.458655+00:00",
+  "use": "local research only",
+  "size": 32648,
+  "sha256": "8fa2624feed26d450f750a745a50e5ca17bb759b8bf924417af250f42e61d6a6",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr4.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr5.jpg",
+  "name": "kub5.jpg",
+  "time": "2026-12-28T07:24:34.550654+00:00",
+  "use": "local research only",
+  "size": 116280,
+  "sha256": "e813275b717edf740d318a0e0241f84a6b7cb599c125160d4654b9e75b7a757d",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr5.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr6.jpg",
+  "name": "kub6.jpg",
+  "time": "2026-12-28T07:24:34.644710+00:00",
+  "use": "local research only",
+  "size": 172428,
+  "sha256": "456973ce5ad6ef3706ce370db7c3b1af6188eeeb060ad0a7bb242fe90fa761fa",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr6.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr7.jpg",
+  "name": "kub7.jpg",
+  "time": "2026-12-28T07:24:34.851298+00:00",
+  "use": "local research only",
+  "size": 48969,
+  "sha256": "9e877935fd10f531d3f2d45546659e4da4296c444e6d7c90241ae975b6ef40d8",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645418305676-gr7.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://www.jstage.jst.go.jp/article/matertrans/44/10/44_10_2084/_pdf",
+  "name": "niNbTi.pdf",
+  "time": "2026-12-28T07:32:40.552960+00:00",
+  "use": "local research only",
+  "size": 142906,
+  "sha256": "f7ad9358aafb65e8615e449f3866a32b44bd1d5bc0d3628035a6ea37fce4c275",
+  "final": "https://www.jstage.jst.go.jp/article/matertrans/44/10/44_10_2084/_pdf",
+  "status": 200,
+  "pages": 4
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359646205005907-gr1.jpg",
+  "name": "ninsn1.jpg",
+  "time": "2026-12-28T07:28:39.143214+00:00",
+  "use": "local research only",
+  "size": 26308,
+  "sha256": "ec881f241c29d0abea0229bb8cfc8fc1027e280865ed8a4f97a10448ae92ba94",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S1359646205005907-gr1.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359646205005907-gr2.jpg",
+  "name": "ninsn2.jpg",
+  "time": "2026-12-28T07:28:40.258150+00:00",
+  "use": "local research only",
+  "size": 16138,
+  "sha256": "f273ac1af3755f679028e1a507dddadbcc602dae6dff0e58f547df0b175755c8",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S1359646205005907-gr2.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359646205005907-gr3.jpg",
+  "name": "ninsn3.jpg",
+  "time": "2026-12-28T07:28:40.290967+00:00",
+  "use": "local research only",
+  "size": 14230,
+  "sha256": "aa1b8ca344f8ad7862aeb100dc38c03ee058a46f9e8fc806c7e41eb79943c9d9",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S1359646205005907-gr3.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359646205005907-gr4.jpg",
+  "name": "ninsn4.jpg",
+  "time": "2026-12-28T07:28:40.388488+00:00",
+  "use": "local research only",
+  "size": 29677,
+  "sha256": "43bfd70f204c767edc0288ee84c257fdff1c3ffefa591057afaeb0879461ce71",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S1359646205005907-gr4.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1359646205005907-gr5.jpg",
+  "name": "ninsn5.jpg",
+  "time": "2026-12-28T07:28:40.425161+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309317303460-gr1.jpg",
+  "name": "ninta1.jpg",
+  "time": "2026-12-28T07:28:39.141209+00:00",
+  "use": "local research only",
+  "size": 73899,
+  "sha256": "a565bc8a245067a8b5399fadb239d74726e7d040d6d5201b363bf564e5b101ee",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309317303460-gr1.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309317303460-gr2.jpg",
+  "name": "ninta2.jpg",
+  "time": "2026-12-28T07:28:39.142214+00:00",
+  "use": "local research only",
+  "size": 37949,
+  "sha256": "a71d294f9debdad9bc0c8b145d6fed82c0e2f09bbb5ba7b50c59d037053c876b",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309317303460-gr2.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309317303460-gr3.jpg",
+  "name": "ninta3.jpg",
+  "time": "2026-12-28T07:28:39.142214+00:00",
+  "use": "local research only",
+  "size": 16079,
+  "sha256": "00fb53dd5ac98e67aa9722f1b583766e77e7c95e859f9abab1ff60dd6818b06a",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309317303460-gr3.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309317303460-gr4.jpg",
+  "name": "ninta4.jpg",
+  "time": "2026-12-28T07:28:39.143214+00:00",
+  "use": "local research only",
+  "size": 59077,
+  "sha256": "43daff1d47ee4427084239101d9d3775628cfd41d01175853e2c12011bb97120",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0022309317303460-gr4.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979516307701-gr1.jpg",
+  "name": "nintaf1.jpg",
+  "time": "2026-12-28T07:28:40.437374+00:00",
+  "use": "local research only",
+  "size": 64540,
+  "sha256": "2966501ab3c1c2c0638d8d33a033074db24e48a3fe79413cc5e4d04da9ca870e",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979516307701-gr1.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979516307701-gr2.jpg",
+  "name": "nintaf2.jpg",
+  "time": "2026-12-28T07:28:41.145249+00:00",
+  "use": "local research only",
+  "size": 72243,
+  "sha256": "e417887d772bcc4fc554a8f2c86cd80847a45f76b832029d178e7590daf32b35",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979516307701-gr2.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979516307701-gr3.jpg",
+  "name": "nintaf3.jpg",
+  "time": "2026-12-28T07:28:41.222142+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979516307701-gr4.jpg",
+  "name": "nintaf4.jpg",
+  "time": "2026-12-28T07:28:41.301935+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979516307701-gr5.jpg",
+  "name": "nintaf5.jpg",
+  "time": "2026-12-28T07:28:41.357282+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "source": "https://www.jstage.jst.go.jp/article/matertrans/43/10/43_10_2342/_pdf",
+  "name": "niTiNb.pdf",
+  "time": "2026-12-28T07:33:02.115131+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 500: 500"
+ },
+ {
+  "source": "https://www.jstage.jst.go.jp/article/matertrans/43/9/43_9_2342/_pdf",
+  "name": "niTiNb9.pdf",
+  "time": "2026-12-28T07:33:26.502125+00:00",
+  "use": "local research only",
+  "size": 149224,
+  "sha256": "2f42e92dbdabf0bbc36f3b5538b1a58a5fee39fc423b5202612b76d70a152473",
+  "final": "https://www.jstage.jst.go.jp/article/matertrans/43/9/43_9_2342/_pdf",
+  "status": 200,
+  "pages": 4
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr1.jpg",
+  "name": "niyu1.jpg",
+  "time": "2026-12-28T07:30:15.170413+00:00",
+  "use": "local research only",
+  "size": 49180,
+  "sha256": "c522be47c1f0fb6f6729606f9d30e23257f4bcb71a2a4994cb87d2169e5fde5e",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr1.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr2.jpg",
+  "name": "niyu2.jpg",
+  "time": "2026-12-28T07:30:15.171413+00:00",
+  "use": "local research only",
+  "size": 89700,
+  "sha256": "b99ae7a777d3f24fdd12fb25312e4a4f288657077145f4ee4f0fe925ad96abc4",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr2.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr3.jpg",
+  "name": "niyu3.jpg",
+  "time": "2026-12-28T07:30:15.171413+00:00",
+  "use": "local research only",
+  "size": 50390,
+  "sha256": "84188ea7214ef6bad803901b16db1756307b462513b2c12d982461f82defc6a2",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr3.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr4.jpg",
+  "name": "niyu4.jpg",
+  "time": "2026-12-28T07:30:15.171413+00:00",
+  "use": "local research only",
+  "size": 43650,
+  "sha256": "e22de7500c2848def2791ae0f1e61b987be82b6d9201b0f6e96602bc1a1d5d38",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr4.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr5.jpg",
+  "name": "niyu5.jpg",
+  "time": "2026-12-28T07:30:15.172413+00:00",
+  "use": "local research only",
+  "size": 64393,
+  "sha256": "0b782451b9485be4f9055d24b9fd7252e701452ebffa3af9678996f2f312f5db",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr5.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr5_lrg.jpg",
+  "name": "niyu5_lrg.jpg",
+  "time": "2026-12-28T07:30:33.969572+00:00",
+  "use": "local research only",
+  "size": 370548,
+  "sha256": "347243ea245d1135208e3e46fe8391bb86257f1d23ed2bc848960fb89b979f19",
+  "final": "https://ars.els-cdn.com/content/image/1-s2.0-S0966979517301036-gr5_lrg.jpg",
+  "status": 200
+ },
+ {
+  "source": "https://patents.justia.com/patent/20180223404",
+  "name": "Pdcup_Justia.html",
+  "time": "2026-12-28T07:27:52.490068+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "source": "https://publikationen.sulb.uni-saarland.de/bitstream/20.500.11880/41298/1/PhD%20thesis%20Maryam%20Rahimi%20Chegeni.pdf",
+  "name": "PdNiS_thesis.pdf",
+  "time": "2026-12-28T07:20:56.723679+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "source": "https://jahrbib.sulb.uni-saarland.de/bitstream/20.500.11880/29345/1/PhD_Thesis_UdS_Kuball.pdf",
+  "name": "PhD_Thesis_UdS_Kuball.pdf",
+  "time": "2026-12-28T07:21:10.351526+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "source": "https://publikationen.sulb.uni-saarland.de/bitstream/20.500.11880/29345/1/PhD_Thesis_UdS_Kuball.pdf",
+  "name": "PhDKuball.pdf",
+  "time": "2026-12-28T07:23:46.688079+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "source": "https://patents.google.com/patent/US10036087B2/en",
+  "name": "PtCuP.html",
+  "time": "2026-12-28T07:20:55.794872+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 503: Service Unavailable"
+ },
+ {
+  "source": "https://fileserver-az.core.ac.uk/download/pdf/148028376.pdf",
+  "name": "Ptglass.pdf",
+  "time": "2026-12-28T07:21:10.352582+00:00",
+  "use": "local research only",
+  "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+ },
+ {
+  "source": "https://www.jstage.jst.go.jp/article/matertrans/44/6/44_6_1143/_pdf",
+  "name": "PtP.pdf",
+  "time": "2026-12-28T07:20:54.597227+00:00",
+  "use": "local research only",
+  "size": 103690,
+  "sha256": "a6c7c4b2b61e391d53cd9432779e9a9281654ddfa8369fa0d36a562e5f5426a0",
+  "final": "https://www.jstage.jst.go.jp/article/matertrans/44/6/44_6_1143/_pdf",
+  "status": 200,
+  "pages": 4
+ },
+ {
+  "source": "https://patentimages.storage.googleapis.com/3f/6b/3d/a674836f88e2bd/US10036087.pdf",
+  "name": "US10036087.pdf",
+  "time": "2026-12-28T07:20:54.597227+00:00",
+  "use": "local research only",
+  "size": 3867620,
+  "sha256": "acb608d2ebd5ebd6163d627dda8b9dbe68227e579451247cf842da48883981ef",
+  "final": "https://patentimages.storage.googleapis.com/3f/6b/3d/a674836f88e2bd/US10036087.pdf",
+  "status": 200,
+  "pages": 51
+ },
+ {
+  "source": "https://patentimages.storage.googleapis.com/fb/0a/97/8fc90482eb212e/US10161018.pdf",
+  "name": "US10161018.pdf",
+  "time": "2026-12-28T07:24:32.212559+00:00",
+  "use": "local research only",
+  "size": 4244785,
+  "sha256": "23a3aea181a45dd257ce274991d2b7de07e83e9a73ff15ccad2839b0582c8fea",
+  "final": "https://patentimages.storage.googleapis.com/fb/0a/97/8fc90482eb212e/US10161018.pdf",
+  "status": 200,
+  "pages": 46
+ },
+ {
+  "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10801093",
+  "name": "US10801093.pdf",
+  "time": "2026-12-28T07:27:52.406285+00:00",
+  "use": "local research only",
+  "size": 1040274,
+  "sha256": "69f52944d099195724e1e2a288e9f711bdabcb4488b3d08399dd5807bf248478",
+  "final": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10801093",
+  "status": 200,
+  "pages": 0
+ },
+ {
+  "source": "https://patentimages.storage.googleapis.com/e3/02/f8/f878f5bbe2aa7d/US20140096873A1.pdf",
+  "name": "US20140096873A1.pdf",
+  "time": "2026-12-28T07:24:32.212559+00:00",
+  "use": "local research only",
+  "size": 1937643,
+  "sha256": "8bc707a4f1eb2c24c23dac78c30138d7ad0185e2a48868b4ccceafb4acc0d12d",
+  "final": "https://patentimages.storage.googleapis.com/e3/02/f8/f878f5bbe2aa7d/US20140096873A1.pdf",
+  "status": 200,
+  "pages": 24
+ },
+ {
+  "source": "https://patentimages.storage.googleapis.com/eb/a3/d3/55c716412cd6a0/US20150020929A1.pdf",
+  "name": "US20150020929A1.pdf",
+  "time": "2026-12-28T07:27:52.405211+00:00",
+  "use": "local research only",
+  "size": 1459255,
+  "sha256": "ddd3a5e3951019d542300122cbad92b37de292e08abf287114f8bc54cfc8758c",
+  "final": "https://patentimages.storage.googleapis.com/eb/a3/d3/55c716412cd6a0/US20150020929A1.pdf",
+  "status": 200,
+  "pages": 27
+ },
+ {
+  "source": "https://patentimages.storage.googleapis.com/5a/84/54/0121317d4a1f8c/US20150159242A1.pdf",
+  "name": "US20150159242A1.pdf",
+  "time": "2026-12-28T07:24:32.213559+00:00",
+  "use": "local research only",
+  "size": 1558666,
+  "sha256": "6269fd1a00836a7a3bca842ae68b4a7c20bea983348a0becf864a8166b4ec862",
+  "final": "https://patentimages.storage.googleapis.com/5a/84/54/0121317d4a1f8c/US20150159242A1.pdf",
+  "status": 200,
+  "pages": 23
+ },
+ {
+  "source": "https://patents.google.com/patent/US20180223404A1/en",
+  "name": "US20180223404A1.html",
+  "time": "2026-12-28T07:20:54.630794+00:00",
+  "use": "local research only",
+  "error": "HTTP Error 503: Service Unavailable"
+ },
+ {
+  "source": "https://patentimages.storage.googleapis.com/17/39/5f/3f457e7fe9e87e/US20180258516A1.pdf",
+  "name": "US20180258516A1.pdf",
+  "time": "2026-12-28T07:24:32.211559+00:00",
+  "use": "local research only",
+  "size": 2253705,
+  "sha256": "d5291c51fcaa2a92e8fc10e7b9cf5f5e4d73724528406a5c6fb463ec2f2e7b19",
+  "final": "https://patentimages.storage.googleapis.com/17/39/5f/3f457e7fe9e87e/US20180258516A1.pdf",
+  "status": 200,
+  "pages": 30
+ },
+ {
+  "source": "https://research.engr.oregonstate.edu/mmdg/sites/research.engr.oregonstate.edu.mmdg/files/pictures/us7368022.pdf",
+  "name": "us7368022.pdf",
+  "time": "2026-12-28T07:32:40.551950+00:00",
+  "use": "local research only",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+ },
+ {
+  "source": "https://patentimages.storage.googleapis.com/19/5a/6d/128f2869dc5d8a/US9863025.pdf",
+  "name": "US9863025.pdf",
+  "time": "2026-12-28T07:27:52.404135+00:00",
+  "use": "local research only",
+  "size": 2100569,
+  "sha256": "9233a08bb01ba58a1d8de6dd43ced7f915878890faae5bd7f528701d4ab9d9f1",
+  "final": "https://patentimages.storage.googleapis.com/19/5a/6d/128f2869dc5d8a/US9863025.pdf",
+  "status": 200,
+  "pages": 32
+ },
+ {
+  "source": "https://patentimages.storage.googleapis.com/e2/82/a1/ba671dfdf6f64e/WO2017147088A1.pdf",
+  "name": "WO2017147088A1.pdf",
+  "time": "2026-12-28T07:27:52.403601+00:00",
+  "use": "local research only",
+  "size": 7124666,
+  "sha256": "3e104375b0d9cd310f0d66b18c4d4b247302586bb8981e9bcf6b8f12b2e2c674",
+  "final": "https://patentimages.storage.googleapis.com/e2/82/a1/ba671dfdf6f64e/WO2017147088A1.pdf",
+  "status": 200,
+  "pages": 144
+ }
+]

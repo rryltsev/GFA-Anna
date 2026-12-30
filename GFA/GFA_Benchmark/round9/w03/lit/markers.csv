@@ -1,0 +1,5 @@
+﻿formula,x_expected,y_expected,x_thesis,y_thesis,distance_px,width_px,status
+Mg85.35Ni9.09Ca5.56,114.6382,130.015,114.5,129.4,0.6303366085,16.1,"overlap, no assigned Dmax"
+Mg86Ni9Ca5,112.7,125.4,114.5,124.2,2.163330765,13.1,"overlap, no assigned Dmax"
+Mg86Ni8Ca6,120.92,125.4,121.6,124.2,1.379275172,13.1,"overlap, no assigned Dmax"
+Mg86Ni10Ca4,104.48,125.4,105.1,124.6,1.012126474,13.1,"overlap, no assigned Dmax"

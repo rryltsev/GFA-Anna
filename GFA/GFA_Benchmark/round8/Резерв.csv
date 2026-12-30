@@ -1,0 +1,30 @@
+﻿Система;Состав, ат.%;Численный Dmax, мм;Граница, мм;Только размер образца, мм;Была в обучении или исключена;Причина недопуска;Ссылка;Локатор
+Al-Fe-Gd;Gd65Fe20Al15;2;;;нет;В одном протоколе только три численных предела;https://www.sciencedirect.com/science/article/abs/pii/S0925838806014721;Results, Fig. 1a, Conclusions (XRD maxima)
+Al-Fe-Gd;Gd65Fe15Al20;1;;;нет;В одном протоколе только три численных предела;https://www.sciencedirect.com/science/article/abs/pii/S0925838806014721;Results, Fig. 1b, Conclusions (XRD maxima)
+Al-Fe-Gd;Gd70Fe15Al15;1;;;нет;В одном протоколе только три численных предела;https://www.sciencedirect.com/science/article/abs/pii/S0925838806014721;Results, Fig. 1c, Conclusions (XRD maxima)
+Al-Co-Sm;Sm50Al25Co25;;≥3;;нет;Только достигнутый размер или граница;https://patents.google.com/patent/CN1869274A/en;Example 1
+Al-Co-Sm;Sm58Al21Co21;;≥3;;нет;Только достигнутый размер или граница;https://patents.google.com/patent/CN1869274A/en;Example 2
+Al-Co-Sm;Sm54Al19.8Co26.2;;≥3;;нет;Только достигнутый размер или граница;https://patents.google.com/patent/CN1869274A/en;Example 3
+Al-Co-Sm;Sm54Al27.6Co18.4;;≥3;;нет;Только достигнутый размер или граница;https://patents.google.com/patent/CN1869274A/en;Example 4, Table 1 composition differs
+Al-Co-Sm;Sm52Al26.2Co21.8;;≥3;;нет;Только достигнутый размер или граница;https://patents.google.com/patent/CN1869274A/en;Example 5
+Al-Co-Sm;Sm55Al25Co20;;≥4;;нет;Только достигнутый размер или граница;https://www.sciencedirect.com/science/article/abs/pii/S0925838806006086;Abstract, Fig. 1
+Mg-Sr-Zn;Sr60Mg18Zn22;;≥3;;нет;Только достигнутый размер или граница;https://patents.google.com/patent/CN102002648B/en;Example 1
+Ag-P-Pt;Pt64Ag14P22;;<0,5;;нет;Четыре числа на серию. Уже было в седьмом раунде;https://patents.google.com/patent/US10161018B2/en;"38/T3,T4;5/F3"
+Ag-P-Pt;Pt63.5Ag13.5P23;0,5;;;нет;Четыре числа на серию. Уже было в седьмом раунде;https://patents.google.com/patent/US10161018B2/en;"38/T3,T4;5/F3"
+Ag-P-Pt;Pt62.6Ag12.9P24.5;0,5;;;нет;Четыре числа на серию. Уже было в седьмом раунде;https://patents.google.com/patent/US10161018B2/en;"38/T3,T4;5/F3"
+Ag-P-Pt;Pt61.8Ag12.2P26;1;;;нет;Четыре числа на серию. Уже было в седьмом раунде;https://patents.google.com/patent/US10161018B2/en;"38/T3,T4;5/F3"
+Ag-P-Pt;Pt61.3Ag11.7P27;0,5;;;нет;Четыре числа на серию. Уже было в седьмом раунде;https://patents.google.com/patent/US10161018B2/en;"38/T3,T4;5/F3"
+Ag-P-Pt;Pt60.7Ag11.3P28;;<0,5;;нет;Четыре числа на серию. Уже было в седьмом раунде;https://patents.google.com/patent/US10161018B2/en;"38/T3,T4;5/F3"
+Cu-Zn-Zr;Cu49.25Zr49.25Zn1.5;;;2;нет;Кристаллы в стержне. Для Zn14 нижняя часть аморфна, середина и верх содержат кристаллы.;https://doi.org/10.3390/met5042134;pp. 2136–2139, Figs. 1–3
+Cu-Zn-Zr;Cu48.75Zr48.75Zn2.5;;;2;нет;Кристаллы в стержне. Для Zn14 нижняя часть аморфна, середина и верх содержат кристаллы.;https://doi.org/10.3390/met5042134;pp. 2136–2139, Figs. 1–3
+Cu-Zn-Zr;Cu47.75Zr47.75Zn4.5;;;2;нет;Кристаллы в стержне. Для Zn14 нижняя часть аморфна, середина и верх содержат кристаллы.;https://doi.org/10.3390/met5042134;pp. 2136–2139, Figs. 1–3
+Cu-Zn-Zr;Cu46.5Zr46.5Zn7;;;2;нет;Кристаллы в стержне. Для Zn14 нижняя часть аморфна, середина и верх содержат кристаллы.;https://doi.org/10.3390/met5042134;pp. 2136–2139, Figs. 1–3
+Cu-Zn-Zr;Cu45Zr45Zn10;;;2;нет;Кристаллы в стержне. Для Zn14 нижняя часть аморфна, середина и верх содержат кристаллы.;https://doi.org/10.3390/met5042134;pp. 2136–2139, Figs. 1–3
+Cu-Zn-Zr;Cu43Zr43Zn14;;;2;нет;Кристаллы в стержне. Для Zn14 нижняя часть аморфна, середина и верх содержат кристаллы.;https://doi.org/10.3390/met5042134;pp. 2136–2139, Figs. 1–3
+Co-Nb-Ni;Ni60Co2Nb38;;;2;да;Только диаметр образца согласно примечанию 1;https://patents.google.com/patent/CN1982495A/zh;Table 1 row 20, note 1
+Co-Nb-Ni;Ni57Co5Nb38;;;2;да;Только диаметр образца согласно примечанию 1;https://patents.google.com/patent/CN1982495A/zh;Table 1 row 21, note 1
+Co-Nb-Ni;Ni52Co10Nb38;;;2;да;Только диаметр образца согласно примечанию 1;https://patents.google.com/patent/CN1982495A/zh;Table 1 row 22, note 1
+Co-Nb-Ni;Ni50Co12Nb38;;;2;да;Только диаметр образца согласно примечанию 1;https://patents.google.com/patent/CN1982495A/zh;Table 1 row 23, note 1
+Co-Nb-Ni;Ni47Co15Nb38;;;2;да;Только диаметр образца согласно примечанию 1;https://patents.google.com/patent/CN1982495A/zh;Table 1 row 24, note 1
+Co-Ni-Ta;Ni60Co2Ta38;;;2;нет;Только диаметр образца согласно примечанию 1;https://patents.google.com/patent/CN1982495A/zh;Table 1 row 25, note 1
+Co-Ni-Ta;Ni47Co15Ta38;;;2;нет;Только диаметр образца согласно примечанию 1;https://patents.google.com/patent/CN1982495A/zh;Table 1 row 26, note 1

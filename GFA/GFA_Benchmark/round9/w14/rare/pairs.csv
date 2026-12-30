@@ -1,0 +1,9 @@
+﻿system,reading,n,possible_pairs,strict_pairs,highest_plotted_D_count
+Al-C-La,all,5,10,6,3
+Al-Co-Ho,all,17,136,108,1
+Al-Co-Ho,methods_Ho55_65_only,11,55,38,2
+Al-Co-Ho,without_Ho55Al25Co20,16,120,94,1
+Ce-Cu-Ga,all,8,28,23,3
+Ce-Cu-Ga,without_Ce70Ga15Cu15,7,21,16,3
+Ce-Cu-Ga,10mm_right_censored,8,28,23,3
+Ce-Cu-Ga,XRD_success_lower_limits_only,8,28,12,

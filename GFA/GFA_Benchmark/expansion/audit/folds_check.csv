@@ -1,0 +1,16 @@
+﻿seed,fold,train,test,exact_rows_purged_publication,id_overlap,source_overlap,system_overlap,test_systems,test_origins
+20261228,0,132,72,0,0,0,0,Ag-Cu-Zr | Be-Cu-Zr | Cu-Ga-Zr | Cu-Mg-Yb,10.1016/j.actamat.2017.02.013 | 10.2320/matertrans.45.532 | 10.7907/zh3g-jf43
+20261228,1,94,50,29,0,0,0,B-Co-W | Ca-Mg-Pd | Cu-P-Pt | Ni-P-Pt,10.1016/j.jnoncrysol.2020.120194 | 10.1038/s41598-017-03643-7 | us10036087b2 | us10161018b2
+20261228,2,116,36,14,0,0,0,Ag-Mg-Yb | Ca-Cu-Mg | Ce-Cu-Ga | Mg-Pd-Yb,10.1016/j.intermet.2012.09.015 | 10.1016/j.jnoncrysol.2011.10.033 | 10.1038/s41598-017-03643-7
+20261228,3,103,27,39,0,0,0,Ag-Ca-Mg | Ag-P-Pt | B-Co-Nb | Nb-Ni-Zr,10.1016/j.jallcom.2007.02.114 | 10.1016/j.jnoncrysol.2012.08.007 | 10.1038/s41598-017-03643-7 | us10161018b2
+20261228,4,133,39,0,0,0,0,Al-Ce-Cu | B-Co-Mo | Cu-Ti-Zr | La-Mg-Ni,10.1016/j.actamat.2006.02.044 | 10.1016/j.intermet.2009.04.012 | 10.1016/j.jnoncrysol.2019.119657 | 10.2320/matertrans.46.2218
+20261229,0,146,31,0,0,0,0,Ag-Cu-Zr | Al-Ce-Cu | Ce-Cu-Ga | Cu-P-Pt,10.1016/j.actamat.2006.02.044 | 10.1016/j.intermet.2012.09.015 | 10.7907/zh3g-jf43 | us10036087b2
+20261229,1,100,45,25,0,0,0,B-Co-Mo | Ca-Cu-Mg | Ca-Mg-Pd | Nb-Ni-Zr,10.1016/j.jallcom.2007.02.114 | 10.1016/j.jnoncrysol.2011.10.033 | 10.1016/j.jnoncrysol.2019.119657 | 10.1038/s41598-017-03643-7
+20261229,2,105,27,33,0,0,0,Ag-Ca-Mg | Cu-Ti-Zr | La-Mg-Ni | Ni-P-Pt,10.1016/j.intermet.2009.04.012 | 10.1038/s41598-017-03643-7 | 10.2320/matertrans.46.2218 | us10161018b2
+20261229,3,95,50,31,0,0,0,Ag-P-Pt | B-Co-Nb | B-Co-W | Mg-Pd-Yb,10.1016/j.jnoncrysol.2012.08.007 | 10.1016/j.jnoncrysol.2020.120194 | 10.1038/s41598-017-03643-7 | us10161018b2
+20261229,4,98,71,27,0,0,0,Ag-Mg-Yb | Be-Cu-Zr | Cu-Ga-Zr | Cu-Mg-Yb,10.1016/j.actamat.2017.02.013 | 10.1038/s41598-017-03643-7 | 10.2320/matertrans.45.532 | 10.7907/zh3g-jf43
+20261230,0,118,58,21,0,0,0,Be-Cu-Zr | Cu-P-Pt | Cu-Ti-Zr | Mg-Pd-Yb,10.1038/s41598-017-03643-7 | 10.2320/matertrans.46.2218 | 10.7907/zh3g-jf43 | us10036087b2
+20261230,1,105,29,31,0,0,0,Ag-Mg-Yb | Ca-Cu-Mg | Cu-Ga-Zr | Ni-P-Pt,10.1016/j.jnoncrysol.2011.10.033 | 10.1038/s41598-017-03643-7 | 10.2320/matertrans.45.532 | us10161018b2
+20261230,2,113,48,10,0,0,0,Ag-P-Pt | Al-Ce-Cu | B-Co-Nb | Cu-Mg-Yb,10.1016/j.actamat.2006.02.044 | 10.1016/j.actamat.2017.02.013 | 10.1016/j.jnoncrysol.2012.08.007 | us10161018b2
+20261230,3,91,56,29,0,0,0,Ag-Ca-Mg | B-Co-Mo | B-Co-W | Ce-Cu-Ga,10.1016/j.intermet.2012.09.015 | 10.1016/j.jnoncrysol.2019.119657 | 10.1016/j.jnoncrysol.2020.120194 | 10.1038/s41598-017-03643-7
+20261230,4,117,33,25,0,0,0,Ag-Cu-Zr | Ca-Mg-Pd | La-Mg-Ni | Nb-Ni-Zr,10.1016/j.intermet.2009.04.012 | 10.1016/j.jallcom.2007.02.114 | 10.1038/s41598-017-03643-7 | 10.7907/zh3g-jf43

@@ -1,0 +1,298 @@
+﻿mode,system,method,fixed,choose,tied_pool,hit2
+core,Ag-Cu-Zr,H,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+core,Ag-Cu-Zr,HE,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+core,Ag-Cu-Zr,HE15,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+core,Ag-Cu-Zr,H15,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+core,Ag-Cu-Zr,W,Cu48Zr50Ag2,1,Cu45Zr50Ag5,
+core,Ag-Cu-Zr,W10,Cu48Zr50Ag2,1,Cu45Zr50Ag5,
+core,Ag-Cu-Zr,C0peaks,Cu38Zr50Ag12,1,Cu40Zr50Ag10 | Cu54Zr36Ag10,
+core,Ag-Cu-Zr,negP,Cu43Zr50Ag7,1,Cu40Zr50Ag10,
+core,Ag-Cu-Zr,entropy,Cu38Zr50Ag12,1,Cu40Zr50Ag10,
+core,Al-Ce-Cu,H,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+core,Al-Ce-Cu,HE,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+core,Al-Ce-Cu,HE15,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+core,Al-Ce-Cu,H15,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+core,Al-Ce-Cu,W,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+core,Al-Ce-Cu,W10,Ce60Al20Cu20,1,Ce55Al25Cu20,1.0
+core,Al-Ce-Cu,C0peaks,Ce60Al20Cu20,1,Ce65Al15Cu20,1.0
+core,Al-Ce-Cu,negP,Ce40Al40Cu20,1,Ce55Al25Cu20,0.0
+core,Al-Ce-Cu,entropy,Ce40Al40Cu20,1,Ce55Al25Cu20,0.0
+core,B-Co-Mo,H,Co58Mo26B16,1,Co59Mo24B17,0.0
+core,B-Co-Mo,HE,Co59Mo24B17,1,Co58Mo26B16,0.0
+core,B-Co-Mo,HE15,Co58Mo26B16,1,Co56Mo29B15,0.0
+core,B-Co-Mo,H15,Co56Mo29B15,1,Co58Mo26B16,0.0
+core,B-Co-Mo,W,,2,Co59Mo24B17 | Co63Mo20B17,0.0
+core,B-Co-Mo,W10,,2,Co59Mo24B17 | Co63Mo20B17,0.0
+core,B-Co-Mo,C0peaks,Co58Mo26B16,1,Co59Mo24B17,0.0
+core,B-Co-Mo,negP,Co59Mo24B17,1,Co58Mo26B16,0.0
+core,B-Co-Mo,entropy,Co56Mo29B15,1,Co58Mo26B16,0.0
+core,B-Co-Nb,H,Co60Nb8B32,1,Co61Nb8B31,0.0
+core,B-Co-Nb,HE,Co60Nb8B32,1,Co61Nb8B31,0.0
+core,B-Co-Nb,HE15,Co60Nb8B32,1,Co61Nb8B31,0.0
+core,B-Co-Nb,H15,Co60Nb8B32,1,Co61Nb8B31,0.0
+core,B-Co-Nb,W,Co60Nb8B32,1,Co61Nb8B31,0.0
+core,B-Co-Nb,W10,Co60Nb8B32,1,Co61Nb8B31,0.0
+core,B-Co-Nb,C0peaks,Co60Nb8B32,1,Co61Nb8B31,0.0
+core,B-Co-Nb,negP,Co60Nb8B32,1,Co61Nb8B31,0.0
+core,B-Co-Nb,entropy,Co60Nb8B32,1,Co61Nb8B31,0.0
+core,B-Co-Ta,H,Co55Ta10B35,1,Co56Ta9B35,1.0
+core,B-Co-Ta,HE,Co55Ta10B35,1,Co56Ta9B35,1.0
+core,B-Co-Ta,HE15,Co55Ta10B35,1,Co56Ta9B35,1.0
+core,B-Co-Ta,H15,Co55Ta10B35,1,Co56Ta9B35,1.0
+core,B-Co-Ta,W,Co55Ta10B35,1,Co56Ta9B35,1.0
+core,B-Co-Ta,W10,Co55Ta10B35,1,Co56Ta9B35,1.0
+core,B-Co-Ta,C0peaks,Co55Ta10B35,1,Co56Ta9B35,1.0
+core,B-Co-Ta,negP,Co55Ta10B35,1,Co56Ta9B35,1.0
+core,B-Co-Ta,entropy,Co55Ta10B35,1,Co56Ta9B35,1.0
+core,B-Co-W,H,Co54W27B19,1,Co57W25B18,0.0
+core,B-Co-W,HE,Co54W27B19,1,Co57W25B18,0.0
+core,B-Co-W,HE15,Co54W27B19,1,Co58W22B20,0.0
+core,B-Co-W,H15,Co54W27B19,1,Co58W22B20,0.0
+core,B-Co-W,W,Co62W17B21,1,Co58W22B20,0.0
+core,B-Co-W,W10,Co62W17B21,1,Co58W22B20,0.0
+core,B-Co-W,C0peaks,Co62W17B21,1,Co58W22B20,0.0
+core,B-Co-W,negP,Co58W22B20,1,Co54W27B19,0.0
+core,B-Co-W,entropy,Co54W27B19,1,Co54W30B16,0.0
+core,B-Fe-Y,H,,2,Fe52Y14B34 | Fe52Y6B42,
+core,B-Fe-Y,HE,,2,Fe52Y14B34 | Fe52Y6B42,
+core,B-Fe-Y,HE15,,2,Fe52Y14B34 | Fe52Y6B42,
+core,B-Fe-Y,H15,,2,Fe52Y14B34 | Fe52Y6B42,
+core,B-Fe-Y,W,Fe52Y14B34,1,Fe54Y10B36 | Fe54Y16B30,
+core,B-Fe-Y,W10,Fe52Y14B34,1,Fe54Y10B36 | Fe54Y16B30,
+core,B-Fe-Y,C0peaks,Fe62Y16B22,1,Fe58Y16B26,
+core,B-Fe-Y,negP,Fe52Y14B34,1,Fe54Y16B30,
+core,B-Fe-Y,entropy,Fe54Y16B30,1,Fe52Y14B34,
+core,Ca-Cu-Mg,H,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25,1.0
+core,Ca-Cu-Mg,HE,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25,1.0
+core,Ca-Cu-Mg,HE15,,2,Ca50Mg25Cu25 | Ca55Mg25Cu20,1.0
+core,Ca-Cu-Mg,H15,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25,1.0
+core,Ca-Cu-Mg,W,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25 | Ca55Mg25Cu20,0.6666666666666667
+core,Ca-Cu-Mg,W10,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25 | Ca55Mg25Cu20,0.6666666666666667
+core,Ca-Cu-Mg,C0peaks,,2,Ca30Mg25Cu45 | Ca35Mg25Cu40,0.0
+core,Ca-Cu-Mg,negP,Ca35Mg25Cu40,1,Ca30Mg25Cu45,0.0
+core,Ca-Cu-Mg,entropy,,2,Ca35Mg25Cu40 | Ca40Mg25Cu35,0.0
+core,Cu-Ti-Zr,H,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+core,Cu-Ti-Zr,HE,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+core,Cu-Ti-Zr,HE15,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+core,Cu-Ti-Zr,H15,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+core,Cu-Ti-Zr,W,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+core,Cu-Ti-Zr,W10,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+core,Cu-Ti-Zr,C0peaks,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+core,Cu-Ti-Zr,negP,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+core,Cu-Ti-Zr,entropy,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+core,La-Mg-Ni,H,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+core,La-Mg-Ni,HE,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+core,La-Mg-Ni,HE15,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+core,La-Mg-Ni,H15,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+core,La-Mg-Ni,W,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+core,La-Mg-Ni,W10,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+core,La-Mg-Ni,C0peaks,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+core,La-Mg-Ni,negP,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+core,La-Mg-Ni,entropy,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+core,Nb-Ni-Zr,H,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+core,Nb-Ni-Zr,HE,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+core,Nb-Ni-Zr,HE15,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+core,Nb-Ni-Zr,H15,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+core,Nb-Ni-Zr,W,,2,Ni62Nb32Zr6 | Ni63Nb32Zr5,
+core,Nb-Ni-Zr,W10,,2,Ni62Nb32Zr6 | Ni63Nb32Zr5,
+core,Nb-Ni-Zr,C0peaks,,2,Ni63Nb32Zr5 | Ni63Nb33Zr4,
+core,Nb-Ni-Zr,negP,Ni61Nb33Zr6,1,Ni62Nb32Zr6,
+core,Nb-Ni-Zr,entropy,Ni61Nb33Zr6,1,Ni62Nb32Zr6,
+binary,Ag-Cu-Zr,H,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+binary,Ag-Cu-Zr,HE,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+binary,Ag-Cu-Zr,HE15,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+binary,Ag-Cu-Zr,H15,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+binary,Ag-Cu-Zr,W,Cu48Zr50Ag2,1,Cu45Zr50Ag5,
+binary,Ag-Cu-Zr,W10,Cu48Zr50Ag2,1,Cu45Zr50Ag5,
+binary,Ag-Cu-Zr,C0peaks,Cu38Zr50Ag12,1,Cu40Zr50Ag10,
+binary,Ag-Cu-Zr,negP,Cu43Zr50Ag7,1,Cu40Zr50Ag10,
+binary,Ag-Cu-Zr,entropy,Cu38Zr50Ag12,1,Cu40Zr50Ag10,
+binary,Al-Ce-Cu,H,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+binary,Al-Ce-Cu,HE,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+binary,Al-Ce-Cu,HE15,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+binary,Al-Ce-Cu,H15,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+binary,Al-Ce-Cu,W,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+binary,Al-Ce-Cu,W10,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+binary,Al-Ce-Cu,C0peaks,Ce60Al20Cu20,1,Ce65Al15Cu20,1.0
+binary,Al-Ce-Cu,negP,Ce40Al40Cu20,1,Ce55Al25Cu20,0.0
+binary,Al-Ce-Cu,entropy,Ce40Al40Cu20,1,Ce55Al25Cu20,0.0
+binary,B-Co-Mo,H,Co58Mo26B16,1,Co59Mo24B17,0.0
+binary,B-Co-Mo,HE,Co59Mo24B17,1,Co58Mo26B16,0.0
+binary,B-Co-Mo,HE15,Co59Mo24B17,1,Co58Mo26B16,0.0
+binary,B-Co-Mo,H15,Co59Mo24B17,1,Co58Mo26B16,0.0
+binary,B-Co-Mo,W,,2,Co59Mo24B17 | Co63Mo20B17,0.0
+binary,B-Co-Mo,W10,,2,Co59Mo24B17 | Co63Mo20B17,0.0
+binary,B-Co-Mo,C0peaks,Co56Mo29B15,1,Co57Mo31B12,0.0
+binary,B-Co-Mo,negP,Co59Mo24B17,1,Co58Mo26B16,0.0
+binary,B-Co-Mo,entropy,Co56Mo29B15,1,Co58Mo26B16,0.0
+binary,B-Co-Nb,H,Co60Nb8B32,1,Co61Nb8B31,0.0
+binary,B-Co-Nb,HE,Co60Nb8B32,1,Co61Nb8B31,0.0
+binary,B-Co-Nb,HE15,Co60Nb8B32,1,Co61Nb8B31,0.0
+binary,B-Co-Nb,H15,Co60Nb8B32,1,Co61Nb8B31,0.0
+binary,B-Co-Nb,W,Co60Nb8B32,1,Co61Nb8B31,0.0
+binary,B-Co-Nb,W10,Co60Nb8B32,1,Co61Nb8B31,0.0
+binary,B-Co-Nb,C0peaks,Co60Nb8B32,1,Co61Nb8B31,0.0
+binary,B-Co-Nb,negP,Co60Nb8B32,1,Co61Nb8B31,0.0
+binary,B-Co-Nb,entropy,Co60Nb8B32,1,Co61Nb8B31,0.0
+binary,B-Co-Ta,H,Co55Ta10B35,1,Co56Ta9B35,1.0
+binary,B-Co-Ta,HE,Co55Ta10B35,1,Co56Ta9B35,1.0
+binary,B-Co-Ta,HE15,Co55Ta10B35,1,Co56Ta9B35,1.0
+binary,B-Co-Ta,H15,Co55Ta10B35,1,Co56Ta9B35,1.0
+binary,B-Co-Ta,W,Co55Ta10B35,1,Co56Ta9B35,1.0
+binary,B-Co-Ta,W10,Co55Ta10B35,1,Co56Ta9B35,1.0
+binary,B-Co-Ta,C0peaks,Co55Ta10B35,1,Co56Ta9B35,1.0
+binary,B-Co-Ta,negP,Co55Ta10B35,1,Co56Ta9B35,1.0
+binary,B-Co-Ta,entropy,Co55Ta10B35,1,Co56Ta9B35,1.0
+binary,B-Co-W,H,Co54W27B19,1,Co57W25B18,0.0
+binary,B-Co-W,HE,Co54W27B19,1,Co57W25B18,0.0
+binary,B-Co-W,HE15,Co54W27B19,1,Co58W22B20,0.0
+binary,B-Co-W,H15,Co54W27B19,1,Co57W25B18,0.0
+binary,B-Co-W,W,Co62W17B21,1,Co58W22B20,0.0
+binary,B-Co-W,W10,Co62W17B21,1,Co58W22B20,0.0
+binary,B-Co-W,C0peaks,,2,Co54W27B19 | Co54W30B16,0.0
+binary,B-Co-W,negP,Co58W22B20,1,Co54W27B19,0.0
+binary,B-Co-W,entropy,Co54W27B19,1,Co54W30B16,0.0
+binary,B-Fe-Y,H,,2,Fe52Y14B34 | Fe52Y6B42,
+binary,B-Fe-Y,HE,,2,Fe52Y14B34 | Fe52Y6B42,
+binary,B-Fe-Y,HE15,,2,Fe52Y14B34 | Fe52Y6B42,
+binary,B-Fe-Y,H15,,2,Fe52Y14B34 | Fe52Y6B42,
+binary,B-Fe-Y,W,Fe52Y14B34,1,Fe54Y10B36 | Fe54Y16B30,
+binary,B-Fe-Y,W10,Fe52Y14B34,1,Fe54Y16B30,
+binary,B-Fe-Y,C0peaks,Fe52Y14B34,1,Fe54Y16B30,
+binary,B-Fe-Y,negP,Fe52Y14B34,1,Fe54Y16B30,
+binary,B-Fe-Y,entropy,Fe54Y16B30,1,Fe52Y14B34,
+binary,Ca-Cu-Mg,H,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25,1.0
+binary,Ca-Cu-Mg,HE,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25,1.0
+binary,Ca-Cu-Mg,HE15,Ca50Mg25Cu25,1,Ca45Mg25Cu30,1.0
+binary,Ca-Cu-Mg,H15,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25,1.0
+binary,Ca-Cu-Mg,W,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25 | Ca55Mg25Cu20,0.6666666666666667
+binary,Ca-Cu-Mg,W10,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25 | Ca55Mg25Cu20,0.6666666666666667
+binary,Ca-Cu-Mg,C0peaks,Ca50Mg25Cu25,1,Ca45Mg25Cu30,1.0
+binary,Ca-Cu-Mg,negP,Ca35Mg25Cu40,1,Ca30Mg25Cu45,0.0
+binary,Ca-Cu-Mg,entropy,,2,Ca35Mg25Cu40 | Ca40Mg25Cu35,0.0
+binary,Cu-Ti-Zr,H,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+binary,Cu-Ti-Zr,HE,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+binary,Cu-Ti-Zr,HE15,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+binary,Cu-Ti-Zr,H15,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+binary,Cu-Ti-Zr,W,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+binary,Cu-Ti-Zr,W10,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+binary,Cu-Ti-Zr,C0peaks,,2,Ti35Zr15Cu50 | Ti37.5Zr12.5Cu50 | Ti40Zr10Cu50 | Ti42.5Zr7.5Cu50 | Ti45Zr5Cu50,0.7
+binary,Cu-Ti-Zr,negP,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+binary,Cu-Ti-Zr,entropy,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+binary,La-Mg-Ni,H,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+binary,La-Mg-Ni,HE,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+binary,La-Mg-Ni,HE15,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+binary,La-Mg-Ni,H15,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+binary,La-Mg-Ni,W,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+binary,La-Mg-Ni,W10,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+binary,La-Mg-Ni,C0peaks,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+binary,La-Mg-Ni,negP,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+binary,La-Mg-Ni,entropy,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+binary,Nb-Ni-Zr,H,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+binary,Nb-Ni-Zr,HE,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+binary,Nb-Ni-Zr,HE15,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+binary,Nb-Ni-Zr,H15,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+binary,Nb-Ni-Zr,W,,2,Ni62Nb32Zr6 | Ni63Nb32Zr5,
+binary,Nb-Ni-Zr,W10,,2,Ni62Nb32Zr6 | Ni63Nb32Zr5,
+binary,Nb-Ni-Zr,C0peaks,,2,Ni63Nb32Zr5 | Ni63Nb33Zr4,
+binary,Nb-Ni-Zr,negP,Ni61Nb33Zr6,1,Ni62Nb32Zr6,
+binary,Nb-Ni-Zr,entropy,Ni61Nb33Zr6,1,Ni62Nb32Zr6,
+extended,Ag-Cu-Zr,H,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+extended,Ag-Cu-Zr,HE,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+extended,Ag-Cu-Zr,HE15,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+extended,Ag-Cu-Zr,H15,Cu54Zr36Ag10,1,Cu57Zr36Ag7,
+extended,Ag-Cu-Zr,W,Cu48Zr50Ag2,1,Cu45Zr50Ag5,
+extended,Ag-Cu-Zr,W10,Cu48Zr50Ag2,1,Cu45Zr50Ag5,
+extended,Ag-Cu-Zr,C0peaks,Cu38Zr50Ag12,1,Cu40Zr50Ag10 | Cu54Zr36Ag10,
+extended,Ag-Cu-Zr,negP,Cu43Zr50Ag7,1,Cu40Zr50Ag10,
+extended,Ag-Cu-Zr,entropy,Cu38Zr50Ag12,1,Cu40Zr50Ag10,
+extended,Al-Ce-Cu,H,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+extended,Al-Ce-Cu,HE,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+extended,Al-Ce-Cu,HE15,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+extended,Al-Ce-Cu,H15,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+extended,Al-Ce-Cu,W,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+extended,Al-Ce-Cu,W10,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+extended,Al-Ce-Cu,C0peaks,Ce55Al25Cu20,1,Ce60Al20Cu20,1.0
+extended,Al-Ce-Cu,negP,Ce40Al40Cu20,1,Ce55Al25Cu20,0.0
+extended,Al-Ce-Cu,entropy,Ce40Al40Cu20,1,Ce55Al25Cu20,0.0
+extended,B-Co-Mo,H,Co58Mo26B16,1,Co59Mo24B17,0.0
+extended,B-Co-Mo,HE,Co59Mo24B17,1,Co58Mo26B16,0.0
+extended,B-Co-Mo,HE15,Co59Mo24B17,1,Co58Mo26B16,0.0
+extended,B-Co-Mo,H15,Co59Mo24B17,1,Co58Mo26B16,0.0
+extended,B-Co-Mo,W,,2,Co59Mo24B17 | Co63Mo20B17,0.0
+extended,B-Co-Mo,W10,,2,Co59Mo24B17 | Co63Mo20B17,0.0
+extended,B-Co-Mo,C0peaks,Co58Mo26B16,1,Co59Mo24B17,0.0
+extended,B-Co-Mo,negP,Co59Mo24B17,1,Co58Mo26B16,0.0
+extended,B-Co-Mo,entropy,Co56Mo29B15,1,Co58Mo26B16,0.0
+extended,B-Co-Nb,H,Co60Nb8B32,1,Co61Nb8B31,0.0
+extended,B-Co-Nb,HE,Co60Nb8B32,1,Co61Nb8B31,0.0
+extended,B-Co-Nb,HE15,Co60Nb8B32,1,Co61Nb8B31,0.0
+extended,B-Co-Nb,H15,Co60Nb8B32,1,Co61Nb8B31,0.0
+extended,B-Co-Nb,W,Co60Nb8B32,1,Co61Nb8B31,0.0
+extended,B-Co-Nb,W10,Co60Nb8B32,1,Co61Nb8B31,0.0
+extended,B-Co-Nb,C0peaks,Co60Nb8B32,1,Co61Nb8B31,0.0
+extended,B-Co-Nb,negP,Co60Nb8B32,1,Co61Nb8B31,0.0
+extended,B-Co-Nb,entropy,Co60Nb8B32,1,Co61Nb8B31,0.0
+extended,B-Co-Ta,H,Co55Ta10B35,1,Co56Ta9B35,1.0
+extended,B-Co-Ta,HE,Co55Ta10B35,1,Co56Ta9B35,1.0
+extended,B-Co-Ta,HE15,Co55Ta10B35,1,Co56Ta9B35,1.0
+extended,B-Co-Ta,H15,Co55Ta10B35,1,Co56Ta9B35,1.0
+extended,B-Co-Ta,W,Co55Ta10B35,1,Co56Ta9B35,1.0
+extended,B-Co-Ta,W10,Co55Ta10B35,1,Co56Ta9B35,1.0
+extended,B-Co-Ta,C0peaks,Co55Ta10B35,1,Co56Ta9B35,1.0
+extended,B-Co-Ta,negP,Co55Ta10B35,1,Co56Ta9B35,1.0
+extended,B-Co-Ta,entropy,Co55Ta10B35,1,Co56Ta9B35,1.0
+extended,B-Co-W,H,Co54W27B19,1,Co57W25B18,0.0
+extended,B-Co-W,HE,Co54W27B19,1,Co57W25B18,0.0
+extended,B-Co-W,HE15,Co54W27B19,1,Co58W22B20,0.0
+extended,B-Co-W,H15,Co54W27B19,1,Co58W22B20,0.0
+extended,B-Co-W,W,Co62W17B21,1,Co58W22B20,0.0
+extended,B-Co-W,W10,Co62W17B21,1,Co58W22B20,0.0
+extended,B-Co-W,C0peaks,Co62W17B21,1,Co58W22B20,0.0
+extended,B-Co-W,negP,Co58W22B20,1,Co54W27B19,0.0
+extended,B-Co-W,entropy,Co54W27B19,1,Co54W30B16,0.0
+extended,B-Fe-Y,H,,2,Fe52Y14B34 | Fe52Y6B42,
+extended,B-Fe-Y,HE,,2,Fe52Y14B34 | Fe52Y6B42,
+extended,B-Fe-Y,HE15,,2,Fe52Y14B34 | Fe52Y6B42,
+extended,B-Fe-Y,H15,,2,Fe52Y14B34 | Fe52Y6B42,
+extended,B-Fe-Y,W,Fe52Y14B34,1,Fe54Y10B36 | Fe54Y16B30,
+extended,B-Fe-Y,W10,Fe52Y14B34,1,Fe54Y10B36 | Fe54Y16B30,
+extended,B-Fe-Y,C0peaks,Fe62Y16B22,1,Fe58Y16B26,
+extended,B-Fe-Y,negP,Fe52Y14B34,1,Fe54Y16B30,
+extended,B-Fe-Y,entropy,Fe54Y16B30,1,Fe52Y14B34,
+extended,Ca-Cu-Mg,H,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25,1.0
+extended,Ca-Cu-Mg,HE,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25,1.0
+extended,Ca-Cu-Mg,HE15,,2,Ca50Mg25Cu25 | Ca55Mg25Cu20,1.0
+extended,Ca-Cu-Mg,H15,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25,1.0
+extended,Ca-Cu-Mg,W,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25 | Ca55Mg25Cu20,0.6666666666666667
+extended,Ca-Cu-Mg,W10,,2,Ca45Mg25Cu30 | Ca50Mg25Cu25 | Ca55Mg25Cu20,0.6666666666666667
+extended,Ca-Cu-Mg,C0peaks,Ca30Mg25Cu45,1,Ca35Mg25Cu40,0.0
+extended,Ca-Cu-Mg,negP,Ca35Mg25Cu40,1,Ca30Mg25Cu45,0.0
+extended,Ca-Cu-Mg,entropy,,2,Ca35Mg25Cu40 | Ca40Mg25Cu35,0.0
+extended,Cu-Ti-Zr,H,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+extended,Cu-Ti-Zr,HE,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+extended,Cu-Ti-Zr,HE15,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+extended,Cu-Ti-Zr,H15,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+extended,Cu-Ti-Zr,W,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+extended,Cu-Ti-Zr,W10,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+extended,Cu-Ti-Zr,C0peaks,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+extended,Cu-Ti-Zr,negP,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+extended,Cu-Ti-Zr,entropy,Ti35Zr15Cu50,1,Ti37.5Zr12.5Cu50,0.0
+extended,La-Mg-Ni,H,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+extended,La-Mg-Ni,HE,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+extended,La-Mg-Ni,HE15,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+extended,La-Mg-Ni,H15,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+extended,La-Mg-Ni,W,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+extended,La-Mg-Ni,W10,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+extended,La-Mg-Ni,C0peaks,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+extended,La-Mg-Ni,negP,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+extended,La-Mg-Ni,entropy,Mg50Ni30La20,1,Mg60Ni23.6La16.4,1.0
+extended,Nb-Ni-Zr,H,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+extended,Nb-Ni-Zr,HE,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+extended,Nb-Ni-Zr,HE15,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+extended,Nb-Ni-Zr,H15,,2,Ni61Nb33Zr6 | Ni62Nb32Zr6,
+extended,Nb-Ni-Zr,W,,2,Ni62Nb32Zr6 | Ni63Nb32Zr5,
+extended,Nb-Ni-Zr,W10,,2,Ni62Nb32Zr6 | Ni63Nb32Zr5,
+extended,Nb-Ni-Zr,C0peaks,,2,Ni63Nb32Zr5 | Ni63Nb33Zr4,
+extended,Nb-Ni-Zr,negP,Ni61Nb33Zr6,1,Ni62Nb32Zr6,
+extended,Nb-Ni-Zr,entropy,Ni61Nb33Zr6,1,Ni62Nb32Zr6,

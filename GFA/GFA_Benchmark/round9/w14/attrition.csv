@@ -1,0 +1,16 @@
+﻿system,total,numeric,limits,pairs,status,source,exclusions
+Ag-Mg-Yb,7,7,0,12,pass,10.1038/s41598-017-03643-7,
+Ag-P-Pt,6,4,2,3,n<5,us10161018b2,
+Al-C-La,24,5,19,6,pass,10.1016/j.intermet.2014.03.020,
+Al-Co-Ho,18,17,1,108,pass,10.1016/j.jmmm.2012.07.018,
+B-Co-Er,14,5,9,0,D06 pairs<3,10.1007/s40195-024-01722-z,D06 621 B-C-Co-Cr-Er-Mo
+B-Co-Mo,18,15,3,27,D06,10.1016/j.jnoncrysol.2019.119657,D06 171 Al-B-Co-Fe-Mo-Y-Zr | D06 457 B-Co-Cr-Fe-Mo-Y-Zr | D06 458 B-Co-Fe-Mo-Y-Zr | D06 476 B-Co-Fe-Mo-Nb-Si | D06 560 B-Co-Dy-Fe-Mo | D06 561 B-Co-Dy-Fe-Mo | D06 562 B-Co-Dy-Fe-Mo | D06 563 B-Co-Dy-Fe-Mo | D06 576 B-Co-Fe-Mo-Si-Ti-Zr | D06 590 B-C-Co-Fe-Mo-P-Si | D06 591 B-C-Co-Fe-Mo-P-Si | D06 592 B-C-Co-Fe-Mo-P-Si | D06 620 B-C-Co-Cr-Fe-Mo-Y | D06 621 B-C-Co-Cr-Er-Mo | D06 622 B-C-Co-Cr-Fe-Mo-Y | D06 623 B-C-Co-Cr-Mo | D06 624 B-C-Co-Cr-Fe-Mo-Y | D06 625 B-C-Co-Cr-Fe-Mo-Y
+B-Co-Nb,5,5,0,6,D06,10.1016/j.jnoncrysol.2012.08.007,D06 470 B-Co-Cr-Fe-Nb-Si | D06 471 B-Co-Cr-Fe-Nb-Si | D06 472 B-Co-Cr-Fe-Nb-Si | D06 473 B-Co-Fe-Gd-Nb-Si | D06 474 B-Co-Fe-Nb-Si-Y | D06 475 B-Co-Cr-Fe-Nb-Si | D06 476 B-Co-Fe-Mo-Nb-Si | D06 477 B-Co-Fe-Nb-Si-Y | D06 478 B-Co-Fe-Nb-Si-Zr | D06 479 B-Co-Cr-Fe-Nb-Si | D06 481 B-Co-Fe-Nb-Si | D06 482 B-Co-Fe-Nb-Si | D06 483 B-Co-Fe-Nb-Si | D06 484 B-Co-Fe-Nb-Si | D06 485 B-Co-Fe-Nb-Si | D06 486 B-Co-Fe-Nb-Si | D06 487 B-Co-Fe-Nb-Si | D06 488 B-Co-Fe-Nb-Si | D06 489 B-Co-Fe-Nb-Si
+B-Co-W,25,17,8,82,pass,10.1016/j.jnoncrysol.2020.120194,
+Ca-Mg-Pd,9,9,0,29,pass,10.1038/s41598-017-03643-7,
+Ce-Cu-Ga,8,8,0,23,pass,10.1016/j.intermet.2012.09.015,
+Cu-Mg-Yb,28,28,0,310,pass,10.1016/j.actamat.2017.02.013,
+Cu-P-Pt,6,6,0,14,D06,us10036087b2,D06 772 Cu-Ni-P-Pt | D06 803 Cu-Ni-P-Pt
+La-Mg-Ni,7,6,1,12,D06,10.1016/j.intermet.2009.04.012,D06 445 B-La-Mg-Ni
+Mg-Pd-Yb,14,13,1,32,pass,10.1038/s41598-017-03643-7,
+Mg-Yb-Zn,16,16,0,39,pass,cn101736209b,

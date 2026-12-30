@@ -1,0 +1,22 @@
+{
+ "utc": "2026-12-28T21:04:37.334749+00:00",
+ "scope": "Retrospective Ca-Mg-Pd, fixed centres H and f=0.15. Nine Laws17 observations. Assess effects of all separate Cartesian alternatives for CaPdMg2, CaPd2, CaPd5, Ca9Pd and Mg-Pd data from w04, and every single omission. Alternative temperatures are stress tests only, not coexisting phases. Check exact coordinate projections for any extension preserving either all original points, pure vertices plus the CaPd and CaPd2 binary pair, or pure vertices plus CaPd only. Include hypothetical witnesses strictly outside physical registry. Identify whether a single centre controls recommendations for all extensions and whether the new evidence affects that centre. Investigate full shift in scores, not only the ranking. No fit or selection by measured values. Existing R8 observations inspected and known before study.",
+ "sha256": {
+  "round7/structural/models.json": "976d194ca9e4cb3ff959f859f04299c0af368ea8c5e496e3da9168147c12d92a",
+  "round9/w07/phase/scenarios.csv": "87d1635c53e978c4aaacabb7b9f6faf48ae0e6a65fe8151ffd55a6321461296c",
+  "round9/w04/phase/scenarios.csv": "966c65ac7949b0609bd1ce9c3d563f907908ca4830588a297a550db10170c55f",
+  "round9/w07/plane.py": "3e661c48ae660b76af8e0538eabdaf5a5a85d6e0fb05aef81cc862d6e750b75f",
+  "round9/w04/geometry.py": "016c1700ddd135874ab6c5cf02933f691248ceaabe3f5fd9294639fc5712410a",
+  "round9/w03/yb.py": "752a9e1a3960fbf2ff0fd492adc6788489fe066369b2ba05377e906113c3fde8",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "gfa_bench/metrics.py": "52720750ca2414bd7f61e7c1754220c6cd530e22a9b068f8d7acfc1710f3571a",
+  "round9/w07/phase/z13hal.pdf": "3f92e39747894e2d9db8a087cec52b6162bc1ac6c19490d34b415d784252910b",
+  "round9/w07/phase/z13hal_p4.png": "b6b690361571c3e9278a70a495547ada041e042c141009f902187b4f05947007",
+  "round9/w07/phase/ca92_zoom.png": "73566db126cd740ca05b26b509706e6f30731862346ff6b9fc8874f7dd7bc227",
+  "round9/w07/phase/ic6b01124_si_001.pdf": "05087273da5b9f04faa691cc07a458a94d8c05b37a1118cd1a1bc3c7df12812a",
+  "round9/w07/phase/ic6b01124_si_002.cif": "b3734d16a9d765aa74a3c5d23f4ea8fff20b89dee2bf90bf39f3e51f9e9831ac",
+  "round9/w07/phase/s3Recent.pdf": "4314b38c81335d8d34a1c4bde22f1c99bafb9c0f3e1216b27bbfc69f9f440342",
+  "round8/observations.csv": "301703effbae93ee1248f277876aef9df74481ccdbbb8bdb4cc9aca1f69bdcf1",
+  "round8/predictions.csv": "da76e20413fe21499a73e6704fdd8a48bacb209a0b77a7e54f8ec8f79c442d67"
+ }
+}

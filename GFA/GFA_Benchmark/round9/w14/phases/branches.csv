@@ -1,0 +1,11 @@
+﻿system,branch_r8,core_points,vertices,binary,ternary,R8_C,inventory
+Ag-Mg-Yb,structural,16,3,11,2,0.6666666667,../../w13/phase_sites.csv
+Al-C-La,structural,14,3,10,1,0.5,../../w13/phase_sites.csv
+Al-Co-Ho,structural,26,3,18,5,0.587962963,../../w13/phase_sites.csv
+B-Co-W,h15,15,3,8,4,0.4634146341,../../w13/phase_sites.csv
+Ca-Mg-Pd,structural,24,3,18,3,0.5517241379,../../w13/phase_sites.csv
+Ce-Cu-Ga,structural,25,3,13,9,0.5,../../w13/phase_sites.csv
+Cu-Mg-Yb,structural,18,3,8,7,0.3483870968,../../w13/phase_sites.csv
+Cu-Mg-Yb,partial,17,3,8,6,0.3451612903,../../w13/phase_sites.csv
+Mg-Pd-Yb,structural,25,3,20,2,0.28125,../../w13/phase_sites.csv
+Mg-Yb-Zn,partial,16,3,12,1,0.8461538462,../../w13/phase_sites.csv

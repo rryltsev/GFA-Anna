@@ -1,0 +1,17 @@
+﻿system,formula,x1,x2,x3,source
+Ag-Nb-Ni,Ni62.5Nb37.1875Ag0.3125,0.003125,0.371875,0.625,Резерв_03.csv
+Ag-Nb-Ni,Ni62.5Nb36.5625Ag0.9375,0.009375,0.365625,0.625,Резерв_03.csv
+Ag-Nb-Ni,Ni62.5Nb35.625Ag1.875,0.01875,0.35625,0.625,Резерв_03.csv
+Ag-Nb-Ni,Ni62.5Nb34.375Ag3.125,0.03125,0.34375,0.625,Резерв_03.csv
+Ni-P-Ta,Ni59.2Ta38.8P2,0.5920000000000001,0.02,0.38799999999999996,Резерв_06.csv
+Ni-P-Ta,Ni57Ta38P5,0.57,0.05,0.38,Резерв_06.csv
+Ir-Ni-Ta,Ir10Ni55Ta35,0.1,0.55,0.35,Резерв_07.csv
+Ir-Ni-Ta,Ir10Ni50Ta40,0.1,0.5,0.4,Резерв_07.csv
+Ir-Ni-Ta,Ir35Ni25Ta40,0.35,0.25,0.4,ir_unconfirmed.tsv|supplemented.tsv
+Ir-Ni-Ta,Ir33Ni28Ta39,0.33,0.28,0.39,ir_unconfirmed.tsv|supplemented.tsv
+Ir-Ni-Ta,Ir30Ni30Ta40,0.3,0.3,0.4,ir_unconfirmed.tsv|supplemented.tsv
+Ir-Ni-Ta,Ir25Ni35Ta40,0.25,0.35,0.4,ir_unconfirmed.tsv|supplemented.tsv
+Ir-Ni-Ta,Ir25Ni40Ta35,0.25,0.4,0.35,ir_unconfirmed.tsv
+Ir-Ni-Ta,Ir20Ni40Ta40,0.2,0.4,0.4,ir_unconfirmed.tsv|supplemented.tsv
+Ir-Ni-Ta,Ir35Ni30Ta35,0.35,0.3,0.35,supplemented.tsv
+Ir-Ni-Ta,Ir40Ni20Ta40,0.4,0.2,0.4,supplemented.tsv

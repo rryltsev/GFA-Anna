@@ -1,0 +1,114 @@
+{
+  "start": "2026-12-29T08:35:58.139911+05:00",
+  "finish": "2026-12-29T08:38:01.075987+05:00",
+  "stages": [
+    {
+      "module": "round9.w15.check_stage --live",
+      "returncode": 0,
+      "last": "w15 OK. SHA-256 files 1132 Strict 9 systems, 120 points. Full H15 1. Reserve 86. Queue 86, priority 7.",
+      "seconds": 16.2
+    },
+    {
+      "module": "round9.w14.check_stage",
+      "returncode": 0,
+      "last": "w14 verified 636 SHA-256. Strict 9, 120 points, 641 pairs, 7 sources. H15 1. Night reserve 82.",
+      "seconds": 13.27
+    },
+    {
+      "module": "round9.w13.check_stage",
+      "returncode": 0,
+      "last": "w13 OK, SHA-256 files 831",
+      "seconds": 10.56
+    },
+    {
+      "module": "round9.w12.check_stage",
+      "returncode": 0,
+      "last": "w12 OK, SHA-256 files 826",
+      "seconds": 6.87
+    },
+    {
+      "module": "round9.w11.check_stage",
+      "returncode": 0,
+      "last": "w11 OK, SHA-256 files 887",
+      "seconds": 7.96
+    },
+    {
+      "module": "round9.w10.check_stage",
+      "returncode": 0,
+      "last": "w10 OK, SHA-256 files 1018",
+      "seconds": 15.54
+    },
+    {
+      "module": "round9.review10.compare",
+      "returncode": 0,
+      "last": "Wu differences (um) [0.37 0.38]",
+      "seconds": 1.74
+    },
+    {
+      "module": "round9.w09.check_stage",
+      "returncode": 0,
+      "last": "w09 OK, SHA-256 files 1073",
+      "seconds": 3.89
+    },
+    {
+      "module": "round9.w08.check_stage",
+      "returncode": 0,
+      "last": "w08 OK, SHA-256 files 1788",
+      "seconds": 15.52
+    },
+    {
+      "module": "round9.w07.check_stage",
+      "returncode": 0,
+      "last": "w07 OK, SHA-256 files 849",
+      "seconds": 9.08
+    },
+    {
+      "module": "round9.w06.check_stage",
+      "returncode": 0,
+      "last": "w06 OK, SHA-256 files 1110",
+      "seconds": 3.98
+    },
+    {
+      "module": "round9.w05.check_stage",
+      "returncode": 0,
+      "last": "w05 OK, SHA-256 files 651",
+      "seconds": 6.97
+    },
+    {
+      "module": "round9.w04.check_stage",
+      "returncode": 0,
+      "last": "w04 OK, SHA-256 files 869",
+      "seconds": 2.08
+    },
+    {
+      "module": "round9.w03.check_stage",
+      "returncode": 0,
+      "last": "OK w03, files 494",
+      "seconds": 1.98
+    },
+    {
+      "module": "round9.w02.check_stage",
+      "returncode": 0,
+      "last": "OK w02, hashes 225 reserve +1, strict +0, phase +0, 4 Ce variants, 140 proxy checks, 537 omissions. DOI 65 verified.",
+      "seconds": 1.9
+    },
+    {
+      "module": "round9.replay",
+      "returncode": 0,
+      "last": "Unchanged pilot with signed snapshot OK. Current DOI queue verified, active 86 retrieved 3 accounted for 89",
+      "seconds": 2.21
+    },
+    {
+      "module": "round9.firstcheck",
+      "returncode": 0,
+      "last": "OK, first snapshot: 492 files",
+      "seconds": 0.17
+    },
+    {
+      "module": "round8.verify",
+      "returncode": 0,
+      "last": "Manifest OK 604",
+      "seconds": 3.0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+﻿path,url,sha256,size,note
+round6/light/mgca1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr1.jpg,4f6a38263d08695bef26c1dddb09427a2baa8925371f0d7cd2db698702f4651c,29867,Composition map with crosses of various sizes. No visible calibration or shape legend.
+round6/light/mgca2.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr2.jpg,2e7ca55a8e047229cd10d0ca07d09bb91feb9138b4c6e2d9b1954ead0d0226f5,46015,"DSC, no rod or critical diameter labels."
+round6/light/mgca3.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr3.jpg,c0c8e0a449ad9acb5cc6f81b3e056994e44366ed84cf46ec84b6073675c8b8f2,35393,"3a Ø1 mm Mg85.35Ni9.09Ca5.56. 3b–d wedge profiles for this alloy, Mg86Ni10Ca4, Mg85Ni5Ca10."
+round6/light/mgca4.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S135964621400222X-gr4.jpg,d242e1d2a4ae1dd091528b99688a7a381bc1176b4d8b533599f4a5989817d437,55460,"4b mechanical test on injection cast Ø1.2 mm rods, Mg85.35Ni9.09Ca5.56."
+round5/light/KR100638341B1.pdf,https://patents.google.com/patent/KR100638341B1/ko,d51c548d62e5b1622fb98f20b3e18c84a28d0db7dbdb3d446d0466c8571eee25,299257,"A cone and injection molds, only censored sizes"
+round5/light/CaMgNi_excluded.tsv,,18066bdb34c9502f0c2e4f056b60e8941d91bbce8ba6a1047a26949dc25a71fc,777,"Ten prior censored observations, no new assignments"
+round6/light/UNSW-MgCa-bundles.json,https://hdl.handle.net/1959.4/unsworks_35776,b4ed83648593cf13676fae5f3e3fff955fdb7acdb16dc92f78507bc74121c142,298,Zero attached bundles
+expansion/rare/Electron_band_theory_inspired_design_of_magnesium_precious_metal_bulk_metallic_glasses_with_high_thermal_stability_and_extended_ductility.pdf,https://doi.org/10.1038/s41598-017-03643-7,9172fdffe24212f5bbd1841b6acd74aad4419014a540d2a8d5ddcac85e323416,6270913,"p.9 cites Ø1.2 mm in discussion of compression, no Dmax statement"

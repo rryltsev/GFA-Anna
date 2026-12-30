@@ -1,0 +1,30 @@
+﻿asset,pdf_locator,decision,detail,url
+US8361250B2.pdf,"8, col.7 Table 2",reserve,"8 upper limits, one disputed nominal, method col.6 and definition col.8",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8361250
+US20100230012A1.pdf,"8, Table 2",same_data,Example 9 Co,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20100230012
+US9119447B2.pdf,"8, Table 2",same_data,"Example 9 Cu, as in example 7",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9119447
+EP2396435B1.pdf,"6, Table 2",same_data,"Example 9 Co, row 8 typographic i in Pt index",https://patentimages.storage.googleapis.com/78/ac/f3/e7c0f986b1814f/EP2396435B1.pdf
+CN102317482B.pdf,"9, Table 2",same_data,Example 9 Co,https://patentimages.storage.googleapis.com/54/d9/a0/efde574af94691/CN102317482B.pdf
+KR20110115605A.pdf,"13, Table 2",same_data,Example 9 Co,https://patentimages.storage.googleapis.com/72/96/f7/b16ab1da150124/KR20110115605A.pdf
+JP6089400B2.pdf,"11, Table 2",same_data,Example 9 Co,https://patentimages.storage.googleapis.com/85/b5/b0/a09b66f9ea028f/JP6089400B2.pdf
+EP1548143B1.pdf,"4-6, Table 1 Example 16",reserve,Cu55Hf40Ga5 >=1,https://patentimages.storage.googleapis.com/52/bf/bb/82d0b45e08f0c9/EP1548143B1.pdf
+CalCoNiCu.pdf,"2, Fig. 2d Table I",mask,Pt60Cu20P20 <4 mm,https://authors.library.caltech.edu/records/1p6ra-w1y68/files/SCHRapl04.pdf
+CalPNAS20.pdf,"3, Table 1",mask,"Pt80-xCuxP20, 6 nominal formulas, 2 intervals",https://authors.library.caltech.edu/records/env5e-1xj92/files/2779.full.pdf
+CalPNAS20_SI.pdf,"3, Fig. S2",mask,"Pt80-xCuxP20, 8 graph points including those in Table 1",https://authors.library.caltech.edu/records/env5e-1xj92/files/pnas.1916371117.sapp.pdf
+CalPNAS14.pdf,main text,multicomponent,Ni-Cr-Nb-P-B,https://authors.library.caltech.edu/records/4r2k2-70t09/files/PNAS-2014-Na-9031-6.pdf
+CalPNAS14_SI.pdf,"1, sample preparation",multicomponent,Ni-Cr-Nb-P-B,https://authors.library.caltech.edu/records/4r2k2-70t09/files/PNAS-2014-Na-1407780111_si.pdf
+CalWeiner.pdf,"3,6",foil,Pd80-xCoxSi20 piston and anvil,https://thesis.caltech.edu/8585/01/Weiner%201968.pdf
+CalHasegawa.pdf,11,foil,MxPd80-xSi20 piston and anvil,https://thesis.caltech.edu/8567/01/Hasegawa_r_1969.pdf
+CalMarzwell.pdf,13-14,foil,"2 mm rods were intermediates, glass made as foil",https://thesis.caltech.edu/8587/01/marzwell-ni-1973.pdf
+CalXLiu.pdf,"59, Table 3.4",multicomponent,Fe-Co-Si-B-P,https://thesis.caltech.edu/8033/13/Xiao%20Liu_11_20_2013.pdf
+CalFloyd.pdf,"69, Tables 2.1-3",multicomponent,Fe-Co-Si-B-P,https://thesis.caltech.edu/10546/13/development-ferromagnetic-metallic.pdf
+CalHoff.pdf,"45, Fig. 2.1 and 86, Fig. 4.1",multicomponent_or_mask,Ni-Cr-Nb-P-B Dmax and Pt-Cu-P nucleation,https://thesis.caltech.edu/11046/08/Andrew%20Hoff%20Thesis.pdf
+CalKalten.pdf,27,multicomponent,Pd43Ni10Cu27P20 parts,https://thesis.caltech.edu/9718/07/kaltenboeck_georg_2016.pdf
+SFS2007.pdf,"4,7",thickness,18K Au and 850Pt alloys,https://www.santafesymposium.org/s/2007-Liquidmetal-Hard-18k-and-850pt-Alloys.pdf
+SFS2013.pdf,"5,8",thickness,"2 mm plate, ternary plot for hardness",https://www.santafesymposium.org/s/SFS-2013-Gold-Based-Bulk-Metallic-Glasses.pdf
+dmUS10006112.pdf,"11, Table 1",multicomponent,Al contamination on five-element base,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10006112
+dmUS20150050181.pdf,"10-11, Tables",same_data,Al contamination,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20150050181
+dmUS20130048152.pdf,"67-69, 74-75",multicomponent,Ni-Cr-Nb-P-B plus variable additions,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20130048152
+dmUS9863024.pdf,"18, Table 1",multicomponent,Ni-Cr-Nb-P-B and Si,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9863024
+dmUS20150159240.pdf,"13, Table 1",multicomponent,Ni-Cr-Nb-P-B recycling,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20150159240
+d2US20160076137.pdf,"21-23, Tables 2-3",mask,"Al-Cu-Zr and Co-Cu-Zr, plates and rods",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20160076137
+d3US20170088933.pdf,"47-48, Tables 5-7",other,"XPS depth, ion release",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20170088933

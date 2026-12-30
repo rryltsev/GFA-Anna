@@ -1,0 +1,37 @@
+﻿registry,system,subset,n_core,formulas,extra,sources,urls
+reviewed,B-Co-Ta,B-Co,3,Co3B|Co2B|CoB,Co23B6,"Liu et al. 2021, Figs. 12, 14, 16|С. В. Уткин 2021, табл. 1.6, 1.7, 1.10",https://doi.org/10.1016/j.calphad.2021.102354|https://www.materials.kiev.ua/abstract/80/Diser_Utkina.pdf
+reviewed,B-Co-Ta,B-Ta,6,TaB2|Ta3B4|Ta5B6|TaB|Ta3B2|Ta2B,,"Wind et al. 2014, Table 1 p. 45",https://doi.org/10.1007/s11669-013-0275-5
+reviewed,B-Co-Ta,Co-Ta,4,Ta2Co7|TaCo2|Ta6Co7|Ta2Co,TaCo3,"Wind et al. 2014, Table 1 p. 45",https://doi.org/10.1007/s11669-013-0275-5
+reviewed,B-Co-Ta,B-Co-Ta,6,TaCoB2|Ta3Co4B7|TaCoB|TaCo2B|TaCo2B3|TaCo22B6,Ta2Co21B6,"Wind et al. 2014, Table 2, §3.1.2, Fig. 1|Wind et al. 2014, §3.1.2, τ5, citing Steurer et al. 1979",https://doi.org/10.1007/s11669-013-0275-5
+reviewed,Al-Co-Er,Al-Co,5,Co2Al9|Co4Al13|CoAl3|Co2Al5|CoAl,,"Š. Michna et al. 2022, p. 2",https://doi.org/10.3390/ma15020658
+reviewed,Al-Co-Er,Al-Er,5,Al3Er|Al2Er|AlEr|Al2Er3|AlEr2,,"Zheng et al. 2021, Table 1, Figs. 8, 13",https://doi.org/10.2298/JMMB210317032Z
+reviewed,Al-Co-Er,Co-Er,4,Co2Er|Co3Er|Co7Er2|Co17Er2,,"Zheng et al. 2021, Figs. 8 and 13",https://doi.org/10.2298/JMMB210317032Z
+reviewed,Al-Co-Er,Al-Co-Er,10,Al19Co6Er2|Al9Co3Er2|Al12Co4Er3|AlCo2Er|AlCo2Er2|AlCo2Er6|Al3Co3Er14|Al3CoEr2|Al5Co4Er11|Al2Co4Er3,Al4Co2Er3,"Zheng et al. 2021, Figs. 8 and 13, pp. 365, 369|Zheng et al. 2021, Fig. 13 p. 369|Zheng et al. 2021, Figs. 8 and 13, conclusions p. 369",https://doi.org/10.2298/JMMB210317032Z
+structural,Be-Cu-Zr,Be-Cu,2,BeCu|Be2Cu,,"ORCHID phase registry 2026, Be-Cu / 10.1007/s10853-017-1777-z",https://data.orchid-project.org/phases/pages/BE-CU.html
+structural,Be-Cu-Zr,Be-Zr,4,Be12Zr|Be17Zr2|Be5Zr|Be2Zr,Be13Zr,"Assessed Be–Zr phase diagram, LMU, bezr-g1a.pdf, also BeZr-85Sau.tdb|ORCHID / BeZr-06Tok.tdb, 10.1016/j.calphad.2005.09.007",https://ac2praktikum.cup.uni-muenchen.de/PDFs/Phasendiagramme/bezr-g1a.pdf|https://data.orchid-project.org/phases/pages/BE-ZR.html
+structural,Be-Cu-Zr,Cu-Zr,6,Zr14Cu51|Zr3Cu8|Zr7Cu10|ZrCu|Zr2Cu|ZrCu5,Zr2Cu9,"C.P. Wang et al. 2012, introduction|K. Zeng & M. Hämäläinen, COST 507, Vol. 2, Cu–Zr",https://doi.org/10.1016/j.intermet.2012.04.014|https://www.opencalphad.com/databases/CGNA18499ENC_001.pdf#page=208
+structural,Be-Cu-Zr,Be-Cu-Zr,1,Be15Cu8Zr6,,"Villars, Cenzual & Gladyshevskii 2015, ISBN 978-3-11-031113-6, Be-Cu-Zr #2735",https://books.google.com/books?id=DSp1BgAAQBAJ
+structural,Ag-P-Pt,Ag-P,2,Ag3P11|AgP2,,"ORCHID phase registry 2026, Ag-P / 10.1007/BF02881270",https://data.orchid-project.org/phases/pages/AG-P.html
+structural,Ag-P-Pt,Ag-Pt,1,AgPt,,"Hart et al. 2017, L1₁",https://doi.org/10.1016/j.actamat.2016.10.053
+structural,Ag-P-Pt,P-Pt,2,Pt5P2|PtP2,,"P–Pt, two reported phosphides. Schmitt et al. 2023, MSI 20.30461.1.1 and Canfield 2025, slide 86",https://www.msi-eureka.com/preview-html/20.30461.1.1/P-Pt_Binary-Phase-Diagram-Evaluation/
+structural,Ag-P-Pt,Ag-P-Pt,2,AgPt5P|Ag0.25Pt0.5P0.25,,"Villars, Cenzual & Gladyshevskii 2015, ISBN 978-3-11-031113-6, Ag-P-Pt #5603|Villars, Cenzual & Gladyshevskii 2015, ISBN 978-3-11-031113-6, Ag-P-Pt #6345",https://books.google.com/books?id=DSp1BgAAQBAJ
+structural,Ca-Mg-Pd,Ca-Mg,1,Mg2Ca,,"J. Wang et al. 2021, Figs. 2, 9, 13, 16",https://doi.org/10.1016/j.calphad.2021.102325
+structural,Ca-Mg-Pd,Ca-Pd,7,Ca9Pd|Ca3Pd|Ca5Pd2|Ca3Pd2|CaPd|CaPd2|CaPd5,,"Ca–Pd, Journal of Phase Equilibria 13(1), 1992, reproduced by LMU",https://ac2praktikum.cup.uni-muenchen.de/PDFs/Phasendiagramme/capd-g1a.pdf
+structural,Ca-Mg-Pd,Mg-Pd,10,Mg2Pd|Mg3Pd|Mg4Pd|Mg5Pd2|Mg6Pd|Mg79Pd21|Mg9Pd11|MgPd|MgPd2|MgPd3,,"ORCHID phase registry 2026, Mg-Pd / SGTE MgPd-24Gie.tdb",https://data.orchid-project.org/phases/pages/MG-PD.html
+structural,Ca-Mg-Pd,Ca-Mg-Pd,3,CaMgPd|Ca0.94Mg2.06Pd|Ca4MgPd,,"Villars, Cenzual & Gladyshevskii 2015, ISBN 978-3-11-031113-6, Ca-Mg-Pd #40421|Villars, Cenzual & Gladyshevskii 2015, ISBN 978-3-11-031113-6, Ca-Mg-Pd #59755|Villars, Cenzual & Gladyshevskii 2015, ISBN 978-3-11-031113-6, Ca-Mg-Pd #59572",https://books.google.com/books?id=DSp1BgAAQBAJ
+structural,Mg-Pd-Yb,Mg-Pd,10,Mg2Pd|Mg3Pd|Mg4Pd|Mg5Pd2|Mg6Pd|Mg79Pd21|Mg9Pd11|MgPd|MgPd2|MgPd3,,"ORCHID phase registry 2026, Mg-Pd / SGTE MgPd-24Gie.tdb",https://data.orchid-project.org/phases/pages/MG-PD.html
+structural,Mg-Pd-Yb,Mg-Yb,1,Mg2Yb,,"ORCHID phase registry 2026, Mg-Yb / 10.1016/j.jallcom.2005.11.060",https://data.orchid-project.org/phases/pages/MG-YB.html
+structural,Mg-Pd-Yb,Pd-Yb,9,Pd21Yb10|Pd2Yb|Pd2Yb5|Pd3Yb|Pd4Yb3|Pd5Yb3|Pd7Yb|PdYb|PdYb3,,"ORCHID phase registry 2026, Pd-Yb / 10.1016/j.matpr.2019.08.196",https://data.orchid-project.org/phases/pages/PD-YB.html
+structural,Mg-Pd-Yb,Mg-Pd-Yb,2,YbPdMg|Yb4PdMg,,"Intermetallic rare earth (RE) magnesium compounds REPdMg and RE2Pd2Mg, single-crystal XRD|Segregation of Calcium and Magnesium into Different Substructures, single-crystal XRD",https://doi.org/10.1016/S0966-9795(02)00189-9|https://doi.org/10.1515/znb-2012-0111
+partial,Ag-Mg-Y,Ag-Mg,4,AgMg3|AgMg4|AgMg|Ag3Mg,,"CompuTherm, Mg-Ag binary, invariant reactions",https://computherm.com/mg-ag
+partial,Ag-Mg-Y,Ag-Y,3,Ag2Y|Ag51Y14|AgY,,"ORCHID phase registry 2026, Ag-Y / 10.1016/j.jallcom.2008.09.053",https://data.orchid-project.org/phases/pages/AG-Y.html
+partial,Ag-Mg-Y,Mg-Y,3,Mg2Y|Mg24Y5|MgY,,"ORCHID phase registry 2026, Mg-Y / 10.1016/j.calphad.2006.10.004",https://data.orchid-project.org/phases/pages/MG-Y.html
+partial,Ag-Mg-Y,Ag-Mg-Y,7,MgAgY|MgAg2Y|Mg3Ag10Y4|Ag9.89Mg84.07Y6.04|Ag17.54Mg65.84Y16.62|Ag30.4Mg51.08Y18.52|Ag17.9Mg59.04Y23.06,,"Xiang et al. 2023, Fig. 3, 400 °C|Xiang et al. 2023, Fig. 3, 400 °C, τ1|Xiang et al. 2023, Fig. 3, 400 °C, τ2|Xiang et al. 2023, Fig. 3, 400 °C, τ3|Xiang et al. 2023, Fig. 3, 400 °C, τ4",https://doi.org/10.1016/j.jallcom.2023.169312
+partial,Cu-Mg-Yb,Cu-Mg,2,Mg2Cu|MgCu2,,"J. Wang et al. 2021, Figs. 2, 9, 13, 16",https://doi.org/10.1016/j.calphad.2021.102325
+partial,Cu-Mg-Yb,Cu-Yb,5,Cu2Yb|Cu5Yb|Cu7Yb2|Cu9Yb2|CuYb,,"ORCHID phase registry 2026, Cu-Yb / 10.1016/j.calphad.2006.11.003",https://data.orchid-project.org/phases/pages/CU-YB.html
+partial,Cu-Mg-Yb,Mg-Yb,1,Mg2Yb,,"ORCHID phase registry 2026, Mg-Yb / 10.1016/j.jallcom.2005.11.060",https://data.orchid-project.org/phases/pages/MG-YB.html
+partial,Cu-Mg-Yb,Cu-Mg-Yb,6,YbCu9Mg2|Yb0.55Mg0.45Cu2|Yb2Cu2Mg|Yb4CuMg|Yb23Cu7Mg4|Yb2Cu0.2Mg0.8,Yb0.37Mg0.63Cu2|Yb4Cu0.75Mg1.25,"De Negri et al. 2008, abstract, Fig. 1, τ1|De Negri et al. 2008, abstract, Fig. 1, τ2–6|De Negri et al. 2008, abstract, Fig. 1, τ2 and τ4",https://doi.org/10.1016/j.intermet.2008.08.004
+partial,Mg-Yb-Zn,Mg-Yb,1,Mg2Yb,,"ORCHID phase registry 2026, Mg-Yb / 10.1016/j.jallcom.2005.11.060",https://data.orchid-project.org/phases/pages/MG-YB.html
+partial,Mg-Yb-Zn,Mg-Zn,5,MgZn2|Mg12Zn13|Mg2Zn11|Mg2Zn3|Mg51Zn20,,"ORCHID phase registry 2026, Mg-Zn / 10.1016/j.calphad.2013.07.007",https://data.orchid-project.org/phases/pages/MG-ZN.html
+partial,Mg-Yb-Zn,Yb-Zn,6,YbZn|YbZn2|Yb3Zn11|Yb13Zn58|Yb2Zn17|YbZn11,,"Yb–Zn phase diagram, LMU, ybzn-g1a.pdf",https://ac2praktikum.cup.uni-muenchen.de/PDFs/Phasendiagramme/ybzn-g1a.pdf
+partial,Mg-Yb-Zn,Mg-Yb-Zn,1,Mg29Zn61Yb10,Mg38Zn54Yb8,"J. Alloys Compd. 945, 168930, §3 and Figs. 1–4",https://doi.org/10.1016/j.jallcom.2023.168930

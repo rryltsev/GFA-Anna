@@ -1,0 +1,53 @@
+{
+  "snapshot": "R9",
+  "device": "cuda",
+  "torch": "2.6.0+cu126",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "threads": 1,
+  "script_sha256": "dcbdf1208a1742c9ea84f964f1ce11f5623dda2d0c1f93fe7ca8c665c9284497",
+  "tests": {
+    "M08_mat2vec.csv": {
+      "init_seed": 42,
+      "device": "cpu",
+      "output": [
+        [
+          -0.03768163546919823,
+          -0.029985632747411728
+        ],
+        [
+          0.03017868660390377,
+          0.002843635156750679
+        ],
+        [
+          0.0617481954395771,
+          -0.07624953240156174
+        ]
+      ],
+      "n_parameters": 11987206,
+      "max_gate_error": 1.862645149230957e-09
+    },
+    "onehot.csv": {
+      "init_seed": 42,
+      "device": "cpu",
+      "output": [
+        [
+          0.12299756705760956,
+          0.4725535213947296
+        ],
+        [
+          0.04080124571919441,
+          0.31466981768608093
+        ],
+        [
+          0.06707262992858887,
+          0.2716740667819977
+        ]
+      ],
+      "n_parameters": 11945222,
+      "max_gate_error": 0.0
+    }
+  },
+  "model_id": "M08_mat2vec",
+  "table": "M08_mat2vec.csv",
+  "independence": "unknown"
+}

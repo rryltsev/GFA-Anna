@@ -1,0 +1,10 @@
+panel	parameter	formula	rod_mm	Cu_Kalpha1	Dmm
+1	x=2	Ni62Ta36Sn2	2	peaks	<2
+1	x=4	Ni60Ta36Sn4	2	halo	>=2
+1	x=6	Ni58Ta36Sn6	2	halo	>=2
+1	x=8	Ni56Ta36Sn8	2	halo	>=2
+1	x=10	Ni54Ta36Sn10	2	peaks	<2
+2	y=32	Ni62Ta32Sn6	2	peaks	<2
+2	y=34	Ni60Ta34Sn6	2	halo	>=2
+2	y=36	Ni58Ta36Sn6	2	halo	>=2
+2	y=38	Ni56Ta38Sn6	2	peaks	<2

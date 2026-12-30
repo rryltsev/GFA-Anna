@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-28T20:44:38+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " Ag[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Mg[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Yb[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 3 AND 3 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1509576","7.5366","","4.4649","","8.872","","90","","90","","90","","298.544","","","","","","","","","","","","","3","P n m a","-P 2ac 2n","62","","Yb Ag Mg","","- Ag1.053 Mg0.947 Yb -","- Ag1.053 Mg0.947 Yb -","- Ag4.212 Mg3.788 Yb4 -","4","0.5","","Fickenscher, T.; Poettgen, R.","Synthesis and Crystal Structures of REAgMg (RE = La, Ce, Nd, Eu, Gd, Tb, Ho, Tm, and Yb)","Journal of Solid State Chemistry","2001","161","","67","72","10.1006/jssc.2001.9268","","","","","","","","","","","","","","","","","","","","","has coordinates","176435","2020-10-21","18:00:00",""

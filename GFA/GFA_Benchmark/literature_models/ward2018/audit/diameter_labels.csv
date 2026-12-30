@@ -1,0 +1,7 @@
+﻿mode,category,n,zeros,equals_02,above_02,below_02_nonzero
+kfold,BMG,570,1,6,563,0
+kfold,Ribbon,3767,0,3746,1,20
+kfold,None,1569,1568,0,0,1
+lobo,BMG,4108,1,22,4085,0
+lobo,Ribbon,10797,0,10768,1,28
+lobo,None,4441,4440,0,0,1

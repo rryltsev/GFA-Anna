@@ -1,0 +1,96 @@
+{
+  "status": "proposed_for_freeze",
+  "release": "2026-12-28",
+  "user_source": "unresolved_U00",
+  "development": [
+    "Zr-Ni-Al",
+    "Zr-Co-Al",
+    "Zr-Cu-Al",
+    "Hf-Cu-Ti",
+    "Hf-Cu-Ni",
+    "Hf-Cu-Al",
+    "Gd-Ni-Al",
+    "Y-Co-Al",
+    "Sc-Co-Al"
+  ],
+  "previously_inspected": [
+    "Y-Cu-Mg",
+    "La-Co-Al",
+    "La-Ni-Al",
+    "La-Cu-Al",
+    "Au-Cu-Si"
+  ],
+  "pilot_exclude": [
+    "Mg-Nd-Ni",
+    "Cu-Pd-Si"
+  ],
+  "literature_case": [
+    "Al-Ge-Ni"
+  ],
+  "predictions_without_scored_labels": [
+    "Co-Fe-Zr",
+    "Co-Ti-Zr",
+    "Co-V-Zr",
+    "Fe-Ti-Nb"
+  ],
+  "sources": "inputs/sources.tsv",
+  "primary": {
+    "target": "Dmax_rod_mm",
+    "n_elements": 3,
+    "min_compositions": 5,
+    "min_pairs": 3,
+    "statistic": "macro_system_mean_within_series_concordance",
+    "contrast": [
+      "W",
+      "negP"
+    ],
+    "additional_endpoint": "best_observed_at_2"
+  },
+  "criteria": {
+    "W_power": 0.3333333333333333,
+    "xi": 0.64,
+    "W10_f": 0.1,
+    "F_kelvin": [
+      1300,
+      1600
+    ],
+    "W_grid_n": 400,
+    "hit_tv_atpct": [
+      2,
+      5,
+      10
+    ],
+    "primary_hit_atpct": 5,
+    "score_eps": 1e-09,
+    "k": [
+      1,
+      2
+    ]
+  },
+  "seeds": [
+    20261228,
+    20261229,
+    20261230
+  ],
+  "bootstrap": {
+    "unit": "system",
+    "replicates": 10000
+  },
+  "tracks": [
+    "rod",
+    "plate",
+    "Rc_experimental",
+    "meltspin",
+    "sputter",
+    "laser",
+    "matbench_official"
+  ],
+  "system_split": "leave_system_out_or_5_grouped",
+  "exclude_training_supersets": true,
+  "nearby_exclusion_atpct": [
+    0.5,
+    1,
+    2
+  ],
+  "sum_tolerance_atpct": 0.05
+}

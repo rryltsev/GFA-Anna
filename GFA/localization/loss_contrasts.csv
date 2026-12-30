@@ -1,0 +1,1737 @@
+﻿run,system,rule,k,left,right,loss_difference,lower,upper,lower_open,upper_open
+base,Ni,center,1,Gallego2,H,"[-5, 0)",-5,0,False,True
+base,Ni+Co,center,1,Gallego2,H,"[-3.6875, -1.1875)",-3.6875,-1.1875,False,True
+base,Ni,center,1,Gallego2,P_HS,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+base,Ni+Co,center,1,Gallego2,P_HS,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,center,1,Gallego2,P_HSS,"[-5, 0)",-5,0,False,True
+base,Ni+Co,center,1,Gallego2,P_HSS,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,center,1,Gallego2,Rc,"[-5, 0)",-5,0,False,True
+base,Ni+Co,center,1,Gallego2,Rc,"[-3.6875, -1.1875)",-3.6875,-1.1875,False,True
+base,Ni,center,1,Gallego2,RF,3,3,3,False,False
+base,Ni+Co,center,1,Gallego2,RF,-0.25,-0.25,-0.25,False,False
+base,Ni,center,1,Gallego2,Theta1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+base,Ni+Co,center,1,Gallego2,Theta1,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,center,1,Gallego2,Gallego1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+base,Ni+Co,center,1,Gallego2,Gallego1,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,center,1,Gallego2,Toop1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+base,Ni+Co,center,1,Gallego2,Toop1,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,center,1,Gallego2,Theta2,"[-5, 0)",-5,0,False,True
+base,Ni+Co,center,1,Gallego2,Theta2,"[-2.75, -0.25)",-2.75,-0.25,False,True
+base,Ni,center,1,Gallego2,Medoid,10,10,10,False,False
+base,Ni+Co,center,1,Gallego2,Medoid,4.75,4.75,4.75,False,False
+base,Ni,center,1,Gallego2,Random,"[2.22222222, 3.61111111)",2.22222222222222,3.61111111111112,False,True
+base,Ni+Co,center,1,Gallego2,Random,"[-0.0763888889, 0.618055556)",-0.0763888888888888,0.618055555555558,False,True
+base,Ni,center,3,Gallego2,H,4,4,4,False,False
+base,Ni+Co,center,3,Gallego2,H,1.71428571,1.71428571428571,1.71428571428571,False,False
+base,Ni,center,3,Gallego2,P_HS,"[-6, -1)",-6,-1,False,True
+base,Ni+Co,center,3,Gallego2,P_HS,"[-4, -1.5)",-4,-1.5,False,True
+base,Ni,center,3,Gallego2,P_HSS,"[-2.66666667, 0.666666667)",-2.66666666666667,0.666666666666664,False,True
+base,Ni+Co,center,3,Gallego2,P_HSS,"[-2.33333333, -0.666666667)",-2.33333333333333,-0.666666666666668,False,True
+base,Ni,center,3,Gallego2,Rc,4,4,4,False,False
+base,Ni+Co,center,3,Gallego2,Rc,1.71428571,1.71428571428571,1.71428571428571,False,False
+base,Ni,center,3,Gallego2,RF,4.5,4.5,4.5,False,False
+base,Ni+Co,center,3,Gallego2,RF,2.25,2.25,2.25,False,False
+base,Ni,center,3,Gallego2,Theta1,"[-6, -1)",-6,-1,False,True
+base,Ni+Co,center,3,Gallego2,Theta1,"[-4, -1.5)",-4,-1.5,False,True
+base,Ni,center,3,Gallego2,Gallego1,"[-6, -1)",-6,-1,False,True
+base,Ni+Co,center,3,Gallego2,Gallego1,"[-4, -1.5)",-4,-1.5,False,True
+base,Ni,center,3,Gallego2,Toop1,"[-6, -1)",-6,-1,False,True
+base,Ni+Co,center,3,Gallego2,Toop1,"[-4, -1.5)",-4,-1.5,False,True
+base,Ni,center,3,Gallego2,Theta2,6,6,6,False,False
+base,Ni+Co,center,3,Gallego2,Theta2,3,3,3,False,False
+base,Ni,center,3,Gallego2,Medoid,9,9,9,False,False
+base,Ni+Co,center,3,Gallego2,Medoid,4.5,4.5,4.5,False,False
+base,Ni,center,3,Gallego2,Random,"[5.37927171, 5.46330532)",5.37927170868347,5.46330532212885,False,True
+base,Ni+Co,center,3,Gallego2,Random,"[2.40392157, 2.44593838)",2.40392156862745,2.44593837535014,False,True
+base,Ni,direct,1,Gallego2,H,"[-5, 0)",-5,0,False,True
+base,Ni+Co,direct,1,Gallego2,H,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,direct,1,Gallego2,P_HS,"[-5, 0)",-5,0,False,True
+base,Ni+Co,direct,1,Gallego2,P_HS,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,direct,1,Gallego2,P_HSS,"[-5, 0)",-5,0,False,True
+base,Ni+Co,direct,1,Gallego2,P_HSS,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,direct,1,Gallego2,Rc,"[-5, 0)",-5,0,False,True
+base,Ni+Co,direct,1,Gallego2,Rc,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,direct,1,Gallego2,RF,"[-5, 0)",-5,0,False,True
+base,Ni+Co,direct,1,Gallego2,RF,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,direct,1,Gallego2,Theta1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+base,Ni+Co,direct,1,Gallego2,Theta1,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,direct,1,Gallego2,Gallego1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+base,Ni+Co,direct,1,Gallego2,Gallego1,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,direct,1,Gallego2,Toop1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+base,Ni+Co,direct,1,Gallego2,Toop1,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,direct,1,Gallego2,Theta2,"[-5, 0)",-5,0,False,True
+base,Ni+Co,direct,1,Gallego2,Theta2,"[-2.75, -0.25)",-2.75,-0.25,False,True
+base,Ni,direct,1,Gallego2,Table_PHSS,"[-5, 0)",-5,0,False,True
+base,Ni+Co,direct,1,Gallego2,Table_PHSS,"[-5, -2.5)",-5,-2.5,False,True
+base,Ni,direct,1,Gallego2,Medoid,10,10,10,False,False
+base,Ni+Co,direct,1,Gallego2,Medoid,4.75,4.75,4.75,False,False
+base,Ni,direct,1,Gallego2,Random,"[2.22222222, 3.61111111)",2.22222222222222,3.61111111111112,False,True
+base,Ni+Co,direct,1,Gallego2,Random,"[-0.0763888889, 0.618055556)",-0.0763888888888888,0.618055555555558,False,True
+base,Ni,direct,3,Gallego2,H,4,4,4,False,False
+base,Ni+Co,direct,3,Gallego2,H,1,1,1,False,False
+base,Ni,direct,3,Gallego2,P_HS,"[-6, -1)",-6,-1,False,True
+base,Ni+Co,direct,3,Gallego2,P_HS,"[-4, -1.5)",-4,-1.5,False,True
+base,Ni,direct,3,Gallego2,P_HSS,"[-6, -1)",-6,-1,False,True
+base,Ni+Co,direct,3,Gallego2,P_HSS,"[-4, -1.5)",-4,-1.5,False,True
+base,Ni,direct,3,Gallego2,Rc,4,4,4,False,False
+base,Ni+Co,direct,3,Gallego2,Rc,1,1,1,False,False
+base,Ni,direct,3,Gallego2,RF,6,6,6,False,False
+base,Ni+Co,direct,3,Gallego2,RF,2,2,2,False,False
+base,Ni,direct,3,Gallego2,Theta1,"[-6, -1)",-6,-1,False,True
+base,Ni+Co,direct,3,Gallego2,Theta1,"[-4, -1.5)",-4,-1.5,False,True
+base,Ni,direct,3,Gallego2,Gallego1,"[-6, -1)",-6,-1,False,True
+base,Ni+Co,direct,3,Gallego2,Gallego1,"[-4, -1.5)",-4,-1.5,False,True
+base,Ni,direct,3,Gallego2,Toop1,"[-6, -1)",-6,-1,False,True
+base,Ni+Co,direct,3,Gallego2,Toop1,"[-4, -1.5)",-4,-1.5,False,True
+base,Ni,direct,3,Gallego2,Theta2,6,6,6,False,False
+base,Ni+Co,direct,3,Gallego2,Theta2,3,3,3,False,False
+base,Ni,direct,3,Gallego2,Table_PHSS,"[-6, -1)",-6,-1,False,True
+base,Ni+Co,direct,3,Gallego2,Table_PHSS,"[-4, -1.5)",-4,-1.5,False,True
+base,Ni,direct,3,Gallego2,Medoid,9,9,9,False,False
+base,Ni+Co,direct,3,Gallego2,Medoid,4.5,4.5,4.5,False,False
+base,Ni,direct,3,Gallego2,Random,"[5.37927171, 5.46330532)",5.37927170868347,5.46330532212885,False,True
+base,Ni+Co,direct,3,Gallego2,Random,"[2.40392157, 2.44593838)",2.40392156862745,2.44593837535014,False,True
+base,Ni,center,1,Toop2,H,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Toop2,H,"(-2.8125, 2.1875)",-2.8125,2.1875,True,True
+base,Ni,center,1,Toop2,P_HS,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Toop2,P_HS,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+base,Ni,center,1,Toop2,P_HSS,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Toop2,P_HSS,"(-4.125, 0.875)",-4.125,0.875,True,True
+base,Ni,center,1,Toop2,Rc,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Toop2,Rc,"(-2.8125, 2.1875)",-2.8125,2.1875,True,True
+base,Ni,center,1,Toop2,RF,"(3, 8]",3,8,True,False
+base,Ni+Co,center,1,Toop2,RF,"(0.625, 3.125]",0.625,3.125,True,False
+base,Ni,center,1,Toop2,Theta1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Toop2,Theta1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+base,Ni,center,1,Toop2,Gallego1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Toop2,Gallego1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+base,Ni,center,1,Toop2,Toop1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Toop2,Toop1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+base,Ni,center,1,Toop2,Theta2,0,0,0,False,False
+base,Ni+Co,center,1,Toop2,Theta2,0.625,0.625,0.625,False,False
+base,Ni,center,1,Toop2,Medoid,"(10, 15]",10,15,True,False
+base,Ni+Co,center,1,Toop2,Medoid,"(5.625, 8.125]",5.625,8.125,True,False
+base,Ni,center,1,Toop2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+base,Ni+Co,center,1,Toop2,Random,"(0.868055556, 3.92361111)",0.868055555555556,3.92361111111111,True,True
+base,Ni,center,3,Toop2,H,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+base,Ni+Co,center,3,Toop2,H,-0.494047619,-0.494047619047619,-0.494047619047619,False,False
+base,Ni,center,3,Toop2,P_HS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+base,Ni+Co,center,3,Toop2,P_HS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+base,Ni,center,3,Toop2,P_HSS,"[-7.33333333, -4)",-7.33333333333333,-4,False,True
+base,Ni+Co,center,3,Toop2,P_HSS,"[-4.54166667, -2.875)",-4.54166666666667,-2.875,False,True
+base,Ni,center,3,Toop2,Rc,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+base,Ni+Co,center,3,Toop2,Rc,-0.494047619,-0.494047619047619,-0.494047619047619,False,False
+base,Ni,center,3,Toop2,RF,-0.166666667,-0.166666666666666,-0.166666666666666,False,False
+base,Ni+Co,center,3,Toop2,RF,0.0416666667,0.041666666666667,0.041666666666667,False,False
+base,Ni,center,3,Toop2,Theta1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+base,Ni+Co,center,3,Toop2,Theta1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+base,Ni,center,3,Toop2,Gallego1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+base,Ni+Co,center,3,Toop2,Gallego1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+base,Ni,center,3,Toop2,Toop1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+base,Ni+Co,center,3,Toop2,Toop1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+base,Ni,center,3,Toop2,Theta2,1.33333333,1.33333333333333,1.33333333333333,False,False
+base,Ni+Co,center,3,Toop2,Theta2,0.791666667,0.791666666666667,0.791666666666667,False,False
+base,Ni,center,3,Toop2,Medoid,4.33333333,4.33333333333333,4.33333333333333,False,False
+base,Ni+Co,center,3,Toop2,Medoid,2.29166667,2.29166666666667,2.29166666666667,False,False
+base,Ni,center,3,Toop2,Random,"[0.712605042, 0.796638655)",0.712605042016806,0.796638655462184,False,True
+base,Ni+Co,center,3,Toop2,Random,"[0.195588235, 0.237605042)",0.195588235294117,0.237605042016806,False,True
+base,Ni,direct,1,Toop2,H,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Toop2,H,"(-4.125, 0.875)",-4.125,0.875,True,True
+base,Ni,direct,1,Toop2,P_HS,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Toop2,P_HS,"(-4.125, 0.875)",-4.125,0.875,True,True
+base,Ni,direct,1,Toop2,P_HSS,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Toop2,P_HSS,"(-4.125, 0.875)",-4.125,0.875,True,True
+base,Ni,direct,1,Toop2,Rc,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Toop2,Rc,"(-4.125, 0.875)",-4.125,0.875,True,True
+base,Ni,direct,1,Toop2,RF,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Toop2,RF,"(-4.125, 0.875)",-4.125,0.875,True,True
+base,Ni,direct,1,Toop2,Theta1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Toop2,Theta1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+base,Ni,direct,1,Toop2,Gallego1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Toop2,Gallego1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+base,Ni,direct,1,Toop2,Toop1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Toop2,Toop1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+base,Ni,direct,1,Toop2,Theta2,0,0,0,False,False
+base,Ni+Co,direct,1,Toop2,Theta2,0.625,0.625,0.625,False,False
+base,Ni,direct,1,Toop2,Table_PHSS,0,0,0,False,False
+base,Ni+Co,direct,1,Toop2,Table_PHSS,-1.625,-1.625,-1.625,False,False
+base,Ni,direct,1,Toop2,Medoid,"(10, 15]",10,15,True,False
+base,Ni+Co,direct,1,Toop2,Medoid,"(5.625, 8.125]",5.625,8.125,True,False
+base,Ni,direct,1,Toop2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+base,Ni+Co,direct,1,Toop2,Random,"(0.868055556, 3.92361111)",0.868055555555556,3.92361111111111,True,True
+base,Ni,direct,3,Toop2,H,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+base,Ni+Co,direct,3,Toop2,H,-1.20833333,-1.20833333333333,-1.20833333333333,False,False
+base,Ni,direct,3,Toop2,P_HS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+base,Ni+Co,direct,3,Toop2,P_HS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+base,Ni,direct,3,Toop2,P_HSS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+base,Ni+Co,direct,3,Toop2,P_HSS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+base,Ni,direct,3,Toop2,Rc,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+base,Ni+Co,direct,3,Toop2,Rc,-1.20833333,-1.20833333333333,-1.20833333333333,False,False
+base,Ni,direct,3,Toop2,RF,1.33333333,1.33333333333333,1.33333333333333,False,False
+base,Ni+Co,direct,3,Toop2,RF,-0.208333333,-0.208333333333333,-0.208333333333333,False,False
+base,Ni,direct,3,Toop2,Theta1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+base,Ni+Co,direct,3,Toop2,Theta1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+base,Ni,direct,3,Toop2,Gallego1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+base,Ni+Co,direct,3,Toop2,Gallego1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+base,Ni,direct,3,Toop2,Toop1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+base,Ni+Co,direct,3,Toop2,Toop1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+base,Ni,direct,3,Toop2,Theta2,1.33333333,1.33333333333333,1.33333333333333,False,False
+base,Ni+Co,direct,3,Toop2,Theta2,0.791666667,0.791666666666667,0.791666666666667,False,False
+base,Ni,direct,3,Toop2,Table_PHSS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+base,Ni+Co,direct,3,Toop2,Table_PHSS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+base,Ni,direct,3,Toop2,Medoid,4.33333333,4.33333333333333,4.33333333333333,False,False
+base,Ni+Co,direct,3,Toop2,Medoid,2.29166667,2.29166666666667,2.29166666666667,False,False
+base,Ni,direct,3,Toop2,Random,"[0.712605042, 0.796638655)",0.712605042016806,0.796638655462184,False,True
+base,Ni+Co,direct,3,Toop2,Random,"[0.195588235, 0.237605042)",0.195588235294117,0.237605042016806,False,True
+base,Ni,center,1,Theta2,H,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Theta2,H,"(-3.4375, 1.5625)",-3.4375,1.5625,True,True
+base,Ni,center,1,Theta2,P_HS,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Theta2,P_HS,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+base,Ni,center,1,Theta2,P_HSS,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Theta2,P_HSS,"(-4.75, 0.25)",-4.75,0.25,True,True
+base,Ni,center,1,Theta2,Rc,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Theta2,Rc,"(-3.4375, 1.5625)",-3.4375,1.5625,True,True
+base,Ni,center,1,Theta2,RF,"(3, 8]",3,8,True,False
+base,Ni+Co,center,1,Theta2,RF,"(0, 2.5]",0,2.5,True,False
+base,Ni,center,1,Theta2,Theta1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Theta2,Theta1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+base,Ni,center,1,Theta2,Gallego1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Theta2,Gallego1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+base,Ni,center,1,Theta2,Toop1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,center,1,Theta2,Toop1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+base,Ni,center,1,Theta2,Medoid,"(10, 15]",10,15,True,False
+base,Ni+Co,center,1,Theta2,Medoid,"(5, 7.5]",5,7.5,True,False
+base,Ni,center,1,Theta2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+base,Ni+Co,center,1,Theta2,Random,"(0.243055556, 3.29861111)",0.243055555555556,3.29861111111111,True,True
+base,Ni,center,3,Theta2,H,-2,-2,-2,False,False
+base,Ni+Co,center,3,Theta2,H,-1.28571429,-1.28571428571429,-1.28571428571429,False,False
+base,Ni,center,3,Theta2,P_HS,"[-12, -7)",-12,-7,False,True
+base,Ni+Co,center,3,Theta2,P_HS,"[-7, -4.5)",-7,-4.5,False,True
+base,Ni,center,3,Theta2,P_HSS,"[-8.66666667, -5.33333333)",-8.66666666666667,-5.33333333333334,False,True
+base,Ni+Co,center,3,Theta2,P_HSS,"[-5.33333333, -3.66666667)",-5.33333333333333,-3.66666666666667,False,True
+base,Ni,center,3,Theta2,Rc,-2,-2,-2,False,False
+base,Ni+Co,center,3,Theta2,Rc,-1.28571429,-1.28571428571429,-1.28571428571429,False,False
+base,Ni,center,3,Theta2,RF,-1.5,-1.5,-1.5,False,False
+base,Ni+Co,center,3,Theta2,RF,-0.75,-0.75,-0.75,False,False
+base,Ni,center,3,Theta2,Theta1,"[-12, -7)",-12,-7,False,True
+base,Ni+Co,center,3,Theta2,Theta1,"[-7, -4.5)",-7,-4.5,False,True
+base,Ni,center,3,Theta2,Gallego1,"[-12, -7)",-12,-7,False,True
+base,Ni+Co,center,3,Theta2,Gallego1,"[-7, -4.5)",-7,-4.5,False,True
+base,Ni,center,3,Theta2,Toop1,"[-12, -7)",-12,-7,False,True
+base,Ni+Co,center,3,Theta2,Toop1,"[-7, -4.5)",-7,-4.5,False,True
+base,Ni,center,3,Theta2,Medoid,3,3,3,False,False
+base,Ni+Co,center,3,Theta2,Medoid,1.5,1.5,1.5,False,False
+base,Ni,center,3,Theta2,Random,"[-0.620728291, -0.536694678)",-0.620728291316528,-0.53669467787115,False,True
+base,Ni+Co,center,3,Theta2,Random,"[-0.596078431, -0.554061625)",-0.59607843137255,-0.554061624649861,False,True
+base,Ni,direct,1,Theta2,H,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Theta2,H,"(-4.75, 0.25)",-4.75,0.25,True,True
+base,Ni,direct,1,Theta2,P_HS,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Theta2,P_HS,"(-4.75, 0.25)",-4.75,0.25,True,True
+base,Ni,direct,1,Theta2,P_HSS,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Theta2,P_HSS,"(-4.75, 0.25)",-4.75,0.25,True,True
+base,Ni,direct,1,Theta2,Rc,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Theta2,Rc,"(-4.75, 0.25)",-4.75,0.25,True,True
+base,Ni,direct,1,Theta2,RF,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Theta2,RF,"(-4.75, 0.25)",-4.75,0.25,True,True
+base,Ni,direct,1,Theta2,Theta1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Theta2,Theta1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+base,Ni,direct,1,Theta2,Gallego1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Theta2,Gallego1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+base,Ni,direct,1,Theta2,Toop1,"(-5, 5)",-5,5,True,True
+base,Ni+Co,direct,1,Theta2,Toop1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+base,Ni,direct,1,Theta2,Table_PHSS,0,0,0,False,False
+base,Ni+Co,direct,1,Theta2,Table_PHSS,-2.25,-2.25,-2.25,False,False
+base,Ni,direct,1,Theta2,Medoid,"(10, 15]",10,15,True,False
+base,Ni+Co,direct,1,Theta2,Medoid,"(5, 7.5]",5,7.5,True,False
+base,Ni,direct,1,Theta2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+base,Ni+Co,direct,1,Theta2,Random,"(0.243055556, 3.29861111)",0.243055555555556,3.29861111111111,True,True
+base,Ni,direct,3,Theta2,H,-2,-2,-2,False,False
+base,Ni+Co,direct,3,Theta2,H,-2,-2,-2,False,False
+base,Ni,direct,3,Theta2,P_HS,"[-12, -7)",-12,-7,False,True
+base,Ni+Co,direct,3,Theta2,P_HS,"[-7, -4.5)",-7,-4.5,False,True
+base,Ni,direct,3,Theta2,P_HSS,"[-12, -7)",-12,-7,False,True
+base,Ni+Co,direct,3,Theta2,P_HSS,"[-7, -4.5)",-7,-4.5,False,True
+base,Ni,direct,3,Theta2,Rc,-2,-2,-2,False,False
+base,Ni+Co,direct,3,Theta2,Rc,-2,-2,-2,False,False
+base,Ni,direct,3,Theta2,RF,0,0,0,False,False
+base,Ni+Co,direct,3,Theta2,RF,-1,-1,-1,False,False
+base,Ni,direct,3,Theta2,Theta1,"[-12, -7)",-12,-7,False,True
+base,Ni+Co,direct,3,Theta2,Theta1,"[-7, -4.5)",-7,-4.5,False,True
+base,Ni,direct,3,Theta2,Gallego1,"[-12, -7)",-12,-7,False,True
+base,Ni+Co,direct,3,Theta2,Gallego1,"[-7, -4.5)",-7,-4.5,False,True
+base,Ni,direct,3,Theta2,Toop1,"[-12, -7)",-12,-7,False,True
+base,Ni+Co,direct,3,Theta2,Toop1,"[-7, -4.5)",-7,-4.5,False,True
+base,Ni,direct,3,Theta2,Table_PHSS,"[-12, -7)",-12,-7,False,True
+base,Ni+Co,direct,3,Theta2,Table_PHSS,"[-7, -4.5)",-7,-4.5,False,True
+base,Ni,direct,3,Theta2,Medoid,3,3,3,False,False
+base,Ni+Co,direct,3,Theta2,Medoid,1.5,1.5,1.5,False,False
+base,Ni,direct,3,Theta2,Random,"[-0.620728291, -0.536694678)",-0.620728291316528,-0.53669467787115,False,True
+base,Ni+Co,direct,3,Theta2,Random,"[-0.596078431, -0.554061625)",-0.59607843137255,-0.554061624649861,False,True
+base,Co,center,1,Gallego2,H,-2.375,-2.375,-2.375,False,False
+base,Co,center,1,Gallego2,P_HS,-5,-5,-5,False,False
+base,Co,center,1,Gallego2,P_HSS,-5,-5,-5,False,False
+base,Co,center,1,Gallego2,Rc,-2.375,-2.375,-2.375,False,False
+base,Co,center,1,Gallego2,RF,-3.5,-3.5,-3.5,False,False
+base,Co,center,1,Gallego2,Theta1,-5,-5,-5,False,False
+base,Co,center,1,Gallego2,Gallego1,-5,-5,-5,False,False
+base,Co,center,1,Gallego2,Toop1,-5,-5,-5,False,False
+base,Co,center,1,Gallego2,Theta2,-0.5,-0.5,-0.5,False,False
+base,Co,center,1,Gallego2,Medoid,-0.5,-0.5,-0.5,False,False
+base,Co,center,1,Gallego2,Random,-2.375,-2.375,-2.375,False,False
+base,Co,center,3,Gallego2,H,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+base,Co,center,3,Gallego2,P_HS,-2,-2,-2,False,False
+base,Co,center,3,Gallego2,P_HSS,-2,-2,-2,False,False
+base,Co,center,3,Gallego2,Rc,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+base,Co,center,3,Gallego2,RF,0,0,0,False,False
+base,Co,center,3,Gallego2,Theta1,-2,-2,-2,False,False
+base,Co,center,3,Gallego2,Gallego1,-2,-2,-2,False,False
+base,Co,center,3,Gallego2,Toop1,-2,-2,-2,False,False
+base,Co,center,3,Gallego2,Theta2,0,0,0,False,False
+base,Co,center,3,Gallego2,Medoid,0,0,0,False,False
+base,Co,center,3,Gallego2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+base,Co,direct,1,Gallego2,H,-5,-5,-5,False,False
+base,Co,direct,1,Gallego2,P_HS,-5,-5,-5,False,False
+base,Co,direct,1,Gallego2,P_HSS,-5,-5,-5,False,False
+base,Co,direct,1,Gallego2,Rc,-5,-5,-5,False,False
+base,Co,direct,1,Gallego2,RF,-5,-5,-5,False,False
+base,Co,direct,1,Gallego2,Theta1,-5,-5,-5,False,False
+base,Co,direct,1,Gallego2,Gallego1,-5,-5,-5,False,False
+base,Co,direct,1,Gallego2,Toop1,-5,-5,-5,False,False
+base,Co,direct,1,Gallego2,Theta2,-0.5,-0.5,-0.5,False,False
+base,Co,direct,1,Gallego2,Table_PHSS,-5,-5,-5,False,False
+base,Co,direct,1,Gallego2,Medoid,-0.5,-0.5,-0.5,False,False
+base,Co,direct,1,Gallego2,Random,-2.375,-2.375,-2.375,False,False
+base,Co,direct,3,Gallego2,H,-2,-2,-2,False,False
+base,Co,direct,3,Gallego2,P_HS,-2,-2,-2,False,False
+base,Co,direct,3,Gallego2,P_HSS,-2,-2,-2,False,False
+base,Co,direct,3,Gallego2,Rc,-2,-2,-2,False,False
+base,Co,direct,3,Gallego2,RF,-2,-2,-2,False,False
+base,Co,direct,3,Gallego2,Theta1,-2,-2,-2,False,False
+base,Co,direct,3,Gallego2,Gallego1,-2,-2,-2,False,False
+base,Co,direct,3,Gallego2,Toop1,-2,-2,-2,False,False
+base,Co,direct,3,Gallego2,Theta2,0,0,0,False,False
+base,Co,direct,3,Gallego2,Table_PHSS,-2,-2,-2,False,False
+base,Co,direct,3,Gallego2,Medoid,0,0,0,False,False
+base,Co,direct,3,Gallego2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+base,Co,center,1,Toop2,H,-0.625,-0.625,-0.625,False,False
+base,Co,center,1,Toop2,P_HS,-3.25,-3.25,-3.25,False,False
+base,Co,center,1,Toop2,P_HSS,-3.25,-3.25,-3.25,False,False
+base,Co,center,1,Toop2,Rc,-0.625,-0.625,-0.625,False,False
+base,Co,center,1,Toop2,RF,-1.75,-1.75,-1.75,False,False
+base,Co,center,1,Toop2,Theta1,-3.25,-3.25,-3.25,False,False
+base,Co,center,1,Toop2,Gallego1,-3.25,-3.25,-3.25,False,False
+base,Co,center,1,Toop2,Toop1,-3.25,-3.25,-3.25,False,False
+base,Co,center,1,Toop2,Theta2,1.25,1.25,1.25,False,False
+base,Co,center,1,Toop2,Medoid,1.25,1.25,1.25,False,False
+base,Co,center,1,Toop2,Random,-0.625,-0.625,-0.625,False,False
+base,Co,center,3,Toop2,H,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+base,Co,center,3,Toop2,P_HS,-1.75,-1.75,-1.75,False,False
+base,Co,center,3,Toop2,P_HSS,-1.75,-1.75,-1.75,False,False
+base,Co,center,3,Toop2,Rc,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+base,Co,center,3,Toop2,RF,0.25,0.25,0.25,False,False
+base,Co,center,3,Toop2,Theta1,-1.75,-1.75,-1.75,False,False
+base,Co,center,3,Toop2,Gallego1,-1.75,-1.75,-1.75,False,False
+base,Co,center,3,Toop2,Toop1,-1.75,-1.75,-1.75,False,False
+base,Co,center,3,Toop2,Theta2,0.25,0.25,0.25,False,False
+base,Co,center,3,Toop2,Medoid,0.25,0.25,0.25,False,False
+base,Co,center,3,Toop2,Random,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+base,Co,direct,1,Toop2,H,-3.25,-3.25,-3.25,False,False
+base,Co,direct,1,Toop2,P_HS,-3.25,-3.25,-3.25,False,False
+base,Co,direct,1,Toop2,P_HSS,-3.25,-3.25,-3.25,False,False
+base,Co,direct,1,Toop2,Rc,-3.25,-3.25,-3.25,False,False
+base,Co,direct,1,Toop2,RF,-3.25,-3.25,-3.25,False,False
+base,Co,direct,1,Toop2,Theta1,-3.25,-3.25,-3.25,False,False
+base,Co,direct,1,Toop2,Gallego1,-3.25,-3.25,-3.25,False,False
+base,Co,direct,1,Toop2,Toop1,-3.25,-3.25,-3.25,False,False
+base,Co,direct,1,Toop2,Theta2,1.25,1.25,1.25,False,False
+base,Co,direct,1,Toop2,Table_PHSS,-3.25,-3.25,-3.25,False,False
+base,Co,direct,1,Toop2,Medoid,1.25,1.25,1.25,False,False
+base,Co,direct,1,Toop2,Random,-0.625,-0.625,-0.625,False,False
+base,Co,direct,3,Toop2,H,-1.75,-1.75,-1.75,False,False
+base,Co,direct,3,Toop2,P_HS,-1.75,-1.75,-1.75,False,False
+base,Co,direct,3,Toop2,P_HSS,-1.75,-1.75,-1.75,False,False
+base,Co,direct,3,Toop2,Rc,-1.75,-1.75,-1.75,False,False
+base,Co,direct,3,Toop2,RF,-1.75,-1.75,-1.75,False,False
+base,Co,direct,3,Toop2,Theta1,-1.75,-1.75,-1.75,False,False
+base,Co,direct,3,Toop2,Gallego1,-1.75,-1.75,-1.75,False,False
+base,Co,direct,3,Toop2,Toop1,-1.75,-1.75,-1.75,False,False
+base,Co,direct,3,Toop2,Theta2,0.25,0.25,0.25,False,False
+base,Co,direct,3,Toop2,Table_PHSS,-1.75,-1.75,-1.75,False,False
+base,Co,direct,3,Toop2,Medoid,0.25,0.25,0.25,False,False
+base,Co,direct,3,Toop2,Random,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+base,Co,center,1,Theta2,H,-1.875,-1.875,-1.875,False,False
+base,Co,center,1,Theta2,P_HS,-4.5,-4.5,-4.5,False,False
+base,Co,center,1,Theta2,P_HSS,-4.5,-4.5,-4.5,False,False
+base,Co,center,1,Theta2,Rc,-1.875,-1.875,-1.875,False,False
+base,Co,center,1,Theta2,RF,-3,-3,-3,False,False
+base,Co,center,1,Theta2,Theta1,-4.5,-4.5,-4.5,False,False
+base,Co,center,1,Theta2,Gallego1,-4.5,-4.5,-4.5,False,False
+base,Co,center,1,Theta2,Toop1,-4.5,-4.5,-4.5,False,False
+base,Co,center,1,Theta2,Medoid,0,0,0,False,False
+base,Co,center,1,Theta2,Random,-1.875,-1.875,-1.875,False,False
+base,Co,center,3,Theta2,H,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+base,Co,center,3,Theta2,P_HS,-2,-2,-2,False,False
+base,Co,center,3,Theta2,P_HSS,-2,-2,-2,False,False
+base,Co,center,3,Theta2,Rc,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+base,Co,center,3,Theta2,RF,0,0,0,False,False
+base,Co,center,3,Theta2,Theta1,-2,-2,-2,False,False
+base,Co,center,3,Theta2,Gallego1,-2,-2,-2,False,False
+base,Co,center,3,Theta2,Toop1,-2,-2,-2,False,False
+base,Co,center,3,Theta2,Medoid,0,0,0,False,False
+base,Co,center,3,Theta2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+base,Co,direct,1,Theta2,H,-4.5,-4.5,-4.5,False,False
+base,Co,direct,1,Theta2,P_HS,-4.5,-4.5,-4.5,False,False
+base,Co,direct,1,Theta2,P_HSS,-4.5,-4.5,-4.5,False,False
+base,Co,direct,1,Theta2,Rc,-4.5,-4.5,-4.5,False,False
+base,Co,direct,1,Theta2,RF,-4.5,-4.5,-4.5,False,False
+base,Co,direct,1,Theta2,Theta1,-4.5,-4.5,-4.5,False,False
+base,Co,direct,1,Theta2,Gallego1,-4.5,-4.5,-4.5,False,False
+base,Co,direct,1,Theta2,Toop1,-4.5,-4.5,-4.5,False,False
+base,Co,direct,1,Theta2,Table_PHSS,-4.5,-4.5,-4.5,False,False
+base,Co,direct,1,Theta2,Medoid,0,0,0,False,False
+base,Co,direct,1,Theta2,Random,-1.875,-1.875,-1.875,False,False
+base,Co,direct,3,Theta2,H,-2,-2,-2,False,False
+base,Co,direct,3,Theta2,P_HS,-2,-2,-2,False,False
+base,Co,direct,3,Theta2,P_HSS,-2,-2,-2,False,False
+base,Co,direct,3,Theta2,Rc,-2,-2,-2,False,False
+base,Co,direct,3,Theta2,RF,-2,-2,-2,False,False
+base,Co,direct,3,Theta2,Theta1,-2,-2,-2,False,False
+base,Co,direct,3,Theta2,Gallego1,-2,-2,-2,False,False
+base,Co,direct,3,Theta2,Toop1,-2,-2,-2,False,False
+base,Co,direct,3,Theta2,Table_PHSS,-2,-2,-2,False,False
+base,Co,direct,3,Theta2,Medoid,0,0,0,False,False
+base,Co,direct,3,Theta2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+base,Mg,center,1,Theta2,H,0,0,0,False,False
+base,Mg,center,1,Theta2,P_HS,0,0,0,False,False
+base,Mg,center,1,Theta2,P_HSS,0,0,0,False,False
+base,Mg,center,1,Theta2,Rc,0,0,0,False,False
+base,Mg,center,1,Theta2,RF,-0.333333333,-0.333333333333334,-0.333333333333334,False,False
+base,Mg,center,1,Theta2,Theta1,0,0,0,False,False
+base,Mg,center,1,Theta2,Medoid,-4,-4,-4,False,False
+base,Mg,center,1,Theta2,Random,-2.18181818,-2.18181818181818,-2.18181818181818,False,False
+base,Mg,center,3,Theta2,H,0,0,0,False,False
+base,Mg,center,3,Theta2,P_HS,0,0,0,False,False
+base,Mg,center,3,Theta2,P_HSS,0,0,0,False,False
+base,Mg,center,3,Theta2,Rc,0,0,0,False,False
+base,Mg,center,3,Theta2,RF,1,1,1,False,False
+base,Mg,center,3,Theta2,Theta1,0,0,0,False,False
+base,Mg,center,3,Theta2,Medoid,1,1,1,False,False
+base,Mg,center,3,Theta2,Random,-0.4,-0.4,-0.4,False,False
+base,Mg,direct,1,Theta2,H,0,0,0,False,False
+base,Mg,direct,1,Theta2,P_HS,0,0,0,False,False
+base,Mg,direct,1,Theta2,P_HSS,0,0,0,False,False
+base,Mg,direct,1,Theta2,Rc,0,0,0,False,False
+base,Mg,direct,1,Theta2,RF,0,0,0,False,False
+base,Mg,direct,1,Theta2,Theta1,0,0,0,False,False
+base,Mg,direct,1,Theta2,Medoid,-4,-4,-4,False,False
+base,Mg,direct,1,Theta2,Random,-2.18181818,-2.18181818181818,-2.18181818181818,False,False
+base,Mg,direct,3,Theta2,H,0,0,0,False,False
+base,Mg,direct,3,Theta2,P_HS,0,0,0,False,False
+base,Mg,direct,3,Theta2,P_HSS,0,0,0,False,False
+base,Mg,direct,3,Theta2,Rc,0,0,0,False,False
+base,Mg,direct,3,Theta2,RF,1,1,1,False,False
+base,Mg,direct,3,Theta2,Theta1,0,0,0,False,False
+base,Mg,direct,3,Theta2,Medoid,1,1,1,False,False
+base,Mg,direct,3,Theta2,Random,-0.4,-0.4,-0.4,False,False
+fine,Ni,center,1,Gallego2,H,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,center,1,Gallego2,H,"[-3.6875, -1.1875)",-3.6875,-1.1875,False,True
+fine,Ni,center,1,Gallego2,P_HS,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+fine,Ni+Co,center,1,Gallego2,P_HS,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,center,1,Gallego2,P_HSS,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,center,1,Gallego2,P_HSS,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,center,1,Gallego2,Rc,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,center,1,Gallego2,Rc,"[-3.6875, -1.1875)",-3.6875,-1.1875,False,True
+fine,Ni,center,1,Gallego2,RF,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,center,1,Gallego2,RF,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,center,1,Gallego2,Theta1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+fine,Ni+Co,center,1,Gallego2,Theta1,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,center,1,Gallego2,Gallego1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+fine,Ni+Co,center,1,Gallego2,Gallego1,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,center,1,Gallego2,Toop1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+fine,Ni+Co,center,1,Gallego2,Toop1,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,center,1,Gallego2,Theta2,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,center,1,Gallego2,Theta2,"[-2.75, -0.25)",-2.75,-0.25,False,True
+fine,Ni,center,1,Gallego2,Medoid,10,10,10,False,False
+fine,Ni+Co,center,1,Gallego2,Medoid,4.75,4.75,4.75,False,False
+fine,Ni,center,1,Gallego2,Random,"[2.22222222, 3.61111111)",2.22222222222222,3.61111111111112,False,True
+fine,Ni+Co,center,1,Gallego2,Random,"[-0.0763888889, 0.618055556)",-0.0763888888888888,0.618055555555558,False,True
+fine,Ni,center,3,Gallego2,H,4,4,4,False,False
+fine,Ni+Co,center,3,Gallego2,H,1.71428571,1.71428571428571,1.71428571428571,False,False
+fine,Ni,center,3,Gallego2,P_HS,"[-6, -1)",-6,-1,False,True
+fine,Ni+Co,center,3,Gallego2,P_HS,"[-4, -1.5)",-4,-1.5,False,True
+fine,Ni,center,3,Gallego2,P_HSS,"[-6, -1)",-6,-1,False,True
+fine,Ni+Co,center,3,Gallego2,P_HSS,"[-4, -1.5)",-4,-1.5,False,True
+fine,Ni,center,3,Gallego2,Rc,4,4,4,False,False
+fine,Ni+Co,center,3,Gallego2,Rc,1.71428571,1.71428571428571,1.71428571428571,False,False
+fine,Ni,center,3,Gallego2,RF,3.33333333,3.33333333333333,3.33333333333333,False,False
+fine,Ni+Co,center,3,Gallego2,RF,1.66666667,1.66666666666667,1.66666666666667,False,False
+fine,Ni,center,3,Gallego2,Theta1,"[-6, -1)",-6,-1,False,True
+fine,Ni+Co,center,3,Gallego2,Theta1,"[-4, -1.5)",-4,-1.5,False,True
+fine,Ni,center,3,Gallego2,Gallego1,"[-6, -1)",-6,-1,False,True
+fine,Ni+Co,center,3,Gallego2,Gallego1,"[-4, -1.5)",-4,-1.5,False,True
+fine,Ni,center,3,Gallego2,Toop1,"[-6, -1)",-6,-1,False,True
+fine,Ni+Co,center,3,Gallego2,Toop1,"[-4, -1.5)",-4,-1.5,False,True
+fine,Ni,center,3,Gallego2,Theta2,6,6,6,False,False
+fine,Ni+Co,center,3,Gallego2,Theta2,3,3,3,False,False
+fine,Ni,center,3,Gallego2,Medoid,9,9,9,False,False
+fine,Ni+Co,center,3,Gallego2,Medoid,4.5,4.5,4.5,False,False
+fine,Ni,center,3,Gallego2,Random,"[5.37927171, 5.46330532)",5.37927170868347,5.46330532212885,False,True
+fine,Ni+Co,center,3,Gallego2,Random,"[2.40392157, 2.44593838)",2.40392156862745,2.44593837535014,False,True
+fine,Ni,direct,1,Gallego2,H,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,direct,1,Gallego2,H,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,direct,1,Gallego2,P_HS,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,direct,1,Gallego2,P_HS,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,direct,1,Gallego2,P_HSS,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,direct,1,Gallego2,P_HSS,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,direct,1,Gallego2,Rc,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,direct,1,Gallego2,Rc,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,direct,1,Gallego2,RF,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,direct,1,Gallego2,RF,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,direct,1,Gallego2,Theta1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+fine,Ni+Co,direct,1,Gallego2,Theta1,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,direct,1,Gallego2,Gallego1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+fine,Ni+Co,direct,1,Gallego2,Gallego1,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,direct,1,Gallego2,Toop1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+fine,Ni+Co,direct,1,Gallego2,Toop1,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,direct,1,Gallego2,Theta2,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,direct,1,Gallego2,Theta2,"[-2.75, -0.25)",-2.75,-0.25,False,True
+fine,Ni,direct,1,Gallego2,Table_PHSS,"[-5, 0)",-5,0,False,True
+fine,Ni+Co,direct,1,Gallego2,Table_PHSS,"[-5, -2.5)",-5,-2.5,False,True
+fine,Ni,direct,1,Gallego2,Medoid,10,10,10,False,False
+fine,Ni+Co,direct,1,Gallego2,Medoid,4.75,4.75,4.75,False,False
+fine,Ni,direct,1,Gallego2,Random,"[2.22222222, 3.61111111)",2.22222222222222,3.61111111111112,False,True
+fine,Ni+Co,direct,1,Gallego2,Random,"[-0.0763888889, 0.618055556)",-0.0763888888888888,0.618055555555558,False,True
+fine,Ni,direct,3,Gallego2,H,4,4,4,False,False
+fine,Ni+Co,direct,3,Gallego2,H,1,1,1,False,False
+fine,Ni,direct,3,Gallego2,P_HS,"[-6, -1)",-6,-1,False,True
+fine,Ni+Co,direct,3,Gallego2,P_HS,"[-4, -1.5)",-4,-1.5,False,True
+fine,Ni,direct,3,Gallego2,P_HSS,"[-6, -1)",-6,-1,False,True
+fine,Ni+Co,direct,3,Gallego2,P_HSS,"[-4, -1.5)",-4,-1.5,False,True
+fine,Ni,direct,3,Gallego2,Rc,4,4,4,False,False
+fine,Ni+Co,direct,3,Gallego2,Rc,1,1,1,False,False
+fine,Ni,direct,3,Gallego2,RF,6,6,6,False,False
+fine,Ni+Co,direct,3,Gallego2,RF,2,2,2,False,False
+fine,Ni,direct,3,Gallego2,Theta1,"[-6, -1)",-6,-1,False,True
+fine,Ni+Co,direct,3,Gallego2,Theta1,"[-4, -1.5)",-4,-1.5,False,True
+fine,Ni,direct,3,Gallego2,Gallego1,"[-6, -1)",-6,-1,False,True
+fine,Ni+Co,direct,3,Gallego2,Gallego1,"[-4, -1.5)",-4,-1.5,False,True
+fine,Ni,direct,3,Gallego2,Toop1,"[-6, -1)",-6,-1,False,True
+fine,Ni+Co,direct,3,Gallego2,Toop1,"[-4, -1.5)",-4,-1.5,False,True
+fine,Ni,direct,3,Gallego2,Theta2,6,6,6,False,False
+fine,Ni+Co,direct,3,Gallego2,Theta2,3,3,3,False,False
+fine,Ni,direct,3,Gallego2,Table_PHSS,"[-6, -1)",-6,-1,False,True
+fine,Ni+Co,direct,3,Gallego2,Table_PHSS,"[-4, -1.5)",-4,-1.5,False,True
+fine,Ni,direct,3,Gallego2,Medoid,9,9,9,False,False
+fine,Ni+Co,direct,3,Gallego2,Medoid,4.5,4.5,4.5,False,False
+fine,Ni,direct,3,Gallego2,Random,"[5.37927171, 5.46330532)",5.37927170868347,5.46330532212885,False,True
+fine,Ni+Co,direct,3,Gallego2,Random,"[2.40392157, 2.44593838)",2.40392156862745,2.44593837535014,False,True
+fine,Ni,center,1,Toop2,H,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Toop2,H,"(-2.8125, 2.1875)",-2.8125,2.1875,True,True
+fine,Ni,center,1,Toop2,P_HS,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Toop2,P_HS,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+fine,Ni,center,1,Toop2,P_HSS,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Toop2,P_HSS,"(-4.125, 0.875)",-4.125,0.875,True,True
+fine,Ni,center,1,Toop2,Rc,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Toop2,Rc,"(-2.8125, 2.1875)",-2.8125,2.1875,True,True
+fine,Ni,center,1,Toop2,RF,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Toop2,RF,"(-4.125, 0.875)",-4.125,0.875,True,True
+fine,Ni,center,1,Toop2,Theta1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Toop2,Theta1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+fine,Ni,center,1,Toop2,Gallego1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Toop2,Gallego1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+fine,Ni,center,1,Toop2,Toop1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Toop2,Toop1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+fine,Ni,center,1,Toop2,Theta2,0,0,0,False,False
+fine,Ni+Co,center,1,Toop2,Theta2,0.625,0.625,0.625,False,False
+fine,Ni,center,1,Toop2,Medoid,"(10, 15]",10,15,True,False
+fine,Ni+Co,center,1,Toop2,Medoid,"(5.625, 8.125]",5.625,8.125,True,False
+fine,Ni,center,1,Toop2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+fine,Ni+Co,center,1,Toop2,Random,"(0.868055556, 3.92361111)",0.868055555555556,3.92361111111111,True,True
+fine,Ni,center,3,Toop2,H,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+fine,Ni+Co,center,3,Toop2,H,-0.494047619,-0.494047619047619,-0.494047619047619,False,False
+fine,Ni,center,3,Toop2,P_HS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+fine,Ni+Co,center,3,Toop2,P_HS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+fine,Ni,center,3,Toop2,P_HSS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+fine,Ni+Co,center,3,Toop2,P_HSS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+fine,Ni,center,3,Toop2,Rc,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+fine,Ni+Co,center,3,Toop2,Rc,-0.494047619,-0.494047619047619,-0.494047619047619,False,False
+fine,Ni,center,3,Toop2,RF,-1.33333333,-1.33333333333333,-1.33333333333333,False,False
+fine,Ni+Co,center,3,Toop2,RF,-0.541666667,-0.541666666666667,-0.541666666666667,False,False
+fine,Ni,center,3,Toop2,Theta1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+fine,Ni+Co,center,3,Toop2,Theta1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+fine,Ni,center,3,Toop2,Gallego1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+fine,Ni+Co,center,3,Toop2,Gallego1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+fine,Ni,center,3,Toop2,Toop1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+fine,Ni+Co,center,3,Toop2,Toop1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+fine,Ni,center,3,Toop2,Theta2,1.33333333,1.33333333333333,1.33333333333333,False,False
+fine,Ni+Co,center,3,Toop2,Theta2,0.791666667,0.791666666666667,0.791666666666667,False,False
+fine,Ni,center,3,Toop2,Medoid,4.33333333,4.33333333333333,4.33333333333333,False,False
+fine,Ni+Co,center,3,Toop2,Medoid,2.29166667,2.29166666666667,2.29166666666667,False,False
+fine,Ni,center,3,Toop2,Random,"[0.712605042, 0.796638655)",0.712605042016806,0.796638655462184,False,True
+fine,Ni+Co,center,3,Toop2,Random,"[0.195588235, 0.237605042)",0.195588235294117,0.237605042016806,False,True
+fine,Ni,direct,1,Toop2,H,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Toop2,H,"(-4.125, 0.875)",-4.125,0.875,True,True
+fine,Ni,direct,1,Toop2,P_HS,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Toop2,P_HS,"(-4.125, 0.875)",-4.125,0.875,True,True
+fine,Ni,direct,1,Toop2,P_HSS,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Toop2,P_HSS,"(-4.125, 0.875)",-4.125,0.875,True,True
+fine,Ni,direct,1,Toop2,Rc,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Toop2,Rc,"(-4.125, 0.875)",-4.125,0.875,True,True
+fine,Ni,direct,1,Toop2,RF,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Toop2,RF,"(-4.125, 0.875)",-4.125,0.875,True,True
+fine,Ni,direct,1,Toop2,Theta1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Toop2,Theta1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+fine,Ni,direct,1,Toop2,Gallego1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Toop2,Gallego1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+fine,Ni,direct,1,Toop2,Toop1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Toop2,Toop1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+fine,Ni,direct,1,Toop2,Theta2,0,0,0,False,False
+fine,Ni+Co,direct,1,Toop2,Theta2,0.625,0.625,0.625,False,False
+fine,Ni,direct,1,Toop2,Table_PHSS,0,0,0,False,False
+fine,Ni+Co,direct,1,Toop2,Table_PHSS,-1.625,-1.625,-1.625,False,False
+fine,Ni,direct,1,Toop2,Medoid,"(10, 15]",10,15,True,False
+fine,Ni+Co,direct,1,Toop2,Medoid,"(5.625, 8.125]",5.625,8.125,True,False
+fine,Ni,direct,1,Toop2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+fine,Ni+Co,direct,1,Toop2,Random,"(0.868055556, 3.92361111)",0.868055555555556,3.92361111111111,True,True
+fine,Ni,direct,3,Toop2,H,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+fine,Ni+Co,direct,3,Toop2,H,-1.20833333,-1.20833333333333,-1.20833333333333,False,False
+fine,Ni,direct,3,Toop2,P_HS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+fine,Ni+Co,direct,3,Toop2,P_HS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+fine,Ni,direct,3,Toop2,P_HSS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+fine,Ni+Co,direct,3,Toop2,P_HSS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+fine,Ni,direct,3,Toop2,Rc,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+fine,Ni+Co,direct,3,Toop2,Rc,-1.20833333,-1.20833333333333,-1.20833333333333,False,False
+fine,Ni,direct,3,Toop2,RF,1.33333333,1.33333333333333,1.33333333333333,False,False
+fine,Ni+Co,direct,3,Toop2,RF,-0.208333333,-0.208333333333333,-0.208333333333333,False,False
+fine,Ni,direct,3,Toop2,Theta1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+fine,Ni+Co,direct,3,Toop2,Theta1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+fine,Ni,direct,3,Toop2,Gallego1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+fine,Ni+Co,direct,3,Toop2,Gallego1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+fine,Ni,direct,3,Toop2,Toop1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+fine,Ni+Co,direct,3,Toop2,Toop1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+fine,Ni,direct,3,Toop2,Theta2,1.33333333,1.33333333333333,1.33333333333333,False,False
+fine,Ni+Co,direct,3,Toop2,Theta2,0.791666667,0.791666666666667,0.791666666666667,False,False
+fine,Ni,direct,3,Toop2,Table_PHSS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+fine,Ni+Co,direct,3,Toop2,Table_PHSS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+fine,Ni,direct,3,Toop2,Medoid,4.33333333,4.33333333333333,4.33333333333333,False,False
+fine,Ni+Co,direct,3,Toop2,Medoid,2.29166667,2.29166666666667,2.29166666666667,False,False
+fine,Ni,direct,3,Toop2,Random,"[0.712605042, 0.796638655)",0.712605042016806,0.796638655462184,False,True
+fine,Ni+Co,direct,3,Toop2,Random,"[0.195588235, 0.237605042)",0.195588235294117,0.237605042016806,False,True
+fine,Ni,center,1,Theta2,H,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Theta2,H,"(-3.4375, 1.5625)",-3.4375,1.5625,True,True
+fine,Ni,center,1,Theta2,P_HS,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Theta2,P_HS,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+fine,Ni,center,1,Theta2,P_HSS,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Theta2,P_HSS,"(-4.75, 0.25)",-4.75,0.25,True,True
+fine,Ni,center,1,Theta2,Rc,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Theta2,Rc,"(-3.4375, 1.5625)",-3.4375,1.5625,True,True
+fine,Ni,center,1,Theta2,RF,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Theta2,RF,"(-4.75, 0.25)",-4.75,0.25,True,True
+fine,Ni,center,1,Theta2,Theta1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Theta2,Theta1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+fine,Ni,center,1,Theta2,Gallego1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Theta2,Gallego1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+fine,Ni,center,1,Theta2,Toop1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,center,1,Theta2,Toop1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+fine,Ni,center,1,Theta2,Medoid,"(10, 15]",10,15,True,False
+fine,Ni+Co,center,1,Theta2,Medoid,"(5, 7.5]",5,7.5,True,False
+fine,Ni,center,1,Theta2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+fine,Ni+Co,center,1,Theta2,Random,"(0.243055556, 3.29861111)",0.243055555555556,3.29861111111111,True,True
+fine,Ni,center,3,Theta2,H,-2,-2,-2,False,False
+fine,Ni+Co,center,3,Theta2,H,-1.28571429,-1.28571428571429,-1.28571428571429,False,False
+fine,Ni,center,3,Theta2,P_HS,"[-12, -7)",-12,-7,False,True
+fine,Ni+Co,center,3,Theta2,P_HS,"[-7, -4.5)",-7,-4.5,False,True
+fine,Ni,center,3,Theta2,P_HSS,"[-12, -7)",-12,-7,False,True
+fine,Ni+Co,center,3,Theta2,P_HSS,"[-7, -4.5)",-7,-4.5,False,True
+fine,Ni,center,3,Theta2,Rc,-2,-2,-2,False,False
+fine,Ni+Co,center,3,Theta2,Rc,-1.28571429,-1.28571428571429,-1.28571428571429,False,False
+fine,Ni,center,3,Theta2,RF,-2.66666667,-2.66666666666667,-2.66666666666667,False,False
+fine,Ni+Co,center,3,Theta2,RF,-1.33333333,-1.33333333333333,-1.33333333333333,False,False
+fine,Ni,center,3,Theta2,Theta1,"[-12, -7)",-12,-7,False,True
+fine,Ni+Co,center,3,Theta2,Theta1,"[-7, -4.5)",-7,-4.5,False,True
+fine,Ni,center,3,Theta2,Gallego1,"[-12, -7)",-12,-7,False,True
+fine,Ni+Co,center,3,Theta2,Gallego1,"[-7, -4.5)",-7,-4.5,False,True
+fine,Ni,center,3,Theta2,Toop1,"[-12, -7)",-12,-7,False,True
+fine,Ni+Co,center,3,Theta2,Toop1,"[-7, -4.5)",-7,-4.5,False,True
+fine,Ni,center,3,Theta2,Medoid,3,3,3,False,False
+fine,Ni+Co,center,3,Theta2,Medoid,1.5,1.5,1.5,False,False
+fine,Ni,center,3,Theta2,Random,"[-0.620728291, -0.536694678)",-0.620728291316528,-0.53669467787115,False,True
+fine,Ni+Co,center,3,Theta2,Random,"[-0.596078431, -0.554061625)",-0.59607843137255,-0.554061624649861,False,True
+fine,Ni,direct,1,Theta2,H,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Theta2,H,"(-4.75, 0.25)",-4.75,0.25,True,True
+fine,Ni,direct,1,Theta2,P_HS,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Theta2,P_HS,"(-4.75, 0.25)",-4.75,0.25,True,True
+fine,Ni,direct,1,Theta2,P_HSS,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Theta2,P_HSS,"(-4.75, 0.25)",-4.75,0.25,True,True
+fine,Ni,direct,1,Theta2,Rc,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Theta2,Rc,"(-4.75, 0.25)",-4.75,0.25,True,True
+fine,Ni,direct,1,Theta2,RF,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Theta2,RF,"(-4.75, 0.25)",-4.75,0.25,True,True
+fine,Ni,direct,1,Theta2,Theta1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Theta2,Theta1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+fine,Ni,direct,1,Theta2,Gallego1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Theta2,Gallego1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+fine,Ni,direct,1,Theta2,Toop1,"(-5, 5)",-5,5,True,True
+fine,Ni+Co,direct,1,Theta2,Toop1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+fine,Ni,direct,1,Theta2,Table_PHSS,0,0,0,False,False
+fine,Ni+Co,direct,1,Theta2,Table_PHSS,-2.25,-2.25,-2.25,False,False
+fine,Ni,direct,1,Theta2,Medoid,"(10, 15]",10,15,True,False
+fine,Ni+Co,direct,1,Theta2,Medoid,"(5, 7.5]",5,7.5,True,False
+fine,Ni,direct,1,Theta2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+fine,Ni+Co,direct,1,Theta2,Random,"(0.243055556, 3.29861111)",0.243055555555556,3.29861111111111,True,True
+fine,Ni,direct,3,Theta2,H,-2,-2,-2,False,False
+fine,Ni+Co,direct,3,Theta2,H,-2,-2,-2,False,False
+fine,Ni,direct,3,Theta2,P_HS,"[-12, -7)",-12,-7,False,True
+fine,Ni+Co,direct,3,Theta2,P_HS,"[-7, -4.5)",-7,-4.5,False,True
+fine,Ni,direct,3,Theta2,P_HSS,"[-12, -7)",-12,-7,False,True
+fine,Ni+Co,direct,3,Theta2,P_HSS,"[-7, -4.5)",-7,-4.5,False,True
+fine,Ni,direct,3,Theta2,Rc,-2,-2,-2,False,False
+fine,Ni+Co,direct,3,Theta2,Rc,-2,-2,-2,False,False
+fine,Ni,direct,3,Theta2,RF,0,0,0,False,False
+fine,Ni+Co,direct,3,Theta2,RF,-1,-1,-1,False,False
+fine,Ni,direct,3,Theta2,Theta1,"[-12, -7)",-12,-7,False,True
+fine,Ni+Co,direct,3,Theta2,Theta1,"[-7, -4.5)",-7,-4.5,False,True
+fine,Ni,direct,3,Theta2,Gallego1,"[-12, -7)",-12,-7,False,True
+fine,Ni+Co,direct,3,Theta2,Gallego1,"[-7, -4.5)",-7,-4.5,False,True
+fine,Ni,direct,3,Theta2,Toop1,"[-12, -7)",-12,-7,False,True
+fine,Ni+Co,direct,3,Theta2,Toop1,"[-7, -4.5)",-7,-4.5,False,True
+fine,Ni,direct,3,Theta2,Table_PHSS,"[-12, -7)",-12,-7,False,True
+fine,Ni+Co,direct,3,Theta2,Table_PHSS,"[-7, -4.5)",-7,-4.5,False,True
+fine,Ni,direct,3,Theta2,Medoid,3,3,3,False,False
+fine,Ni+Co,direct,3,Theta2,Medoid,1.5,1.5,1.5,False,False
+fine,Ni,direct,3,Theta2,Random,"[-0.620728291, -0.536694678)",-0.620728291316528,-0.53669467787115,False,True
+fine,Ni+Co,direct,3,Theta2,Random,"[-0.596078431, -0.554061625)",-0.59607843137255,-0.554061624649861,False,True
+fine,Co,center,1,Gallego2,H,-2.375,-2.375,-2.375,False,False
+fine,Co,center,1,Gallego2,P_HS,-5,-5,-5,False,False
+fine,Co,center,1,Gallego2,P_HSS,-5,-5,-5,False,False
+fine,Co,center,1,Gallego2,Rc,-2.375,-2.375,-2.375,False,False
+fine,Co,center,1,Gallego2,RF,-5,-5,-5,False,False
+fine,Co,center,1,Gallego2,Theta1,-5,-5,-5,False,False
+fine,Co,center,1,Gallego2,Gallego1,-5,-5,-5,False,False
+fine,Co,center,1,Gallego2,Toop1,-5,-5,-5,False,False
+fine,Co,center,1,Gallego2,Theta2,-0.5,-0.5,-0.5,False,False
+fine,Co,center,1,Gallego2,Medoid,-0.5,-0.5,-0.5,False,False
+fine,Co,center,1,Gallego2,Random,-2.375,-2.375,-2.375,False,False
+fine,Co,center,3,Gallego2,H,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+fine,Co,center,3,Gallego2,P_HS,-2,-2,-2,False,False
+fine,Co,center,3,Gallego2,P_HSS,-2,-2,-2,False,False
+fine,Co,center,3,Gallego2,Rc,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+fine,Co,center,3,Gallego2,RF,0,0,0,False,False
+fine,Co,center,3,Gallego2,Theta1,-2,-2,-2,False,False
+fine,Co,center,3,Gallego2,Gallego1,-2,-2,-2,False,False
+fine,Co,center,3,Gallego2,Toop1,-2,-2,-2,False,False
+fine,Co,center,3,Gallego2,Theta2,0,0,0,False,False
+fine,Co,center,3,Gallego2,Medoid,0,0,0,False,False
+fine,Co,center,3,Gallego2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+fine,Co,direct,1,Gallego2,H,-5,-5,-5,False,False
+fine,Co,direct,1,Gallego2,P_HS,-5,-5,-5,False,False
+fine,Co,direct,1,Gallego2,P_HSS,-5,-5,-5,False,False
+fine,Co,direct,1,Gallego2,Rc,-5,-5,-5,False,False
+fine,Co,direct,1,Gallego2,RF,-5,-5,-5,False,False
+fine,Co,direct,1,Gallego2,Theta1,-5,-5,-5,False,False
+fine,Co,direct,1,Gallego2,Gallego1,-5,-5,-5,False,False
+fine,Co,direct,1,Gallego2,Toop1,-5,-5,-5,False,False
+fine,Co,direct,1,Gallego2,Theta2,-0.5,-0.5,-0.5,False,False
+fine,Co,direct,1,Gallego2,Table_PHSS,-5,-5,-5,False,False
+fine,Co,direct,1,Gallego2,Medoid,-0.5,-0.5,-0.5,False,False
+fine,Co,direct,1,Gallego2,Random,-2.375,-2.375,-2.375,False,False
+fine,Co,direct,3,Gallego2,H,-2,-2,-2,False,False
+fine,Co,direct,3,Gallego2,P_HS,-2,-2,-2,False,False
+fine,Co,direct,3,Gallego2,P_HSS,-2,-2,-2,False,False
+fine,Co,direct,3,Gallego2,Rc,-2,-2,-2,False,False
+fine,Co,direct,3,Gallego2,RF,-2,-2,-2,False,False
+fine,Co,direct,3,Gallego2,Theta1,-2,-2,-2,False,False
+fine,Co,direct,3,Gallego2,Gallego1,-2,-2,-2,False,False
+fine,Co,direct,3,Gallego2,Toop1,-2,-2,-2,False,False
+fine,Co,direct,3,Gallego2,Theta2,0,0,0,False,False
+fine,Co,direct,3,Gallego2,Table_PHSS,-2,-2,-2,False,False
+fine,Co,direct,3,Gallego2,Medoid,0,0,0,False,False
+fine,Co,direct,3,Gallego2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+fine,Co,center,1,Toop2,H,-0.625,-0.625,-0.625,False,False
+fine,Co,center,1,Toop2,P_HS,-3.25,-3.25,-3.25,False,False
+fine,Co,center,1,Toop2,P_HSS,-3.25,-3.25,-3.25,False,False
+fine,Co,center,1,Toop2,Rc,-0.625,-0.625,-0.625,False,False
+fine,Co,center,1,Toop2,RF,-3.25,-3.25,-3.25,False,False
+fine,Co,center,1,Toop2,Theta1,-3.25,-3.25,-3.25,False,False
+fine,Co,center,1,Toop2,Gallego1,-3.25,-3.25,-3.25,False,False
+fine,Co,center,1,Toop2,Toop1,-3.25,-3.25,-3.25,False,False
+fine,Co,center,1,Toop2,Theta2,1.25,1.25,1.25,False,False
+fine,Co,center,1,Toop2,Medoid,1.25,1.25,1.25,False,False
+fine,Co,center,1,Toop2,Random,-0.625,-0.625,-0.625,False,False
+fine,Co,center,3,Toop2,H,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+fine,Co,center,3,Toop2,P_HS,-1.75,-1.75,-1.75,False,False
+fine,Co,center,3,Toop2,P_HSS,-1.75,-1.75,-1.75,False,False
+fine,Co,center,3,Toop2,Rc,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+fine,Co,center,3,Toop2,RF,0.25,0.25,0.25,False,False
+fine,Co,center,3,Toop2,Theta1,-1.75,-1.75,-1.75,False,False
+fine,Co,center,3,Toop2,Gallego1,-1.75,-1.75,-1.75,False,False
+fine,Co,center,3,Toop2,Toop1,-1.75,-1.75,-1.75,False,False
+fine,Co,center,3,Toop2,Theta2,0.25,0.25,0.25,False,False
+fine,Co,center,3,Toop2,Medoid,0.25,0.25,0.25,False,False
+fine,Co,center,3,Toop2,Random,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+fine,Co,direct,1,Toop2,H,-3.25,-3.25,-3.25,False,False
+fine,Co,direct,1,Toop2,P_HS,-3.25,-3.25,-3.25,False,False
+fine,Co,direct,1,Toop2,P_HSS,-3.25,-3.25,-3.25,False,False
+fine,Co,direct,1,Toop2,Rc,-3.25,-3.25,-3.25,False,False
+fine,Co,direct,1,Toop2,RF,-3.25,-3.25,-3.25,False,False
+fine,Co,direct,1,Toop2,Theta1,-3.25,-3.25,-3.25,False,False
+fine,Co,direct,1,Toop2,Gallego1,-3.25,-3.25,-3.25,False,False
+fine,Co,direct,1,Toop2,Toop1,-3.25,-3.25,-3.25,False,False
+fine,Co,direct,1,Toop2,Theta2,1.25,1.25,1.25,False,False
+fine,Co,direct,1,Toop2,Table_PHSS,-3.25,-3.25,-3.25,False,False
+fine,Co,direct,1,Toop2,Medoid,1.25,1.25,1.25,False,False
+fine,Co,direct,1,Toop2,Random,-0.625,-0.625,-0.625,False,False
+fine,Co,direct,3,Toop2,H,-1.75,-1.75,-1.75,False,False
+fine,Co,direct,3,Toop2,P_HS,-1.75,-1.75,-1.75,False,False
+fine,Co,direct,3,Toop2,P_HSS,-1.75,-1.75,-1.75,False,False
+fine,Co,direct,3,Toop2,Rc,-1.75,-1.75,-1.75,False,False
+fine,Co,direct,3,Toop2,RF,-1.75,-1.75,-1.75,False,False
+fine,Co,direct,3,Toop2,Theta1,-1.75,-1.75,-1.75,False,False
+fine,Co,direct,3,Toop2,Gallego1,-1.75,-1.75,-1.75,False,False
+fine,Co,direct,3,Toop2,Toop1,-1.75,-1.75,-1.75,False,False
+fine,Co,direct,3,Toop2,Theta2,0.25,0.25,0.25,False,False
+fine,Co,direct,3,Toop2,Table_PHSS,-1.75,-1.75,-1.75,False,False
+fine,Co,direct,3,Toop2,Medoid,0.25,0.25,0.25,False,False
+fine,Co,direct,3,Toop2,Random,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+fine,Co,center,1,Theta2,H,-1.875,-1.875,-1.875,False,False
+fine,Co,center,1,Theta2,P_HS,-4.5,-4.5,-4.5,False,False
+fine,Co,center,1,Theta2,P_HSS,-4.5,-4.5,-4.5,False,False
+fine,Co,center,1,Theta2,Rc,-1.875,-1.875,-1.875,False,False
+fine,Co,center,1,Theta2,RF,-4.5,-4.5,-4.5,False,False
+fine,Co,center,1,Theta2,Theta1,-4.5,-4.5,-4.5,False,False
+fine,Co,center,1,Theta2,Gallego1,-4.5,-4.5,-4.5,False,False
+fine,Co,center,1,Theta2,Toop1,-4.5,-4.5,-4.5,False,False
+fine,Co,center,1,Theta2,Medoid,0,0,0,False,False
+fine,Co,center,1,Theta2,Random,-1.875,-1.875,-1.875,False,False
+fine,Co,center,3,Theta2,H,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+fine,Co,center,3,Theta2,P_HS,-2,-2,-2,False,False
+fine,Co,center,3,Theta2,P_HSS,-2,-2,-2,False,False
+fine,Co,center,3,Theta2,Rc,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+fine,Co,center,3,Theta2,RF,0,0,0,False,False
+fine,Co,center,3,Theta2,Theta1,-2,-2,-2,False,False
+fine,Co,center,3,Theta2,Gallego1,-2,-2,-2,False,False
+fine,Co,center,3,Theta2,Toop1,-2,-2,-2,False,False
+fine,Co,center,3,Theta2,Medoid,0,0,0,False,False
+fine,Co,center,3,Theta2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+fine,Co,direct,1,Theta2,H,-4.5,-4.5,-4.5,False,False
+fine,Co,direct,1,Theta2,P_HS,-4.5,-4.5,-4.5,False,False
+fine,Co,direct,1,Theta2,P_HSS,-4.5,-4.5,-4.5,False,False
+fine,Co,direct,1,Theta2,Rc,-4.5,-4.5,-4.5,False,False
+fine,Co,direct,1,Theta2,RF,-4.5,-4.5,-4.5,False,False
+fine,Co,direct,1,Theta2,Theta1,-4.5,-4.5,-4.5,False,False
+fine,Co,direct,1,Theta2,Gallego1,-4.5,-4.5,-4.5,False,False
+fine,Co,direct,1,Theta2,Toop1,-4.5,-4.5,-4.5,False,False
+fine,Co,direct,1,Theta2,Table_PHSS,-4.5,-4.5,-4.5,False,False
+fine,Co,direct,1,Theta2,Medoid,0,0,0,False,False
+fine,Co,direct,1,Theta2,Random,-1.875,-1.875,-1.875,False,False
+fine,Co,direct,3,Theta2,H,-2,-2,-2,False,False
+fine,Co,direct,3,Theta2,P_HS,-2,-2,-2,False,False
+fine,Co,direct,3,Theta2,P_HSS,-2,-2,-2,False,False
+fine,Co,direct,3,Theta2,Rc,-2,-2,-2,False,False
+fine,Co,direct,3,Theta2,RF,-2,-2,-2,False,False
+fine,Co,direct,3,Theta2,Theta1,-2,-2,-2,False,False
+fine,Co,direct,3,Theta2,Gallego1,-2,-2,-2,False,False
+fine,Co,direct,3,Theta2,Toop1,-2,-2,-2,False,False
+fine,Co,direct,3,Theta2,Table_PHSS,-2,-2,-2,False,False
+fine,Co,direct,3,Theta2,Medoid,0,0,0,False,False
+fine,Co,direct,3,Theta2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+fine,Mg,center,1,Theta2,H,0,0,0,False,False
+fine,Mg,center,1,Theta2,P_HS,0,0,0,False,False
+fine,Mg,center,1,Theta2,P_HSS,0,0,0,False,False
+fine,Mg,center,1,Theta2,Rc,0,0,0,False,False
+fine,Mg,center,1,Theta2,RF,-0.333333333,-0.333333333333334,-0.333333333333334,False,False
+fine,Mg,center,1,Theta2,Theta1,0,0,0,False,False
+fine,Mg,center,1,Theta2,Medoid,-4,-4,-4,False,False
+fine,Mg,center,1,Theta2,Random,-2.18181818,-2.18181818181818,-2.18181818181818,False,False
+fine,Mg,center,3,Theta2,H,0,0,0,False,False
+fine,Mg,center,3,Theta2,P_HS,0,0,0,False,False
+fine,Mg,center,3,Theta2,P_HSS,0,0,0,False,False
+fine,Mg,center,3,Theta2,Rc,0,0,0,False,False
+fine,Mg,center,3,Theta2,RF,1,1,1,False,False
+fine,Mg,center,3,Theta2,Theta1,0,0,0,False,False
+fine,Mg,center,3,Theta2,Medoid,1,1,1,False,False
+fine,Mg,center,3,Theta2,Random,-0.4,-0.4,-0.4,False,False
+fine,Mg,direct,1,Theta2,H,0,0,0,False,False
+fine,Mg,direct,1,Theta2,P_HS,0,0,0,False,False
+fine,Mg,direct,1,Theta2,P_HSS,0,0,0,False,False
+fine,Mg,direct,1,Theta2,Rc,0,0,0,False,False
+fine,Mg,direct,1,Theta2,RF,0,0,0,False,False
+fine,Mg,direct,1,Theta2,Theta1,0,0,0,False,False
+fine,Mg,direct,1,Theta2,Medoid,-4,-4,-4,False,False
+fine,Mg,direct,1,Theta2,Random,-2.18181818,-2.18181818181818,-2.18181818181818,False,False
+fine,Mg,direct,3,Theta2,H,0,0,0,False,False
+fine,Mg,direct,3,Theta2,P_HS,0,0,0,False,False
+fine,Mg,direct,3,Theta2,P_HSS,0,0,0,False,False
+fine,Mg,direct,3,Theta2,Rc,0,0,0,False,False
+fine,Mg,direct,3,Theta2,RF,1,1,1,False,False
+fine,Mg,direct,3,Theta2,Theta1,0,0,0,False,False
+fine,Mg,direct,3,Theta2,Medoid,1,1,1,False,False
+fine,Mg,direct,3,Theta2,Random,-0.4,-0.4,-0.4,False,False
+takeuchi,Ni,center,1,Gallego2,H,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+takeuchi,Ni+Co,center,1,Gallego2,H,"[-3.6875, -1.1875)",-3.6875,-1.1875,False,True
+takeuchi,Ni,center,1,Gallego2,P_HS,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+takeuchi,Ni+Co,center,1,Gallego2,P_HS,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,center,1,Gallego2,P_HSS,"[-5, 0)",-5,0,False,True
+takeuchi,Ni+Co,center,1,Gallego2,P_HSS,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,center,1,Gallego2,Rc,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+takeuchi,Ni+Co,center,1,Gallego2,Rc,"[-3.5, -1)",-3.5,-1,False,True
+takeuchi,Ni,center,1,Gallego2,RF,3,3,3,False,False
+takeuchi,Ni+Co,center,1,Gallego2,RF,-0.25,-0.25,-0.25,False,False
+takeuchi,Ni,center,1,Gallego2,Theta1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+takeuchi,Ni+Co,center,1,Gallego2,Theta1,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,center,1,Gallego2,Gallego1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+takeuchi,Ni+Co,center,1,Gallego2,Gallego1,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,center,1,Gallego2,Toop1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+takeuchi,Ni+Co,center,1,Gallego2,Toop1,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,center,1,Gallego2,Theta2,"[-5, 0)",-5,0,False,True
+takeuchi,Ni+Co,center,1,Gallego2,Theta2,"[-2.75, -0.25)",-2.75,-0.25,False,True
+takeuchi,Ni,center,1,Gallego2,Medoid,10,10,10,False,False
+takeuchi,Ni+Co,center,1,Gallego2,Medoid,4.75,4.75,4.75,False,False
+takeuchi,Ni,center,1,Gallego2,Random,"[2.22222222, 3.61111111)",2.22222222222222,3.61111111111112,False,True
+takeuchi,Ni+Co,center,1,Gallego2,Random,"[-0.0763888889, 0.618055556)",-0.0763888888888888,0.618055555555558,False,True
+takeuchi,Ni,center,3,Gallego2,H,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,center,3,Gallego2,H,"[-3.28571429, -0.785714286)",-3.28571428571429,-0.785714285714286,False,True
+takeuchi,Ni,center,3,Gallego2,P_HS,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,center,3,Gallego2,P_HS,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,center,3,Gallego2,P_HSS,"[-3.5, -1)",-3.5,-1,False,True
+takeuchi,Ni+Co,center,3,Gallego2,P_HSS,"[-2.75, -1.5)",-2.75,-1.5,False,True
+takeuchi,Ni,center,3,Gallego2,Rc,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,center,3,Gallego2,Rc,"[-3.125, -0.625)",-3.125,-0.625,False,True
+takeuchi,Ni,center,3,Gallego2,RF,4.5,4.5,4.5,False,False
+takeuchi,Ni+Co,center,3,Gallego2,RF,2.25,2.25,2.25,False,False
+takeuchi,Ni,center,3,Gallego2,Theta1,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,center,3,Gallego2,Theta1,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,center,3,Gallego2,Gallego1,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,center,3,Gallego2,Gallego1,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,center,3,Gallego2,Toop1,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,center,3,Gallego2,Toop1,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,center,3,Gallego2,Theta2,5,5,5,False,False
+takeuchi,Ni+Co,center,3,Gallego2,Theta2,2.5,2.5,2.5,False,False
+takeuchi,Ni,center,3,Gallego2,Medoid,9,9,9,False,False
+takeuchi,Ni+Co,center,3,Gallego2,Medoid,4.5,4.5,4.5,False,False
+takeuchi,Ni,center,3,Gallego2,Random,"[5.37927171, 5.46330532)",5.37927170868347,5.46330532212885,False,True
+takeuchi,Ni+Co,center,3,Gallego2,Random,"[2.40392157, 2.44593838)",2.40392156862745,2.44593837535014,False,True
+takeuchi,Ni,direct,1,Gallego2,H,"[-5, 0)",-5,0,False,True
+takeuchi,Ni+Co,direct,1,Gallego2,H,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,direct,1,Gallego2,P_HS,"[-5, 0)",-5,0,False,True
+takeuchi,Ni+Co,direct,1,Gallego2,P_HS,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,direct,1,Gallego2,P_HSS,"[-5, 0)",-5,0,False,True
+takeuchi,Ni+Co,direct,1,Gallego2,P_HSS,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,direct,1,Gallego2,Rc,"[-5, 0)",-5,0,False,True
+takeuchi,Ni+Co,direct,1,Gallego2,Rc,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,direct,1,Gallego2,RF,"[-5, 0)",-5,0,False,True
+takeuchi,Ni+Co,direct,1,Gallego2,RF,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,direct,1,Gallego2,Theta1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+takeuchi,Ni+Co,direct,1,Gallego2,Theta1,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,direct,1,Gallego2,Gallego1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+takeuchi,Ni+Co,direct,1,Gallego2,Gallego1,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,direct,1,Gallego2,Toop1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+takeuchi,Ni+Co,direct,1,Gallego2,Toop1,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,direct,1,Gallego2,Theta2,"[-5, 0)",-5,0,False,True
+takeuchi,Ni+Co,direct,1,Gallego2,Theta2,"[-2.75, -0.25)",-2.75,-0.25,False,True
+takeuchi,Ni,direct,1,Gallego2,Table_PHSS,"[-5, 0)",-5,0,False,True
+takeuchi,Ni+Co,direct,1,Gallego2,Table_PHSS,"[-5, -2.5)",-5,-2.5,False,True
+takeuchi,Ni,direct,1,Gallego2,Medoid,10,10,10,False,False
+takeuchi,Ni+Co,direct,1,Gallego2,Medoid,4.75,4.75,4.75,False,False
+takeuchi,Ni,direct,1,Gallego2,Random,"[2.22222222, 3.61111111)",2.22222222222222,3.61111111111112,False,True
+takeuchi,Ni+Co,direct,1,Gallego2,Random,"[-0.0763888889, 0.618055556)",-0.0763888888888888,0.618055555555558,False,True
+takeuchi,Ni,direct,3,Gallego2,H,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,direct,3,Gallego2,H,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,direct,3,Gallego2,P_HS,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,direct,3,Gallego2,P_HS,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,direct,3,Gallego2,P_HSS,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,direct,3,Gallego2,P_HSS,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,direct,3,Gallego2,Rc,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,direct,3,Gallego2,Rc,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,direct,3,Gallego2,RF,6,6,6,False,False
+takeuchi,Ni+Co,direct,3,Gallego2,RF,2,2,2,False,False
+takeuchi,Ni,direct,3,Gallego2,Theta1,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,direct,3,Gallego2,Theta1,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,direct,3,Gallego2,Gallego1,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,direct,3,Gallego2,Gallego1,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,direct,3,Gallego2,Toop1,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,direct,3,Gallego2,Toop1,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,direct,3,Gallego2,Theta2,5,5,5,False,False
+takeuchi,Ni+Co,direct,3,Gallego2,Theta2,2.5,2.5,2.5,False,False
+takeuchi,Ni,direct,3,Gallego2,Table_PHSS,"[-6, -1)",-6,-1,False,True
+takeuchi,Ni+Co,direct,3,Gallego2,Table_PHSS,"[-4, -1.5)",-4,-1.5,False,True
+takeuchi,Ni,direct,3,Gallego2,Medoid,9,9,9,False,False
+takeuchi,Ni+Co,direct,3,Gallego2,Medoid,4.5,4.5,4.5,False,False
+takeuchi,Ni,direct,3,Gallego2,Random,"[5.37927171, 5.46330532)",5.37927170868347,5.46330532212885,False,True
+takeuchi,Ni+Co,direct,3,Gallego2,Random,"[2.40392157, 2.44593838)",2.40392156862745,2.44593837535014,False,True
+takeuchi,Ni,center,1,Toop2,H,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Toop2,H,"(-2.8125, 2.1875)",-2.8125,2.1875,True,True
+takeuchi,Ni,center,1,Toop2,P_HS,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Toop2,P_HS,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+takeuchi,Ni,center,1,Toop2,P_HSS,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Toop2,P_HSS,"(-4.125, 0.875)",-4.125,0.875,True,True
+takeuchi,Ni,center,1,Toop2,Rc,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Toop2,Rc,"(-2.625, 2.375)",-2.625,2.375,True,True
+takeuchi,Ni,center,1,Toop2,RF,"(3, 8]",3,8,True,False
+takeuchi,Ni+Co,center,1,Toop2,RF,"(0.625, 3.125]",0.625,3.125,True,False
+takeuchi,Ni,center,1,Toop2,Theta1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Toop2,Theta1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+takeuchi,Ni,center,1,Toop2,Gallego1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Toop2,Gallego1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+takeuchi,Ni,center,1,Toop2,Toop1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Toop2,Toop1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+takeuchi,Ni,center,1,Toop2,Theta2,0,0,0,False,False
+takeuchi,Ni+Co,center,1,Toop2,Theta2,0.625,0.625,0.625,False,False
+takeuchi,Ni,center,1,Toop2,Medoid,"(10, 15]",10,15,True,False
+takeuchi,Ni+Co,center,1,Toop2,Medoid,"(5.625, 8.125]",5.625,8.125,True,False
+takeuchi,Ni,center,1,Toop2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+takeuchi,Ni+Co,center,1,Toop2,Random,"(0.868055556, 3.92361111)",0.868055555555556,3.92361111111111,True,True
+takeuchi,Ni,center,3,Toop2,H,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,center,3,Toop2,H,"[-5.49404762, -2.99404762)",-5.49404761904762,-2.99404761904762,False,True
+takeuchi,Ni,center,3,Toop2,P_HS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,center,3,Toop2,P_HS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,center,3,Toop2,P_HSS,"[-8.16666667, -5.66666667)",-8.16666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,center,3,Toop2,P_HSS,"[-4.95833333, -3.70833333)",-4.95833333333333,-3.70833333333333,False,True
+takeuchi,Ni,center,3,Toop2,Rc,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,center,3,Toop2,Rc,"[-5.33333333, -2.83333333)",-5.33333333333333,-2.83333333333333,False,True
+takeuchi,Ni,center,3,Toop2,RF,-0.166666667,-0.166666666666666,-0.166666666666666,False,False
+takeuchi,Ni+Co,center,3,Toop2,RF,0.0416666667,0.041666666666667,0.041666666666667,False,False
+takeuchi,Ni,center,3,Toop2,Theta1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,center,3,Toop2,Theta1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,center,3,Toop2,Gallego1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,center,3,Toop2,Gallego1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,center,3,Toop2,Toop1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,center,3,Toop2,Toop1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,center,3,Toop2,Theta2,0.333333333,0.333333333333334,0.333333333333334,False,False
+takeuchi,Ni+Co,center,3,Toop2,Theta2,0.291666667,0.291666666666667,0.291666666666667,False,False
+takeuchi,Ni,center,3,Toop2,Medoid,4.33333333,4.33333333333333,4.33333333333333,False,False
+takeuchi,Ni+Co,center,3,Toop2,Medoid,2.29166667,2.29166666666667,2.29166666666667,False,False
+takeuchi,Ni,center,3,Toop2,Random,"[0.712605042, 0.796638655)",0.712605042016806,0.796638655462184,False,True
+takeuchi,Ni+Co,center,3,Toop2,Random,"[0.195588235, 0.237605042)",0.195588235294117,0.237605042016806,False,True
+takeuchi,Ni,direct,1,Toop2,H,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Toop2,H,"(-4.125, 0.875)",-4.125,0.875,True,True
+takeuchi,Ni,direct,1,Toop2,P_HS,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Toop2,P_HS,"(-4.125, 0.875)",-4.125,0.875,True,True
+takeuchi,Ni,direct,1,Toop2,P_HSS,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Toop2,P_HSS,"(-4.125, 0.875)",-4.125,0.875,True,True
+takeuchi,Ni,direct,1,Toop2,Rc,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Toop2,Rc,"(-4.125, 0.875)",-4.125,0.875,True,True
+takeuchi,Ni,direct,1,Toop2,RF,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Toop2,RF,"(-4.125, 0.875)",-4.125,0.875,True,True
+takeuchi,Ni,direct,1,Toop2,Theta1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Toop2,Theta1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+takeuchi,Ni,direct,1,Toop2,Gallego1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Toop2,Gallego1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+takeuchi,Ni,direct,1,Toop2,Toop1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Toop2,Toop1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+takeuchi,Ni,direct,1,Toop2,Theta2,0,0,0,False,False
+takeuchi,Ni+Co,direct,1,Toop2,Theta2,0.625,0.625,0.625,False,False
+takeuchi,Ni,direct,1,Toop2,Table_PHSS,0,0,0,False,False
+takeuchi,Ni+Co,direct,1,Toop2,Table_PHSS,-1.625,-1.625,-1.625,False,False
+takeuchi,Ni,direct,1,Toop2,Medoid,"(10, 15]",10,15,True,False
+takeuchi,Ni+Co,direct,1,Toop2,Medoid,"(5.625, 8.125]",5.625,8.125,True,False
+takeuchi,Ni,direct,1,Toop2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+takeuchi,Ni+Co,direct,1,Toop2,Random,"(0.868055556, 3.92361111)",0.868055555555556,3.92361111111111,True,True
+takeuchi,Ni,direct,3,Toop2,H,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,direct,3,Toop2,H,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,direct,3,Toop2,P_HS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,direct,3,Toop2,P_HS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,direct,3,Toop2,P_HSS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,direct,3,Toop2,P_HSS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,direct,3,Toop2,Rc,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,direct,3,Toop2,Rc,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,direct,3,Toop2,RF,1.33333333,1.33333333333333,1.33333333333333,False,False
+takeuchi,Ni+Co,direct,3,Toop2,RF,-0.208333333,-0.208333333333333,-0.208333333333333,False,False
+takeuchi,Ni,direct,3,Toop2,Theta1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,direct,3,Toop2,Theta1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,direct,3,Toop2,Gallego1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,direct,3,Toop2,Gallego1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,direct,3,Toop2,Toop1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,direct,3,Toop2,Toop1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,direct,3,Toop2,Theta2,0.333333333,0.333333333333334,0.333333333333334,False,False
+takeuchi,Ni+Co,direct,3,Toop2,Theta2,0.291666667,0.291666666666667,0.291666666666667,False,False
+takeuchi,Ni,direct,3,Toop2,Table_PHSS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+takeuchi,Ni+Co,direct,3,Toop2,Table_PHSS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+takeuchi,Ni,direct,3,Toop2,Medoid,4.33333333,4.33333333333333,4.33333333333333,False,False
+takeuchi,Ni+Co,direct,3,Toop2,Medoid,2.29166667,2.29166666666667,2.29166666666667,False,False
+takeuchi,Ni,direct,3,Toop2,Random,"[0.712605042, 0.796638655)",0.712605042016806,0.796638655462184,False,True
+takeuchi,Ni+Co,direct,3,Toop2,Random,"[0.195588235, 0.237605042)",0.195588235294117,0.237605042016806,False,True
+takeuchi,Ni,center,1,Theta2,H,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Theta2,H,"(-3.4375, 1.5625)",-3.4375,1.5625,True,True
+takeuchi,Ni,center,1,Theta2,P_HS,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Theta2,P_HS,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+takeuchi,Ni,center,1,Theta2,P_HSS,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Theta2,P_HSS,"(-4.75, 0.25)",-4.75,0.25,True,True
+takeuchi,Ni,center,1,Theta2,Rc,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Theta2,Rc,"(-3.25, 1.75)",-3.25,1.75,True,True
+takeuchi,Ni,center,1,Theta2,RF,"(3, 8]",3,8,True,False
+takeuchi,Ni+Co,center,1,Theta2,RF,"(0, 2.5]",0,2.5,True,False
+takeuchi,Ni,center,1,Theta2,Theta1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Theta2,Theta1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+takeuchi,Ni,center,1,Theta2,Gallego1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Theta2,Gallego1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+takeuchi,Ni,center,1,Theta2,Toop1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,center,1,Theta2,Toop1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+takeuchi,Ni,center,1,Theta2,Medoid,"(10, 15]",10,15,True,False
+takeuchi,Ni+Co,center,1,Theta2,Medoid,"(5, 7.5]",5,7.5,True,False
+takeuchi,Ni,center,1,Theta2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+takeuchi,Ni+Co,center,1,Theta2,Random,"(0.243055556, 3.29861111)",0.243055555555556,3.29861111111111,True,True
+takeuchi,Ni,center,3,Theta2,H,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,center,3,Theta2,H,"[-5.78571429, -3.28571429)",-5.78571428571429,-3.28571428571429,False,True
+takeuchi,Ni,center,3,Theta2,P_HS,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,center,3,Theta2,P_HS,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,center,3,Theta2,P_HSS,"[-8.5, -6)",-8.5,-6,False,True
+takeuchi,Ni+Co,center,3,Theta2,P_HSS,"[-5.25, -4)",-5.25,-4,False,True
+takeuchi,Ni,center,3,Theta2,Rc,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,center,3,Theta2,Rc,"[-5.625, -3.125)",-5.625,-3.125,False,True
+takeuchi,Ni,center,3,Theta2,RF,-0.5,-0.5,-0.5,False,False
+takeuchi,Ni+Co,center,3,Theta2,RF,-0.25,-0.25,-0.25,False,False
+takeuchi,Ni,center,3,Theta2,Theta1,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,center,3,Theta2,Theta1,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,center,3,Theta2,Gallego1,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,center,3,Theta2,Gallego1,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,center,3,Theta2,Toop1,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,center,3,Theta2,Toop1,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,center,3,Theta2,Medoid,4,4,4,False,False
+takeuchi,Ni+Co,center,3,Theta2,Medoid,2,2,2,False,False
+takeuchi,Ni,center,3,Theta2,Random,"[0.379271709, 0.463305322)",0.379271708683472,0.46330532212885,False,True
+takeuchi,Ni+Co,center,3,Theta2,Random,"[-0.0960784314, -0.0540616246)",-0.0960784313725496,-0.0540616246498606,False,True
+takeuchi,Ni,direct,1,Theta2,H,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Theta2,H,"(-4.75, 0.25)",-4.75,0.25,True,True
+takeuchi,Ni,direct,1,Theta2,P_HS,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Theta2,P_HS,"(-4.75, 0.25)",-4.75,0.25,True,True
+takeuchi,Ni,direct,1,Theta2,P_HSS,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Theta2,P_HSS,"(-4.75, 0.25)",-4.75,0.25,True,True
+takeuchi,Ni,direct,1,Theta2,Rc,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Theta2,Rc,"(-4.75, 0.25)",-4.75,0.25,True,True
+takeuchi,Ni,direct,1,Theta2,RF,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Theta2,RF,"(-4.75, 0.25)",-4.75,0.25,True,True
+takeuchi,Ni,direct,1,Theta2,Theta1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Theta2,Theta1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+takeuchi,Ni,direct,1,Theta2,Gallego1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Theta2,Gallego1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+takeuchi,Ni,direct,1,Theta2,Toop1,"(-5, 5)",-5,5,True,True
+takeuchi,Ni+Co,direct,1,Theta2,Toop1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+takeuchi,Ni,direct,1,Theta2,Table_PHSS,0,0,0,False,False
+takeuchi,Ni+Co,direct,1,Theta2,Table_PHSS,-2.25,-2.25,-2.25,False,False
+takeuchi,Ni,direct,1,Theta2,Medoid,"(10, 15]",10,15,True,False
+takeuchi,Ni+Co,direct,1,Theta2,Medoid,"(5, 7.5]",5,7.5,True,False
+takeuchi,Ni,direct,1,Theta2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+takeuchi,Ni+Co,direct,1,Theta2,Random,"(0.243055556, 3.29861111)",0.243055555555556,3.29861111111111,True,True
+takeuchi,Ni,direct,3,Theta2,H,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,direct,3,Theta2,H,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,direct,3,Theta2,P_HS,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,direct,3,Theta2,P_HS,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,direct,3,Theta2,P_HSS,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,direct,3,Theta2,P_HSS,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,direct,3,Theta2,Rc,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,direct,3,Theta2,Rc,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,direct,3,Theta2,RF,1,1,1,False,False
+takeuchi,Ni+Co,direct,3,Theta2,RF,-0.5,-0.5,-0.5,False,False
+takeuchi,Ni,direct,3,Theta2,Theta1,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,direct,3,Theta2,Theta1,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,direct,3,Theta2,Gallego1,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,direct,3,Theta2,Gallego1,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,direct,3,Theta2,Toop1,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,direct,3,Theta2,Toop1,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,direct,3,Theta2,Table_PHSS,"[-11, -6)",-11,-6,False,True
+takeuchi,Ni+Co,direct,3,Theta2,Table_PHSS,"[-6.5, -4)",-6.5,-4,False,True
+takeuchi,Ni,direct,3,Theta2,Medoid,4,4,4,False,False
+takeuchi,Ni+Co,direct,3,Theta2,Medoid,2,2,2,False,False
+takeuchi,Ni,direct,3,Theta2,Random,"[0.379271709, 0.463305322)",0.379271708683472,0.46330532212885,False,True
+takeuchi,Ni+Co,direct,3,Theta2,Random,"[-0.0960784314, -0.0540616246)",-0.0960784313725496,-0.0540616246498606,False,True
+takeuchi,Co,center,1,Gallego2,H,-2.375,-2.375,-2.375,False,False
+takeuchi,Co,center,1,Gallego2,P_HS,-5,-5,-5,False,False
+takeuchi,Co,center,1,Gallego2,P_HSS,-5,-5,-5,False,False
+takeuchi,Co,center,1,Gallego2,Rc,-2,-2,-2,False,False
+takeuchi,Co,center,1,Gallego2,RF,-3.5,-3.5,-3.5,False,False
+takeuchi,Co,center,1,Gallego2,Theta1,-5,-5,-5,False,False
+takeuchi,Co,center,1,Gallego2,Gallego1,-5,-5,-5,False,False
+takeuchi,Co,center,1,Gallego2,Toop1,-5,-5,-5,False,False
+takeuchi,Co,center,1,Gallego2,Theta2,-0.5,-0.5,-0.5,False,False
+takeuchi,Co,center,1,Gallego2,Medoid,-0.5,-0.5,-0.5,False,False
+takeuchi,Co,center,1,Gallego2,Random,-2.375,-2.375,-2.375,False,False
+takeuchi,Co,center,3,Gallego2,H,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+takeuchi,Co,center,3,Gallego2,P_HS,-2,-2,-2,False,False
+takeuchi,Co,center,3,Gallego2,P_HSS,-2,-2,-2,False,False
+takeuchi,Co,center,3,Gallego2,Rc,-0.25,-0.249999999999999,-0.249999999999999,False,False
+takeuchi,Co,center,3,Gallego2,RF,0,0,0,False,False
+takeuchi,Co,center,3,Gallego2,Theta1,-2,-2,-2,False,False
+takeuchi,Co,center,3,Gallego2,Gallego1,-2,-2,-2,False,False
+takeuchi,Co,center,3,Gallego2,Toop1,-2,-2,-2,False,False
+takeuchi,Co,center,3,Gallego2,Theta2,0,0,0,False,False
+takeuchi,Co,center,3,Gallego2,Medoid,0,0,0,False,False
+takeuchi,Co,center,3,Gallego2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+takeuchi,Co,direct,1,Gallego2,H,-5,-5,-5,False,False
+takeuchi,Co,direct,1,Gallego2,P_HS,-5,-5,-5,False,False
+takeuchi,Co,direct,1,Gallego2,P_HSS,-5,-5,-5,False,False
+takeuchi,Co,direct,1,Gallego2,Rc,-5,-5,-5,False,False
+takeuchi,Co,direct,1,Gallego2,RF,-5,-5,-5,False,False
+takeuchi,Co,direct,1,Gallego2,Theta1,-5,-5,-5,False,False
+takeuchi,Co,direct,1,Gallego2,Gallego1,-5,-5,-5,False,False
+takeuchi,Co,direct,1,Gallego2,Toop1,-5,-5,-5,False,False
+takeuchi,Co,direct,1,Gallego2,Theta2,-0.5,-0.5,-0.5,False,False
+takeuchi,Co,direct,1,Gallego2,Table_PHSS,-5,-5,-5,False,False
+takeuchi,Co,direct,1,Gallego2,Medoid,-0.5,-0.5,-0.5,False,False
+takeuchi,Co,direct,1,Gallego2,Random,-2.375,-2.375,-2.375,False,False
+takeuchi,Co,direct,3,Gallego2,H,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Gallego2,P_HS,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Gallego2,P_HSS,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Gallego2,Rc,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Gallego2,RF,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Gallego2,Theta1,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Gallego2,Gallego1,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Gallego2,Toop1,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Gallego2,Theta2,0,0,0,False,False
+takeuchi,Co,direct,3,Gallego2,Table_PHSS,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Gallego2,Medoid,0,0,0,False,False
+takeuchi,Co,direct,3,Gallego2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+takeuchi,Co,center,1,Toop2,H,-0.625,-0.625,-0.625,False,False
+takeuchi,Co,center,1,Toop2,P_HS,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,center,1,Toop2,P_HSS,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,center,1,Toop2,Rc,-0.25,-0.25,-0.25,False,False
+takeuchi,Co,center,1,Toop2,RF,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,center,1,Toop2,Theta1,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,center,1,Toop2,Gallego1,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,center,1,Toop2,Toop1,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,center,1,Toop2,Theta2,1.25,1.25,1.25,False,False
+takeuchi,Co,center,1,Toop2,Medoid,1.25,1.25,1.25,False,False
+takeuchi,Co,center,1,Toop2,Random,-0.625,-0.625,-0.625,False,False
+takeuchi,Co,center,3,Toop2,H,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+takeuchi,Co,center,3,Toop2,P_HS,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,center,3,Toop2,P_HSS,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,center,3,Toop2,Rc,8.8817842e-16,8.88178419700125e-16,8.88178419700125e-16,False,False
+takeuchi,Co,center,3,Toop2,RF,0.25,0.25,0.25,False,False
+takeuchi,Co,center,3,Toop2,Theta1,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,center,3,Toop2,Gallego1,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,center,3,Toop2,Toop1,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,center,3,Toop2,Theta2,0.25,0.25,0.25,False,False
+takeuchi,Co,center,3,Toop2,Medoid,0.25,0.25,0.25,False,False
+takeuchi,Co,center,3,Toop2,Random,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+takeuchi,Co,direct,1,Toop2,H,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,direct,1,Toop2,P_HS,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,direct,1,Toop2,P_HSS,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,direct,1,Toop2,Rc,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,direct,1,Toop2,RF,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,direct,1,Toop2,Theta1,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,direct,1,Toop2,Gallego1,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,direct,1,Toop2,Toop1,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,direct,1,Toop2,Theta2,1.25,1.25,1.25,False,False
+takeuchi,Co,direct,1,Toop2,Table_PHSS,-3.25,-3.25,-3.25,False,False
+takeuchi,Co,direct,1,Toop2,Medoid,1.25,1.25,1.25,False,False
+takeuchi,Co,direct,1,Toop2,Random,-0.625,-0.625,-0.625,False,False
+takeuchi,Co,direct,3,Toop2,H,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,direct,3,Toop2,P_HS,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,direct,3,Toop2,P_HSS,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,direct,3,Toop2,Rc,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,direct,3,Toop2,RF,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,direct,3,Toop2,Theta1,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,direct,3,Toop2,Gallego1,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,direct,3,Toop2,Toop1,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,direct,3,Toop2,Theta2,0.25,0.25,0.25,False,False
+takeuchi,Co,direct,3,Toop2,Table_PHSS,-1.75,-1.75,-1.75,False,False
+takeuchi,Co,direct,3,Toop2,Medoid,0.25,0.25,0.25,False,False
+takeuchi,Co,direct,3,Toop2,Random,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+takeuchi,Co,center,1,Theta2,H,-1.875,-1.875,-1.875,False,False
+takeuchi,Co,center,1,Theta2,P_HS,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,center,1,Theta2,P_HSS,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,center,1,Theta2,Rc,-1.5,-1.5,-1.5,False,False
+takeuchi,Co,center,1,Theta2,RF,-3,-3,-3,False,False
+takeuchi,Co,center,1,Theta2,Theta1,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,center,1,Theta2,Gallego1,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,center,1,Theta2,Toop1,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,center,1,Theta2,Medoid,0,0,0,False,False
+takeuchi,Co,center,1,Theta2,Random,-1.875,-1.875,-1.875,False,False
+takeuchi,Co,center,3,Theta2,H,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+takeuchi,Co,center,3,Theta2,P_HS,-2,-2,-2,False,False
+takeuchi,Co,center,3,Theta2,P_HSS,-2,-2,-2,False,False
+takeuchi,Co,center,3,Theta2,Rc,-0.25,-0.249999999999999,-0.249999999999999,False,False
+takeuchi,Co,center,3,Theta2,RF,0,0,0,False,False
+takeuchi,Co,center,3,Theta2,Theta1,-2,-2,-2,False,False
+takeuchi,Co,center,3,Theta2,Gallego1,-2,-2,-2,False,False
+takeuchi,Co,center,3,Theta2,Toop1,-2,-2,-2,False,False
+takeuchi,Co,center,3,Theta2,Medoid,0,0,0,False,False
+takeuchi,Co,center,3,Theta2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+takeuchi,Co,direct,1,Theta2,H,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,direct,1,Theta2,P_HS,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,direct,1,Theta2,P_HSS,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,direct,1,Theta2,Rc,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,direct,1,Theta2,RF,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,direct,1,Theta2,Theta1,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,direct,1,Theta2,Gallego1,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,direct,1,Theta2,Toop1,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,direct,1,Theta2,Table_PHSS,-4.5,-4.5,-4.5,False,False
+takeuchi,Co,direct,1,Theta2,Medoid,0,0,0,False,False
+takeuchi,Co,direct,1,Theta2,Random,-1.875,-1.875,-1.875,False,False
+takeuchi,Co,direct,3,Theta2,H,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Theta2,P_HS,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Theta2,P_HSS,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Theta2,Rc,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Theta2,RF,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Theta2,Theta1,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Theta2,Gallego1,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Theta2,Toop1,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Theta2,Table_PHSS,-2,-2,-2,False,False
+takeuchi,Co,direct,3,Theta2,Medoid,0,0,0,False,False
+takeuchi,Co,direct,3,Theta2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+takeuchi,Mg,center,1,Theta2,H,0,0,0,False,False
+takeuchi,Mg,center,1,Theta2,P_HS,0,0,0,False,False
+takeuchi,Mg,center,1,Theta2,P_HSS,0,0,0,False,False
+takeuchi,Mg,center,1,Theta2,Rc,0,0,0,False,False
+takeuchi,Mg,center,1,Theta2,RF,-0.333333333,-0.333333333333334,-0.333333333333334,False,False
+takeuchi,Mg,center,1,Theta2,Theta1,0,0,0,False,False
+takeuchi,Mg,center,1,Theta2,Medoid,-4,-4,-4,False,False
+takeuchi,Mg,center,1,Theta2,Random,-2.18181818,-2.18181818181818,-2.18181818181818,False,False
+takeuchi,Mg,center,3,Theta2,H,0,0,0,False,False
+takeuchi,Mg,center,3,Theta2,P_HS,0,0,0,False,False
+takeuchi,Mg,center,3,Theta2,P_HSS,0,0,0,False,False
+takeuchi,Mg,center,3,Theta2,Rc,0,0,0,False,False
+takeuchi,Mg,center,3,Theta2,RF,1,1,1,False,False
+takeuchi,Mg,center,3,Theta2,Theta1,0,0,0,False,False
+takeuchi,Mg,center,3,Theta2,Medoid,1,1,1,False,False
+takeuchi,Mg,center,3,Theta2,Random,-0.4,-0.4,-0.4,False,False
+takeuchi,Mg,direct,1,Theta2,H,0,0,0,False,False
+takeuchi,Mg,direct,1,Theta2,P_HS,0,0,0,False,False
+takeuchi,Mg,direct,1,Theta2,P_HSS,0,0,0,False,False
+takeuchi,Mg,direct,1,Theta2,Rc,0,0,0,False,False
+takeuchi,Mg,direct,1,Theta2,RF,0,0,0,False,False
+takeuchi,Mg,direct,1,Theta2,Theta1,0,0,0,False,False
+takeuchi,Mg,direct,1,Theta2,Medoid,-4,-4,-4,False,False
+takeuchi,Mg,direct,1,Theta2,Random,-2.18181818,-2.18181818181818,-2.18181818181818,False,False
+takeuchi,Mg,direct,3,Theta2,H,0,0,0,False,False
+takeuchi,Mg,direct,3,Theta2,P_HS,0,0,0,False,False
+takeuchi,Mg,direct,3,Theta2,P_HSS,0,0,0,False,False
+takeuchi,Mg,direct,3,Theta2,Rc,0,0,0,False,False
+takeuchi,Mg,direct,3,Theta2,RF,1,1,1,False,False
+takeuchi,Mg,direct,3,Theta2,Theta1,0,0,0,False,False
+takeuchi,Mg,direct,3,Theta2,Medoid,1,1,1,False,False
+takeuchi,Mg,direct,3,Theta2,Random,-0.4,-0.4,-0.4,False,False
+strict,Ni,center,1,Gallego2,H,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,center,1,Gallego2,H,"[-3.6875, -1.1875)",-3.6875,-1.1875,False,True
+strict,Ni,center,1,Gallego2,P_HS,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+strict,Ni+Co,center,1,Gallego2,P_HS,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,center,1,Gallego2,P_HSS,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,center,1,Gallego2,P_HSS,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,center,1,Gallego2,Rc,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,center,1,Gallego2,Rc,"[-3.6875, -1.1875)",-3.6875,-1.1875,False,True
+strict,Ni,center,1,Gallego2,RF,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,center,1,Gallego2,RF,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,center,1,Gallego2,Theta1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+strict,Ni+Co,center,1,Gallego2,Theta1,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,center,1,Gallego2,Gallego1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+strict,Ni+Co,center,1,Gallego2,Gallego1,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,center,1,Gallego2,Toop1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+strict,Ni+Co,center,1,Gallego2,Toop1,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,center,1,Gallego2,Theta2,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,center,1,Gallego2,Theta2,"[-2.75, -0.25)",-2.75,-0.25,False,True
+strict,Ni,center,1,Gallego2,Medoid,10,10,10,False,False
+strict,Ni+Co,center,1,Gallego2,Medoid,4.75,4.75,4.75,False,False
+strict,Ni,center,1,Gallego2,Random,"[2.22222222, 3.61111111)",2.22222222222222,3.61111111111112,False,True
+strict,Ni+Co,center,1,Gallego2,Random,"[-0.0763888889, 0.618055556)",-0.0763888888888888,0.618055555555558,False,True
+strict,Ni,center,3,Gallego2,H,4,4,4,False,False
+strict,Ni+Co,center,3,Gallego2,H,1.71428571,1.71428571428571,1.71428571428571,False,False
+strict,Ni,center,3,Gallego2,P_HS,"[-6, -1)",-6,-1,False,True
+strict,Ni+Co,center,3,Gallego2,P_HS,"[-4, -1.5)",-4,-1.5,False,True
+strict,Ni,center,3,Gallego2,P_HSS,"[-2.66666667, 0.666666667)",-2.66666666666667,0.666666666666664,False,True
+strict,Ni+Co,center,3,Gallego2,P_HSS,"[-2.33333333, -0.666666667)",-2.33333333333333,-0.666666666666668,False,True
+strict,Ni,center,3,Gallego2,Rc,4,4,4,False,False
+strict,Ni+Co,center,3,Gallego2,Rc,1.71428571,1.71428571428571,1.71428571428571,False,False
+strict,Ni,center,3,Gallego2,RF,4,4,4,False,False
+strict,Ni+Co,center,3,Gallego2,RF,2,2,2,False,False
+strict,Ni,center,3,Gallego2,Theta1,"[-6, -1)",-6,-1,False,True
+strict,Ni+Co,center,3,Gallego2,Theta1,"[-4, -1.5)",-4,-1.5,False,True
+strict,Ni,center,3,Gallego2,Gallego1,"[-6, -1)",-6,-1,False,True
+strict,Ni+Co,center,3,Gallego2,Gallego1,"[-4, -1.5)",-4,-1.5,False,True
+strict,Ni,center,3,Gallego2,Toop1,"[-6, -1)",-6,-1,False,True
+strict,Ni+Co,center,3,Gallego2,Toop1,"[-4, -1.5)",-4,-1.5,False,True
+strict,Ni,center,3,Gallego2,Theta2,6,6,6,False,False
+strict,Ni+Co,center,3,Gallego2,Theta2,3,3,3,False,False
+strict,Ni,center,3,Gallego2,Medoid,9,9,9,False,False
+strict,Ni+Co,center,3,Gallego2,Medoid,4.5,4.5,4.5,False,False
+strict,Ni,center,3,Gallego2,Random,"[5.37927171, 5.46330532)",5.37927170868347,5.46330532212885,False,True
+strict,Ni+Co,center,3,Gallego2,Random,"[2.40392157, 2.44593838)",2.40392156862745,2.44593837535014,False,True
+strict,Ni,direct,1,Gallego2,H,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,direct,1,Gallego2,H,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,direct,1,Gallego2,P_HS,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,direct,1,Gallego2,P_HS,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,direct,1,Gallego2,P_HSS,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,direct,1,Gallego2,P_HSS,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,direct,1,Gallego2,Rc,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,direct,1,Gallego2,Rc,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,direct,1,Gallego2,RF,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,direct,1,Gallego2,RF,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,direct,1,Gallego2,Theta1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+strict,Ni+Co,direct,1,Gallego2,Theta1,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,direct,1,Gallego2,Gallego1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+strict,Ni+Co,direct,1,Gallego2,Gallego1,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,direct,1,Gallego2,Toop1,"[-5, -1.77635684e-15)",-5,-1.77635683940025e-15,False,True
+strict,Ni+Co,direct,1,Gallego2,Toop1,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,direct,1,Gallego2,Theta2,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,direct,1,Gallego2,Theta2,"[-2.75, -0.25)",-2.75,-0.25,False,True
+strict,Ni,direct,1,Gallego2,Table_PHSS,"[-5, 0)",-5,0,False,True
+strict,Ni+Co,direct,1,Gallego2,Table_PHSS,"[-5, -2.5)",-5,-2.5,False,True
+strict,Ni,direct,1,Gallego2,Medoid,10,10,10,False,False
+strict,Ni+Co,direct,1,Gallego2,Medoid,4.75,4.75,4.75,False,False
+strict,Ni,direct,1,Gallego2,Random,"[2.22222222, 3.61111111)",2.22222222222222,3.61111111111112,False,True
+strict,Ni+Co,direct,1,Gallego2,Random,"[-0.0763888889, 0.618055556)",-0.0763888888888888,0.618055555555558,False,True
+strict,Ni,direct,3,Gallego2,H,4,4,4,False,False
+strict,Ni+Co,direct,3,Gallego2,H,1,1,1,False,False
+strict,Ni,direct,3,Gallego2,P_HS,"[-6, -1)",-6,-1,False,True
+strict,Ni+Co,direct,3,Gallego2,P_HS,"[-4, -1.5)",-4,-1.5,False,True
+strict,Ni,direct,3,Gallego2,P_HSS,"[-6, -1)",-6,-1,False,True
+strict,Ni+Co,direct,3,Gallego2,P_HSS,"[-4, -1.5)",-4,-1.5,False,True
+strict,Ni,direct,3,Gallego2,Rc,4,4,4,False,False
+strict,Ni+Co,direct,3,Gallego2,Rc,1,1,1,False,False
+strict,Ni,direct,3,Gallego2,RF,4,4,4,False,False
+strict,Ni+Co,direct,3,Gallego2,RF,2,2,2,False,False
+strict,Ni,direct,3,Gallego2,Theta1,"[-6, -1)",-6,-1,False,True
+strict,Ni+Co,direct,3,Gallego2,Theta1,"[-4, -1.5)",-4,-1.5,False,True
+strict,Ni,direct,3,Gallego2,Gallego1,"[-6, -1)",-6,-1,False,True
+strict,Ni+Co,direct,3,Gallego2,Gallego1,"[-4, -1.5)",-4,-1.5,False,True
+strict,Ni,direct,3,Gallego2,Toop1,"[-6, -1)",-6,-1,False,True
+strict,Ni+Co,direct,3,Gallego2,Toop1,"[-4, -1.5)",-4,-1.5,False,True
+strict,Ni,direct,3,Gallego2,Theta2,6,6,6,False,False
+strict,Ni+Co,direct,3,Gallego2,Theta2,3,3,3,False,False
+strict,Ni,direct,3,Gallego2,Table_PHSS,"[-6, -1)",-6,-1,False,True
+strict,Ni+Co,direct,3,Gallego2,Table_PHSS,"[-4, -1.5)",-4,-1.5,False,True
+strict,Ni,direct,3,Gallego2,Medoid,9,9,9,False,False
+strict,Ni+Co,direct,3,Gallego2,Medoid,4.5,4.5,4.5,False,False
+strict,Ni,direct,3,Gallego2,Random,"[5.37927171, 5.46330532)",5.37927170868347,5.46330532212885,False,True
+strict,Ni+Co,direct,3,Gallego2,Random,"[2.40392157, 2.44593838)",2.40392156862745,2.44593837535014,False,True
+strict,Ni,center,1,Toop2,H,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Toop2,H,"(-2.8125, 2.1875)",-2.8125,2.1875,True,True
+strict,Ni,center,1,Toop2,P_HS,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Toop2,P_HS,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+strict,Ni,center,1,Toop2,P_HSS,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Toop2,P_HSS,"(-4.125, 0.875)",-4.125,0.875,True,True
+strict,Ni,center,1,Toop2,Rc,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Toop2,Rc,"(-2.8125, 2.1875)",-2.8125,2.1875,True,True
+strict,Ni,center,1,Toop2,RF,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Toop2,RF,"(-4.125, 0.875)",-4.125,0.875,True,True
+strict,Ni,center,1,Toop2,Theta1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Toop2,Theta1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+strict,Ni,center,1,Toop2,Gallego1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Toop2,Gallego1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+strict,Ni,center,1,Toop2,Toop1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Toop2,Toop1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+strict,Ni,center,1,Toop2,Theta2,0,0,0,False,False
+strict,Ni+Co,center,1,Toop2,Theta2,0.625,0.625,0.625,False,False
+strict,Ni,center,1,Toop2,Medoid,"(10, 15]",10,15,True,False
+strict,Ni+Co,center,1,Toop2,Medoid,"(5.625, 8.125]",5.625,8.125,True,False
+strict,Ni,center,1,Toop2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+strict,Ni+Co,center,1,Toop2,Random,"(0.868055556, 3.92361111)",0.868055555555556,3.92361111111111,True,True
+strict,Ni,center,3,Toop2,H,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+strict,Ni+Co,center,3,Toop2,H,-0.494047619,-0.494047619047619,-0.494047619047619,False,False
+strict,Ni,center,3,Toop2,P_HS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+strict,Ni+Co,center,3,Toop2,P_HS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+strict,Ni,center,3,Toop2,P_HSS,"[-7.33333333, -4)",-7.33333333333333,-4,False,True
+strict,Ni+Co,center,3,Toop2,P_HSS,"[-4.54166667, -2.875)",-4.54166666666667,-2.875,False,True
+strict,Ni,center,3,Toop2,Rc,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+strict,Ni+Co,center,3,Toop2,Rc,-0.494047619,-0.494047619047619,-0.494047619047619,False,False
+strict,Ni,center,3,Toop2,RF,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+strict,Ni+Co,center,3,Toop2,RF,-0.208333333,-0.208333333333333,-0.208333333333333,False,False
+strict,Ni,center,3,Toop2,Theta1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+strict,Ni+Co,center,3,Toop2,Theta1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+strict,Ni,center,3,Toop2,Gallego1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+strict,Ni+Co,center,3,Toop2,Gallego1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+strict,Ni,center,3,Toop2,Toop1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+strict,Ni+Co,center,3,Toop2,Toop1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+strict,Ni,center,3,Toop2,Theta2,1.33333333,1.33333333333333,1.33333333333333,False,False
+strict,Ni+Co,center,3,Toop2,Theta2,0.791666667,0.791666666666667,0.791666666666667,False,False
+strict,Ni,center,3,Toop2,Medoid,4.33333333,4.33333333333333,4.33333333333333,False,False
+strict,Ni+Co,center,3,Toop2,Medoid,2.29166667,2.29166666666667,2.29166666666667,False,False
+strict,Ni,center,3,Toop2,Random,"[0.712605042, 0.796638655)",0.712605042016806,0.796638655462184,False,True
+strict,Ni+Co,center,3,Toop2,Random,"[0.195588235, 0.237605042)",0.195588235294117,0.237605042016806,False,True
+strict,Ni,direct,1,Toop2,H,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Toop2,H,"(-4.125, 0.875)",-4.125,0.875,True,True
+strict,Ni,direct,1,Toop2,P_HS,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Toop2,P_HS,"(-4.125, 0.875)",-4.125,0.875,True,True
+strict,Ni,direct,1,Toop2,P_HSS,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Toop2,P_HSS,"(-4.125, 0.875)",-4.125,0.875,True,True
+strict,Ni,direct,1,Toop2,Rc,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Toop2,Rc,"(-4.125, 0.875)",-4.125,0.875,True,True
+strict,Ni,direct,1,Toop2,RF,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Toop2,RF,"(-4.125, 0.875)",-4.125,0.875,True,True
+strict,Ni,direct,1,Toop2,Theta1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Toop2,Theta1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+strict,Ni,direct,1,Toop2,Gallego1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Toop2,Gallego1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+strict,Ni,direct,1,Toop2,Toop1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Toop2,Toop1,"(-4.125, 0.875)",-4.125,0.874999999999999,True,True
+strict,Ni,direct,1,Toop2,Theta2,0,0,0,False,False
+strict,Ni+Co,direct,1,Toop2,Theta2,0.625,0.625,0.625,False,False
+strict,Ni,direct,1,Toop2,Table_PHSS,0,0,0,False,False
+strict,Ni+Co,direct,1,Toop2,Table_PHSS,-1.625,-1.625,-1.625,False,False
+strict,Ni,direct,1,Toop2,Medoid,"(10, 15]",10,15,True,False
+strict,Ni+Co,direct,1,Toop2,Medoid,"(5.625, 8.125]",5.625,8.125,True,False
+strict,Ni,direct,1,Toop2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+strict,Ni+Co,direct,1,Toop2,Random,"(0.868055556, 3.92361111)",0.868055555555556,3.92361111111111,True,True
+strict,Ni,direct,3,Toop2,H,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+strict,Ni+Co,direct,3,Toop2,H,-1.20833333,-1.20833333333333,-1.20833333333333,False,False
+strict,Ni,direct,3,Toop2,P_HS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+strict,Ni+Co,direct,3,Toop2,P_HS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+strict,Ni,direct,3,Toop2,P_HSS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+strict,Ni+Co,direct,3,Toop2,P_HSS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+strict,Ni,direct,3,Toop2,Rc,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+strict,Ni+Co,direct,3,Toop2,Rc,-1.20833333,-1.20833333333333,-1.20833333333333,False,False
+strict,Ni,direct,3,Toop2,RF,-0.666666667,-0.666666666666666,-0.666666666666666,False,False
+strict,Ni+Co,direct,3,Toop2,RF,-0.208333333,-0.208333333333333,-0.208333333333333,False,False
+strict,Ni,direct,3,Toop2,Theta1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+strict,Ni+Co,direct,3,Toop2,Theta1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+strict,Ni,direct,3,Toop2,Gallego1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+strict,Ni+Co,direct,3,Toop2,Gallego1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+strict,Ni,direct,3,Toop2,Toop1,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+strict,Ni+Co,direct,3,Toop2,Toop1,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+strict,Ni,direct,3,Toop2,Theta2,1.33333333,1.33333333333333,1.33333333333333,False,False
+strict,Ni+Co,direct,3,Toop2,Theta2,0.791666667,0.791666666666667,0.791666666666667,False,False
+strict,Ni,direct,3,Toop2,Table_PHSS,"[-10.6666667, -5.66666667)",-10.6666666666667,-5.66666666666667,False,True
+strict,Ni+Co,direct,3,Toop2,Table_PHSS,"[-6.20833333, -3.70833333)",-6.20833333333333,-3.70833333333333,False,True
+strict,Ni,direct,3,Toop2,Medoid,4.33333333,4.33333333333333,4.33333333333333,False,False
+strict,Ni+Co,direct,3,Toop2,Medoid,2.29166667,2.29166666666667,2.29166666666667,False,False
+strict,Ni,direct,3,Toop2,Random,"[0.712605042, 0.796638655)",0.712605042016806,0.796638655462184,False,True
+strict,Ni+Co,direct,3,Toop2,Random,"[0.195588235, 0.237605042)",0.195588235294117,0.237605042016806,False,True
+strict,Ni,center,1,Theta2,H,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Theta2,H,"(-3.4375, 1.5625)",-3.4375,1.5625,True,True
+strict,Ni,center,1,Theta2,P_HS,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Theta2,P_HS,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+strict,Ni,center,1,Theta2,P_HSS,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Theta2,P_HSS,"(-4.75, 0.25)",-4.75,0.25,True,True
+strict,Ni,center,1,Theta2,Rc,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Theta2,Rc,"(-3.4375, 1.5625)",-3.4375,1.5625,True,True
+strict,Ni,center,1,Theta2,RF,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Theta2,RF,"(-4.75, 0.25)",-4.75,0.25,True,True
+strict,Ni,center,1,Theta2,Theta1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Theta2,Theta1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+strict,Ni,center,1,Theta2,Gallego1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Theta2,Gallego1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+strict,Ni,center,1,Theta2,Toop1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,center,1,Theta2,Toop1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+strict,Ni,center,1,Theta2,Medoid,"(10, 15]",10,15,True,False
+strict,Ni+Co,center,1,Theta2,Medoid,"(5, 7.5]",5,7.5,True,False
+strict,Ni,center,1,Theta2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+strict,Ni+Co,center,1,Theta2,Random,"(0.243055556, 3.29861111)",0.243055555555556,3.29861111111111,True,True
+strict,Ni,center,3,Theta2,H,-2,-2,-2,False,False
+strict,Ni+Co,center,3,Theta2,H,-1.28571429,-1.28571428571429,-1.28571428571429,False,False
+strict,Ni,center,3,Theta2,P_HS,"[-12, -7)",-12,-7,False,True
+strict,Ni+Co,center,3,Theta2,P_HS,"[-7, -4.5)",-7,-4.5,False,True
+strict,Ni,center,3,Theta2,P_HSS,"[-8.66666667, -5.33333333)",-8.66666666666667,-5.33333333333334,False,True
+strict,Ni+Co,center,3,Theta2,P_HSS,"[-5.33333333, -3.66666667)",-5.33333333333333,-3.66666666666667,False,True
+strict,Ni,center,3,Theta2,Rc,-2,-2,-2,False,False
+strict,Ni+Co,center,3,Theta2,Rc,-1.28571429,-1.28571428571429,-1.28571428571429,False,False
+strict,Ni,center,3,Theta2,RF,-2,-2,-2,False,False
+strict,Ni+Co,center,3,Theta2,RF,-1,-1,-1,False,False
+strict,Ni,center,3,Theta2,Theta1,"[-12, -7)",-12,-7,False,True
+strict,Ni+Co,center,3,Theta2,Theta1,"[-7, -4.5)",-7,-4.5,False,True
+strict,Ni,center,3,Theta2,Gallego1,"[-12, -7)",-12,-7,False,True
+strict,Ni+Co,center,3,Theta2,Gallego1,"[-7, -4.5)",-7,-4.5,False,True
+strict,Ni,center,3,Theta2,Toop1,"[-12, -7)",-12,-7,False,True
+strict,Ni+Co,center,3,Theta2,Toop1,"[-7, -4.5)",-7,-4.5,False,True
+strict,Ni,center,3,Theta2,Medoid,3,3,3,False,False
+strict,Ni+Co,center,3,Theta2,Medoid,1.5,1.5,1.5,False,False
+strict,Ni,center,3,Theta2,Random,"[-0.620728291, -0.536694678)",-0.620728291316528,-0.53669467787115,False,True
+strict,Ni+Co,center,3,Theta2,Random,"[-0.596078431, -0.554061625)",-0.59607843137255,-0.554061624649861,False,True
+strict,Ni,direct,1,Theta2,H,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Theta2,H,"(-4.75, 0.25)",-4.75,0.25,True,True
+strict,Ni,direct,1,Theta2,P_HS,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Theta2,P_HS,"(-4.75, 0.25)",-4.75,0.25,True,True
+strict,Ni,direct,1,Theta2,P_HSS,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Theta2,P_HSS,"(-4.75, 0.25)",-4.75,0.25,True,True
+strict,Ni,direct,1,Theta2,Rc,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Theta2,Rc,"(-4.75, 0.25)",-4.75,0.25,True,True
+strict,Ni,direct,1,Theta2,RF,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Theta2,RF,"(-4.75, 0.25)",-4.75,0.25,True,True
+strict,Ni,direct,1,Theta2,Theta1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Theta2,Theta1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+strict,Ni,direct,1,Theta2,Gallego1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Theta2,Gallego1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+strict,Ni,direct,1,Theta2,Toop1,"(-5, 5)",-5,5,True,True
+strict,Ni+Co,direct,1,Theta2,Toop1,"(-4.75, 0.25)",-4.75,0.249999999999999,True,True
+strict,Ni,direct,1,Theta2,Table_PHSS,0,0,0,False,False
+strict,Ni+Co,direct,1,Theta2,Table_PHSS,-2.25,-2.25,-2.25,False,False
+strict,Ni,direct,1,Theta2,Medoid,"(10, 15]",10,15,True,False
+strict,Ni+Co,direct,1,Theta2,Medoid,"(5, 7.5]",5,7.5,True,False
+strict,Ni,direct,1,Theta2,Random,"(2.36111111, 8.47222222)",2.36111111111111,8.47222222222222,True,True
+strict,Ni+Co,direct,1,Theta2,Random,"(0.243055556, 3.29861111)",0.243055555555556,3.29861111111111,True,True
+strict,Ni,direct,3,Theta2,H,-2,-2,-2,False,False
+strict,Ni+Co,direct,3,Theta2,H,-2,-2,-2,False,False
+strict,Ni,direct,3,Theta2,P_HS,"[-12, -7)",-12,-7,False,True
+strict,Ni+Co,direct,3,Theta2,P_HS,"[-7, -4.5)",-7,-4.5,False,True
+strict,Ni,direct,3,Theta2,P_HSS,"[-12, -7)",-12,-7,False,True
+strict,Ni+Co,direct,3,Theta2,P_HSS,"[-7, -4.5)",-7,-4.5,False,True
+strict,Ni,direct,3,Theta2,Rc,-2,-2,-2,False,False
+strict,Ni+Co,direct,3,Theta2,Rc,-2,-2,-2,False,False
+strict,Ni,direct,3,Theta2,RF,-2,-2,-2,False,False
+strict,Ni+Co,direct,3,Theta2,RF,-1,-1,-1,False,False
+strict,Ni,direct,3,Theta2,Theta1,"[-12, -7)",-12,-7,False,True
+strict,Ni+Co,direct,3,Theta2,Theta1,"[-7, -4.5)",-7,-4.5,False,True
+strict,Ni,direct,3,Theta2,Gallego1,"[-12, -7)",-12,-7,False,True
+strict,Ni+Co,direct,3,Theta2,Gallego1,"[-7, -4.5)",-7,-4.5,False,True
+strict,Ni,direct,3,Theta2,Toop1,"[-12, -7)",-12,-7,False,True
+strict,Ni+Co,direct,3,Theta2,Toop1,"[-7, -4.5)",-7,-4.5,False,True
+strict,Ni,direct,3,Theta2,Table_PHSS,"[-12, -7)",-12,-7,False,True
+strict,Ni+Co,direct,3,Theta2,Table_PHSS,"[-7, -4.5)",-7,-4.5,False,True
+strict,Ni,direct,3,Theta2,Medoid,3,3,3,False,False
+strict,Ni+Co,direct,3,Theta2,Medoid,1.5,1.5,1.5,False,False
+strict,Ni,direct,3,Theta2,Random,"[-0.620728291, -0.536694678)",-0.620728291316528,-0.53669467787115,False,True
+strict,Ni+Co,direct,3,Theta2,Random,"[-0.596078431, -0.554061625)",-0.59607843137255,-0.554061624649861,False,True
+strict,Co,center,1,Gallego2,H,-2.375,-2.375,-2.375,False,False
+strict,Co,center,1,Gallego2,P_HS,-5,-5,-5,False,False
+strict,Co,center,1,Gallego2,P_HSS,-5,-5,-5,False,False
+strict,Co,center,1,Gallego2,Rc,-2.375,-2.375,-2.375,False,False
+strict,Co,center,1,Gallego2,RF,-5,-5,-5,False,False
+strict,Co,center,1,Gallego2,Theta1,-5,-5,-5,False,False
+strict,Co,center,1,Gallego2,Gallego1,-5,-5,-5,False,False
+strict,Co,center,1,Gallego2,Toop1,-5,-5,-5,False,False
+strict,Co,center,1,Gallego2,Theta2,-0.5,-0.5,-0.5,False,False
+strict,Co,center,1,Gallego2,Medoid,-0.5,-0.5,-0.5,False,False
+strict,Co,center,1,Gallego2,Random,-2.375,-2.375,-2.375,False,False
+strict,Co,center,3,Gallego2,H,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+strict,Co,center,3,Gallego2,P_HS,-2,-2,-2,False,False
+strict,Co,center,3,Gallego2,P_HSS,-2,-2,-2,False,False
+strict,Co,center,3,Gallego2,Rc,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+strict,Co,center,3,Gallego2,RF,0,0,0,False,False
+strict,Co,center,3,Gallego2,Theta1,-2,-2,-2,False,False
+strict,Co,center,3,Gallego2,Gallego1,-2,-2,-2,False,False
+strict,Co,center,3,Gallego2,Toop1,-2,-2,-2,False,False
+strict,Co,center,3,Gallego2,Theta2,0,0,0,False,False
+strict,Co,center,3,Gallego2,Medoid,0,0,0,False,False
+strict,Co,center,3,Gallego2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+strict,Co,direct,1,Gallego2,H,-5,-5,-5,False,False
+strict,Co,direct,1,Gallego2,P_HS,-5,-5,-5,False,False
+strict,Co,direct,1,Gallego2,P_HSS,-5,-5,-5,False,False
+strict,Co,direct,1,Gallego2,Rc,-5,-5,-5,False,False
+strict,Co,direct,1,Gallego2,RF,-5,-5,-5,False,False
+strict,Co,direct,1,Gallego2,Theta1,-5,-5,-5,False,False
+strict,Co,direct,1,Gallego2,Gallego1,-5,-5,-5,False,False
+strict,Co,direct,1,Gallego2,Toop1,-5,-5,-5,False,False
+strict,Co,direct,1,Gallego2,Theta2,-0.5,-0.5,-0.5,False,False
+strict,Co,direct,1,Gallego2,Table_PHSS,-5,-5,-5,False,False
+strict,Co,direct,1,Gallego2,Medoid,-0.5,-0.5,-0.5,False,False
+strict,Co,direct,1,Gallego2,Random,-2.375,-2.375,-2.375,False,False
+strict,Co,direct,3,Gallego2,H,-2,-2,-2,False,False
+strict,Co,direct,3,Gallego2,P_HS,-2,-2,-2,False,False
+strict,Co,direct,3,Gallego2,P_HSS,-2,-2,-2,False,False
+strict,Co,direct,3,Gallego2,Rc,-2,-2,-2,False,False
+strict,Co,direct,3,Gallego2,RF,0,0,0,False,False
+strict,Co,direct,3,Gallego2,Theta1,-2,-2,-2,False,False
+strict,Co,direct,3,Gallego2,Gallego1,-2,-2,-2,False,False
+strict,Co,direct,3,Gallego2,Toop1,-2,-2,-2,False,False
+strict,Co,direct,3,Gallego2,Theta2,0,0,0,False,False
+strict,Co,direct,3,Gallego2,Table_PHSS,-2,-2,-2,False,False
+strict,Co,direct,3,Gallego2,Medoid,0,0,0,False,False
+strict,Co,direct,3,Gallego2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+strict,Co,center,1,Toop2,H,-0.625,-0.625,-0.625,False,False
+strict,Co,center,1,Toop2,P_HS,-3.25,-3.25,-3.25,False,False
+strict,Co,center,1,Toop2,P_HSS,-3.25,-3.25,-3.25,False,False
+strict,Co,center,1,Toop2,Rc,-0.625,-0.625,-0.625,False,False
+strict,Co,center,1,Toop2,RF,-3.25,-3.25,-3.25,False,False
+strict,Co,center,1,Toop2,Theta1,-3.25,-3.25,-3.25,False,False
+strict,Co,center,1,Toop2,Gallego1,-3.25,-3.25,-3.25,False,False
+strict,Co,center,1,Toop2,Toop1,-3.25,-3.25,-3.25,False,False
+strict,Co,center,1,Toop2,Theta2,1.25,1.25,1.25,False,False
+strict,Co,center,1,Toop2,Medoid,1.25,1.25,1.25,False,False
+strict,Co,center,1,Toop2,Random,-0.625,-0.625,-0.625,False,False
+strict,Co,center,3,Toop2,H,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+strict,Co,center,3,Toop2,P_HS,-1.75,-1.75,-1.75,False,False
+strict,Co,center,3,Toop2,P_HSS,-1.75,-1.75,-1.75,False,False
+strict,Co,center,3,Toop2,Rc,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+strict,Co,center,3,Toop2,RF,0.25,0.25,0.25,False,False
+strict,Co,center,3,Toop2,Theta1,-1.75,-1.75,-1.75,False,False
+strict,Co,center,3,Toop2,Gallego1,-1.75,-1.75,-1.75,False,False
+strict,Co,center,3,Toop2,Toop1,-1.75,-1.75,-1.75,False,False
+strict,Co,center,3,Toop2,Theta2,0.25,0.25,0.25,False,False
+strict,Co,center,3,Toop2,Medoid,0.25,0.25,0.25,False,False
+strict,Co,center,3,Toop2,Random,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+strict,Co,direct,1,Toop2,H,-3.25,-3.25,-3.25,False,False
+strict,Co,direct,1,Toop2,P_HS,-3.25,-3.25,-3.25,False,False
+strict,Co,direct,1,Toop2,P_HSS,-3.25,-3.25,-3.25,False,False
+strict,Co,direct,1,Toop2,Rc,-3.25,-3.25,-3.25,False,False
+strict,Co,direct,1,Toop2,RF,-3.25,-3.25,-3.25,False,False
+strict,Co,direct,1,Toop2,Theta1,-3.25,-3.25,-3.25,False,False
+strict,Co,direct,1,Toop2,Gallego1,-3.25,-3.25,-3.25,False,False
+strict,Co,direct,1,Toop2,Toop1,-3.25,-3.25,-3.25,False,False
+strict,Co,direct,1,Toop2,Theta2,1.25,1.25,1.25,False,False
+strict,Co,direct,1,Toop2,Table_PHSS,-3.25,-3.25,-3.25,False,False
+strict,Co,direct,1,Toop2,Medoid,1.25,1.25,1.25,False,False
+strict,Co,direct,1,Toop2,Random,-0.625,-0.625,-0.625,False,False
+strict,Co,direct,3,Toop2,H,-1.75,-1.75,-1.75,False,False
+strict,Co,direct,3,Toop2,P_HS,-1.75,-1.75,-1.75,False,False
+strict,Co,direct,3,Toop2,P_HSS,-1.75,-1.75,-1.75,False,False
+strict,Co,direct,3,Toop2,Rc,-1.75,-1.75,-1.75,False,False
+strict,Co,direct,3,Toop2,RF,0.25,0.25,0.25,False,False
+strict,Co,direct,3,Toop2,Theta1,-1.75,-1.75,-1.75,False,False
+strict,Co,direct,3,Toop2,Gallego1,-1.75,-1.75,-1.75,False,False
+strict,Co,direct,3,Toop2,Toop1,-1.75,-1.75,-1.75,False,False
+strict,Co,direct,3,Toop2,Theta2,0.25,0.25,0.25,False,False
+strict,Co,direct,3,Toop2,Table_PHSS,-1.75,-1.75,-1.75,False,False
+strict,Co,direct,3,Toop2,Medoid,0.25,0.25,0.25,False,False
+strict,Co,direct,3,Toop2,Random,-0.321428571,-0.321428571428571,-0.321428571428571,False,False
+strict,Co,center,1,Theta2,H,-1.875,-1.875,-1.875,False,False
+strict,Co,center,1,Theta2,P_HS,-4.5,-4.5,-4.5,False,False
+strict,Co,center,1,Theta2,P_HSS,-4.5,-4.5,-4.5,False,False
+strict,Co,center,1,Theta2,Rc,-1.875,-1.875,-1.875,False,False
+strict,Co,center,1,Theta2,RF,-4.5,-4.5,-4.5,False,False
+strict,Co,center,1,Theta2,Theta1,-4.5,-4.5,-4.5,False,False
+strict,Co,center,1,Theta2,Gallego1,-4.5,-4.5,-4.5,False,False
+strict,Co,center,1,Theta2,Toop1,-4.5,-4.5,-4.5,False,False
+strict,Co,center,1,Theta2,Medoid,0,0,0,False,False
+strict,Co,center,1,Theta2,Random,-1.875,-1.875,-1.875,False,False
+strict,Co,center,3,Theta2,H,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+strict,Co,center,3,Theta2,P_HS,-2,-2,-2,False,False
+strict,Co,center,3,Theta2,P_HSS,-2,-2,-2,False,False
+strict,Co,center,3,Theta2,Rc,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+strict,Co,center,3,Theta2,RF,0,0,0,False,False
+strict,Co,center,3,Theta2,Theta1,-2,-2,-2,False,False
+strict,Co,center,3,Theta2,Gallego1,-2,-2,-2,False,False
+strict,Co,center,3,Theta2,Toop1,-2,-2,-2,False,False
+strict,Co,center,3,Theta2,Medoid,0,0,0,False,False
+strict,Co,center,3,Theta2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+strict,Co,direct,1,Theta2,H,-4.5,-4.5,-4.5,False,False
+strict,Co,direct,1,Theta2,P_HS,-4.5,-4.5,-4.5,False,False
+strict,Co,direct,1,Theta2,P_HSS,-4.5,-4.5,-4.5,False,False
+strict,Co,direct,1,Theta2,Rc,-4.5,-4.5,-4.5,False,False
+strict,Co,direct,1,Theta2,RF,-4.5,-4.5,-4.5,False,False
+strict,Co,direct,1,Theta2,Theta1,-4.5,-4.5,-4.5,False,False
+strict,Co,direct,1,Theta2,Gallego1,-4.5,-4.5,-4.5,False,False
+strict,Co,direct,1,Theta2,Toop1,-4.5,-4.5,-4.5,False,False
+strict,Co,direct,1,Theta2,Table_PHSS,-4.5,-4.5,-4.5,False,False
+strict,Co,direct,1,Theta2,Medoid,0,0,0,False,False
+strict,Co,direct,1,Theta2,Random,-1.875,-1.875,-1.875,False,False
+strict,Co,direct,3,Theta2,H,-2,-2,-2,False,False
+strict,Co,direct,3,Theta2,P_HS,-2,-2,-2,False,False
+strict,Co,direct,3,Theta2,P_HSS,-2,-2,-2,False,False
+strict,Co,direct,3,Theta2,Rc,-2,-2,-2,False,False
+strict,Co,direct,3,Theta2,RF,0,0,0,False,False
+strict,Co,direct,3,Theta2,Theta1,-2,-2,-2,False,False
+strict,Co,direct,3,Theta2,Gallego1,-2,-2,-2,False,False
+strict,Co,direct,3,Theta2,Toop1,-2,-2,-2,False,False
+strict,Co,direct,3,Theta2,Table_PHSS,-2,-2,-2,False,False
+strict,Co,direct,3,Theta2,Medoid,0,0,0,False,False
+strict,Co,direct,3,Theta2,Random,-0.571428571,-0.571428571428571,-0.571428571428571,False,False
+strict,Mg,center,1,Theta2,H,0,0,0,False,False
+strict,Mg,center,1,Theta2,P_HS,0,0,0,False,False
+strict,Mg,center,1,Theta2,P_HSS,0,0,0,False,False
+strict,Mg,center,1,Theta2,Rc,0,0,0,False,False
+strict,Mg,center,1,Theta2,RF,0,0,0,False,False
+strict,Mg,center,1,Theta2,Theta1,0,0,0,False,False
+strict,Mg,center,1,Theta2,Medoid,-4,-4,-4,False,False
+strict,Mg,center,1,Theta2,Random,-2.18181818,-2.18181818181818,-2.18181818181818,False,False
+strict,Mg,center,3,Theta2,H,0,0,0,False,False
+strict,Mg,center,3,Theta2,P_HS,0,0,0,False,False
+strict,Mg,center,3,Theta2,P_HSS,0,0,0,False,False
+strict,Mg,center,3,Theta2,Rc,0,0,0,False,False
+strict,Mg,center,3,Theta2,RF,0,0,0,False,False
+strict,Mg,center,3,Theta2,Theta1,0,0,0,False,False
+strict,Mg,center,3,Theta2,Medoid,1,1,1,False,False
+strict,Mg,center,3,Theta2,Random,-0.4,-0.4,-0.4,False,False
+strict,Mg,direct,1,Theta2,H,0,0,0,False,False
+strict,Mg,direct,1,Theta2,P_HS,0,0,0,False,False
+strict,Mg,direct,1,Theta2,P_HSS,0,0,0,False,False
+strict,Mg,direct,1,Theta2,Rc,0,0,0,False,False
+strict,Mg,direct,1,Theta2,RF,0,0,0,False,False
+strict,Mg,direct,1,Theta2,Theta1,0,0,0,False,False
+strict,Mg,direct,1,Theta2,Medoid,-4,-4,-4,False,False
+strict,Mg,direct,1,Theta2,Random,-2.18181818,-2.18181818181818,-2.18181818181818,False,False
+strict,Mg,direct,3,Theta2,H,0,0,0,False,False
+strict,Mg,direct,3,Theta2,P_HS,0,0,0,False,False
+strict,Mg,direct,3,Theta2,P_HSS,0,0,0,False,False
+strict,Mg,direct,3,Theta2,Rc,0,0,0,False,False
+strict,Mg,direct,3,Theta2,RF,0,0,0,False,False
+strict,Mg,direct,3,Theta2,Theta1,0,0,0,False,False
+strict,Mg,direct,3,Theta2,Medoid,1,1,1,False,False
+strict,Mg,direct,3,Theta2,Random,-0.4,-0.4,-0.4,False,False

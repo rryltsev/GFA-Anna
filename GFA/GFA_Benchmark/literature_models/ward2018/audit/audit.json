@@ -1,0 +1,60 @@
+{
+  "sha256": "bcd1d73cc4c771340d0f730b13e413743a6ae129691bdc3fa2c48d7b04aa7299",
+  "labels_sha256": "88cb95c6cd6d7e1d689e5ac30363486177b77a5760580037039b3174d7f5cdf6",
+  "crc_passed": true,
+  "files": 57,
+  "magpie": [
+    "Ward2018/data/magpie/bitbucket-pipelines.yml",
+    "Ward2018/data/magpie/build.gradle",
+    "Ward2018/data/magpie/gradlew",
+    "Ward2018/data/magpie/gradlew.bat",
+    "Ward2018/data/magpie/LICENSE.txt",
+    "Ward2018/data/magpie/README.md",
+    "Ward2018/data/magpie/settings.gradle"
+  ],
+  "raw_rows": 8415,
+  "raw_class": {
+    "Ribbon": 4868,
+    "None": 1971,
+    "BMG": 1576
+  },
+  "R9_rows": 120,
+  "R9_systems": 9,
+  "dTx_table": [
+    621,
+    214
+  ],
+  "elements": [
+    "Number",
+    "MendeleevNumber",
+    "AtomicWeight",
+    "MeltingT",
+    "Column",
+    "Row",
+    "CovalentRadius",
+    "Electronegativity",
+    "NsValence",
+    "NpValence",
+    "NdValence",
+    "NfValence",
+    "NValance",
+    "NsUnfilled",
+    "NpUnfilled",
+    "NdUnfilled",
+    "NfUnfilled",
+    "NUnfilled",
+    "GSvolume_pa",
+    "GSbandgap",
+    "GSmagmom",
+    "SpaceGroupNumber",
+    "MiracleRadius",
+    "BoilingT",
+    "Density",
+    "FirstIonizationEnergy",
+    "HeatCapacityMass",
+    "HeatCapacityMolar",
+    "HeatFusion",
+    "phi",
+    "n_ws^third"
+  ]
+}

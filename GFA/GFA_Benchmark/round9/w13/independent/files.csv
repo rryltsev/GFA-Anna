@@ -1,0 +1,43 @@
+﻿filename,URL,access_utc,status,error,bytes,sha256,pages
+chapter17.json,https://api.crossref.org/works/10.1002/9783527624041.ch17,2026-12-29T01:51:43.273286+00:00,200,,6678,aa6e702c886550981b4a01eb70b3511433d85ff3b7fbc43b869d44e92cb94333,
+chapter17toc.pdf,https://application.wiley-vch.de/books/sample/3527319948_ftoc.pdf,2026-12-29T01:51:43.274286+00:00,200,,188608,084299cf8bf04083ca5baa7da9cec8dcb98929f6758f660ea7129b92a3a15cd2,10
+CN1184345C.pdf,https://patentimages.storage.googleapis.com/ee/23/21/f17cc176feff92/CN1184345C.pdf,2026-12-29T01:44:10.320004+00:00,200,,763840,cc8e081449e49354ac515ae5d2797c3f4beca6147ccde7a11e7bfd7bb002f390,21
+de.html,https://patents.google.com/patent/DE19952619B4/de,2026-12-29T01:34:06.830940+00:00,,HTTP Error 503: Service Unavailable,,,
+de1.html,https://patents.google.com/patent/DE19952619A1/de,2026-12-29T01:34:07.865649+00:00,,HTTP Error 503: Service Unavailable,,,
+de2.html,https://patents.google.com/patent/DE19952619A1/en,2026-12-29T01:34:06.830940+00:00,,HTTP Error 503: Service Unavailable,,,
+dpg07.pdf,https://www.dpg-verhandlungen.de/2007/regensburg/mm9.pdf,2026-12-29T01:46:42.776957+00:00,200,,68631,65807d65805880985569625fcf97519feef5c863743139848560d84cfbc7ca19,1
+ep.html,https://patents.google.com/patent/EP1158545B1/en,2026-12-29T01:34:07.903129+00:00,,HTTP Error 503: Service Unavailable,,,
+fan_meta.json,https://api.crossref.org/works/10.1016/S1359-6454(00)00195-6,2026-12-29T01:40:35.186479+00:00,200,,8364,85fefb06967d7619fe7c48ccf709a5282fc86030fccf8790a37f4a94630a81a9,
+fan_oa.json,https://api.openalex.org/works/https://doi.org/10.1016/S1359-6454(00)00195-6,2026-12-29T01:40:35.185971+00:00,200,,14987,5d01f0b56b1602bc8e48230aa115b2f4c4ed7e350c0bf5353bf0a60e6defb104,
+inoue_970.pdf,https://www.jstage.jst.go.jp/article/matertrans/42/6/42_6_970/_pdf,2026-12-29T01:34:06.829940+00:00,200,,2841839,077e5db8f88de49d28eb7897bd06c3a7bbd7eb0120e3d3180def6046dd8cecc6,9
+kaszuwara_meta.json,https://api.crossref.org/works/10.1109/TMAG.2008.2001994,2026-12-29T01:29:11.297517+00:00,200,,3312,51c8a1e1a623ead6e622d1162a975877698d6437944b1ebfb8e92b7dc89c07cb,
+kaszuwara_oa.json,https://api.openalex.org/works/https://doi.org/10.1109/TMAG.2008.2001994,2026-12-29T01:29:13.026060+00:00,200,,15703,200b6e3859c02170de960d7ec986f8c866ea2bf9a6ae27b6643895ae1f5ee34a,
+Kong_citations.json,"https://api.openalex.org/works?filter=cites:W2087546811&per_page=50&select=id,doi,title,open_access",2026-12-29T01:41:46.550796+00:00,,HTTP Error 429: Too Many Requests,,,
+Kong_gr1.gif,https://ars.els-cdn.com/content/image/1-s2.0-S1359646200006527-gr1.gif,2026-12-29T01:39:19.408817+00:00,200,,11353,b469fbe6dbd36f8f578ce9d637203beeac9caf7c8f7f32560fff425c21dfc4ab,
+Kong_gr1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S1359646200006527-gr1.jpg,2026-12-29T01:39:19.408817+00:00,,HTTP Error 404: Not Found,,,
+Kong_gr2.gif,https://ars.els-cdn.com/content/image/1-s2.0-S1359646200006527-gr2.gif,2026-12-29T01:39:19.408817+00:00,200,,11815,811659f20efe7762eb6986abf4c241e3073f1cae5d00e6c22e7644b19c3f3bcd,
+Kong_gr2.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S1359646200006527-gr2.jpg,2026-12-29T01:39:19.409817+00:00,,HTTP Error 404: Not Found,,,
+Kong_gr3.gif,https://ars.els-cdn.com/content/image/1-s2.0-S1359646200006527-gr3.gif,2026-12-29T01:39:20.400798+00:00,200,,3840,74efb0f6b5acae9421f18d7ee5e32bb622a7791abba9417a5b83130088cae0bc,
+Kong_meta.json,https://api.crossref.org/works/10.1016/S1359-6462(00)00652-7,2026-12-29T01:40:35.186479+00:00,200,,5980,b5623415cb9586ef1b744632a7b6ff53054cf7f8b97042cd2f6042ea4614d4c9,
+Kong_oa.json,https://api.openalex.org/works/https://doi.org/10.1016/S1359-6462(00)00652-7,2026-12-29T01:40:35.186479+00:00,200,,13852,84ae8fa3d1a21e9837d4cad2e7aa88772b8fdebce517b8d0158b44ca944d7739,
+Kumar_gr1.gif,https://ars.els-cdn.com/content/image/1-s2.0-S1359645402003944-gr1.gif,2026-12-29T01:47:50.680324+00:00,200,,33580,a0e9545fd3a3018ecc8b8affa22e821c4c508a43447cf140adb0955feb864c64,
+Kumar_gr1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S1359645402003944-gr1.jpg,2026-12-29T01:47:50.681323+00:00,,HTTP Error 404: Not Found,,,
+Kumar_gr2.gif,https://ars.els-cdn.com/content/image/1-s2.0-S1359645402003944-gr2.gif,2026-12-29T01:47:50.681323+00:00,,HTTP Error 404: Not Found,,,
+Kumar_gr2.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S1359645402003944-gr2.jpg,2026-12-29T01:47:50.681323+00:00,200,,133086,cb0a24c364f193f67a7ec50ce653f56793074340e2d485cf1b26c46b65f7baa0,
+Kumar_gr3.gif,https://ars.els-cdn.com/content/image/1-s2.0-S1359645402003944-gr3.gif,2026-12-29T01:47:51.820482+00:00,,HTTP Error 404: Not Found,,,
+Lupu01.html,https://biblio.ugent.be/publication/137840,2026-12-29T01:34:55.509898+00:00,200,,26131,1993ce12713c7570c9b1a9cac65cbcd776577c5976e390a69d27995a7fa20adc,
+Lupu02.pdf,https://old.joam.inoe.ro/arhiva/pdf4_2/Lupu.pdf,2026-12-29T01:34:55.508898+00:00,200,,167111,ee871c0d45695a5c853433d752028032cf2cfc17afb884b56dd76b2a03a66e58,10
+Lupu02_alt.pdf,https://joam.inoe.ro/arhiva/pdf4_2/Lupu.pdf,2026-12-29T01:34:55.509898+00:00,,The read operation timed out,,,
+perroud.pdf,https://www.upt.ro/img/files/2014-2015/doctorat/abilitare/stoica/Stoica_lista_lucrari.pdf,2026-12-29T01:34:06.829940+00:00,200,,550218,8db49b52afa188bd27365bce65236dc8fc26893d4086f44c1688dce9da409446,22
+stoica.pdf,https://iopscience.iop.org/article/10.1088/1742-6596/144/1/012103/pdf,2026-12-29T01:29:11.296516+00:00,200,,1383064,f969bd9ea3b341f57d78faa9026d79b156f8eaa038959d2f550fba30c02ad042,7
+stoica_meta.json,https://api.crossref.org/works/10.1088/1742-6596/144/1/012103,2026-12-29T01:29:11.296516+00:00,,HTTP Error 429: Too Many Requests,,,
+stoica_oa.json,https://api.openalex.org/works/https://doi.org/10.1088/1742-6596/144/1/012103,2026-12-29T01:29:11.297517+00:00,200,,17653,bc32f71c6a8e995abadb00650d1c98d5d58215008761211e198ef5413eb018fe,
+US20020003006A1.pdf,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20020003006,2026-12-29T01:27:58.781078+00:00,200,,871923,07ca7489334c419ce32806e35a17c77d2546f23b485fd3f47b85ab21cbae0266,15
+US20070258846A1.pdf,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20070258846,2026-12-29T01:27:15.427876+00:00,200,,1259672,b6b66b9767e008a47b2be5b4377a76b9ca5264a01a1862873d6e3feacbba1c52,12
+US20090260720A1.pdf,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20090260720,2026-12-29T01:27:15.427876+00:00,200,,1210902,ddff646ee1870cbf41bc0b6be216405d9e534fd229f63eebb1ad85f767253c2d,16
+US5961745A.pdf,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5961745,2026-12-29T01:27:43.063274+00:00,200,,1121322,07da7f971e2210ed90d20dda24450921440f8a5a6e4d13214efe4c04808d487d,36
+US6172589.pdf,https://patentimages.storage.googleapis.com/59/55/60/8fc30c29aaa50b/US6172589.pdf,2026-12-29T01:29:36.767995+00:00,200,,2585561,086ec6f806a335be5fe63614c93f007b68777f987eb9cc49bca82d441db691bd,37
+US6172589B1.pdf,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6172589,2026-12-29T01:27:15.428876+00:00,200,not complete pdf,,,
+US6280536B1.pdf,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6280536,2026-12-29T01:27:15.428876+00:00,200,,890540,930e52450a22d957577a7d64f6dda48efd01884c57d9ac27184dec0db4a44e50,21
+wang.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010012011321973499.pdf,2026-12-29T01:46:42.776957+00:00,200,,91157,e189631ef7fd6f445c35ed7a8f737156078c92ef35c9dfbfd05c0b7ef8cc0460,4
+zhang04.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010012011342573499.pdf,2026-12-29T01:46:42.776146+00:00,200,,158108,ef2be6bd8c24fac8defbc50dcbc9198143149ccad5eea33c850ee4816e4d8c68,4

@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-29T02:30:32.615639+00:00",
+  "plan": "Retrospective. For each of three structural scenarios in w13 add Ho2Al17 as a single binary site, leaving other sites unchanged. Two numerical solutions and independent KKT margin. Keep all 17 Ho rods. No expansion of approved H15. Other aluminide sections do not resolve the Al-Co-Ho equilibrium at 873 K.",
+  "hashes": {
+    "round9/w14/ho.py": "1a5f3911ee8b5c87786ae5dbc04f169b4e179c13aa89146268fa8c3b558cd9af",
+    "round9/w14/phases/Ho_Al_c.json": "69734ec23d83ef338d6f2866dec07b47dba2be32cc9e561095e8f2d2d115a384",
+    "round9/w14/phases/Ho_Al_o.json": "46e24907b4cb01cd40559e551442f1a43eed749e3fc1614c816f6f7562bc5073",
+    "round9/w13/phase_models.json": "17325cf827dfe0668a89d60499cf2688563d0812aee90192b680be0373e0c963",
+    "round9/w13/predictions.csv": "e40581d490320eff07b850a9c10be010b0958749dca5cf4a87416649426faf9c",
+    "round9/w13/common.py": "c59a637fa6fe893b325dd8df48333cb5433e5ed9f99514abe4aaa99ee7505bb0",
+    "round9/w13/phase.py": "7548a3319aa1f67abd4454cc19fbe64058e7599bf982769f9568f12fc9dcfaa2",
+    "round9/w13/physical.py": "ef1c94bae841a06ea9823486df24bc4206063d33105b7ec3ab9abfb08fd1d430",
+    "round9/w03/yb.py": "752a9e1a3960fbf2ff0fd492adc6788489fe066369b2ba05377e906113c3fde8"
+  }
+}

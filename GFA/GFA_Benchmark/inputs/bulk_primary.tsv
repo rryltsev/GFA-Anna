@@ -1,0 +1,35 @@
+source	file	doi	page	location	method	formula	Dmm	Tg	Tx	Tl	temperature_unit
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.1	suction_Cu	Ce80Al10Cu10	<1			788	K
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.2	suction_Cu	Ce70Al5Cu25	<1			670	K
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.3	suction_Cu	Ce70Al10Cu20	2	341	408	722	K
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.4	suction_Cu	Ce70Al15Cu15	2	364	406	686	K
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.5	suction_Cu	Ce65Al15Cu20	2	363	425	773	K
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.6	suction_Cu	Ce70Al20Cu10	<1			731	K
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.7	suction_Cu	Ce60Al20Cu20	3	396	444	830	K
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.8	suction_Cu	Ce55Al25Cu20	1	439	479	825	K
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.9	suction_Cu	Ce40Al40Cu20	<1			834	K
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.10	suction_Cu	Ce60Al20Co20	>=1	424	468	798	K
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.11	suction_Cu	Ce70Al10Ni20	>=1	373	399	775	K
+Zhang06	2010011716015873499.pdf	10.1016/j.actamat.2006.02.044	3026	T1.12	suction_Cu	Ce70Al15Ni15	>=1	368	387	738	K
+Jiao12	2012012016234473499.pdf	10.1016/j.jnoncrysol.2011.10.033	712	T1.1	injection_Cu	Ca60Mg25Cu15	2	117	143	403	C
+Jiao12	2012012016234473499.pdf	10.1016/j.jnoncrysol.2011.10.033	712	T1.2	injection_Cu	Ca55Mg25Cu20	8	125	155	395	C
+Jiao12	2012012016234473499.pdf	10.1016/j.jnoncrysol.2011.10.033	712	T1.3	injection_Cu	Ca50Mg25Cu25	9	127	166	382	C
+Jiao12	2012012016234473499.pdf	10.1016/j.jnoncrysol.2011.10.033	712	T1.4	injection_Cu	Ca45Mg25Cu30	6	127	165	405	C
+Jiao12	2012012016234473499.pdf	10.1016/j.jnoncrysol.2011.10.033	712	T1.5	injection_Cu	Ca40Mg25Cu35	4	126	163	407	C
+Jiao12	2012012016234473499.pdf	10.1016/j.jnoncrysol.2011.10.033	712	T1.6	injection_Cu	Ca35Mg25Cu40	3.5	113	156	475	C
+Jiao12	2012012016234473499.pdf	10.1016/j.jnoncrysol.2011.10.033	712	T1.7	injection_Cu	Ca30Mg25Cu45	2.5	114	157	525	C
+Zhang04	45_2_532.pdf	10.2320/matertrans.45.532	534	T1.1	cast_Cu	Cu52.5Zr42.5Ga5	2	733	777	1187	K
+Zhang04	45_2_532.pdf	10.2320/matertrans.45.532	534	T1.2	cast_Cu	Cu55Zr40Ga5	2	736	779	1193	K
+Zhang04	45_2_532.pdf	10.2320/matertrans.45.532	534	T1.3	cast_Cu	Cu42.5Zr40Ga7.5	1.5	744	777	1218	K
+Zhang04	45_2_532.pdf	10.2320/matertrans.45.532	534	T1.4	cast_Cu	Cu57.5Zr40Ga2.5	1.5	723	776	1198	K
+Zhang04	45_2_532.pdf	10.2320/matertrans.45.532	534	T1.5	cast_Cu	Cu57.5Zr37.5Ga5	1	745	785	1241	K
+Zhang04	45_2_532.pdf	10.2320/matertrans.45.532	534	T1.6	cast_Cu	Cu55Zr42.5Ga2.5	1	709	762	1199	K
+Park05	Effect-of-Alloy-Composition-on-the-Glass-Forming-Ability-in-Ca-Mg-Zn-Alloy-System.pdf	10.4028/www.scientific.net/MSF.475-479.3415	3417	T1.1	air_Cu_cone	Ca60Mg15Zn25	11	382	426	676	K
+Park05	Effect-of-Alloy-Composition-on-the-Glass-Forming-Ability-in-Ca-Mg-Zn-Alloy-System.pdf	10.4028/www.scientific.net/MSF.475-479.3415	3417	T1.2	air_Cu_cone	Ca65Mg10Zn25	6	378	414	686	K
+Park05	Effect-of-Alloy-Composition-on-the-Glass-Forming-Ability-in-Ca-Mg-Zn-Alloy-System.pdf	10.4028/www.scientific.net/MSF.475-479.3415	3417	T1.3	air_Cu_cone	Ca65Mg15Zn20	>=15	379	412	624	K
+Park05	Effect-of-Alloy-Composition-on-the-Glass-Forming-Ability-in-Ca-Mg-Zn-Alloy-System.pdf	10.4028/www.scientific.net/MSF.475-479.3415	3417	T1.4	air_Cu_cone	Ca65Mg20Zn15	9	380	405	666	K
+Park05	Effect-of-Alloy-Composition-on-the-Glass-Forming-Ability-in-Ca-Mg-Zn-Alloy-System.pdf	10.4028/www.scientific.net/MSF.475-479.3415	3417	T1.5	air_Cu_cone	Ca70Mg15Zn15	5	371	389	686	K
+Wei05	2010011715462573499.pdf	10.1016/j.matlet.2004.09.049	946,947	F1.T1.1	argon_Cu	Mg48Ni31Pr21	>=3	446	493	776	K
+Wei05	2010011715462573499.pdf	10.1016/j.matlet.2004.09.049	946,947	F1.T1.2	argon_Cu	Mg63Ni22Pr15	>=3	446	498	776	K
+Wei05	2010011715462573499.pdf	10.1016/j.matlet.2004.09.049	946,947	F1.T1.3	argon_Cu	Mg65Ni21Pr14	>=3	452	494	794	K
+Wei05	2010011715462573499.pdf	10.1016/j.matlet.2004.09.049	946,947	F1.T1.4	air_Cu	Mg65Ni21Pr14	>=3	454	495	790	K

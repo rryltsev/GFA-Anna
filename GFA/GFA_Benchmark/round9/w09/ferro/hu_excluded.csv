@@ -1,0 +1,8 @@
+﻿x,formula,system,elements,Dc_mm,Tg_K,Tx_K,printed_delta_K,calc_delta_K,discrepancy_K,decision,url,locator
+0,Fe71Nb6B23,B-Fe-Nb,3,1,824,863,39,39,0,mask762,https://doi.org/10.1016/j.jallcom.2019.151675,"FeHo.pdf p.5 Table 1, p.3 Fig.4, p.2 Sect.2"
+1,Fe70Ho1Nb6B23,B-Fe-Ho-Nb,4,1,849,897,48,48,0,quaternary,https://doi.org/10.1016/j.jallcom.2019.151675,"FeHo.pdf p.5 Table 1, p.3 Fig.4, p.2 Sect.2"
+2,Fe69Ho2Nb6B23,B-Fe-Ho-Nb,4,1.5,864,919,55,55,0,quaternary,https://doi.org/10.1016/j.jallcom.2019.151675,"FeHo.pdf p.5 Table 1, p.3 Fig.4, p.2 Sect.2"
+3,Fe68Ho3Nb6B23,B-Fe-Ho-Nb,4,2,871,943,72,72,0,quaternary,https://doi.org/10.1016/j.jallcom.2019.151675,"FeHo.pdf p.5 Table 1, p.3 Fig.4, p.2 Sect.2"
+4,Fe67Ho4Nb6B23,B-Fe-Ho-Nb,4,2.5,880,964,84,84,0,quaternary,https://doi.org/10.1016/j.jallcom.2019.151675,"FeHo.pdf p.5 Table 1, p.3 Fig.4, p.2 Sect.2"
+5,Fe66Ho5Nb6B23,B-Fe-Ho-Nb,4,3,886,975,90,89,1,quaternary,https://doi.org/10.1016/j.jallcom.2019.151675,"FeHo.pdf p.5 Table 1, p.3 Fig.4, p.2 Sect.2"
+6,Fe65Ho6Nb6B23,B-Fe-Ho-Nb,4,1.5,908,976,68,68,0,quaternary,https://doi.org/10.1016/j.jallcom.2019.151675,"FeHo.pdf p.5 Table 1, p.3 Fig.4, p.2 Sect.2"

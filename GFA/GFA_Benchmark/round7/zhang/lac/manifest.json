@@ -1,0 +1,37 @@
+{
+ "source": "zhang2014.pdf",
+ "sha256": "7e5fd515dfa2ceabeee28fafdc4a414772d87929efa96749c542f0a12b7decac",
+ "doi": "10.1016/j.intermet.2014.03.020",
+ "method": "builtin_vlm",
+ "renderer": "PyMuPDF, local",
+ "reason": "Local processing only, outside submission excluded.",
+ "pdf_pages": 5,
+ "requested_pages": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "processed_pages": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "reviewed_page_images": [
+  "../lac_1.png",
+  "../lac_2.png",
+  "../lac_3.png",
+  "../lac_4.png",
+  "../lac_5.png"
+ ],
+ "scope": "Targeted extraction: material, article figures and tables, rod diameter, thermal, phase evidence. Excludes full transcription of prose and references.",
+ "language": "English",
+ "blocks": "blocks.jsonl",
+ "schema": "One JSON object per excerpt, table, figure or caption. One-based page and order. Figure rectangles in points from top left. Table headers normalized to units in ASCII. Chemical formulae use inline digits.",
+ "markdown": "document.md",
+ "image_review": "All 5 source pages reviewed visually. Original table values checked against text and image. Figure captions tied to physical pages. All local links tested.",
+ "limitations": "Only five compositions explicitly tabulated as critical. Nineteen other sizes are treated as lower bounds."
+}

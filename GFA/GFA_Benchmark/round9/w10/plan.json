@@ -1,0 +1,32 @@
+{
+ "utc": "2026-12-28T23:11:47.903939+00:00",
+ "f": 0.15,
+ "scope": "Exploratory, retrospective. Existing reserve + earlier Ir evidence as named, never counted as independent sources. No acceptance or strict C or Hit calculation. No change of radii, mixing enthalpies, f, or scoring. No adjustment to improve fit.",
+ "known": "Initial H centres, TaNiP map, historical reserve outcomes known. Nb-Ni-Sb has no radius for Sb. Two-centre predictions to be evaluated on all listed unambiguous nominal compositions, never mix source protocols. Prior algebra suggests H15 may rank the four Ag additions in the opposite direction to the observed one-sided comparisons at 3 mm, and may prefer P5 to P2, whose protocols differ.",
+ "tasks": [
+  "Prove or disprove order invariance under unconstrained additional crystal compositions for Ag-Nb-Ni and Ni-P-Ta using the balance alone. Include boundary cases. Do not count a <3 mm upper limit as a numeric value. Recheck source images.",
+  "At 1070 K, use the newly sourced partial Ni-P-Ta field limits and both nominal and refined TaNi2P independently. Record any changes in active phases, sensitivity to interpolation, and whether the unknown P-rich corner can change conclusions. Use fixed known temperatures one at a time.",
+  "For Ir-Ni-Ta check only prediction comparisons and sensitivity under feasible centres, without upgrading the prior upper or lower limit classifications. Treat each nominal once while distinguishing samples, bounds and directly stated outcome types."
+ ],
+ "sha256": {
+  "round9/w03/Резерв_03.csv": "7ae6b3b1c818466ac548252485b7bcae37171a9b62643afb0aa2dc048348c86c",
+  "round9/w06/Резерв_06.csv": "4a42a8bf96a1d96de19a13ffd1da3ac83b35bcaec68b2f4852c01f92e2986f0d",
+  "round9/w07/Резерв_07.csv": "e862f286321e31296dc341788dcece9786aae749f22cf1e9ddd7b36f6a411015",
+  "round3/transition/ir_unconfirmed.tsv": "d32e3126229a4ebde0ffcc9a22ec764d4b0be1872af6cd41d34917bcf0e17567",
+  "round3/transition/supplemented.tsv": "2c72e3625de71b54ee77fce0d9d4a243da48a6b1f4582e6831f8fd9927cbc5af",
+  "round9/w10/plan.py": "3046436d80075743e92962eb9d7e965298d1a4e31c1646b74239d6598f1a1df7",
+  "branch_H/method/hphase.py": "c6bc93d7a6d999ceacf7e637a2501dbc56ef9865b76c75fff98e049cb3199683",
+  "gfa_bench/predict.py": "67aae3b483240f6b2c8f3fa9514336ddc5a920ac52f080477c6c59cfa51a702c",
+  "gfa_bench/physics.py": "8a51ef66f9727f9618f63ade8d7c1a50ae844790d6a133e18cc19978092550a3",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "round9/w03/yb.py": "752a9e1a3960fbf2ff0fd492adc6788489fe066369b2ba05377e906113c3fde8",
+  "inputs/pilot_properties.json": "72852cfcb4c6c4b5b928704fff925c07948192d05d83d909c5a81c820b1619cc",
+  "engine/data/inputs.json": "1bc4680cfc8f82febbade7d954b39555f461657aca7b7b06a6fc15b3a6c6ca89",
+  "raw/tak.tsv": "5b461ab99d7605fb8b306bda9cfe047b266ffa3e67387cb4b0ffeccaf57a5f48",
+  "round8/protocol.json": "468f1fa945af3d539f7f815457f68e554c1411f57369bce3b94c4c3ac4c53d58",
+  "round9/w10/phase/TaP_large1.jpg": "c08c7832ddf9be7c8278795e6f6b018933670a66948eb7cc029ffb1932be80dc",
+  "round9/w03/transition/Yuan11_4.png": "9300bc504f4446786821bcfde5cd9516f7b1a2b5c64bcf317ccbd531c31fa8b5",
+  "round9/w03/transition/Yuan11_6.png": "ce470ec5485a0cea15ef49f8baee03c9c1dde21b7891996d3bf38cd137b75160",
+  "round3/transition/Ir_Wang19_CAS.pdf": "64cb18f0305742b0efb5d3912a4645fbb2780c0cd5fbaed627b6cf23c8e9cc86"
+ }
+}

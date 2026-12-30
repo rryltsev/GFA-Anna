@@ -1,0 +1,17 @@
+{
+  "excluded": 762,
+  "strict_rows": 120,
+  "strict_n": 9,
+  "day": 29,
+  "night": 66,
+  "raw": 66,
+  "priorfiles": 25,
+  "network": 2887,
+  "seeds": 49,
+  "queried": 141,
+  "downloaded": 147,
+  "nd_sheet": 5,
+  "tb_sample": 1,
+  "additional_numerical_complete_series": 0,
+  "new_compositions": 1
+}

@@ -1,0 +1,42 @@
+{
+  "Zhou": {
+    "source": "2021 Hybrid modeling guided machine learning.pdf",
+    "sha256": "98749c18ed08c34594b3e04dc651ca11811f00e03f6f25b7ed672c6672735e61",
+    "pages": 10,
+    "selected": [
+      3,
+      4,
+      7,
+      8
+    ],
+    "method": "builtin_vlm",
+    "reason": "MINERU_API_TOKEN absent",
+    "scope": "selected method and validation fragments"
+  },
+  "SIZ": {
+    "source": "2021 Hybrid modeling guided machine learning Suppl Mater.pdf",
+    "sha256": "1d2f1f3186b711b0f5cf7fe86956c67a7f022d4c69d983faf8d635c54e715d20",
+    "pages": 27,
+    "selected": [
+      4,
+      5
+    ],
+    "method": "builtin_vlm",
+    "reason": "MINERU_API_TOKEN absent",
+    "scope": "selected method and validation fragments"
+  },
+  "Sam": {
+    "source": "2021 Correlation-based neural network.pdf",
+    "sha256": "09713c60f516fc5d79658345d5eb410217f62bd7358b2a8c7dd335728fc2e1d6",
+    "pages": 10,
+    "selected": [
+      2,
+      3,
+      7,
+      8
+    ],
+    "method": "builtin_vlm",
+    "reason": "MINERU_API_TOKEN absent",
+    "scope": "selected method and validation fragments"
+  }
+}

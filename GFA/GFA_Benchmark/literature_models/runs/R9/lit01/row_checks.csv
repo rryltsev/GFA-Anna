@@ -1,0 +1,6 @@
+﻿model,n,max_error,test
+RF,120,5.5511151231257827e-17,R9 raw
+W,120,0,R9 raw
+negP,120,0,R9 raw
+H,120,0,R9 raw
+H15,17,0,R9 raw

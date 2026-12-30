@@ -1,0 +1,35 @@
+model_id	priority	track	label	doi	url	initial_evidence	action
+X20_SR	1	rank,mm	Xiong 2020 gamma1/2/3	10.1016/j.matdes.2019.108378	https://ira.lib.polyu.edu.hk/bitstream/10397/87955/1/Xiong_machine-learning_approach.pdf#page=8	eq21_run_eq22_23_implemented	Eq. 21–23 and Fig. 6a, Table S1
+X20_RF	1	mm	Xiong 2020 SFS6	10.1016/j.matdes.2019.108378	https://ira.lib.polyu.edu.hk/bitstream/10397/87955/1/Xiong_machine-learning_approach.pdf#page=6	descriptors_implemented	WEKA RF, SFS-6, W work function
+X21_C	1	high5	Xiong 2021 XGBC	10.1016/j.commatsci.2021.110362	https://ira.lib.polyu.edu.hk/bitstream/10397/94236/1/Xiong_Machine_Learning_Prediction.pdf#page=6	descriptors_implemented	Table 2, P(D>=5 given D>=1)
+X21_R	2	conditional_mm	Xiong 2021 XGBR	10.1016/j.commatsci.2021.110362	https://ira.lib.polyu.edu.hk/bitstream/10397/94236/1/Xiong_Machine_Learning_Prediction.pdf#page=8	paper	Table 3, resolve Cm vs Cp
+D05	1	mm	Ward 2018 BMG	10.1016/j.actamat.2018.08.002	https://doi.org/10.18126/M2662X	metadata	Reproduce diameter branch, check synthetic labels
+M13	1	mm	Samavatian 2021 CBNN	10.1016/j.commatsci.2020.110025	https://doi.org/10.1016/j.commatsci.2020.110025	SI_replay_only	Compare 25 inputs with SI2 and SI3. Exclude known overlaps
+M09	1	check_target	Gong 2024	10.1103/PhysRevMaterials.8.055602	https://github.com/xuhegg/ML_BMG_GFA	code_data	Resolve target, pruning on train only
+M05	1	log_mm	Zhou 2021	10.1038/s41524-021-00607-4	https://github.com/ZHOU-Ziqing/ML_Metallicglass_GFA	classifier_only_verified	Find regression objects or reconstruct log target
+DU22	1	mm	Durdy 2022	10.1039/D2DD00039C	https://github.com/lrcfmd/KernelisedLOCO-CV	repo	SI S3.4/S13, check task_info and RF inputs
+D20	2	joint	Forrest and Greer 2022	10.1039/D2DD00026A	https://github.com/Robert-Forrest/GFA	article	Multitask, mask missing training targets
+Z22	2	mm	Zhang 2022 CNN	10.1016/j.jnoncrysol.2022.121846	https://doi.org/10.1016/j.jnoncrysol.2022.121846	paper	Confirm 10x10 order
+Z23	2	mm	Zeng 2023 Stack-Dmax	10.1016/j.jnoncrysol.2023.122693	https://doi.org/10.1016/j.jnoncrysol.2023.122693	paper	OOF stack
+M10	2	mm	Dmax-ProtoNet 2026	10.1088/1402-4896/ae8ac8	https://github.com/YongChaoLiang/Dmax-ProtoNet	declared	Locate transformer beyond comparison RF
+M11	2	mm	GMR-Net 2026	10.1016/j.jnoncrysol.2026.124254	https://www.sciencedirect.com/science/article/pii/S0022309326003133	paper	PMI on train and out-of-fold residuals
+M08	2	mm_adaptation	CrabNet	10.5281/zenodo.4633866	https://github.com/anthony-wang/CrabNet	code	New Dmax fit, distinguish prior ribbon study
+PHS	1	rank	Bhatt 2007	10.1016/j.intermet.2006.10.018	https://doi.org/10.1016/j.intermet.2006.10.018	paper	Distinguish original conventions from regular solution
+PHSS	1	rank	Rao 2012	10.1007/s12666-012-0215-9	https://doi.org/10.1007/s12666-012-0209-7	paper	Verify equivalence with existing minusP
+LMF15	1	mask	Laws Miracle Ferry 2015	10.1038/ncomms9123	https://www.nature.com/articles/ncomms9123	paper	Fig. 2 and SI, verify feasibility rules
+APE	1	rank_adaptation	AtomicPackingEfficiency		https://hackingmaterials.lbl.gov/matminer/matminer.featurizers.composition.html	docs	Minus mean absolute mismatch, distinguish LMF
+W14	1	rank_mask	Wang 2014	10.3390/met4040519	https://www.mdpi.com/2075-4701/4/4/519	paper	Eq. 10–14, check domain and poles
+G20	1	Rc_proxy	Gabski 2020	10.3390/e22030292	https://doi.org/10.3390/e22030292	paper	Check supplementary code, rank minus log Rc
+KIM	3	phase	Kiminami et al.	10.2320/matertrans.MJ200745	https://doi.org/10.2320/matertrans.MJ200745	paper	Only with full phases and molar volumes
+M12	2	control	Liu 2023	10.1016/j.actamat.2022.118497	https://jamming.research.yale.edu/files/papers/human.pdf	paper	Random feature control and reduced physics inputs
+D07	3	thermal	Ghorbani 2022	10.1038/s41598-022-15981-2	https://github.com/aha079/GFA-predicting	notebooks	RF-RFE, check indirect temperature dependence
+D08	3	thermal	Fan 2026	10.1016/j.matdes.2026.116466	https://github.com/fanlangtao/Computational-Materials-Science---20251127	repo_to_check	Blending, training validation isolated
+M07	3	MD	Schultz		https://github.com/leschultz/Molecular-Dynamic-Characteristic-Temperatures-for-Predicting-Metallic-Glass-Forming-Ability	repo_to_check	MD features required
+D11	3	Fe	Palumbo 2025	10.3390/met15070763	https://github.com/mauropalumbo75/ML_BMGs	repo_to_check	No Fe series in R9
+M01	4	ribbon	Ward 2016	10.1038/npjcompumats.2016.28	https://github.com/WardLT/ward-npj-2016-examples	repo	Independent ribbon track
+M02	4	ribbon	MODNet	10.5281/zenodo.5109941	https://github.com/materialsproject/matbench/blob/main/docs_src/Full%20Benchmark%20Data/matbench_v0.1_modnet_v0.1.12.md	OOF	Historic benchmark only
+M03	4	ribbon	Automatminer	10.1038/s41524-020-00406-3	https://github.com/materialsproject/matbench/blob/main/docs_src/Full%20Benchmark%20Data/matbench_v0.1_automatminer_expressv2020.md	OOF	Historic benchmark only
+M04	4	ribbon	TRIADS		https://huggingface.co/Rtx09x/TRIADS	card	Check real training splits and scaler
+M06	4	film	Yao	10.1016/j.scriptamat.2021.114366	https://github.com/linear85/TernaryAlloyGFA_ANN_Model	declared	Film task
+D04	4	film	Xie 2025	10.1016/j.mtla.2025.102375	https://cmpdc.iphy.ac.cn/mgdb/	portal	Include liquidus depression
+D21	4	maps	Predicted maps 2025	10.1088/1674-1056/ad8ec8	https://cpb.cpsjournals.org/EN/10.1088/1674-1056/ad8ec8	paper	Predictions only, no new labels

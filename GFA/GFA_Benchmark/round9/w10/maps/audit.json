@@ -1,0 +1,33 @@
+{
+  "mask762": 762,
+  "strict9": 9,
+  "strict_rows": 120,
+  "r8_reserve": 29,
+  "r9_w01_09_reserve": 63,
+  "new_sample": 3,
+  "new_bounded": 0,
+  "new_Dmax": 0,
+  "eligible_series": 0,
+  "mg_red_components": 23,
+  "mg_crosses": 19,
+  "xu_labels": 13,
+  "matched_xu": 12,
+  "unmatched_xu": [
+    840
+  ],
+  "trace_S1_dy_px": 17.5,
+  "query_groups": 35,
+  "queries": 123,
+  "datacite_dois": 139,
+  "bajpai_dataset_rows": 1333,
+  "bajpai_ternaries": 207,
+  "bajpai_valid_sum": 205,
+  "bajpai_ternary_systems": 44,
+  "bajpai_nonmasked": 8,
+  "bajpai_repeat_R11": 991,
+  "Baj_All8_catalog_match": true,
+  "Wu_pairs": 36,
+  "downloads": 44,
+  "requests": 75,
+  "pdf_documents": 6
+}

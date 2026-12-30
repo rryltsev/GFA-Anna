@@ -1,0 +1,32 @@
+﻿source,doi,title,PII,attempts,files,local,extracted
+2168,10.1016/j.actamat.2026.123054,Physics-informed machine learning of glass-forming ability - integrating thermodynamic limits and quantum signatures,S135964542601150X,5,1,2168_mmc1.docx,0
+2247,10.1016/j.chemphys.2020.110898,Critical feature space for predicting the glass forming ability of metallic alloys revealed by machine learning,S0301010420302767,5,1,2247_mmc1.docx,441
+2297,10.1016/j.commatsci.2020.110230,Design of Fe-based bulk metallic glasses for maximum amorphous diameter (Dmax) using machine learning models,S0927025620307217,6,1,2297_mmc1.pdf,480
+2298,10.1016/j.commatsci.2020.110259,A new criterion for predicting the glass-forming ability of alloys based on machine learning,S0927025620307503,6,0,,0
+2299,10.1016/j.commatsci.2021.110362,Machine learning prediction of glass-forming ability in bulk metallic glasses,S0927025621000872,4,2,2299_mmc1.docx|2299_mmc2.docx,695
+2304,10.1016/j.commatsci.2021.110728,Molecular simulation-derived features for machine learning predictions of metal glass forming ability,S0927025621004559,3,0,,0
+2305,10.1016/j.commatsci.2021.110877,Molecular dynamic characteristic temperatures for predicting metallic glass forming ability,S0927025621005899,3,0,,0
+2740,10.1016/j.intermet.2017.06.008,A predictable glass forming ability expression by statistical learning and evolutionary intelligence,S0966979517302650,6,0,,0
+4406,10.1016/j.jnoncrysol.2022.121846,Prediction of glass forming ability of bulk metallic glasses based on convolutional neural network,S0022309322004422,6,0,,0
+4445,10.1016/j.jnoncrysol.2023.122693,Prediction of glass-forming ability based on multi-model fusion,S0022309323005586,6,1,4445_mmc1.zip,6354
+4446,10.1016/j.jnoncrysol.2023.122710,Unveiling glass forming ability patterns in bulk metallic glasses via advanced machine learning approaches,S0022309323005756,3,2,4446_mmc1.docx|4446_mmc2.xlsx,312
+4492,10.1016/j.jnoncrysol.2025.123554,Machine learning prediction of metallic glass forming ability: The pivotal role of relative energy,S002230932500170X,6,0,,0
+4518,10.1016/j.jnoncrysol.2026.124254,Predicting glass-forming ability by fusing local topology and global compositional dependencies,S0022309326003133,5,1,4518_mmc1.docx,0
+4525,10.1016/j.jnoncrysol.2026.124362,A fivefold-related volume descriptor for evaluating glass-forming ability and screening compositions in metallic glasses,S0022309326004229,5,1,4525_mmc1.docx,0
+4530,10.1016/j.jnoncrysol.2026.124463,Electrochemical descriptor-driven prediction of glass-forming ability in Al-rich bulk metallic glasses,S0022309326005211,5,1,4530_mmc1.docx,0
+4641,10.1016/j.matdes.2015.08.138,Evaluation of glass formation and critical casting diameter in Al-based metallic glasses,S0264127515303889,3,0,,0
+4691,10.1016/j.matdes.2023.112129,Insights into metal glass forming ability based on data-driven analysis,S0264127523005440,3,2,4691_mmc1.xlsx|4691_mmc2.docx,2114
+4703,10.1016/j.matdes.2026.116466,Data-driven trend assessment of glass-forming ability in metallic glasses using experimental characteristic temperatures,S0264127526010397,3,2,4703_mmc1.docx|4703_mmc2.xlsx,2540
+4806,10.1016/j.matlet.2023.134774,Interpretable glass forming ability prediction of amorphous alloys through tree based algorithms,S0167577X2300959X,6,0,,0
+4810,10.1016/j.matlet.2024.136070,Predicting Glass-forming-ability of bulk metallic glasses using Recurrent-Neural-network,S0167577X24002088,6,0,,0
+5257,10.1016/j.mtcomm.2023.106808,Optimization of convolutional neural network for glass-forming ability prediction based on particle swarm optimization,S235249282301499X,6,0,,0
+5259,10.1016/j.mtcomm.2023.107385,Ensemble learning based on stacking and blending predicts glass forming ability,S2352492823020767,6,0,,0
+5260,10.1016/j.mtcomm.2023.107853,Recurrent neural network based on attention mechanism in prediction of glass forming ability by element proportion,S2352492823025448,6,0,,0
+5263,10.1016/j.mtcomm.2024.109440,Data-driven glass-forming ability for Fe-based amorphous alloys,S2352492824014211,3,2,5263_mmc1.xlsx|5263_mmc2.docx,799
+5348,10.1016/j.physb.2013.12.029,Predictability of bulk metallic glass forming ability using the criteria based on characteristic temperatures of alloys,S0921452613008211,3,0,,0
+5371,10.1016/j.physb.2025.417352,A computer vision-based model for predicting the glass-forming ability of alloys without feature engineering,S0921452625004697,6,0,,0
+5664,10.1016/j.scriptamat.2026.117167,JeZCA and JeZiCA – Powerful predictors of glass-forming ability,S1359646226000035,6,0,,0
+6186,10.1016/s1002-0071(12)60051-3,A new criterion for predicting glass forming ability of bulk metallic glasses and some critical discussions,S1002007112600513,3,0,,0
+6249,10.1016/s1003-6326(24)66491-5,Glass forming ability prediction of bulk metallic glasses based on fused strategy,S1003632624664915,3,0,,0
+6254,10.1016/s1003-6326(25)66915-9,Machine learning on glass-forming ability of metallic glasses guided by domain knowledge,S1003632625669159,3,0,,0
+2267,10.1016/j.commatsci.2016.02.037,Evolution of glass forming ability indicator by genetic programming,S0927025616300763,6,0,,0

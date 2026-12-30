@@ -1,0 +1,115 @@
+[
+ {
+  "source": "Jiao12",
+  "raw": "raw/bulk/2012012016234473499.pdf",
+  "sha256": "678048c2eeea1906d7db903bf2a55f053d173d3fc8242305660dd6123d6f82ea",
+  "doi": "10.1016/j.jnoncrysol.2011.10.033",
+  "method": "builtin_vlm",
+  "reason": "local research only; no upload to external PDF service",
+  "page_count": 4,
+  "scope": "targeted ternary rows and method",
+  "pages_requested": [
+   1,
+   2
+  ],
+  "pages_visually_checked": [
+   1,
+   2
+  ],
+  "other_pages": "out of scope",
+  "schema": "bulk_pdf_blocks.jsonl, fields source, block, page, page_print, formula, Dmm, Tg, Tx, Tl, temperature_unit",
+  "check": "Copper mold, cylindrical samples, XRD. Table 1 only. Fig. 2a–d digitized independently twice for sensitivity. Body and markers disagree."
+ },
+ {
+  "source": "Park05",
+  "raw": "raw/bulk/Effect-of-Alloy-Composition-on-the-Glass-Forming-Ability-in-Ca-Mg-Zn-Alloy-System.pdf",
+  "sha256": "a10c6abb4566985dd23fc0206749d0151e76c1cfb4da553f422f46cd2f99cb94",
+  "doi": "10.4028/www.scientific.net/MSF.475-479.3415",
+  "method": "builtin_vlm",
+  "reason": "local research only; no upload to external PDF service",
+  "page_count": 4,
+  "scope": "targeted ternary rows and method",
+  "pages_requested": [
+   1,
+   2,
+   3
+  ],
+  "pages_visually_checked": [
+   1,
+   2,
+   3
+  ],
+  "other_pages": "out of scope",
+  "schema": "bulk_pdf_blocks.jsonl, fields source, block, page, page_print, formula, Dmm, Tg, Tx, Tl, temperature_unit",
+  "check": "Cone, XRD and DSC. 15 mm is the largest diameter of the mold and a lower bound. Excluded from rods."
+ },
+ {
+  "source": "Wei05",
+  "raw": "raw/bulk/2010011715462573499.pdf",
+  "sha256": "f15374ce5460bf394e7fd9cf595efa085d79a3c65896e27e190a2afa5c9c45aa",
+  "doi": "10.1016/j.matlet.2004.09.049",
+  "method": "builtin_vlm",
+  "reason": "local research only; no upload to external PDF service",
+  "page_count": 3,
+  "scope": "targeted ternary rows and method",
+  "pages_requested": [
+   1,
+   2,
+   3
+  ],
+  "pages_visually_checked": [
+   1,
+   2,
+   3
+  ],
+  "other_pages": "out of scope",
+  "schema": "bulk_pdf_blocks.jsonl, fields source, block, page, page_print, formula, Dmm, Tg, Tx, Tl, temperature_unit",
+  "check": "Rod success at 3 mm in Ar and in air, Fig. 1 and Table 1. No larger diameter failure stated."
+ },
+ {
+  "source": "Zhang04",
+  "raw": "raw/bulk/45_2_532.pdf",
+  "sha256": "68024a38eb36a2a19d3e9436359bfaca1f01f759f8805588e26287e87f896fc4",
+  "doi": "10.2320/matertrans.45.532",
+  "method": "builtin_vlm",
+  "reason": "local research only; no upload to external PDF service",
+  "page_count": 4,
+  "scope": "targeted ternary rows and method",
+  "pages_requested": [
+   1,
+   2,
+   3
+  ],
+  "pages_visually_checked": [
+   1,
+   2,
+   3
+  ],
+  "other_pages": "out of scope",
+  "schema": "bulk_pdf_blocks.jsonl, fields source, block, page, page_print, formula, Dmm, Tg, Tx, Tl, temperature_unit",
+  "check": "Copper mold rods only for bulk; critical sample thickness tc. Figs. 6 and 7 resolve invalid composition in row 3 of Table 1, separately."
+ },
+ {
+  "source": "Zhang06",
+  "raw": "raw/bulk/2010011716015873499.pdf",
+  "sha256": "ca47540620b5db63e9230d6c8cd3887f2f01b3b7585df3ddd5d50f08f6354d0a",
+  "doi": "10.1016/j.actamat.2006.02.044",
+  "method": "builtin_vlm",
+  "reason": "local research only; no upload to external PDF service",
+  "page_count": 8,
+  "scope": "targeted ternary rows and method",
+  "pages_requested": [
+   2,
+   3,
+   4
+  ],
+  "pages_visually_checked": [
+   2,
+   3,
+   4
+  ],
+  "other_pages": "out of scope",
+  "schema": "bulk_pdf_blocks.jsonl, fields source, block, page, page_print, formula, Dmm, Tg, Tx, Tl, temperature_unit",
+  "check": "Nominal at.%, copper suction casting, XRD, critical fully glassy rod threshold in §3.1. Ce–Al–Co and Ce–Al–Ni are lower bounds on p.3028."
+ }
+]

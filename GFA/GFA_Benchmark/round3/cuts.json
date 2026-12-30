@@ -1,0 +1,11 @@
+{
+ "criteria": "Primary mask unchanged. Novel = never in the old 845 training compositions as a ternary system. Additional counts without prior Landolt screen or any superset. One series per system. Close after checks by family (not based on results).",
+ "new_records": {
+  "Al-Co-Ho": "Fig.1 in §3. Exclude tilt. Mark leading injection as >=8. Sensitivity to nominal range Ho >=55 in §2.",
+  "Ag-Mg-Y": "Table 1 all ternaries. Flag Landolt screening.",
+  "B-Co-Er": "Five Table 1 compositions. Failed rods read from markers only if both positions within 0.1 at.% of a common 0.5% grid. Sensitivity to all 21 and to omission of the entire series with no difference among successful rods.",
+  "B-Fe-Y": "Two XRD maps and one 2 mm test. Interval series. Exclude 3 beyond CN range and 3 inconsistent with Fig.2b or DSC. Sensitivity to all 96, to only two-size specimens, and to removal of all bound-only systems."
+ },
+ "secondary": "Al-Co-Er, 10 rods. China/English article versions conflict on XRD and methods. Sensitivity only. Ir-Ni-Ta lower bounds and qualitative ranking kept outside. No assignment of unobserved failures.",
+ "phase": "Only reviewed sets. Paired comparison with unmodified H at f=0.15, and controls HE15/W10, binary and extended, with and without Ag-Cu-Zr. Also remove La tau6/tau7, Y6th as structural sensitivity. Structural catalogs without full section handled separately."
+}

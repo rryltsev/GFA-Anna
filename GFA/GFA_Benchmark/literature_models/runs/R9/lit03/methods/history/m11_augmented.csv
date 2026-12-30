@@ -1,0 +1,3 @@
+﻿dataset,reference_rows,added_rows,max_difference_composition,unchanged_targets
+mixup_train,792,150,8.0000000000080007e-06,792
+cutmix_train,792,150,0,792

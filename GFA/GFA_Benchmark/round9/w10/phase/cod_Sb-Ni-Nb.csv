@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-29T01:20:01+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " Sb[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Ni[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Nb[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 3 AND 3 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1526921","13.2334","","16.5065","","5.0337","","90","","90","","90","","1099.55","","","","","","","","","","","","","3","P n n m","-P 2 2n","58","","","","- Nb28 Ni33.56 Sb12.44 -","- Nb28 Ni33.56 Sb12.44 -","- Nb28 Ni33.56 Sb12.44 -","1","0.125","","Wang, M.; Mar, A.","Nb28 Ni33.5 Sb12.5, a new representative of the X-phase","Journal of Solid State Chemistry","2001","160","","450","459","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""

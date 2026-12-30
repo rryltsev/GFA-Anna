@@ -1,0 +1,29 @@
+﻿Система;Включена;Решение;Составов;Численных;Пар;Источник
+Ag-Ca-Mg;нет;прежняя RF;5;5;6;https://doi.org/10.1038/s41598-017-03643-7
+Ag-Cu-Zr;нет;прежняя RF, только границы;8;0;6;https://doi.org/10.7907/zh3g-jf43
+Ag-Mg-Y;нет;Landolt;10;10;33;https://doi.org/10.1016/j.jallcom.2020.157803
+Ag-Mg-Yb;да;сохранена;7;7;12;https://doi.org/10.1038/s41598-017-03643-7
+Ag-P-Pt;да;сохранена;6;4;11;https://patents.google.com/patent/US10161018B2
+Al-Ce-Cu;нет;Landolt, прежняя RF;9;5;27;https://doi.org/10.1016/j.actamat.2006.02.044
+Al-Co-Ho;да;сохранена;18;17;125;https://doi.org/10.1016/j.jmmm.2012.07.018
+Al-Fe-Nd;нет;резерв, неоднозначность аморфности;7;1;14;https://doi.org/10.2320/matertrans1989.37.99
+B-Co-Er;да;сохранена;14;5;45;https://doi.org/10.1007/s40195-024-01722-z
+B-Co-Mo;да;сохранена;18;15;72;https://doi.org/10.1016/j.jnoncrysol.2019.119657
+B-Co-Nb;да;сохранена;5;5;6;https://doi.org/10.1016/j.jnoncrysol.2012.08.007
+B-Co-Ta;нет;исключена по заданию;6;6;11;https://doi.org/10.1557/jmr.2011.187
+B-Co-W;да;сохранена;25;17;218;https://doi.org/10.1016/j.jnoncrysol.2020.120194
+B-Fe-Y;нет;только границы;90;0;1566;https://patents.google.com/patent/CN100477025C
+Be-Cu-Zr;нет;прежняя RF, только границы;31;0;107;https://doi.org/10.7907/zh3g-jf43
+Ca-Cu-Mg;нет;прежняя RF;7;7;21;https://doi.org/10.1016/j.jnoncrysol.2011.10.033
+Ca-Mg-Pd;да;сохранена;9;9;29;https://doi.org/10.1038/s41598-017-03643-7
+Ce-Cu-Ga;да;сохранена;8;8;23;https://doi.org/10.1016/j.intermet.2012.09.015
+Cu-Ga-La;да;добавлена;9;9;14;https://doi.org/10.1088/1674-1056/26/1/018106
+Cu-Ga-Zr;нет;прежняя RF;5;5;8;https://doi.org/10.2320/matertrans.45.532
+Cu-Mg-Yb;да;сохранена;28;28;310;https://doi.org/10.1016/j.actamat.2017.02.013
+Cu-P-Pt;да;сохранена;6;6;14;https://patents.google.com/patent/US10036087B2
+Cu-Ti-Zr;нет;Landolt, прежняя RF;7;7;16;https://doi.org/10.2320/matertrans.46.2218
+La-Mg-Ni;да;сохранена;5;5;7;https://doi.org/10.1016/j.intermet.2009.04.012
+Mg-Pd-Yb;да;сохранена;14;13;45;https://doi.org/10.1038/s41598-017-03643-7
+Mg-Yb-Zn;да;сохранена;16;16;39;https://patents.google.com/patent/CN101736209B
+Nb-Ni-Zr;нет;прежняя RF;11;9;36;https://doi.org/10.1016/j.jallcom.2007.02.114
+Ni-P-Pt;нет;Landolt;10;10;39;https://patents.google.com/patent/US10161018B2

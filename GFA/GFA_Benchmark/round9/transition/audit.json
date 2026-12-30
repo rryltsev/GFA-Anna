@@ -1,0 +1,24 @@
+{
+ "excluded_r8": 762,
+ "additional": 10,
+ "n": 5,
+ "exact": 1,
+ "pairs_including_bounds": 4,
+ "pairs_exact": 0,
+ "crossref_requests": 26,
+ "crossref_retrieved": 3700,
+ "crossref_unique": 2497,
+ "web_sets": 62,
+ "web_queries": 176,
+ "patents_html": 55,
+ "successful": 92,
+ "failures": 28,
+ "sha256": {
+  "reserve.csv": "72cc15b0bfb00af0f33ed39cc7cd525712e15c79552228aa99e481f518da8088",
+  "CN120210694A.pdf": "59909de5d78ac351e106f22c71f6baf59b0f6667afec153a67499fcd6f533af3",
+  "CZSegr1.jpg": "711d6d994602d61d4732daa62a904d9a8b0b5ae137739355228d5d166d9863f9",
+  "blocked.json": "ac5c992df68db5a4d136eb9f9eb4a78b4bbc7d21cc8c34440f2cf21d22625075",
+  "search.json": "e919bcf558d29f7a557fe66a2d3f2449dac8e0c7ffb9563d27a72ae3e7bb7695",
+  "downloads.tsv": "269a264052d7b498284b0d566c06cbab174917f9831e159cd64fd9a917acf928"
+ }
+}

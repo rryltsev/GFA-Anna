@@ -1,0 +1,78 @@
+file,url,utc,bytes,http,error,sha256
+Campos.pdf,https://www.scielo.br/j/mr/a/d9cgYFPjbdMjCqNCbb6gV3P/?format=pdf&lang=en,2026-12-28T18:00:06.202620+00:00,4744873,200,,0824e7d14977a56c842a9cc59d5d4d2d393951655ad191ad39a7421e28bd2e0e
+cityA2009.pdf,https://www.cityu.edu.hk/sgs/-/media/project/cityuhk/academic/sgs/about-us/research-output/research-degree-and-professional-doctorate-students-output-july-2009---june-2010.pdf,2026-12-28T17:52:41.060084+00:00,,,Non-PDF,
+cityA2010.pdf,https://www.cityu.edu.hk/sgs/-/media/project/cityuhk/academic/sgs/about-us/research-output/research-degree-and-professional-doctorate-students-output-july-2010---june-2011.pdf,2026-12-28T17:52:41.060084+00:00,,,Non-PDF,
+cityA2011.pdf,https://www.cityu.edu.hk/sgs/-/media/project/cityuhk/academic/sgs/about-us/research-output/research-degree-and-professional-doctorate-students-output-july-2011---june-2012.pdf,2026-12-28T17:52:41.061085+00:00,,,Non-PDF,
+cityA2012.pdf,https://www.cityu.edu.hk/sgs/-/media/project/cityuhk/academic/sgs/about-us/research-output/research-degree-and-professional-doctorate-students-output-july-2012---june-2013.pdf,2026-12-28T17:52:41.061085+00:00,,,Non-PDF,
+cityA2013.pdf,https://www.cityu.edu.hk/sgs/-/media/project/cityuhk/academic/sgs/about-us/research-output/research-degree-and-professional-doctorate-students-output-july-2013---june-2014.pdf,2026-12-28T17:52:41.061085+00:00,,,Non-PDF,
+cityu2009.pdf,https://www.cityu.edu.hk/sgs/files/about-us/research-output/Research%20Degree%20and%20Professional%20Doctorate%20Students%20Output%20%28July%202009%20-%20June%202010%29.pdf,2026-12-28T17:52:00.170565+00:00,,,Non-PDF,
+cityu2010.pdf,https://www.cityu.edu.hk/sgs/files/about-us/research-output/Research%20Degree%20and%20Professional%20Doctorate%20Students%20Output%20%28July%202010%20-%20June%202011%29.pdf,2026-12-28T17:52:00.171565+00:00,,,Non-PDF,
+cityu2011.pdf,https://www.cityu.edu.hk/sgs/files/about-us/research-output/Research%20Degree%20and%20Professional%20Doctorate%20Students%20Output%20%28July%202011%20-%20June%202012%29.pdf,2026-12-28T17:52:00.171565+00:00,,,Non-PDF,
+cityu2012.pdf,https://www.cityu.edu.hk/sgs/files/about-us/research-output/Research%20Degree%20and%20Professional%20Doctorate%20Students%20Output%20%28July%202012%20-%20June%202013%29.pdf,2026-12-28T17:52:00.171565+00:00,,,Non-PDF,
+CuZrSCr.json,https://api.crossref.org/works/10.1016/j.actamat.2023.119064,2026-12-28T17:52:01.346614+00:00,21340,200,,f25cd3a5e8284e7505f6f8f7a9ce202db0053a523f04d7552d79486fad900e5d
+CuzrSOA.json,https://api.openalex.org/works/https://doi.org/10.1016/j.actamat.2023.119064,2026-12-28T17:52:01.213382+00:00,23051,200,,bb149374ab36f146ec2900e9ac1cbfbdd93efc3616d03b48ce4f1c71658a7d80
+desy.html,https://bib-pubdb1.desy.de/record/599898,2026-12-28T17:52:33.220748+00:00,248,200,,4681fa6e4303ecc351521fa1c7c836c9f3d6774b11725d39885ec3bf8ff16561
+desy.xml,https://bib-pubdb1.desy.de/record/599898/export/xm,2026-12-28T17:52:33.221749+00:00,248,200,,4681fa6e4303ecc351521fa1c7c836c9f3d6774b11725d39885ec3bf8ff16561
+desy_files.html,https://bib-pubdb1.desy.de/record/599898/files/,2026-12-28T17:52:33.220748+00:00,248,200,,4681fa6e4303ecc351521fa1c7c836c9f3d6774b11725d39885ec3bf8ff16561
+FreyD.html,https://publikationen.sulb.uni-saarland.de/handle/20.500.11880/41111,2026-12-28T17:59:18.757114+00:00,,,HTTP Error 403: Forbidden,
+FreyD.pdf,https://publikationen.sulb.uni-saarland.de/bitstream/20.500.11880/41111/1/DISSERTATION%20Maximilian%20Frey%20FINAL%20mit%20Kolloquiumsdaten.pdf,2026-12-28T17:59:18.756566+00:00,,,HTTP Error 403: Forbidden,
+freyDC.json,https://api.datacite.org/dois?query=titles.title%3A%22On%20the%20liquid%20dynamics%22,2026-12-28T18:00:06.203620+00:00,2162,200,,c88aab94da2b616f9736e8c0dbdf8dd18a75a137dda80a93813e0f814c937c29
+jiang1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S1359645423003956-gr1.jpg,2026-12-28T17:52:33.221749+00:00,79071,200,,5024fd236d7450cf0e1530183d03df6f5f1d442b177e687055a7911f6328e202
+jiang2.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S1359645423003956-gr2.jpg,2026-12-28T17:52:33.221749+00:00,102731,200,,20ee902769ba91687914142df0173cb73bc8c34629974f41e6bf1ded502c7061
+Jiang24.html,https://mse.fyust.edu.cn/info/1571/2571.htm,2026-12-28T17:59:18.757633+00:00,405820,200,,b7d6af00869022308792e1c64095b7f7f1eb4c48e97f7c8e5c9a05991c20ba73
+jiang3.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S1359645423003956-gr3.jpg,2026-12-28T17:52:34.005914+00:00,44998,200,,f44c09bad483a5d1e0ae20d0e3ec5a04078be5c4503439564e34608740c36046
+jiang_mmc1.docx,https://ars.els-cdn.com/content/image/1-s2.0-S1359645423003956-mmc1.docx,2026-12-28T17:52:34.720974+00:00,,,HTTP Error 404: Not Found,
+jiang_mmc1.pdf,https://ars.els-cdn.com/content/image/1-s2.0-S1359645423003956-mmc1.pdf,2026-12-28T17:52:34.143563+00:00,,,HTTP Error 404: Not Found,
+JiangXML.xml,https://api.elsevier.com/content/article/PII:S1359645423003956?httpAccept=text/xml,2026-12-28T17:54:52.184549+00:00,1864,200,,4ecff53f1c27b28b9f3f792387f263e2e3eefc8a9f8c433c44ee1c92297d0e9a
+JScites.json,"https://api.openalex.org/works?filter=cites:W4379144934&per_page=100&select=doi,title,locations,publication_year",2026-12-28T17:54:48.796455+00:00,,,HTTP Error 429: Too Many Requests,
+JSdatacite.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016%2Fj.actamat.2023.119064%22,2026-12-28T17:54:48.832564+00:00,186,200,,c475d14bc4be2d20f9a6d85ab0d61b96f660810245ee07f02b88547e64b568aa
+JSoc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.actamat.2023.119064,2026-12-28T17:54:48.796977+00:00,5739,200,,b9bf8fd097701b271ad6455aac195f52c8352e20cb92c176ea57666ed6aa643f
+JSopenaire.json,https://api.openaire.eu/search/publications?doi=10.1016/j.actamat.2023.119064&format=json,2026-12-28T18:01:29.473980+00:00,19546,200,,1da545b924c977cd12c99b6fbda283fd25ff4c7b3abfd317e812d428546fdd03
+JSosp.json,"https://api.openalex.org/works/https://doi.org/10.1016/j.actamat.2023.119064?select=id,authorships",2026-12-28T17:54:48.797509+00:00,9053,200,,b347e3e0c91095a1be0198a523d9427c5ee253973ab88e57d520e2bbcbfc1045
+JSRef0.json,https://api.crossref.org/works/10.1016/j.ijplas.2025.104478,2026-12-28T17:55:52.371844+00:00,31893,200,,f052be617b7140ce1539725428ea16c63bda8fe06bf95806dc0d099358b51352
+JSRef1.json,https://api.crossref.org/works/10.1016/j.jnoncrysol.2025.123757,2026-12-28T17:55:55.091520+00:00,20154,200,,fed5093dc611cd2dc7821e361e5501f8cfa9e05fdec24e8b495d86edf8ff2926
+JSRef10.json,https://api.crossref.org/works/10.1016/j.matchar.2025.114949,2026-12-28T17:56:16.770990+00:00,19629,200,,678be08e62fe4635de73b0d0f8d78c27f80f82a65cb7b38b4de9ed7bb3b0c2d7
+JSRef11.json,https://api.crossref.org/works/10.1016/j.jmrt.2025.03.114,2026-12-28T17:56:19.505434+00:00,26601,200,,fee8372cb9d99513672f0f8a362ed938edd89456da62739487de5f4271ca1227
+JSRef12.json,https://api.crossref.org/works/10.1016/j.intermet.2025.108870,2026-12-28T17:56:22.133444+00:00,28722,200,,4c3ef60bebdd7598721b3d9a6455fc07137f1456f2437b497af6af3e80cbfd13
+JSRef13.json,https://api.crossref.org/works/10.1088/2752-5724/adcfb6,2026-12-28T17:56:24.866291+00:00,538439,200,,882bb41914eb8bf69a7d7ce2dee6ee23ba920c2d524185a4749a6ccd20524a2f
+JSRef14.json,https://api.crossref.org/works/10.1016/j.mechmat.2024.104945,2026-12-28T17:56:28.451563+00:00,32733,200,,4a4dfee3e4fe6a92fd4e1e32c0d06dcf42dc972d31a7dbf1b9c302b923b89ee2
+JSRef15.json,https://api.crossref.org/works/10.1016/j.triboint.2024.109781,2026-12-28T17:56:31.037724+00:00,24757,200,,927fd83c7f2608f37662a2b25b67a88f73c5b58b0a5f328741f8b9888023c014
+JSRef2.json,https://api.crossref.org/works/10.1016/j.actamat.2025.121090,2026-12-28T17:55:57.853236+00:00,27277,200,,678f5c6bad5ec2e05e92d5ec08c7adff2aad5f2b44fc7f451ffb593f4b62caa1
+JSRef3.json,https://api.crossref.org/works/10.2320/matertrans.mt-m2024176,2026-12-28T17:56:00.594360+00:00,21644,200,,8be045c656234c58483582b09c12aea1f6eafd650a36863de64423067d2c962b
+JSRef4.json,https://api.crossref.org/works/10.1016/j.jallcom.2025.180307,2026-12-28T17:56:03.309088+00:00,19034,200,,dc6cd78798aa76403c99d3d75d9b55ad7b9ced6b9a37b3d119a1c716e7a20d57
+JSRef5.json,https://api.crossref.org/works/10.1016/j.jmrt.2025.09.140,2026-12-28T17:56:06.055614+00:00,27764,200,,ab3dfcce790849e19c26efbb46895116d18e317770882a07f12b0ff0418be14c
+JSRef6json,https://api.crossref.org/works/10.1016/j.vacuum.2025.114373,2026-12-28T18:01:30.587137+00:00,20069,200,,3719dce56e2cd3225ee248790f6e98ced99d85d7b649ac55f46842ae09231eb0
+JSRef7.json,https://api.crossref.org/works/10.1016/j.intermet.2025.109063,2026-12-28T17:56:08.659563+00:00,28476,200,,e1f65c67715e67316d72da0c73e19833d17ed299defae3ec21c8d0714dcc9e2f
+JSRef8.json,https://api.crossref.org/works/10.1016/j.jallcom.2025.179454,2026-12-28T17:56:11.405097+00:00,37736,200,,dd3efc2ff81521ed8d6f88062593ee553daf576c1bf8f73708c3e6214ff61976
+JSRef9.json,https://api.crossref.org/works/10.1016/j.jnoncrysol.2025.123486,2026-12-28T17:56:14.003676+00:00,31335,200,,da64bd919c8c2153bcb8759c92387127ada95643cd4dbe29be941a3ba028a408
+JSsemantic.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.actamat.2023.119064?fields=title,openAccessPdf,citations.title,citations.externalIds,citations.openAccessPdf",2026-12-28T18:01:29.473980+00:00,4756,200,,494c215b825acf85fb210b9d306da51726377c5e7e652dee6502403700e45e4e
+junxia.html,https://scholars.cityu.edu.hk/en/studentTheses/stability-of-ni-nb-based-and-zr-based-bulk-metallic-glasses-again/,2026-12-28T17:52:00.172565+00:00,,,HTTP Error 403: Forbidden,
+junxia_print.html,https://scholars.cityu.edu.hk/en/studentTheses/stability-of-ni-nb-based-and-zr-based-bulk-metallic-glasses-again/?format=html,2026-12-28T17:52:01.132958+00:00,,,HTTP Error 403: Forbidden,
+Lu13.html,https://rmme.ijournals.cn/rmme/article/html/20130302,2026-12-28T17:55:39.277818+00:00,172,200,,21abe8fe9c644e36016f6fa830ff304a5da81c8acd4a2530d2a60d17efdae3d0
+Lu13.pdf,https://rmme.ijournals.cn/rmme/article/pdf/20130302,2026-12-28T17:55:39.276817+00:00,,,Non-PDF,
+Lu13abs.html,https://rmme.ijournals.cn/rmme/article/abstract/20130302,2026-12-28T17:59:18.757633+00:00,50551,200,,d75951832765449ded886f982aee9a653ef56bb5b37f797a3abe17454ad0f2e0
+Lu13CR.json,https://api.crossref.org/works/10.1016/S1875-5372(13)60045-4,2026-12-28T17:54:54.318671+00:00,7574,200,,1bd6105f760d55bfdb76e29052250f17f369175e0fd5570f51deef54661c854e
+Lu13XML.xml,https://api.elsevier.com/content/article/PII:S1875537213600454?httpAccept=text/xml,2026-12-28T17:54:53.517388+00:00,1837,200,,bc500f2de471a3d251ffddff183dd009c141a750f09d012fc47b7736853ff3b3
+Lu2009.pdf,https://iopscience.iop.org/article/10.1088/1742-6596/144/1/012052/pdf,2026-12-28T17:52:01.213382+00:00,692576,200,,3aa4b9acc5430bbf11da6ebdd38623b73ee737d0f4ed43610c11c5b24f126c41
+Programme.pdf,https://mse.fyust.edu.cn/__local/D/C2/72/9B8B7DD9868E0ABD57713CD3EED_1DA5D989_1F4523.pdf,2026-12-28T18:00:06.201619+00:00,2049315,200,,de3944085a321c9ae0eea700a118675d0cfb471dd454701dc990cf3ee386b3aa
+RMMELu13.html,https://rmme.ijournals.cn/rmme/article/issue/2013_42_3,2026-12-28T17:54:51.945534+00:00,194063,200,,0c2bfc201045022857fac471f8bcf2b92cfac191265e504ed566d4d13b4bc293
+RuschelRecord.json,https://api.datacite.org/dois?query=titles.title%3A%22Ni-Nb-P-Based%20Bulk%20Metallic%20Glasses%22,2026-12-28T18:00:06.202620+00:00,2100,200,,8886e359602d934ad5fdde4fbce5cd7cb5632d66d6c2db483d17a354e30beb25
+YAdatacite.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.3724%2FSP.J.1037.2011.00074%22,2026-12-28T17:54:51.129584+00:00,185,200,,038ecbee8915ac24ac33064d53b2add1007398d012743ef3fc4a8d4e3bea0743
+YAoc.json,https://api.opencitations.net/index/v2/citations/doi:10.3724/SP.J.1037.2011.00074,2026-12-28T17:54:50.699699+00:00,2,200,,4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+YAopenaire.json,https://api.openaire.eu/search/publications?doi=10.3724/SP.J.1037.2011.00074&format=json,2026-12-28T18:01:30.574436+00:00,449,200,,b122f2302e00f6c7e2fe9e0194bd3d22dbf70e6abe439da6f74c4ee7effb1412
+YAosp.json,"https://api.openalex.org/works/https://doi.org/10.3724/SP.J.1037.2011.00074?select=id,authorships",2026-12-28T17:54:50.884064+00:00,,,HTTP Error 404: Not Found,
+YAsemantic.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.3724/SP.J.1037.2011.00074?fields=title,openAccessPdf,citations.title,citations.externalIds,citations.openAccessPdf",2026-12-28T18:01:29.482982+00:00,277,200,,c8ca6b409ba9a3e90b7b235ba6229585776fa8960a78212cbbfe235e130fd1b9
+Yuan.ref.html,https://www.xueweilunwen.com/doc/659971,2026-12-28T17:55:39.278817+00:00,26821,200,,b49d3cc71d2b7b0e87a945154172e4757b465806a4cbaed978fc2db47e0494e0
+Yuan.theses.html,https://www.xueweilunwen.com/author/%E8%A2%81%E4%BA%AE,2026-12-28T17:55:39.278817+00:00,22029,200,,651c10b902a54b0b726d9a23dc1885a1c8d6bd201c756d9836bce259d46b7718
+Yuan.thesis.html,https://www.xueweilunwen.com/doc/1482634,2026-12-28T17:55:51.512631+00:00,,,HTTP Error 403: Forbidden,
+Yuan16.pdf,https://rmme.ijournals.cn/rmme/article/pdf/20131585,2026-12-28T17:55:39.277818+00:00,396851,200,,532581ea9974869c761534ca8c0833fe1bd6b49a68ae19f0a3bf8a7e1dd16a1c
+ZNcites.json,"https://api.openalex.org/works?filter=cites:W2094474760&per_page=100&select=doi,title,locations,publication_year",2026-12-28T17:54:48.796977+00:00,,,HTTP Error 429: Too Many Requests,
+ZNdatacite.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016%2Fj.jallcom.2009.10.259%22,2026-12-28T17:54:50.170905+00:00,186,200,,148c09ccf861e86e4766df715677b5d178cdece6ab197d7adcf40d88891b1554
+ZNoc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.jallcom.2009.10.259,2026-12-28T17:54:49.676447+00:00,1817,200,,9c249a048084feb7e322021d2c90154448231ca79feaa7909f5d0211a65479de
+ZNopenaire.json,https://api.openaire.eu/search/publications?doi=10.1016/j.jallcom.2009.10.259&format=json,2026-12-28T18:01:29.474981+00:00,14767,200,,fde65f292c144b3136bf44849d3ddeb0f97e60d857afb81e490c42b469324d8c
+ZNosp.json,"https://api.openalex.org/works/https://doi.org/10.1016/j.jallcom.2009.10.259?select=id,authorships",2026-12-28T17:54:49.792003+00:00,5587,200,,cb87b191d3390a5d53b24d7713c6d6c979f9de434fc29db708a827821c27d27f
+ZNRef0.json,https://api.crossref.org/works/10.1007/s10973-016-5786-y,2026-12-28T17:55:41.837460+00:00,14650,200,,58b2efbfc632e788e7c9442a183c88725faed6969f8abd16f84ea6d81860a72e
+ZNRef1.json,https://api.crossref.org/works/10.3390/ma3125320,2026-12-28T17:55:44.446848+00:00,28735,200,,fa7dcc92127ff654a9355777cd8cd6152b35a3d12046ea211d50ea0c72960b40
+ZNRef2.json,https://api.crossref.org/works/10.1016/j.jallcom.2020.157266,2026-12-28T17:55:47.180619+00:00,22394,200,,4d22e1399b1e4488dd57f8ecb9b69bf008c48ee6b13878b0af4d2c31fc99f5fa
+ZNRef4.json,https://api.crossref.org/works/10.1007/s12666-011-0059-8,2026-12-28T17:55:49.820353+00:00,9665,200,,66be5bf684caac8303d2c29fd338e0de0df8e45bed70a50ff49b8b652684ec79
+ZNsemantic.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jallcom.2009.10.259?fields=title,openAccessPdf,citations.title,citations.externalIds,citations.openAccessPdf",2026-12-28T18:01:29.474981+00:00,2088,200,,5ee067b566c218f4d91447621edea7509a46ced9f592be3663cdf79c2c1d8141

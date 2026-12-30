@@ -1,0 +1,15 @@
+﻿branch,system,scenario,smaller,larger,old,updated
+partial,Cu-Mg-Yb,combined,Yb55Mg30Cu15,Mg33.4Cu33.3Yb33.3,1.0,0.0
+partial,Cu-Mg-Yb,Yb2Cu1.83Mg,Yb55Mg30Cu15,Mg33.4Cu33.3Yb33.3,1.0,0.0
+structural,Cu-Mg-Yb,combined,Cu36.4Mg27.2Yb36.4,Yb60Mg20Cu20,0.0,1.0
+structural,Cu-Mg-Yb,combined,Cu36.4Mg27.2Yb36.4,Yb55Mg25Cu20,0.0,1.0
+structural,Cu-Mg-Yb,combined,Yb65Mg17.5Cu17.5,Cu40.9Mg31.8Yb27.3,1.0,0.0
+structural,Cu-Mg-Yb,combined,Yb55Mg30Cu15,Mg33.4Cu33.3Yb33.3,1.0,0.0
+structural,Cu-Mg-Yb,combined,Yb50Mg30Cu20,Mg33.4Cu33.3Yb33.3,1.0,0.0
+structural,Cu-Mg-Yb,combined,Yb40Mg30Cu30,Mg33.4Cu33.3Yb33.3,1.0,0.0
+structural,Cu-Mg-Yb,Yb2Cu1.83Mg,Cu36.4Mg27.2Yb36.4,Yb60Mg20Cu20,0.0,1.0
+structural,Cu-Mg-Yb,Yb2Cu1.83Mg,Cu36.4Mg27.2Yb36.4,Yb55Mg25Cu20,0.0,1.0
+structural,Cu-Mg-Yb,Yb2Cu1.83Mg,Yb65Mg17.5Cu17.5,Cu40.9Mg31.8Yb27.3,1.0,0.0
+structural,Cu-Mg-Yb,Yb2Cu1.83Mg,Yb55Mg30Cu15,Mg33.4Cu33.3Yb33.3,1.0,0.0
+structural,Cu-Mg-Yb,Yb2Cu1.83Mg,Yb50Mg30Cu20,Mg33.4Cu33.3Yb33.3,1.0,0.0
+structural,Cu-Mg-Yb,Yb2Cu1.83Mg,Yb40Mg30Cu30,Mg33.4Cu33.3Yb33.3,1.0,0.0

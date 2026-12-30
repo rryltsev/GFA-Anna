@@ -1,0 +1,27 @@
+{
+ "utc": "2026-12-28T14:32:17.035204+00:00",
+ "selection": "Reapply R7 exclusions plus every subset of historical D06 training compositions. Only numerical positive rod Dmax. One source and protocol per triple, >=5 distinct compositions with >=3 strict unequal pairs. Retrospective. Freeze existing benchmark before any new sources are admitted. Report source counts independently. New material not having five observations is a lead only.",
+ "metrics": "Unweighted mean C and top two among numerical rows, 0.5 for tied predictions and uniform ties at choice boundary. 10,000 paired group-resamples with seed 20261228. W vs negP primary. H15 only on reviewed sections. Other phases reported separately. 500 tree RF, leave chemistry and source out, 3 seeds. Sensitivity to source, ambiguous rods, and patent.",
+ "sha256": {
+  "round7/observations.csv": "a353109da4a4afb7549bcaf1d14d8567599d81c8cc1837509ec72d12af2e737e",
+  "round7/predictions.csv": "7dc78850f8a3cbb86a98c9b13b93a8322778ebebc2858a03d0554b8f44121dbc",
+  "round7/models.json": "9cc75220e952a391bf253a32089b45301beb8d17e3b7c94cd7296f78aee02054",
+  "round7/manifest.json": "17edf70e9b369e2a64bd86ce6fb1eb6492396ecd569da98501c4e7941648dabc",
+  "round7/scores.parquet": "8a5e50094a0945d56e6675e31ef4c3ddb9620b305d684daee6eba9fa843b2e22",
+  "round7/Dmax_15.csv": "ff9a89919c67d377086cdb316a2bdab88daec51a9cc08bd9d1db58b7396f4564",
+  "round7/phase_inputs.json": "4942f6b8d7acc1e85d812fc87b33574e30ee7f8d1e6645b06b98246f09d40f6e",
+  "round7/design.json": "4c636ac7e596b8f206a4526b595b0c93eb50060a5a79f1a7a5e433f7a288bbc3",
+  "registration.json": "ccd0fdf4f5646fb1e5599e931399371e8e2566339af51013ef76924e22085289",
+  "data/bulk.csv": "3c22467c9e0571010ddc4c4e5d3b9d498ae35a28e4ae29da8bf0c8c06a383ca8",
+  "gfa_bench/metrics.py": "52720750ca2414bd7f61e7c1754220c6cd530e22a9b068f8d7acfc1710f3571a",
+  "gfa_bench/physics.py": "8a51ef66f9727f9618f63ade8d7c1a50ae844790d6a133e18cc19978092550a3",
+  "gfa_bench/ml.py": "25b641fa208b8d7ba22332047904a3b94fd4dcf8fc61516b26b956936e5fdfba",
+  "round8/strict.py": "cb20b83167bb99a39c43a5d969a3efcb466884192061fb379de6beb99bc06948",
+  "round7/h15/models.json": "573b3c35a135b3ba17f7d3cd72455cd08e6f320a1f47ff3a8b0120ccd5290461",
+  "round7/h15/predictions.csv": "45d221c164a3aee66469db9ddf99adf0dc504128b4b6dcf141908dc8ffbc0f42",
+  "round7/structural/models.json": "976d194ca9e4cb3ff959f859f04299c0af368ea8c5e496e3da9168147c12d92a",
+  "round7/structural/predictions.csv": "32e703b8b663f352bb00c1ff52ad876367b66aa664ff4ccb6227bf11b17fd133",
+  "round7/partial/models.json": "ba0803f1cc46cb6b5ebbb6c92dd01cb3a2f06a94eed146d5ae0f6876b059d5dd",
+  "round7/partial/predictions.csv": "57ddd7c7eb217392d44edc048e1bbdd3e42dc152063a68cb4f0d4892cd0446ec"
+ }
+}

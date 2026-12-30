@@ -1,0 +1,18 @@
+{
+ "sha256": "addfb27d983bd075a789a40409259e7d6f6fe85080a2599acf22d493d3287285",
+ "systems": [
+  "Ag-Cu-Zr",
+  "Al-Ce-Cu",
+  "B-Co-Mo",
+  "B-Co-Nb",
+  "B-Co-Ta",
+  "B-Co-W",
+  "B-Fe-Y",
+  "Ca-Cu-Mg",
+  "Cu-Ti-Zr",
+  "La-Mg-Ni",
+  "Nb-Ni-Zr"
+ ],
+ "source": "phases.csv",
+ "eligibility": "allowlist.csv"
+}

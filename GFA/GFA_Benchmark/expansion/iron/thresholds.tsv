@@ -1,0 +1,21 @@
+source	file	doi	page	location	method	formula	Dmm	Tg	Tx	Tl	temperature_unit
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.1	induction_cast_rod_SEM	Fe78P17C5	<1				
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.2	induction_cast_rod_SEM	Fe78P15C7	>=1				
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.3	induction_cast_rod_SEM	Fe80P15C5	<1				
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.4	induction_cast_rod_SEM	Fe78P13C9	>=1.5				
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.5	induction_cast_rod_SEM	Fe80P13C7	>=1.5				
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.6	induction_cast_rod_SEM	Fe76P12C12	>=1				
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.7	induction_cast_rod_SEM	Fe78P11C11	>=1.5				
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.8	induction_cast_rod_SEM	Fe80P11C9	>=1.5				
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.9	induction_cast_rod_SEM	Fe82P11C7	<1				
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.10	induction_cast_rod_SEM	Fe80P9C11	>=1				
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.11	induction_cast_rod_SEM	Fe82P9C9	<1				
+FePC	FePC6.jpg	10.1016/j.jnoncrysol.2022.122011	122011	F6.12	induction_cast_rod_SEM	Fe82P7C11	<1				
+NiTaSn	NiTaSngr1.gif	10.1016/j.intermet.2006.01.042	1075-1078	F1.x2+F3	injection_Cu_XRD	Ni62Ta36Sn2	[1,2)				
+NiTaSn	NiTaSngr1.gif	10.1016/j.intermet.2006.01.042	1075-1078	F1.x4+F3	injection_Cu_XRD	Ni60Ta36Sn4	>=2				
+NiTaSn	NiTaSngr1.gif	10.1016/j.intermet.2006.01.042	1075-1078	F1.x6+F3	injection_Cu_XRD	Ni58Ta36Sn6	>=2				
+NiTaSn	NiTaSngr1.gif	10.1016/j.intermet.2006.01.042	1075-1078	F1.x8+F3	injection_Cu_XRD	Ni56Ta36Sn8	>=2				
+NiTaSn	NiTaSngr1.gif	10.1016/j.intermet.2006.01.042	1075-1078	F1.x10+F3	injection_Cu_XRD	Ni54Ta36Sn10	<2				
+NiTaSn	NiTaSngr2.gif	10.1016/j.intermet.2006.01.042	1075-1078	F2.y32+F3	injection_Cu_XRD	Ni62Ta32Sn6	<2				
+NiTaSn	NiTaSngr2.gif	10.1016/j.intermet.2006.01.042	1075-1078	F2.y34+F3	injection_Cu_XRD	Ni60Ta34Sn6	>=2				
+NiTaSn	NiTaSngr2.gif	10.1016/j.intermet.2006.01.042	1075-1078	F2.y38+F3	injection_Cu_XRD	Ni56Ta38Sn6	[1,2)				

@@ -1,0 +1,40 @@
+{
+ "source_files": {
+  "lac": "zhang2014.pdf",
+  "jncs": "zhang2014 (1).pdf"
+ },
+ "sha256": {
+  "lac": "7e5fd515dfa2ceabeee28fafdc4a414772d87929efa96749c542f0a12b7decac",
+  "jncs": "1665197128553c27649126f0900e2bd089376bed3af67530c944b33e4504295c"
+ },
+ "doi": {
+  "lac": "10.1016/j.intermet.2014.03.020",
+  "jncs": "10.1016/j.jnoncrysol.2014.05.002"
+ },
+ "intermetallics_plot_n": 24,
+ "matches_round6": 24,
+ "max_projection_error_atpct": 0.02048,
+ "explicit_dc_in_Intermetallics": 5,
+ "lower_bounds": 19,
+ "strict_pairs": 6,
+ "strict_pairs_24_including_bounds": 6,
+ "pairs_if_all_sizes_exact": 161,
+ "matching_diameters_between_studies": [
+  "La60Al30C10",
+  "La65Al25C10"
+ ],
+ "new_ternaries": 0,
+ "new_quaternaries": 4,
+ "verified_table_rows": 20,
+ "sha256_data": {
+  "comparison24.csv": "682196ff6eec6214af4eb5c8116ac0cc85893bc8c6329a4dbc1e3b3897cc563f",
+  "explicit_pairs.csv": "12b5674d1b2c1981da667b49cfe964746f989cca471e046aabefbb2012d0e5b8",
+  "Intermetallics_T1.csv": "dfdb777932f6fa1b1b7edc90e1916c0178a570543b4cae14584dff43e492ee10",
+  "Intermetallics_T2.csv": "072383e21ca98ea41332d508bb405ec81dacba478da3710fb9e2f8a9cf258340",
+  "JNCS_fig4.csv": "17385aa188860f816fa53a3f045795ba388d408f589337b6c69231b5570596ab",
+  "JNCS_T1.csv": "82f2dcfe32afeed97cbca40c3827a720d732c3f600a29e4031bb9b9b7de5da20",
+  "JNCS_T2.csv": "1fbf49d42ae9fa9652e941cab555340e1814cadaf91af7095ae5edeb767d7812",
+  "primary.tsv": "dbdc38820d2b9fe31b4e82861099b8ad64896d9a4f242aae3b55eaa731453a61"
+ },
+ "round6_plotted_diameters_sha256": "37e43362ad49444e87be38b447c0f412eea2cb3528e932d18cc25e89661c9c92"
+}

@@ -1,0 +1,15 @@
+﻿id,formula,locator,ribbon_um,Fig1
+A1,Al85Co10Sm5,Fig.2a,34,mixed
+A2,Al85.5Co10Sm4.5,Fig.2a,27,mixed
+A3,Al84Co9.5Sm6.5,Fig.2a,33,mixed
+A4,Al84.5Co9.5Sm6,Fig.2a,33,glass
+A5,Al85Co9.5Sm5.5,Fig.2a,31,glass
+A6,Al85.5Co9.5Sm5,Fig.2a,29,mixed
+A7,Al86Co9.5Sm4.5,Fig.2a,66,mixed
+A8,Al85.5Co9Sm5.5,Fig.2b,35,glass
+A9,Al86Co9Sm5,Fig.2b,38,glass
+A10,Al86.5Co8.5Sm5,Fig.2b,41,glass
+A11,Al87Co8Sm5,Fig.2b,33,glass
+A12,Al87.5Co7.5Sm5,Fig.2b,32,glass
+A13,Al88Co7Sm5,Fig.2b,31,glass
+A14,Al87.5Co8Sm4.5,Fig.2b,33,glass

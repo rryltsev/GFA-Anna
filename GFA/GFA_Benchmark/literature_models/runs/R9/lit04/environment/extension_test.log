@@ -1,0 +1,26 @@
+{'raw': 8415, 'kept': 4341, 'classes': {'Ribbon': 3422, 'None': 836, 'BMG': 83}, 'groups': 17, 'systems': 308, 'elements_complete': 69, 'multi_source_keys': 139, 'class_conflict_keys': 105, 'exact_matches': {'labels': 30, 'training_blocked': 6}, 'drop_flags': {'class_conflict': 465, 'phase_mixed_or_inconsistent': 916, 'method_ambiguous': 120, 'zero_or_repeated_element': 1079, 'nonternary_handbook': 1076, 'multi_source_key': 549, 'duplicate_key': 639, 'arity': 65, 'training_blocked_system': 89, 'sum': 211, 'training_blocked_reference': 15, 'training_blocked_exact': 12, 'no_handbook_correspondence': 1, 'aggregate': 1212, 'labels_superset': 54, 'training_blocked_superset': 40, 'no_joint_Dmax_ge1': 22, 'nonhandbook_negative': 3, 'repeated_BMG': 26, 'syntax': 6, 'labels_system': 39, 'labels_exact': 37, 'columns_or_spaces': 2, 'unverified': 164, 'related': 47, 'missing_properties': 1, 'wrong_source': 7, 'inconsistent_source_series': 13}, 'sha256': {'Ward2018.zip': 'bcd1d73cc4c771340d0f730b13e413743a6ae129691bdc3fa2c48d7b04aa7299', 'glass_ternary_landolt.json.gz': '748efd0bd85da497ebcb894b2681bc7c16aed52295344432ca501216832aa260', 'elements.csv': '8d8f521ff8dae678e0544762a3cf99840bf72dff768a91f8aa260ce84f8157bd', 'metadata.csv': 'adff6114725665404cdcb6f9bdfae33eb3828fa27c24138147c0d065bc56bbce', 'sources.csv': '8b9551bedba2be36d5d15a74d8a126bf02b6f537647a9deb8ef5d71bfc9201ab', 'prepare.py': 'ec022b8066c10576a2d5b2d2226154bed366c3e6124c146d1eecbac0829a349b', 'labels.csv': '6fb6634d37bbdefc7d745787f2fc287457e470d6052acd9e55a669590d89bca2', 'training_blocked.csv': '2a33d5b61e5165d422b046006ef17e3fc8edc82e63cd0502f2cfbc834ff4dd81', 'pool.csv': '5f66dd8a540a20b9921a56af33c9b717bedf304934c0c5c29d52df125dd2c3eb'}}
+source_group                      gfa   
+10.1007/b58222                    None       836
+                                  Ribbon    3422
+10.1016/j.intermet.2010.01.021    BMG          4
+10.1016/j.intermet.2010.02.036    BMG          2
+10.1016/j.intermet.2011.09.006    BMG          2
+10.1016/j.jallcom.2009.06.205     BMG         17
+10.1016/j.jallcom.2009.10.125     BMG          1
+10.1016/j.jallcom.2010.02.052     BMG         14
+10.1016/j.jallcom.2010.02.069     BMG          4
+10.1016/j.jallcom.2011.01.078     BMG          4
+10.1016/j.jallcom.2011.02.107     BMG          2
+10.1016/j.jallcom.2011.10.097     BMG         11
+10.1016/j.jallcom.2012.09.087     BMG          7
+10.1016/j.jnoncrysol.2011.10.033  BMG          2
+10.1016/j.msea.2009.03.082        BMG          1
+10.1016/j.msea.2009.11.042        BMG          6
+10.1016/j.mseb.2009.04.010        BMG          3
+10.1016/s1003-6326(11)61032-7     BMG          3
+dtype: int64
+Pool {'Ribbon': 3422, 'None': 836, 'BMG': 83}
+Features (4341, 201) 6.99
+GFA 2.595274200080894
+Regression 11.996833499986678
+{'test': 'additional series from existing blocked set, not fresh evidence', 'system': 'B-Co-Mo', 'n_test': 135, 'n_blocked': 26, 'models': 4, 'variants': 2, 'folds': 11, 'systems': 10, 'complete_rows': 1080, 'seed_rows': 2700, 'passed': True}

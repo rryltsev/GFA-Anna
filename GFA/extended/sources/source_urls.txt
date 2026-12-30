@@ -1,0 +1,11 @@
+https://raw.githubusercontent.com/fang-ren/Discover_MG_CoVZr/667a90bc02c3679014e80f04b558d2e3e6cb91b3/data/FeTiNb/master_data/CLEANED_SampleB2_19_master_metadata.csv
+https://raw.githubusercontent.com/fang-ren/Discover_MG_CoVZr/667a90bc02c3679014e80f04b558d2e3e6cb91b3/data/FeTiNb/master_data/CLEANED_SampleB2_20_master_metadata.csv
+https://raw.githubusercontent.com/fang-ren/Discover_MG_CoVZr/667a90bc02c3679014e80f04b558d2e3e6cb91b3/data/FeTiNb/master_data/CLEANED_SampleB2_21_master_metadata.csv
+https://raw.githubusercontent.com/fang-ren/Discover_MG_CoVZr/667a90bc02c3679014e80f04b558d2e3e6cb91b3/data/CoTiZr/master_data/CLEANED_SampleB2_4_24x24_t30_master_metadata.csv
+https://raw.githubusercontent.com/fang-ren/Discover_MG_CoVZr/667a90bc02c3679014e80f04b558d2e3e6cb91b3/data/CoTiZr/master_data/CLEANED_SampleB2_5_24x24_t30_master_metadata.csv
+https://raw.githubusercontent.com/fang-ren/Discover_MG_CoVZr/667a90bc02c3679014e80f04b558d2e3e6cb91b3/data/CoTiZr/master_data/CLEANED_SampleB2_6_24x24_t30_master_metadata.csv
+https://raw.githubusercontent.com/fang-ren/Discover_MG_CoVZr/667a90bc02c3679014e80f04b558d2e3e6cb91b3/data/CoFeZr/master_data/CLEANED_Sample4_master_metadata.csv
+https://raw.githubusercontent.com/fang-ren/Discover_MG_CoVZr/667a90bc02c3679014e80f04b558d2e3e6cb91b3/data/CoFeZr/master_data/CLEANED_Sample5_master_metadata.csv
+https://raw.githubusercontent.com/fang-ren/Discover_MG_CoVZr/667a90bc02c3679014e80f04b558d2e3e6cb91b3/data/CoFeZr/master_data/CLEANED_Sample6_master_metadata.csv
+https://raw.githubusercontent.com/fang-ren/Discover_MG_CoVZr/667a90bc02c3679014e80f04b558d2e3e6cb91b3/scripts/figure_plotters/Figure5c_FeTiNb.py
+https://raw.githubusercontent.com/fang-ren/Discover_MG_CoVZr/667a90bc02c3679014e80f04b558d2e3e6cb91b3/scripts/figure_plotters/FigureS4_FeTiNb.py

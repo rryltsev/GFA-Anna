@@ -1,0 +1,27 @@
+{
+  "distinct_sources": [
+    "LB vs local Citrine",
+    "Ruschel Table 4.1 transcription vs calculations",
+    "Ren repository vs matminer"
+  ],
+  "film_stats": [
+    {
+      "area_hull_fraction": 0.572881825918641,
+      "max_q": 0.481,
+      "n": 1306,
+      "positive": 0,
+      "system": "Fe"
+    },
+    {
+      "area_hull_fraction": 0.5691572260386122,
+      "max_q": 1.0,
+      "n": 1281,
+      "positive": 369,
+      "system": "Co"
+    }
+  ],
+  "max_absolute": 4.54638081829974e-13,
+  "max_residual": 4.038791344599e-14,
+  "n_roots": 148,
+  "status": "OK"
+}

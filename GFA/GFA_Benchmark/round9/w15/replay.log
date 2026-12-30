@@ -1,0 +1,36 @@
+2026-12-29T08:18:28.7396363+05:00
+round9.w14.check_stage
+w14 verified 636 SHA-256. Strict 9, 120 points, 641 pairs, 7 sources. H15 1. Night reserve 82.
+round9.w13.check_stage
+w13 OK, SHA-256 files 831
+round9.w12.check_stage
+w12 OK, SHA-256 files 826
+round9.w11.check_stage
+w11 OK, SHA-256 files 887
+round9.w10.check_stage
+w10 OK, SHA-256 files 1018
+round9.review10.compare
+Wu differences (um) [0.37 0.38]
+round9.w09.check_stage
+w09 OK, SHA-256 files 1073
+round9.w08.check_stage
+w08 OK, SHA-256 files 1788
+round9.w07.check_stage
+w07 OK, SHA-256 files 849
+round9.w06.check_stage
+w06 OK, SHA-256 files 1110
+round9.w05.check_stage
+w05 OK, SHA-256 files 651
+round9.w04.check_stage
+w04 OK, SHA-256 files 869
+round9.w03.check_stage
+OK w03, files 494
+round9.w02.check_stage
+OK w02, hashes 225 reserve +1, strict +0, phase +0, 4 Ce variants, 140 proxy checks, 537 omissions. DOI 65 verified.
+round9.replay
+Unchanged pilot with signed snapshot OK. Current DOI queue verified, active 86 retrieved 3 accounted for 89
+round9.firstcheck
+OK, first snapshot: 492 files
+round8.verify
+Manifest OK 604
+2026-12-29T08:20:13.0530376+05:00

@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-28T23:38:02+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " C[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " La[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 2 AND 2 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"4124622","3.934","","3.934","","6.572","","90","","90","","90","","101.711","","","","","","","","","","","","","2","I 4/m m m","-I 4 2","139","","La C2","","- C2 La -","- C2 La -","- C4 La2 -","2","0.0625","","Atoji, M.; Daane, A.H.; Gschneidner, K.A.jr.; Rundle, R.E.; Spedding, F.H.","The structures of lanthanum dicarbide and sesquicarbide by X-ray and neutron diffraction","Journal of the American Chemical Society","1958","80","","1804","1808","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"4124623","8.817","","8.817","","8.817","","90","","90","","90","","685.429","","","","","","","","","","","","","2","I -4 3 d","I -4bd 2c 3","220","","La2 C3","","- C3 La2 -","- C3 La2 -","- C24 La16 -","8","0.166667","","Atoji, M.; Gschneidner, K.A.jr.; Daane, A.H.; Rundle, R.E.; Spedding, F.H.","The Structures of Lanthanum Dicarbide and Sesquicarbide by X-Gay and Neutron Diffraction","Journal of the American Chemical Society","1958","80","","1804","1808","","","","","","","","","","","","","","","","","","","","","","has coordinates","160682","2020-10-21","18:00:00",""
+"5910120","3.92","","3.92","","6.55","","90","","90","","90","","100.65","","","","","","","","","","","","","2","I 4/m m m","-I 4 2","139","","Lanthanum carbide","","- C2 La -","- C8 La4 -","- C8 La4 -","","","","Wyckoff, R. W. G.","Pages 237 & 241 from the second edition of Structure of Crystals by Wyckoff R W G.published by The Chemical Catalog Company, INC, New York in 1931.","The second edition of Structure of Crystals","1931","","","237","241","","","","","","","","","","","","","","","","","","","","","","has coordinates","177123","2020-10-21","18:00:00",""

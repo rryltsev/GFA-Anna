@@ -1,0 +1,37 @@
+{
+ "source": "zhang2014 (1).pdf",
+ "sha256": "1665197128553c27649126f0900e2bd089376bed3af67530c944b33e4504295c",
+ "doi": "10.1016/j.jnoncrysol.2014.05.002",
+ "method": "builtin_vlm",
+ "renderer": "PyMuPDF, local",
+ "reason": "Local processing only, outside submission excluded.",
+ "pdf_pages": 5,
+ "requested_pages": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "processed_pages": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "reviewed_page_images": [
+  "../jncs_1.png",
+  "../jncs_2.png",
+  "../jncs_3.png",
+  "../jncs_4.png",
+  "../jncs_5.png"
+ ],
+ "scope": "Targeted extraction: material, article figures and tables, rod diameter, thermal, phase evidence. Excludes full transcription of prose and references.",
+ "language": "English",
+ "blocks": "blocks.jsonl",
+ "schema": "One JSON object per excerpt, table, figure or caption. One-based page and order. Figure rectangles in points from top left. Table headers normalized to units in ASCII. Chemical formulae use inline digits.",
+ "markdown": "document.md",
+ "image_review": "All 5 source pages reviewed visually. Original table values checked against text and image. Figure captions tied to physical pages. All local links tested.",
+ "limitations": "Figure 4 composition conflict between prose and legend. Unknown reflections left unidentified."
+}

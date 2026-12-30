@@ -1,0 +1,7 @@
+﻿source	file	doi	page	location	method	formula	Dmm	Tg	Tx	Tl	temperature_unit
+Li19	Ir_Wang19_CAS.pdf	10.1038/s41586-019-1145-z	100-101	F2d.2	Cu_mould_suction_Ar_rod_XRD	Ir35Ni25Ta40	2				
+Li19	Ir_Wang19_CAS.pdf	10.1038/s41586-019-1145-z	100-101	F2d.3	Cu_mould_suction_Ar_rod_XRD	Ir33Ni28Ta39	3				
+Li19	Ir_Wang19_CAS.pdf	10.1038/s41586-019-1145-z	100-101	F2d.4	Cu_mould_suction_Ar_rod_XRD	Ir30Ni30Ta40	>=2				
+Li19	Ir_Wang19_CAS.pdf	10.1038/s41586-019-1145-z	100-101	F2d.5	Cu_mould_suction_Ar_rod_XRD	Ir25Ni35Ta40	>=2				
+Li19	Ir_Wang19_CAS.pdf	10.1038/s41586-019-1145-z	100-101	F2d.6	Cu_mould_suction_Ar_rod_XRD	Ir25Ni40Ta35	>=2				
+Li19	Ir_Wang19_CAS.pdf	10.1038/s41586-019-1145-z	100-101	F2d.7	Cu_mould_suction_Ar_rod_XRD	Ir20Ni40Ta40	>=2				

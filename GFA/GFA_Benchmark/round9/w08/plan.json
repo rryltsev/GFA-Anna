@@ -1,0 +1,16 @@
+{
+ "utc": "2026-12-28T21:46:10.790128+00:00",
+ "scope": "Retrospective Al-C-La. Five known Zhang14LaC observations. Original f=0.15, two H centres and radii. Evaluate all 2048 subsets with three vertices mandatory. Find extrema of each centre under arbitrary additions preserving only pure vertices, all R8 or a single R8 compound. Determine exact constraints on discrimination and the worst case for C and Hit2. Explicit mathematical witnesses kept out of experimental records. Later test structural replacement alternatives separately without reference to impact on metrics. Snapshot taken after a dry run, before the additional replacement calculations. Not a blind study.",
+ "sha256": {
+  "round7/structural/models.json": "976d194ca9e4cb3ff959f859f04299c0af368ea8c5e496e3da9168147c12d92a",
+  "round9/w08/carbon.py": "777833322b25f3bf4f3ca8dfbc3cd699df49f6eb8ccebf5e73187165fa1d724d",
+  "round9/w07/plane.py": "3e661c48ae660b76af8e0538eabdaf5a5a85d6e0fb05aef81cc862d6e750b75f",
+  "round9/w04/geometry.py": "016c1700ddd135874ab6c5cf02933f691248ceaabe3f5fd9294639fc5712410a",
+  "round9/w03/yb.py": "752a9e1a3960fbf2ff0fd492adc6788489fe066369b2ba05377e906113c3fde8",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "gfa_bench/metrics.py": "52720750ca2414bd7f61e7c1754220c6cd530e22a9b068f8d7acfc1710f3571a",
+  "round6/phases/structural.csv": "c4738e2103965c31308709e394eee0701a005859696573cf11ae4273720c72f3",
+  "round8/observations.csv": "301703effbae93ee1248f277876aef9df74481ccdbbb8bdb4cc9aca1f69bdcf1",
+  "round8/predictions.csv": "da76e20413fe21499a73e6704fdd8a48bacb209a0b77a7e54f8ec8f79c442d67"
+ }
+}

@@ -1,0 +1,25 @@
+﻿system,mask762,strict9,mask772,prior_reserve,prior_formulas,proxy_catalog,added_bounds
+Ag-Cu-Pd,1,0,1,0,,0,0
+Ag-Cu-Pt,0,0,0,0,,0,0
+Ag-P-Pt,0,0,1,1,Pt64Ag14P22 Pt63.5Ag13.5P23 Pt62.6Ag12.9P24.5 Pt61.8Ag12.2P26 Pt61.3Ag11.7P27 Pt60.7Ag11.3P28,0,0
+Al-Co-Lu,0,0,0,0,,1,0
+Al-Cu-Zr,1,0,1,0,,0,0
+Au-Cu-Y,0,0,0,0,,0,0
+Au-Ge-Si,1,0,1,0,,0,0
+B-Cu-Pt,0,0,0,0,,0,0
+B-Ni-Pt,0,0,0,0,,0,1
+B-Ni-Si,1,0,1,0,,0,0
+B-P-Pt,0,0,0,0,,0,1
+B-Pt-Si,0,0,0,0,,0,1
+Co-Cu-Zr,1,0,1,0,,0,0
+Co-Pd-Si,0,0,0,1,Pd78Si16.5Co5.5,1,0
+Co-Pt-Si,0,0,0,0,,0,1
+Cr-Ni-P,1,0,1,0,,0,0
+Cr-P-Pt,0,0,0,0,,0,1
+Cu-Ga-Hf,0,0,0,0,,0,1
+Cu-P-Pt,1,0,1,0,,0,0
+Cu-Pt-Si,0,0,0,0,,0,1
+Ni-P-Si,0,0,0,0,,0,0
+Ni-Pt-Si,0,0,0,0,,0,1
+P-Pd-Pt,0,0,0,1,Pt63.5Pd13.5P23,0,0
+P-Pt-Si,0,0,0,0,,0,1

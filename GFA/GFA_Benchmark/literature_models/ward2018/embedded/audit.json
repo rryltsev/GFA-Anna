@@ -1,0 +1,33 @@
+{
+  "archive_sha256": "bcd1d73cc4c771340d0f730b13e413743a6ae129691bdc3fa2c48d7b04aa7299",
+  "dmax_template_sha256": "16b3ff24f5b2a63fd48a7918d1b1e6eb9e537ff6235c61367b1b227aa0f4481c",
+  "method": "static fixed offsets and byte signatures only",
+  "elements": 112,
+  "attributes": 213,
+  "properties": 31,
+  "phases": 22869,
+  "by_cardinality": {
+    "1": 112,
+    "2": 4747,
+    "3": 13644,
+    "4": 3859,
+    "5": 474,
+    "6": 32,
+    "7": 1
+  },
+  "equal_dTx_phase_bytes": true,
+  "duplicated_table_bytes": true,
+  "embedded_target_equal": 22719,
+  "embedded_target_different": 38,
+  "matched": 621,
+  "max_other_191": 3.637978807091713e-12,
+  "GCLP_equal_1e_7": 621,
+  "max_GCLP": 7.904787935331115e-14,
+  "GCLP_per_column": {
+    "T0K:Enthalpy": 621,
+    "T0K:NPhasesEquilibirum": 621,
+    "T0K:ClosestPhaseDistance": 621,
+    "T0K:MeanPhaseDistance": 621,
+    "T0K:QuasiEntropy": 621
+  }
+}

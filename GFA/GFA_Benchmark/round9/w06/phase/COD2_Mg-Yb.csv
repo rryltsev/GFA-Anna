@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-28T22:06:28+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " Mg[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Yb[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 2 AND 2 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1522499","5.4261","","5.4261","","5.4261","","90","","90","","90","","159.758","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","(Mg.0405 Yb.9595)","","- Mg0.0405 Yb0.9595 -","- Mg0.0405 Yb0.9595 -","- Mg0.162 Yb3.838 -","4","0.0208333","","McMasters, O.D.; Gschneidner, K.A.jr.","Ytterbium-magnesium system","Journal of the Less-Common Metals","1965","8","","289","298","","","","","","","","","","","","","","","","","","","","","","has coordinates","142726","2020-10-21","18:00:00",""
+"1522500","3.2118","","3.2118","","5.2156","","90","","90","","120","","46.594","","","","","","","","","","","","","2","P 63/m m c","-P 6c 2c","194","","(Mg0.988 Yb0.012)","","- Mg0.988 Yb0.012 -","- Mg0.988 Yb0.012 -","- Mg1.976 Yb0.024 -","2","0.0833333","","McMasters, O.D.; Gschneidner, K.A.jr.","Ytterbium-magnesium system","Journal of the Less-Common Metals","1965","8","","289","298","","","","","","","","","","","","","","","","","","","","","","has coordinates","142728","2020-10-21","18:00:00",""
+"1536919","6.2338","","6.2338","","10.1001","","90","","90","","120","","339.909","","","","","","","","","","","","","2","P 63/m m c","-P 6c 2c","194","","Yb Mg2","","- Mg2 Yb -","- Mg2 Yb -","- Mg8 Yb4 -","4","0.166667","","Reckeweg, O.; DiSalvo, F.; Simon, A.; Lind, C.","Reactions of alkaline earth metals and nitrogen in sealed niobium ampoules: the formation of Mg Zn2 type intermetallic phases in the presence of nitrogen and the new compound Ba5 (Nb N4) N","Journal of Alloys Compd.","2004","384","","98","105","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""

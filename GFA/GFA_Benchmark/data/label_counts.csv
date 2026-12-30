@@ -1,0 +1,7 @@
+﻿rule,n,systems,n_am
+strict,4828,291,3504.0
+any_AM,4862,291,3538.0
+all_AM,4862,291,3504.0
+AM_CR,4374,291,3520.0
+exclude_AC_QC,4347,291,3504.0
+Ren_rounded,1288,1,692.0

@@ -1,0 +1,27 @@
+{
+  "inputs_sha256": "7201ca7118408025e752edd15ffcd8b552775d13c2d3f9468ecd740394253312",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "tolerance": 1e-08,
+  "seed": 20261228,
+  "systems": 9,
+  "grids": 27,
+  "rows": 1890000,
+  "features": 209,
+  "r9_rows": 120,
+  "max_abs_r9": 1.8189894035458565e-12,
+  "mesh_samples": 845,
+  "max_abs_mesh": 3.637978807091713e-12,
+  "boundary_lp": 627,
+  "max_abs_lp": 4.496403249731884e-15,
+  "synthetic_degeneracy": {
+    "points": 3,
+    "lp_fallback": 3,
+    "max_abs": 0.0
+  },
+  "grid_fallback": 0,
+  "compact_seconds": 1.3767305000219494,
+  "cached_features_seconds": 4.2500685000559315,
+  "cache_bytes": 124817619
+}

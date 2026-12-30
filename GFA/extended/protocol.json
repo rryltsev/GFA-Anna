@@ -1,0 +1,82 @@
+{
+  "classifier": "RF classifier 500 trees, sqrt, bootstrap False, seed 0, default threshold >=0.50 with 0.4 and 0.6 sensitivity. Train only meltspin, valid positive ternaries, no conflicting labels, all study systems held out. Binary AM vs other. isBMG from Gabski applied as separate reference rule (bulk domain).",
+  "coverage": "AM vs AC/CR on ribbons. Primary remove conflicts; alternative AM if any. Also remove unconfirmed Al87Co2Ni11; common support exact and bounds; partial phase as secondary endpoint without retraining. Categorical metrics only at tested points. Matched Al pair need not cover the same sites.",
+  "diameter": "RF regressor as initial project with original exclusions plus all study triples (and supersets in strict), Ruschel DOI excluded. P=1.5 uses Table 1 with Fig 1a sensitivity. Plate and binary excluded.",
+  "evaluation": "Grid d=L1/2 to observed AM or Dmax optimum. Tied ranks averaged uniformly. Hit probability for k=1,3 without replacement; first positive rank bounds and expectation; AUC/AP binary when both classes exist. Random uniform and medoid. No d or recall when no positives. Distances also to nearest measured site. Ag qualitative comparison only.",
+  "inputs": {
+    "data\\LICENSE_matminer.txt": "e4df766c6937dad4a0f0646e2afbbc1689aacb3a0c30db687acbd86f73083cc4",
+    "data\\constants.json": "8038f08feec4da46e7b174c7527ec4279cfc1ba3b44bd3f29381bf03f2eafe93",
+    "data\\obs.csv": "4902ad7f491248547b77a82ddadcd07b5bbe6d53ed8a476a0c59643ccd593ef5",
+    "data\\trials.csv": "256e89676e8e679bd14e2c48c57f17b6d04fbc1cd668c7528575ea8f21ad5402"
+  },
+  "scores": "Minimum H0, P_HS, P_HSS, Rc, Theta(H0) ranks 1 and 2 using original bench/root_search. Two starts grids 10/20, two valid roots per family required on both. No fallback. Grid positive 1 and 0.5 at.%, Gabski and Takeuchi inputs. Lexicographic grid ties, also store all optimum nodes. Medoid mean over tied centers. Raw centers to order observations; alternative all-by-distance.",
+  "selection": "Retrospective. Before any predictions a better source (PhD Tab 4.1) enlarged P 6 to 23 rods, Pcut section secondary. Fe/Co HiTp pair added for exact negative and positive film tests. Al-rich pair and Zr broad ribbon comparator. Ag only qualitative. No claims of independence between control points.",
+  "software": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "pyarrow": "27.0.0",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1"
+  },
+  "sources": {
+    "gab.zip": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC7516748.1/entropy-22-00292-s001.zip",
+      "56e6cf2429b35b35a8bfa804611f3b69189a03bd4cfee8f36b291d460663b18f"
+    ],
+    "hipt.json.gz": [
+      "https://ndownloader.figshare.com/files/13298018",
+      "4a4c60ef227891203570dbc3decb606649b877f6b75289afd4e78fe8e8095e63"
+    ],
+    "landolt.json.gz": [
+      "https://ndownloader.figshare.com/files/13314428",
+      "748efd0bd85da497ebcb894b2681bc7c16aed52295344432ca501216832aa260"
+    ],
+    "mdf.parquet": [
+      "https://huggingface.co/datasets/foundry-ml/dataset_metallicglass_dmax/resolve/dfdbdbf1b873b56e4768120357e46b86146c8aa5/data/train-00000-of-00001.parquet",
+      "cd9a1341dfe5720259852ed44bbbc9bc7c4883eaef270a9ab76550ae2f0e597e"
+    ],
+    "tak.tsv": [
+      "https://raw.githubusercontent.com/hackingmaterials/matminer/main/src/matminer/utils/data_files/MiedemaLiquidDeltaHf.tsv",
+      "5b461ab99d7605fb8b306bda9cfe047b266ffa3e67387cb4b0ffeccaf57a5f48"
+    ]
+  },
+  "sources_known": true,
+  "systems": {
+    "Ag": [
+      "Ag",
+      "Co",
+      "Cr"
+    ],
+    "AlMn": [
+      "Al",
+      "Co",
+      "Mn"
+    ],
+    "AlNi": [
+      "Al",
+      "Co",
+      "Ni"
+    ],
+    "Co": [
+      "Co",
+      "Ti",
+      "Zr"
+    ],
+    "Fe": [
+      "Fe",
+      "Ti",
+      "Nb"
+    ],
+    "P": [
+      "Ni",
+      "Nb",
+      "P"
+    ],
+    "Zr": [
+      "Zr",
+      "Ni",
+      "Al"
+    ]
+  }
+}

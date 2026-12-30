@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-28T21:20:29+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " Al[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Co[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 2 AND 2 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1010445","7.656","","7.656","","7.539","","90","","90","","120","","382.7","","","","","","","","","","","","","2","P 63/m m c","-P 6c 2c","194","","Aluminium cobalt (5:2)","","- Al5 Co2 -","- Al5 Co2 -","- Al20 Co8 -","4","0.166667","","Bradley, A. J.; Cheng, C. S.","The Crystal Structure of Co~2~Al~5~","Zeitschrift für Kristallographie - Crystalline Materials","1938","99","1-6","480","487","10.1524/zkri.1938.99.1.480","","","","","","","","","","","","","","","","","","","","","has coordinates","175087","2020-10-21","18:00:00",""
+"1523557","3.5684","","3.5684","","3.5684","","90","","90","","90","","45.438","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","(Al0.13 Co0.87)","","- Al0.13 Co0.87 -","- Al0.13 Co0.87 -","- Al0.52 Co3.48 -","4","0.0208333","","Ellner, M.; Kolatschek, K.; Predel, B.","On the partial atomic volume and the partial molar enthalpy of aluminium in some phases with Cu and Cu3 Au structure","Journal of the Less-Common Metals","1991","170","","171","184","","","","","","","","","","","","","","","","","","","","","","has coordinates","144177","2020-10-21","18:00:00",""
+"1523752","8.158","","12.342","","14.452","","90","","90","","90","","1455.11","","","","","","","","","","","","","2","P m n 21","P 2ac -2","31","","","","- Al13 Co4 -","- Al13 Co4 -","- Al78 Co24 -","6","1.5","","Grin', Yu.; Burkhardt, U.; Ellner, M.; Peters, K.","Crystal structure of orthorhombic Co4 Al13","Journal of Alloys Compd.","1994","206","","243","247","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""

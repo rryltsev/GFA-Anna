@@ -1,0 +1,13 @@
+{
+ "file": "raw/bulk/D07_resultbest17.xlsx",
+ "sha256": "deaad2d959d6760d8361f9dbd675ab93ebc8176f70deb3bc91c383bfda9d8412",
+ "n": 143,
+ "unique_indices": 143,
+ "match": 142,
+ "R2": 0.9238207994056592,
+ "MAE": 1.491760942750448,
+ "matches_in_released_shuffle_split": {
+  "714": [],
+  "715": []
+ }
+}

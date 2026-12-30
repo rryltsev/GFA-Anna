@@ -1,0 +1,48 @@
+﻿system,formula,masked762,strict9,old_ag_p_pt,n_day_system,n_night_system,old_day,old_night,old_raw,earlier_proxy,url,locator,n_components,Dmm,kind,interpretation
+Nb-Ni-Sb,Ni61.41538462Nb38.38461538Sb0.2,0,0,0,0,0,0,0,0,,https://ars.els-cdn.com/content/image/1-s2.0-S0925838809022592-gr1.jpg,Fig1.Sb0.2,3,>=3,bound,"previously read in round6, bound only, monotonicity needed for <3"
+Nb-Ni-Sb,Ni61.23076923Nb38.26923077Sb0.5,0,0,0,0,0,0,0,0,,https://ars.els-cdn.com/content/image/1-s2.0-S0925838809022592-gr1.jpg,Fig1.Sb0.5,3,>=3,bound,"previously read in round6, bound only, monotonicity needed for <3"
+Nb-Ni-Sb,Ni60.92307692Nb38.07692308Sb1,0,0,0,0,0,0,0,0,,https://ars.els-cdn.com/content/image/1-s2.0-S0925838809022592-gr1.jpg,Fig1.Sb1,3,>=3,bound,"previously read in round6, bound only, monotonicity needed for <3"
+Nb-Ni-Sb,Ni60.30769231Nb37.69230769Sb2,0,0,0,0,0,0,0,0,,https://ars.els-cdn.com/content/image/1-s2.0-S0925838809022592-gr1.jpg,Fig1.Sb2,3,<3,bound,"previously read in round6, bound only, monotonicity needed for <3"
+Nb-Ni-Sb,Ni59.69230769Nb37.30769231Sb3,0,0,0,0,0,0,0,0,,https://ars.els-cdn.com/content/image/1-s2.0-S0925838809022592-gr1.jpg,Fig1.Sb3,3,<3,bound,"previously read in round6, bound only, monotonicity needed for <3"
+Nb-Ni-Sb,Ni58.46153846Nb36.53846154Sb5,0,0,0,0,0,0,0,0,,https://ars.els-cdn.com/content/image/1-s2.0-S0925838809022592-gr1.jpg,Fig1.Sb5,3,<3,bound,"previously read in round6, bound only, monotonicity needed for <3"
+Nb-Ni-Sb,Ni56.80000000Nb35.50000000Sb7.7,0,0,0,0,0,0,0,0,,https://ars.els-cdn.com/content/image/1-s2.0-S0925838809022592-gr1.jpg,Fig1.Sb7.7,3,<3,bound,"previously read in round6, bound only, monotonicity needed for <3"
+Nb-Ni-Sb,Ni58.905Nb40.095Sb1,0,0,0,0,0,0,0,0,,https://ars.els-cdn.com/content/image/1-s2.0-S0925838809022592-gr1.jpg,"Fig. 1, top line marked Ni59.5, Sb1",3,,,"comparison outside main x sweep, sharp features. No new maximum or confirmed separate diameter"
+Nb-Ni-Sb,Ni61.38Nb37.62Sb1,0,0,0,0,0,0,0,0,,https://ars.els-cdn.com/content/image/1-s2.0-S0925838809022592-gr1.jpg,"Fig. 1, top line marked Ni62, Sb1",3,,,"comparison outside main x sweep, sharp features. No new maximum or confirmed separate diameter"
+Nb-Ni-Sb,Ni61.41538462Nb38.38461538Sb0.2,0,0,0,0,0,0,0,0,,https://doi.org/10.1088/1742-6596/144/1/012052,"Lu 2009, PDF p. 3, Fig. 1",3,3,sample,same nominal as Zhang 2010. Possible reuse of the XRD pattern
+Nb-Ni-Sb,Ni61.23076923Nb38.26923077Sb0.5,0,0,0,0,0,0,0,0,,https://doi.org/10.1016/s1875-5372(13)60045-4,"title or abstract, Sb0.5",3,,,"same nominal as Zhang 2010, single composition"
+Nb-Ni-Sb,Ni61.23076923Nb38.26923077Sb0.5,0,0,0,0,0,0,0,0,,https://doi.org/10.1109/INEC.2010.5425131,"title or abstract, Sb0.5",3,,,"same nominal as Zhang 2010, single composition"
+Al-Cu-Zr,Zr46Cu46Al8,1,0,0,0,0,0,0,0,D06 423|D08 235|D20 5939|M07 3215|M07 3216|M07 3217|D12B 170|D12W 7902,https://lbms03.cityu.edu.hk/theses/c_ftt/phd-ap-b46933086f.pdf,"PDF p. 72, Ch.3, 3.1",3,3,sample,diameter of specimens only
+Ag-Al-Cu-Zr,Zr42Cu42Al8Ag8,0,0,0,0,0,0,0,0,D06 161|D07 22|D08 206|D20 5363|M07 587|M07 588|M07 589|M07 590|D12B 146|D12W 6894,https://lbms03.cityu.edu.hk/theses/c_ftt/phd-ap-b46933086f.pdf,"PDF p. 72, Ch.3, 3.1",4,3,sample,diameter of specimens only
+Al-Co-Zr,Zr56Co28Al16,1,0,0,0,0,0,0,0,D06 298|D07 399|D07 659|D20 6376|M07 1119,https://lbms03.cityu.edu.hk/theses/c_ftt/phd-ap-b46933086f.pdf,"PDF p. 72, Ch.3, 3.1",3,3,sample,diameter of specimens only
+Ag-Al-Co-Zr,Zr53.2Co26.6Al15.2Ag5,0,0,0,0,0,0,0,0,,https://lbms03.cityu.edu.hk/theses/c_ftt/phd-ap-b46933086f.pdf,"PDF p. 72, Ch.3, 3.1",4,3,sample,diameter of specimens only
+Ni-Ta-Ti,Ni60Ta15Ti25,0,0,0,0,0,0,0,0,M07 9870,https://doi.org/10.2320/matertrans.47.2358,"Fig. 3, p. 2360, x=0",3,,,DSC of melt-spun material
+Ni-Ta-Ti-Zr,Ni60Ta15Ti20Zr5,0,0,0,0,0,0,0,0,M07 9869,https://doi.org/10.2320/matertrans.47.2358,"Fig. 3, p. 2360, x=5",4,,,DSC of melt-spun material
+Ni-Ta-Ti-Zr,Ni60Ta15Ti15Zr10,0,0,0,0,0,0,0,0,M07 9868,https://doi.org/10.2320/matertrans.47.2358,"Fig. 3, p. 2360, x=10",4,,,DSC of melt-spun material
+Ni-Ta-Ti-Zr,Ni60Ta15Ti10Zr15,0,0,0,0,0,0,0,0,,https://doi.org/10.2320/matertrans.47.2358,"Fig. 3, p. 2360, x=15",4,,,DSC of melt-spun material
+Ni-Ta-Ti-Zr,Ni60Ta15Ti5Zr20,0,0,0,0,0,0,0,0,,https://doi.org/10.2320/matertrans.47.2358,"Fig. 3, p. 2360, x=20",4,,,DSC of melt-spun material
+Ni-Ta-Zr,Ni60Ta15Zr25,1,0,0,0,0,0,0,0,,https://doi.org/10.2320/matertrans.47.2358,"Fig. 3, p. 2360, x=25",3,,,DSC of melt-spun material
+Ni-Ta-Ti-Zr,Ni60Ta15Ti20Zr5,0,0,0,0,0,0,0,0,M07 9869,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr4.jpg,Fig. 4,4,1,sample,more than three elements
+Co-Cu-Ni-Ta-Ti-Zr,Ni48Ta15Ti20Zr5Co7Cu5,0,0,0,0,0,0,0,0,,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr4.jpg,Fig. 4,6,1.5,sample,more than three elements
+Ni-Ta-Ti-Zr,Ni60Ta15Ti20Zr5,0,0,0,0,0,0,0,0,M07 9869,https://doi.org/10.2320/matertrans.47.2358,"p. 2360, Fig. 5, Discussion",4,1,sample,"four elements, crystallinity at 1.5 mm"
+Ni-Ta-Ti-Zr,Ni60Ta20Ti15Zr5,0,0,0,0,0,0,0,0,,https://doi.org/10.2320/matertrans.47.2358,"p. 2360, Fig. 5, Discussion",4,1,sample,"four elements, crystallinity at 1.5 mm"
+Cu-Pd-Zr,Zr70Cu29Pd1,1,0,0,0,0,0,0,0,,https://doi.org/10.2320/matertrans.43.1937,"p. 1944, Figs. 15–16",3,,,"melt-spun ribbon, XRD after annealing"
+Cu-Pt-Zr,Zr70Cu29Pt1,0,0,0,0,0,0,0,0,,https://doi.org/10.2320/matertrans.43.1937,"p. 1944, Figs. 15–16",3,,,"melt-spun ribbon, XRD after annealing"
+Au-Cu-Zr,Zr70Cu29Au1,1,0,0,0,0,0,0,0,,https://doi.org/10.2320/matertrans.43.1937,"p. 1944, Figs. 15–16",3,,,"melt-spun ribbon, XRD after annealing"
+Cu-Pt-Zr,Zr70Cu29Pt1,0,0,0,0,0,0,0,0,,https://doi.org/10.2320/matertrans.MT-M2024007,"p. 723, §2",3,,,computer simulation
+Cu-Ir-Zr,Zr70Cu20Ir10,0,0,0,0,0,0,0,0,,https://doi.org/10.2320/matertrans.42.1485,"p. 1485, §2",3,,,melt-spun ribbon of 0.03 x 1 mm^2
+Cu-Rh-Zr,Zr70Cu20Rh10,0,0,0,0,0,0,0,0,,https://doi.org/10.1088/0953-8984/13/35/102,abstract,3,,,single roller melt spinning
+Fe-Pd-Zr,Zr70Fe10Pd20,0,0,0,0,0,0,0,0,,https://doi.org/10.1557/JMR.2000.0186,abstract,3,,,melt-spun
+Co-Pd-Zr,Zr70Co10Pd20,0,0,0,0,0,0,0,0,,https://doi.org/10.1557/JMR.2000.0186,abstract,3,,,melt-spun
+Cu-Pd-Zr,Zr70Cu10Pd20,1,0,0,0,0,0,0,0,,https://doi.org/10.1557/JMR.2000.0186,abstract,3,,,melt-spun
+Ni-Ta-Ti,Ni60Ta30Ti10,0,0,0,0,0,0,0,0,,https://doi.org/10.2320/matertrans.47.2358,"p. 2359, Fig. 1, §3, x(Ti)=10",3,,,Five ternaries in DSC of ribbons. General bound for system below 1 mm is not assigned to individual casts.
+Ni-Ta-Ti,Ni60Ta25Ti15,0,0,0,0,0,0,0,0,M07 9872,https://doi.org/10.2320/matertrans.47.2358,"p. 2359, Fig. 1, §3, x(Ti)=15",3,,,Five ternaries in DSC of ribbons. General bound for system below 1 mm is not assigned to individual casts.
+Ni-Ta-Ti,Ni60Ta20Ti20,0,0,0,0,0,0,0,0,M07 9871,https://doi.org/10.2320/matertrans.47.2358,"p. 2359, Fig. 1, §3, x(Ti)=20",3,,,Five ternaries in DSC of ribbons. General bound for system below 1 mm is not assigned to individual casts.
+Ni-Ta-Ti,Ni60Ta15Ti25,0,0,0,0,0,0,0,0,M07 9870,https://doi.org/10.2320/matertrans.47.2358,"p. 2359, Fig. 1, §3, x(Ti)=25",3,,,Five ternaries in DSC of ribbons. General bound for system below 1 mm is not assigned to individual casts.
+Ni-Ta-Ti,Ni60Ta10Ti30,0,0,0,0,0,0,0,0,M07 9867,https://doi.org/10.2320/matertrans.47.2358,"p. 2359, Fig. 1, §3, x(Ti)=30",3,,,Five ternaries in DSC of ribbons. General bound for system below 1 mm is not assigned to individual casts.
+Nb-Ni-Ta,Ni62Nb33Ta5,1,0,0,0,0,0,0,0,,https://doi.org/10.1016/j.jnoncrysol.2017.07.004,"Fig. 1a, x(Ta)=5",3,2,sample,masked762. Fixed diameter of as-cast specimens. See ODS TiAl DOI correction in notes.
+Nb-Ni-Ta,Ni62Nb28Ta10,1,0,0,0,0,0,0,0,,https://doi.org/10.1016/j.jnoncrysol.2017.07.004,"Fig. 1a, x(Ta)=10",3,2,sample,masked762. Fixed diameter of as-cast specimens. See ODS TiAl DOI correction in notes.
+Nb-Ni-Ta,Ni62Nb23Ta15,1,0,0,0,0,0,0,0,,https://doi.org/10.1016/j.jnoncrysol.2017.07.004,"Fig. 1a, x(Ta)=15",3,2,sample,masked762. Fixed diameter of as-cast specimens. See ODS TiAl DOI correction in notes.
+Nb-Ni-Ta,Ni62Nb18Ta20,1,0,0,0,0,0,0,0,,https://doi.org/10.1016/j.jnoncrysol.2017.07.004,"Fig. 1a, x(Ta)=20",3,2,sample,masked762. Fixed diameter of as-cast specimens. See ODS TiAl DOI correction in notes.
+Nb-Ni-Ta,Ni62Nb13Ta25,1,0,0,0,0,0,0,0,,https://doi.org/10.1016/j.jnoncrysol.2017.07.004,"Fig. 1a, x(Ta)=25",3,2,sample,masked762. Fixed diameter of as-cast specimens. See ODS TiAl DOI correction in notes.
+Nb-Ni-Ta,Ni62Nb8Ta30,1,0,0,0,0,0,0,0,,https://doi.org/10.1016/j.jnoncrysol.2017.07.004,"Fig. 1a, x(Ta)=30",3,2,sample,masked762. Fixed diameter of as-cast specimens. See ODS TiAl DOI correction in notes.
+Nb-Ni-Ta,Ni62Nb3Ta35,1,0,0,0,0,0,0,0,,https://doi.org/10.1016/j.jnoncrysol.2017.07.004,"Fig. 1a, x(Ta)=35",3,2,sample,masked762. Fixed diameter of as-cast specimens. See ODS TiAl DOI correction in notes.

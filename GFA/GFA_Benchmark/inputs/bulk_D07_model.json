@@ -1,0 +1,15 @@
+{
+ "registered_utc": "2026-12-28T06:55:09.393499+00:00",
+ "role": "post-registration diagnostic for D07 on measured temperatures, distinct from rod and composition-only methods",
+ "input": "D07 Final Dataset Sheet1 F:V recomputed from C:E, response W in mm",
+ "oof": "same IDs and five grouped folds x 3 as splits/D07_proxy.json, plus omit shared Word references and unknown references. Reject folds with any system leakage.",
+ "model": "RF45 max_depth=12 seed=0 all 17 as released in 17-based(RFR).ipynb, and 13 via RFE fitted to train only, no tuning. Raw mm. Unweighted. Mean OOF before scores. Omit missing predictions if not 3.",
+ "readouts": "MAE and R2 pooled all rows and unscreened mask per main project, macro C and top-2 only variable series with >=2 and >=5 compositions; no generalization claim",
+ "sources": {
+  "raw/bulk/D07_Final Dataset.xlsx": "c8db09d7e8990860e719d1e744638df2b4e4b021da87e2b0fbc8f4c2b56c96ad",
+  "raw/bulk/D07_17-based(RFR).ipynb": "044af130a22e3cabf98377dfd7fc4d56c88038fe1283687d9da01ed97c6003b4",
+  "raw/bulk/D07_Kfold-RFR_for_computing_Overfiting.ipynb": "44f23deadce20decfc8cbcc091762faa6fe2120a519998d8688fb3998cc449a1",
+  "inputs/bulk_closed.json": "833e9d7ee61d6f5cef35364e85c63539cda54435ebae1b81f89640c51e7e3022",
+  "splits/D07_proxy.json": "6ff514e5e3a670248634fe5d8958f76cc422b7e434aeb9d28794ce491461396d"
+ }
+}

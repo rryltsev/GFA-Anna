@@ -1,0 +1,35 @@
+﻿system,formula,masked762,strict9,old_ag_p_pt,n_day_system,n_night_system,old_day,old_night,old_raw,earlier_proxy,old_D_mm,source,locator,unit,n_elements,diameter_mm,kind,reason
+Al-Ce-Cu,Ce70Al10Cu20,1,0,0,0,0,0,0,0,Zhang06 T1.3|D06 223|D07 368|D07 629|D08 183|D20 6149|M07 692|M07 693|M07 694|D12B 126|D12W 7447|D12W 7899|D12W 8386,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 1",at.%,3,2,D critical size,"masked762, rods or plates"
+Al-Ce-Cu,Ce70Al15Cu15,1,0,0,0,0,0,0,0,Zhang06 T1.4|D06 280|D07 369|D08 185|D20 6294|M07 996|M07 997|D12B 127|D12W 8387,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 2",at.%,3,2,D critical size,"masked762, rods or plates"
+Al-Ce-Cu,Ce65Al15Cu20,1,0,0,0,0,0,0,0,Zhang06 T1.5|D06 279|D07 370|D08 166|D20 6296|M07 994|M07 995|D12B 124,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 3",at.%,3,2,D critical size,"masked762, rods or plates"
+Al-Ce-Cu,Ce60Al20Cu20,1,0,0,0,0,0,0,0,Zhang06 T1.7|D06 326|D07 371|D08 162|D20 6303|M07 1204|M07 1205|D12B 123|D12W 7448,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 4",at.%,3,3,D critical size,"masked762, rods or plates"
+Al-Ce-Cu,Ce55Al25Cu20,1,0,0,0,0,0,0,0,Zhang06 T1.8|D06 343|D07 372|D08 157|D20 6384|M07 1371|M07 1372|D12B 121,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 5",at.%,3,1,D critical size,"masked762, rods or plates"
+Al-Ce-Co-Cu,Ce69.8Al10Cu20Co0.2,0,0,0,0,0,0,0,0,D06 219|D07 377|D08 176|D20 6341|M07 682|D12W 7451,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 6",at.%,4,8,D critical size,>=4 elements
+Al-Ce-Co-Cu,Ce69.5Al10Cu20Co0.5,0,0,0,0,0,0,0,0,D06 218|D07 378|D08 175|D20 6345|M07 681|D12W 7452,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 7",at.%,4,10,D critical size,>=4 elements
+Al-Ce-Co-Cu,Ce69Al10Cu20Co1,0,0,0,0,0,0,0,0,D06 216|D07 379|D08 177|D20 6346|M07 683|D12W 7453,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 8",at.%,4,10,D critical size,>=4 elements
+Al-Ce-Co-Cu,Ce68Al10Cu20Co2,0,0,0,0,0,0,0,0,D06 211|D07 380|D08 170|D20 6404|M07 672|D12W 7443|D12W 7518|D12W 7520|D12W 7830|D12W 7832|D12W 7898|D12W 7973,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 9",at.%,4,10,D critical size,>=4 elements
+Al-Ce-Co-Cu,Ce65Al10Cu20Co5,0,0,0,0,0,0,0,0,D06 209|D07 381|D08 163|D20 6343|M07 670,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 10",at.%,4,8,D critical size,>=4 elements
+Al-Ce-Co-Cu-La,Ce61.2La6.8Al10Cu20Co2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 11",at.%,5,,blank,>=4 elements
+Al-Ce-Co-Cu-La,Ce47.6La20.4Al10Cu20Co2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 12",at.%,5,,blank,>=4 elements
+Al-Ce-Co-Cu-La,Ce34La34Al10Cu20Co2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 13",at.%,5,,blank,>=4 elements
+Al-Ce-Co-Cu-La,Ce20.4La47.6Al10Cu20Co2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 14",at.%,5,,blank,>=4 elements
+Al-Ce-Co-Cu-La,Ce6.8La61.2Al10Cu20Co2,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 15",at.%,5,,blank,>=4 elements
+Al-Co-Cu-La,La68Al10Cu20Co2,0,0,0,0,0,0,0,0,D20 5852|D12W 7493,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 16",at.%,4,,blank,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li6.46Mg5.54Zn23,0,0,0,0,0,0,0,0,D08 139|D20 6400,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 17",at.%,4,2,D critical size,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li7.54Mg6.46Zn21,0,0,0,0,0,0,0,0,D08 140|D20 6399,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 18",at.%,4,2,D critical size,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li8.62Mg7.38Zn19,0,0,0,0,0,0,0,0,D08 141,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 19",at.%,4,2,D critical size,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li9.69Mg8.31Zn17,0,0,0,0,0,0,0,0,D08 142|D20 5824|D12W 7427|D12W 7512|D12W 7824,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 20",at.%,4,3,D critical size,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li9.96Mg8.54Zn16.5,0,0,0,0,0,0,0,0,D08 143|D20 6324|D12W 7426|D12W 7511|D12W 7665|D12W 7727|D12W 7783|D12W 7823|D12W 7897,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 21",at.%,4,5,D critical size,>=4 elements
+Ca-Li-Mg-Zn,Ca65Li14.54Mg12.46Zn8,0,0,0,0,0,0,0,0,D08 138|D20 6398,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 22",at.%,4,2,D critical size,>=4 elements
+Mg-Yb-Zn,Yb70Zn20Mg10,0,1,0,0,0,0,0,0,R21 815,1,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 23",at.%,3,1,D critical size,"strict9, same formula and diameter"
+Mg-Yb-Zn,Yb65Zn20Mg15,0,1,0,0,0,0,0,0,,1,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 24",at.%,3,1,D critical size,"strict9, same formula and diameter"
+Mg-Yb-Zn,Yb62.5Zn20Mg17.5,0,1,0,0,0,0,0,0,R21 662,2,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 25",at.%,3,2,D critical size,"strict9, same formula and diameter"
+Cu-Mg-Yb-Zn,Yb64Zn20Mg15Cu1,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 26",at.%,4,2,D critical size,>=4 elements
+Cu-Mg-Yb-Zn,Yb69Zn20Mg10Cu1,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 27",at.%,4,2,D critical size,>=4 elements
+Cu-Mg-Yb-Zn,Yb65Zn20Mg10Cu5,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 28",at.%,4,2,D critical size,>=4 elements
+Cu-Mg-Yb-Zn,Yb58Zn20Mg15Cu7,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 29",at.%,4,2,D critical size,>=4 elements
+Cu-Mg-Yb-Zn,Yb62.5Zn15Mg17.5Cu5,0,0,0,0,0,0,0,0,D08 636|D20 6318|D12W 7503|D12W 7513|D12W 7677|D12W 7734|D12W 7774|D12W 7808|D12W 7825|D12W 7932|D12W 7975,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 30",at.%,4,4,D critical size,>=4 elements
+Mg-Sr-Zn,Sr60Mg18Zn22,0,0,0,1,0,1,0,0,R21 510|D20 5825|D12W 7431,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 31",at.%,3,,blank,"prior reserve, blank D"
+Li-Mg-Sr-Zn,Sr60Li11Mg9Zn20,0,0,0,0,0,0,0,0,,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 32",at.%,4,,blank,>=4 elements
+Cu-Mg-Sr-Zn,Sr60Mg20Zn15Cu5,0,0,0,0,0,0,0,0,D20 5828|D12W 7434,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 33",at.%,4,,blank,>=4 elements
+Cu-Mg-Sr-Yb-Zn,Sr40Yb20Mg20Zn15Cu5,0,0,0,0,0,0,0,0,D20 5829|D12W 7435,,https://doi.org/10.1007/s11433-010-0138-6,"Li 2010, p. 411, Table 1 row 34",at.%,5,,blank,>=4 elements

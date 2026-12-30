@@ -1,0 +1,167 @@
+{
+  "method": "builtin_vlm",
+  "reason": "Local inspection required, no file transfers",
+  "renderer": "PyMuPDF",
+  "scope": "Focused audit of compositions, critical diameters, thermal data, protocols and phases, not full transcription",
+  "documents": [
+    {
+      "source": "lai2019.pdf",
+      "doi": "10.1016/j.jnoncrysol.2019.119657",
+      "sha256": "1830618ca587a5ee1b36ecec6e60146d8ecee6bc85c5ee46a66ff4145f9fbb21",
+      "pdf_pages": 7,
+      "requested_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "page_images": [
+        "lai2019_1.png",
+        "lai2019_2.png",
+        "lai2019_3.png",
+        "lai2019_4.png",
+        "lai2019_5.png",
+        "lai2019_6.png",
+        "lai2019_7.png"
+      ],
+      "crops": [
+        "Mo_map.png",
+        "Mo_table.png"
+      ]
+    },
+    {
+      "source": "lai2020.pdf",
+      "doi": "10.1016/j.jnoncrysol.2020.120194",
+      "sha256": "0f003dfe3f2ce45e96c8aa01a5722f7a7b80720d6339ac713480486578d49e47",
+      "pdf_pages": 6,
+      "requested_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "page_images": [
+        "lai2020_1.png",
+        "lai2020_2.png",
+        "lai2020_3.png",
+        "lai2020_4.png",
+        "lai2020_5.png",
+        "lai2020_6.png"
+      ],
+      "crops": [
+        "W_map.png",
+        "W_xrd.png",
+        "W_check.png",
+        "W_table.png"
+      ]
+    },
+    {
+      "source": "dun2012.pdf",
+      "doi": "10.1016/j.jnoncrysol.2012.08.007",
+      "sha256": "cd92b476850fa34e7f24bb75c27ca0f49ee4b525e78362d2cad67a22a52e0fbb",
+      "pdf_pages": 5,
+      "requested_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "page_images": [
+        "dun2012_1.png",
+        "dun2012_2.png",
+        "dun2012_3.png",
+        "dun2012_4.png",
+        "dun2012_5.png"
+      ],
+      "crops": [
+        "Nb_table.png",
+        "Nb_xrd.png"
+      ]
+    }
+  ],
+  "blocks": "blocks.jsonl",
+  "block_fields": [
+    "source",
+    "id",
+    "page",
+    "order",
+    "type",
+    "content",
+    "asset"
+  ],
+  "gaps": "No missing pages. See notes.md for author inconsistencies.",
+  "checks": [
+    "Visual reading of all pages, larger figure and table crops",
+    "Independent formula and diameter check against round6",
+    "Registry identity and phase names"
+  ],
+  "inputs": {
+    "round6\\observations.csv": "a0ddcfc6aaa97194e0a71aa8a50ed84442b00ad739f859cf4368c3a9da762d19",
+    "round5\\phases\\phases.csv": "a15dc81d974a2413384dd4c1d57786ac559317ee0bf1fa60e23c9cf7cd96549f"
+  },
+  "files": {
+    "blocks.jsonl": "c442b041931b0973218dea4972c64fc9463da1f8e1602a0cab736842c94f3d4e",
+    "dun2012_1.png": "1b608fb4b25fc3e44d8ffceeea99a830ec96aa28819c6dd502c6516894808092",
+    "dun2012_2.png": "f1b4164477cf0428fcd1e3fe67d589489e24241296ea16d41160fa2fb56e960a",
+    "dun2012_3.png": "28d9977ac7b214faae43b2ced3e9e5517f24eddd4d818cf154cc15c5bf6219a6",
+    "dun2012_4.png": "f76069cba54d6752dc7157d4b198a729d0843d6722256b0160cd485531935f9a",
+    "dun2012_5.png": "981931100590fca591f6d9ea5bf07859cd9486d400d095559ea0f4c5f3c0a670",
+    "lai2019_1.png": "893bd0d59fc7126dbc5d52bf96a29a780ca72232bedbfe0d660cfb7d7c3f8873",
+    "lai2019_2.png": "1cec1b6dc57e14c5520b4f020b989c923adaa7bc5064f193a25a3458933049c5",
+    "lai2019_3.png": "97399ddc2cfad6b7248d67b3ca8af35b7ce312587b558ef6186882ddc0f51655",
+    "lai2019_4.png": "20cdcfdd6ace3b69ed60fb3589ddd6e68dcc40466076dcac21e24500ea89889b",
+    "lai2019_5.png": "ce8ebd06a70d3a43c9f59864e50ffe0d63cc82434f03c88a382244c21900a035",
+    "lai2019_6.png": "822f691f9a8f2ec05cff14a12b91f361191a19d68e3ab5131495ca0be936ccc1",
+    "lai2019_7.png": "7e3b980d36a91cbb7087248b073ae3372d64437ce2bee59c4cb9c94643a125df",
+    "lai2020_1.png": "d1caca7cce4be48129a175809a0a0776cc72149b17d22cfdaec7413b3aacf62d",
+    "lai2020_2.png": "b114a4ee6b35f327bc39bd20fe8ac15ec12489234c82ddd2831c70d78e0e9e84",
+    "lai2020_3.png": "51efa2c9d4a9dc827c9eb5be59121fc1645e3d482375922c03518b77ed6c0537",
+    "lai2020_4.png": "c8c3cbd1e3d0a5e752de607a9fdb08d169e0250a0a657d34c27aa0e9602f7e12",
+    "lai2020_5.png": "404e5ca69946f0a66fd60b127ceb93255e2074d4e00c92d39c6469889bc3329a",
+    "lai2020_6.png": "13de664bdc5b43e14f5fc077e1941d9e95160c82ef6a0ae632bd4f8d07f483b5",
+    "Mo_map.png": "e6d911922ddc6e74e2b6c2d3d21ebdd13543edf362a97a91b0fb4ce2d214f619",
+    "Mo_table.png": "2f1434d92074e7b9632439deff2fc4a6368edfa36d1d9a1204061edeff55dc2f",
+    "Nb_table.png": "d27ebedb6bd0e081222f66aa0df38c1cd44199098817a94ae72b3ee14801626c",
+    "Nb_xrd.png": "db28f1f5ce83c5aa46e4f7802797a7432c9688295c5c1fe4f88c9ff02ed68e9f",
+    "notes.md": "78a02c6e7b5d66aabffe4434e230ffc18f9e4f7b207711f5926935a150bc9116",
+    "observations_checked.csv": "544b05618c37b90f143979487c93c0bd86c3cf24de01a1ef0b7d4a21b5f6e998",
+    "phases_checked.csv": "f1cbc4ee17ed39a24eafb3bfa8fbb7a3f267e6b2c1a1a6c7cc078f9cfc5dc694",
+    "summary.csv": "e143a260629e582f164eca4b05312935b2edd5061de3893e7da5f3f68e4ac6ed",
+    "thermal.csv": "7fb9fdb1a92219f0cafe28b66b8d05026867845142710fc2293eaed0ca3ed81a",
+    "verify.py": "64d5c1a047170d12366c939fffa1aa4ffddc457131a737d89b1adc8002b69d85",
+    "W_check.png": "843e631c619e41d702184ffff8a0fd9728643f10d39d1641767588615c7f3478",
+    "W_map.png": "24a6d156be5f0fe2f6a0a02583ae8dabfb57cb8b22b91612c05f0de797765bdb",
+    "W_table.png": "fe1f34dcddef6df20a28cb7bf0ea31f271494ba5109670c39ec8d11ece59d41e",
+    "W_xrd.png": "ecd9594eb57a55a2c982f45a3c8f5377ddd5d7cacecbdf6a44ae934c0ddab652"
+  }
+}

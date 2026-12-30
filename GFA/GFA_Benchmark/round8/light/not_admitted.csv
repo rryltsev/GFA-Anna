@@ -1,0 +1,11 @@
+﻿system,formula,Dmm,kind,protocol,source,url,locator,admitted
+Al-Fe-Gd,Gd65Fe20Al15,2,author_maximum,"copper-mould cylinders, XRD",10.1016/j.jallcom.2006.09.064,https://www.sciencedirect.com/science/article/abs/pii/S0925838806014721,"Results, Fig. 1a, Conclusions (XRD maxima)",False
+Al-Fe-Gd,Gd65Fe15Al20,1,author_maximum,"copper-mould cylinders, XRD",10.1016/j.jallcom.2006.09.064,https://www.sciencedirect.com/science/article/abs/pii/S0925838806014721,"Results, Fig. 1b, Conclusions (XRD maxima)",False
+Al-Fe-Gd,Gd70Fe15Al15,1,author_maximum,"copper-mould cylinders, XRD",10.1016/j.jallcom.2006.09.064,https://www.sciencedirect.com/science/article/abs/pii/S0925838806014721,"Results, Fig. 1c, Conclusions (XRD maxima)",False
+Al-Co-Sm,Sm50Al25Co25,>=3,common_test_diameter,"copper-mould suction casting, XRD",CN1869274A,https://patents.google.com/patent/CN1869274A/en,Example 1,False
+Al-Co-Sm,Sm58Al21Co21,>=3,common_test_diameter,"copper-mould suction casting, XRD",CN1869274A,https://patents.google.com/patent/CN1869274A/en,Example 2,False
+Al-Co-Sm,Sm54Al19.8Co26.2,>=3,common_test_diameter,"copper-mould suction casting, XRD",CN1869274A,https://patents.google.com/patent/CN1869274A/en,Example 3,False
+Al-Co-Sm,Sm54Al27.6Co18.4,>=3,common_test_diameter,"copper-mould suction casting, XRD",CN1869274A,https://patents.google.com/patent/CN1869274A/en,"Example 4, Table 1 composition differs",False
+Al-Co-Sm,Sm52Al26.2Co21.8,>=3,common_test_diameter,"copper-mould suction casting, XRD",CN1869274A,https://patents.google.com/patent/CN1869274A/en,Example 5,False
+Al-Co-Sm,Sm55Al25Co20,>=4,author_lower_bound,"cast rods, XRD",10.1016/j.jallcom.2006.05.072,https://www.sciencedirect.com/science/article/abs/pii/S0925838806006086,"Abstract, Fig. 1",False
+Mg-Sr-Zn,Sr60Mg18Zn22,>=3,tested_size,"copper mould, XRD",CN102002648B,https://patents.google.com/patent/CN102002648B/en,Example 1,False

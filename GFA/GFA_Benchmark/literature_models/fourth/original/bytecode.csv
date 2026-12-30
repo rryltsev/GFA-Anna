@@ -1,0 +1,53 @@
+class_name,line,reference,code_and_constants,required,matched
+APEAttributeGenerator,83,private double PackingThreshold = 0.01;,2a140002b50004 0.01 magpie/attributes/generators/composition/APEAttributeGenerator.PackingThresholdD,0.01 | PackingThreshold,True
+APEAttributeGenerator,242,"List<CompositionEntry> closestClusters = getClosestCompositions(entry, clusters, largestN, 2);",190c1909150505b800433a0f magpie/attributes/generators/composition/APEAttributeGenerator.getClosestCompositions(Lmagpie/data/materials/CompositionEntry;Ljava/util/Collection;II)Ljava/util/List;,getClosestCompositions | 05b8,True
+APEAttributeGenerator,247,"distances[i] = CompositionDistanceFilter.computeDistance(entry,",19101511190c190f1511  | b8004452 magpie/data/utilities/filters/CompositionDistanceFilter.computeDistance(Lmagpie/data/materials/CompositionEntry;Lmagpie/data/materials/CompositionEntry;I)D,computeDistance,True
+APEAttributeGenerator,255,attrs[pos++] = 1000.0; // Artificially-high number,1907151184110114004552 1000.0,1000.0,True
+APEAttributeGenerator,260,"attrs[pos++] = StatUtils.mean(distances, 0, Math.min(n, distances.length - 1));",190715118411011910031913b600341910be0464b80047b8004852 java/lang/Integer.intValue()I java/lang/Math.min(II)I org/apache/commons/math3/stat/StatUtils.mean([DII)D,be0464b8 | Math.min | StatUtils.mean,True
+APEAttributeGenerator,339,for (int z=3; z<24; z++) {,06360915091018a20028 24 | 840901a7ffd7 ,1018a2,True
+APEAttributeGenerator,341,if (Math.abs(ape - 1) < Math.abs(output - 1)) {,180a0f67b8004a290f67b8004a989c000c java/lang/Math.abs(D)D java/lang/Math.abs(D)D,Math.abs | 989c,True
+APEAttributeGenerator,421,for (int clusterSize=3; clusterSize<24; clusterSize++) {,06360515051018a20030 24 | 840501a7ffcf ,1018a2,True
+APEAttributeGenerator,423,if (Math.abs(ape - 1) < 0.05) {,18060f67b8004a140069989c0013 java/lang/Math.abs(D)D 0.05,0.05,True
+APEAttributeGenerator,445,clusterSize<extremeSizes.getRight(); clusterSize++) {,15071904b6006dc0002ab60034a20052 org/apache/commons/lang3/tuple/Pair.getRight()Ljava/lang/Object; java/lang/Integer java/lang/Integer.intValue()I | 840701a7ffa4 ,getRight | a2,True
+APEAttributeGenerator,454,if (Math.abs(ape - 1) < packingThreshold) {,180a0f67b8004a27989c000d java/lang/Math.abs(D)D,Math.abs | 989c,True
+APEAttributeGenerator,533,return 0.154701;,140073af 0.154701,0.154701,True
+APEAttributeGenerator,535,return 0.224745;,140075af 0.224745,0.224745,True
+APEAttributeGenerator,537,return 0.361654;,140077af 0.361654,0.361654,True
+APEAttributeGenerator,539,return 0.414213;,140079af 0.414213,0.414213,True
+APEAttributeGenerator,541,return 0.518145;,14007baf 0.518145,0.518145,True
+APEAttributeGenerator,543,return 0.616517;,14007daf 0.616517,0.616517,True
+APEAttributeGenerator,545,return 0.709914;,14007faf 0.709914,0.709914,True
+APEAttributeGenerator,547,return 0.798907;,140081af 0.798907,0.798907,True
+APEAttributeGenerator,549,return 0.884003;,140083af 0.884003,0.884003,True
+APEAttributeGenerator,551,return 0.902113;,140085af 0.902113,0.902113,True
+APEAttributeGenerator,553,return 0.976006;,140087af 0.976006,0.976006,True
+APEAttributeGenerator,555,return 1.04733;,140089af 1.04733,1.04733,True
+APEAttributeGenerator,557,return 1.11632;,14008baf 1.11632,1.11632,True
+APEAttributeGenerator,559,return 1.18318;,14008daf 1.18318,1.18318,True
+APEAttributeGenerator,561,return 1.24810;,14008faf 1.2481,1.2481,True
+APEAttributeGenerator,563,return 1.31123;,140091af 1.31123,1.31123,True
+APEAttributeGenerator,565,return 1.37271;,140093af 1.37271,1.37271,True
+APEAttributeGenerator,567,return 1.43267;,140095af 1.43267,1.43267,True
+APEAttributeGenerator,569,return 1.49119;,140097af 1.49119,1.49119,True
+APEAttributeGenerator,571,return 1.54840;,140099af 1.5484,1.5484,True
+APEAttributeGenerator,573,return 1.60436;,14009baf 1.60436,1.60436,True
+APEAttributeGenerator,575,return 1.65915;,14009daf 1.65915,1.65915,True
+GCLPCalculator,51,"Phases.put(entry, 0.0);",2ab4000419040eb80008b90009030057 magpie/data/materials/util/GCLPCalculator.PhasesLjava/util/Map; java/lang/Double.valueOf(D)Ljava/lang/Double; java/util/Map.put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;,0eb8 | Map.put,True
+GCLPCalculator,95,"Phases.put(composition, energy);",2ab400042b28b80008b90009030057a7001c magpie/data/materials/util/GCLPCalculator.PhasesLjava/util/Map; java/lang/Double.valueOf(D)Ljava/lang/Double; java/util/Map.put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;,Map.put,True
+GCLPCalculator,96,} else if (curEnergy > energy) {,1904b6001f28979e0012 java/lang/Double.doubleValue()D,979e,True
+GCLPCalculator,98,"Phases.put(composition, energy);",2ab400042b28b80008b90009030057 magpie/data/materials/util/GCLPCalculator.PhasesLjava/util/Map; java/lang/Double.valueOf(D)Ljava/lang/Double; java/util/Map.put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;,Map.put,True
+GCLPCalculator,175,SimplexSolver solver = new SimplexSolver();,bb003759b700383a0b org/apache/commons/math3/optim/linear/SimplexSolver org/apache/commons/math3/optim/linear/SimplexSolver.<init>()V,SimplexSolver,True
+GCLPCalculator,176,"PointValuePair result = solver.optimize(objFun,",190b06bd00395903190a5359041908535905bb003a5904b7003b53b6003c3a0c org/apache/commons/math3/optim/OptimizationData org/apache/commons/math3/optim/linear/NonNegativeConstraint org/apache/commons/math3/optim/linear/NonNegativeConstraint.<init>(Z)V org/apache/commons/math3/optim/linear/SimplexSolver.optimize([Lorg/apache/commons/math3/optim/OptimizationData;)Lorg/apache/commons/math3/optim/PointValuePair;,NonNegativeConstraint | SimplexSolver.optimize,True
+GCLPCalculator,184,if (equilFracs[i] > 1e-6) {,190e150f3114003e979e001c 1e-06,1e-06 | 979e,True
+GCLPCalculator,185,"Equilibrium.put(components.get(i), equilFracs[i]);",190d1904150fb9002d0200190e150f31b80008b90009030057 java/util/List.get(I)Ljava/lang/Object; java/lang/Double.valueOf(D)Ljava/lang/Double; java/util/Map.put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;,Map.put,True
+GCLPAttributeGenerator,120,Calculator.runGCLP(entry);,b600233a08 magpie/data/materials/util/GCLPCalculator.runGCLP(Lmagpie/data/materials/CompositionEntry;)Lorg/apache/commons/lang3/tuple/Pair;,runGCLP,True
+GCLPAttributeGenerator,128,newAttributes[a++][e] = phases.size();,190415078407013215051909b9002901008752 java/util/Map.size()I,Map.size,True
+GCLPAttributeGenerator,139,double diff = phase.getElementFraction(myElems[el]) - myFracs[el];,190f190b15122eb60031190c151231673913 magpie/data/materials/CompositionEntry.getElementFraction(I)D,getElementFraction,True
+GCLPAttributeGenerator,142,phaseDist[p++] = Math.sqrt(dist);,190a150d840d011810b8003252 java/lang/Math.sqrt(D)D,Math.sqrt,True
+GCLPAttributeGenerator,144,newAttributes[a++][e] = StatUtils.min(phaseDist);,19041507840701321505190ab8003352 org/apache/commons/math3/stat/StatUtils.min([D)D,StatUtils.min,True
+GCLPAttributeGenerator,145,newAttributes[a++][e] = StatUtils.mean(phaseDist);,19041507840701321505190ab8003452 org/apache/commons/math3/stat/StatUtils.mean([D)D,StatUtils.mean,True
+GCLPAttributeGenerator,151,entropy += frac * Math.log(frac);,180e1911b600261911b60026b800376b63390e java/lang/Double.doubleValue()D java/lang/Double.doubleValue()D java/lang/Math.log(D)D,Math.log | 6b63,True
+WekaClassifier,120,Model.buildClassifier(wekadata);,2ab400102cb60022 magpie/models/classification/WekaClassifier.ModelLweka/classifiers/AbstractClassifier; weka/classifiers/AbstractClassifier.buildClassifier(Lweka/core/Instances;)V,AbstractClassifier.buildClassifier,True
+WekaClassifier,133,probs[i] = Model.distributionForInstance(wekadata.instance(i));,2d15042ab400102c1504b60029b6002a53 magpie/models/classification/WekaClassifier.ModelLweka/classifiers/AbstractClassifier; weka/core/Instances.instance(I)Lweka/core/Instance; weka/classifiers/AbstractClassifier.distributionForInstance(Lweka/core/Instance;)[D,AbstractClassifier.distributionForInstance,True
+WekaRegression,132,Model.buildClassifier(wekadata);,2ab400132cb60025 magpie/models/regression/WekaRegression.ModelLweka/classifiers/AbstractClassifier; weka/classifiers/AbstractClassifier.buildClassifier(Lweka/core/Instances;)V,AbstractClassifier.buildClassifier,True
+WekaRegression,146,prediction[i]=Model.classifyInstance(wekadata.instance(i));,2d15042ab400132c1504b6002ab6002b52 magpie/models/regression/WekaRegression.ModelLweka/classifiers/AbstractClassifier; weka/core/Instances.instance(I)Lweka/core/Instance; weka/classifiers/AbstractClassifier.classifyInstance(Lweka/core/Instance;)D,AbstractClassifier.classifyInstance,True

@@ -1,0 +1,12 @@
+{
+ "utc": "2026-12-28T16:31:27.504485+00:00",
+ "design": "After observing nominal shift. Re-read endpoints with separate three-point calibration. Ho6Co(2+x)Al(1-x). Fixed Ho. Vary one position x from -0.20 to 0.55 inclusive by 0.01, distinguish estimated -0.10..+0.44 bracket from guard points. Also discretize the segment with 2,3,12,55 nodes as numerical checks only. Hold the remaining three new nominal coordinates fixed. No selection by observed agreement. No change to H15 admissions.",
+ "sha256": {
+  "round9\\range_ho.py": "605a87c44442ded06a1d75f0f37be96a4aacbe33aba84663fdc18926a37dda14",
+  "round9\\ho\\registration.json": "14681ef42a136f2ce7e41b819f26dfe15691c0159bdcba3431febeb8758cd275",
+  "round9\\ho\\positions.csv": "d6fcc43b608b237585b08572b025bd550a37b3e8c8184279fb7f3b05f883eae7",
+  "round9\\ho\\summary.csv": "4aa421dbf7837b9598cd6c2ceb72aaefabc6f9298273107cc828ef85e31f9ffb",
+  "round9\\phase\\fig_gr1_lrg.jpg": "f905c92c77dc91b456167c2d087f985240caa63edc2d754209a8284753d8cc6d",
+  "round9\\phase\\figure1.csv": "c49af7011931fd96e815e292b2134b6cffd41ff3be47f65ec94acd243be5226c"
+ }
+}

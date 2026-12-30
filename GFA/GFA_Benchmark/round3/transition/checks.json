@@ -1,0 +1,62 @@
+{
+  "groups": [
+    {
+      "scope": "main",
+      "system": "B-Co-Er",
+      "n": 14,
+      "ordered_pairs": 45,
+      "counts": {
+        "<1": 9,
+        "1": 5
+      }
+    },
+    {
+      "scope": "approx",
+      "system": "B-Co-Er",
+      "n": 21,
+      "ordered_pairs": 80,
+      "counts": {
+        "<1": 16,
+        "1": 5
+      }
+    },
+    {
+      "scope": "patent",
+      "system": "Ir-Ni-Ta",
+      "n": 7,
+      "ordered_pairs": 0,
+      "counts": {
+        ">=2": 5,
+        ">=3": 1,
+        ">=1": 1
+      }
+    },
+    {
+      "scope": "journal",
+      "system": "Ir-Ni-Ta",
+      "n": 6,
+      "ordered_pairs": 1,
+      "counts": {
+        "2": 1,
+        "3": 1,
+        ">=2": 4
+      }
+    }
+  ],
+  "shared_Ir": [
+    "Ir20Ni40Ta40",
+    "Ir25Ni35Ta40",
+    "Ir30Ni30Ta40",
+    "Ir33Ni28Ta39",
+    "Ir35Ni25Ta40"
+  ],
+  "sha256": {
+    "approx.tsv": "a1f10b66e755ad87a646f126235ad462371fc45928df7c5bbd20deee71ce4c1b",
+    "ir_superiority.tsv": "b83ef4c2ac39a9caed07e3aefed692aaa8a3e70242b6d1b110a06bd03a5ea4a4",
+    "ir_unconfirmed.tsv": "d32e3126229a4ebde0ffcc9a22ec764d4b0be1872af6cd41d34917bcf0e17567",
+    "primary.tsv": "147b5def4cd937f35c25fe5769850f2f1e3fab1dc03fa322de789cb5a6397803",
+    "search.tsv": "4b2b04c40f75ecd78c9e2e533d97bd159ee1123ed8c2b3f275129a5ebad40a74",
+    "supplemented.tsv": "2c72e3625de71b54ee77fce0d9d4a243da48a6b1f4582e6831f8fd9927cbc5af"
+  },
+  "status": "pass"
+}

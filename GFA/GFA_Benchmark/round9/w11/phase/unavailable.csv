@@ -1,0 +1,55 @@
+﻿requested,result,URL
+Chron72.pdf,size limit,https://dspace.nplg.gov.ge/bitstream/1234/531027/1/Jurnalnaia_Letopis_1972_N50.pdf
+MSU.html,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://www.chem.msu.ru/rus/vmgu/welcome.html
+IrRU.pdf,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://uvelir.info/media/xvn/files/2014/01/28/187191851852e7bc4470747.pdf
+IrRU.pdf,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://uvelir.info/media/xvn/files/2014/01/28/187191851852e7bc4470747.pdf
+IrBook.pdf,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://www.uvelir.info/media/xvn/files/2014/01/28/187191851852e7bc4470747.pdf
+Savitsky.pdf,HTTP Error 502: Bad Gateway,http://uvelir.info/media/xvn/files/2014/01/28/187191851852e7bc4470747.pdf
+ChrBer.html,HTTP Error 410: Gone,https://dspace.nplg.gov.ge/simple-search?location=1234%2F428089&query=%22%D0%91%D0%B5%D1%80%D0%BD%D0%B0%D1%80%D0%B4%22&rpp=50
+ChrKupr.html,HTTP Error 410: Gone,https://dspace.nplg.gov.ge/simple-search?location=1234%2F428089&query=%22%D0%9A%D1%83%D0%BF%D1%80%D0%B8%D0%BD%D0%B0%22&rpp=50
+ChrIr.html,HTTP Error 410: Gone,https://dspace.nplg.gov.ge/simple-search?location=1234%2F428089&query=%22%D0%B8%D1%80%D0%B8%D0%B4%D0%B8%D0%B9%22&rpp=50
+ChrTa.html,HTTP Error 410: Gone,https://dspace.nplg.gov.ge/simple-search?location=1234%2F428089&query=%22%D1%82%D1%80%D0%BE%D0%B9%D0%BD%D0%BE%D0%B9%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B%22&rpp=50
+ChrBu.html,HTTP Error 410: Gone,https://dspace.nplg.gov.ge/simple-search?location=1234%2F428089&query=%22%D0%91%D1%83%D1%80%D0%BD%D0%B0%D1%88%D0%BE%D0%B2%D0%B0%22&rpp=50
+Thermal.html,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://thermalinfo.ru/spravochniki-skachat/blagorodnye-metally-spravochnik-pod-red-savitskogo
+Publ.html,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://publ.lib.ru/ARCHIVES/S/SAVICKIY_Evgeniy_Mihaylovich_%28metallovedenie%29/?M=A
+Gd13.html,HTTP Error 503: Backend is unhealthy,https://link.springer.com/article/10.1007/s11669-013-0222-5
+SmAlCo_cod.csv,Remote end closed connection without response,https://www.crystallography.net/cod/result.php?el1=Sm&el2=Al&el3=Co&strictmin=3&strictmax=3&format=csv
+SmAlCo_cod.csv,Remote end closed connection without response,https://www.crystallography.net/cod/result.php?el1=Sm&el2=Co&el3=Al&strictmin=3&strictmax=3&format=csv
+Gd13refs.json,HTTP Error 429: Too Many Requests,"https://api.openalex.org/works?filter=cites:W2012722101&per_page=80&select=title,doi,publication_year"
+Gd13fig1.html,HTTP Error 503: Backend is unhealthy,https://link.springer.com/article/10.1007/s11669-013-0222-5/figures/1
+Hack_gr001.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr001.jpg
+Hack_gr002.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr002.jpg
+Hack_gr3.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr3.jpg
+Hack_gr003.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr003.jpg
+Hack_gr4.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr4.jpg
+Hack_gr004.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr004.jpg
+Hack_gr5.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr5.jpg
+Hack_gr005.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr005.jpg
+Hack_gr006.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr006.jpg
+Hack_gr007.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr007.jpg
+Xiong_1.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0921452605009683-gr1.jpg
+Xiong_2.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0921452605009683-gr2.jpg
+Xiong_3.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0921452605009683-gr3.jpg
+SmAlCo_cod.csv,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://www.crystallography.net/cod/result.php?el1=Al&el2=Sm&el3=Co&strictmin=3&strictmax=3&format=csv
+TajFe.pdf,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://www.chemistry.tj/images/dissert/hakimov_a_diss.pdf
+TajFe.pdf,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://chemistry.tj/images/dissert/hakimov_a_diss.pdf
+TajFe_http.pdf,HTTP Error 502: Bad Gateway,http://www.chemistry.tj/images/dissert/hakimov_a_diss.pdf
+SmAlCo_cod.csv,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://www.crystallography.net/cod/result.php?el1=Al&el2=Co&el3=Sm&strictmin=3&strictmax=3&format=csv
+Hack_gr3a.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr3a.jpg
+Hack_gr4a.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr4a.jpg
+Hack_gr5a.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr5a.jpg
+Hack_gr10.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr10.jpg
+Hack_gr11.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S1359645401004359-gr11.jpg
+Sm06_s.json,HTTP Error 404: Not Found,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jallcom.2005.08.062?fields=title,year,abstract,openAccessPdf,references.title,citations.title"
+Sm_cod.csv,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,https://crystallography.net/cod/result.php?el1=Sm&el2=Co&el3=Al&strictmin=3&strictmax=3&format=csv
+Zhou_8.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0364591609000534-gr8.jpg
+Zhou_9.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0364591609000534-gr9.jpg
+Zhou_10.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0364591609000534-gr10.jpg
+Sm_5.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0925838805014301-gr5.jpg
+Sm_6.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0925838805014301-gr6.jpg
+Zhou_1l.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S0364591609000534-gr1_lrg.jpg
+Ni18_12.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S004060311830409X-gr12.jpg
+Ni18_13.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-S004060311830409X-gr13.jpg
+Gd67_1.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-0022508867900501-gr1.jpg
+Gd67_2.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-0022508867900501-gr2.jpg
+Gd67_3.jpg,HTTP Error 404: Not Found,https://ars.els-cdn.com/content/image/1-s2.0-0022508867900501-gr3.jpg

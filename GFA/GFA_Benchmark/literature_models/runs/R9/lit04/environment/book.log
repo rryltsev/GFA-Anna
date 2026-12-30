@@ -1,0 +1,23 @@
+2026-12-29T16:58:03.625159+05:00 ['<home>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe', '<project>\\GFA_Benchmark\\literature_models\\fourth\\book\\workbook.mjs', '<project>\\GFA_Benchmark\\literature_models\\runs\\R9\\lit04']
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: <project>\GFA_Benchmark\literature_models\runs\R9\lit04\GFA_LIT04_results.xlsx.inspect.ndjson
+Saved <project>\GFA_Benchmark\literature_models\runs\R9\lit04\GFA_LIT04_results.xlsx {
+  'Системы': [ 649, 24 ],
+  'Сводка': [ 38, 19 ],
+  'Блокировка': [ 35, 19 ],
+  'Прогнозы': [ 120, 43 ],
+  'Классы': [ 120, 9 ],
+  'Обучение': [ 40, 6 ],
+  'Архив Ward': [ 6, 9 ],
+  'Отбор': [ 342, 14 ],
+  'Локализация': [ 334, 14 ],
+  'Воронка': [ 1629, 18 ],
+  'Сравнение с Ward': [ 554, 14 ],
+  'Сравнения': [ 1108, 14 ],
+  'Панели': [ 228, 17 ],
+  'Измерения': [ 120, 13 ]
+}
+Reopened, recalculated and verified against summary.csv
+{"kind":"table","sheet":"Сводка","address":"B6:F9","rows":4,"cols":5,"values":[["Метод","Роль модели","C","Hit@2","MAE, мм"],["D05_Ward","Dmax с классом GFA",0.4718588928476773,0.4444444444444444,1.2413654892204127],["D05_plain","209 признаков без GFA",0.43000410223430463,0.2222222222222222,1.2115501100873949],["D05_fixed","Контроль, seed = 1",0.44725566517545645,0.3333333333333333,1.3311103089146026]]}
+{"kind":"notice","message":"Cell search matched 0 entries."}
+Seconds 13.71075650001876 Exit 0

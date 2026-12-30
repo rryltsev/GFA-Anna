@@ -1,0 +1,27 @@
+{
+  "magpie_zip_sha256": "fdd9c87778fe73513e6a158e6609451babb06d50244418ff718321dc6eceef00",
+  "magpie_root_equal": 7,
+  "ionic_dTx_equal": 621,
+  "R9_features": 204,
+  "R9_rows": 120,
+  "R9_elements": 16,
+  "missing_attributes": [
+    "APE_Nearest1_Below0.010000",
+    "APE_Nearest3_Below0.010000",
+    "APE_Nearest5_Below0.010000",
+    "APE_SystemAverage",
+    "APE_SystemAverageDeviaton",
+    "Predictedgfa",
+    "Predictedgfa:P(BMG)",
+    "Predictedgfa:P(Ribbon)",
+    "Predictedgfa:P(None)"
+  ],
+  "overlap_unique": {
+    "Dmax": 1,
+    "bmg": 30,
+    "dTx": 1,
+    "gfa": 30
+  },
+  "mirror_equal": 3472,
+  "mirror_checked": 3472
+}

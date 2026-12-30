@@ -1,0 +1,9 @@
+﻿system,subset,n_core,formulas,extra,sources,urls
+Al-Fe-Nd,Al-Fe,5,Fe3Al|FeAl|FeAl2|Fe2Al5|Fe4Al13,,"Feng et al., 2014, 773 K. Reproduced in 10.1016/j.physb.2025.417722 Fig. 4b, ref. 47",https://doi.org/10.1007/s11669-013-0276-4
+Al-Fe-Nd,Al-Nd,6,Nd3Al|Nd2Al|NdAl|NdAl2|NdAl3|Nd3Al11,,"Feng et al., 2014, 773 K. Reproduced in 10.1016/j.physb.2025.417722 Fig. 4b, ref. 47",https://doi.org/10.1007/s11669-013-0276-4
+Al-Fe-Nd,Fe-Nd,1,Nd2Fe17,Nd5Fe17,"Feng et al., 2014, 773 K. Reproduced in 10.1016/j.physb.2025.417722 Fig. 4b, ref. 47|Thermodynamic description of the Nd-Fe-Al system, 2025, Fig. 4a",https://doi.org/10.1007/s11669-013-0276-4|https://doi.org/10.1016/j.physb.2025.417722
+Al-Fe-Nd,Al-Fe-Nd,3,NdFe2Al10|Al8Fe4Nd|Nd30Fe62Al8,Al8.7Fe3.3Nd|Nd30Fe45Al25,"Feng et al., abstract, τ1|Feng et al., abstract, τ2 and λ",https://doi.org/10.1007/s11669-013-0276-4
+Cu-Ga-La,Cu-Ga,2,Cu9Ga4|Cu0.78Ga0.22,,"O. B. Mykhalichko, 2013, 0413U005335, thesis abstract pp. 5–7, Fig. 1a, Table 1",https://nrat.ukrintei.ua/searchdoc/0413U005335/
+Cu-Ga-La,Cu-La,3,LaCu6|LaCu5|LaCu2,,"O. B. Mykhalichko, 2013, 0413U005335, thesis abstract pp. 5–7, Fig. 1a, Table 1",https://nrat.ukrintei.ua/searchdoc/0413U005335/
+Cu-Ga-La,Ga-La,5,LaGa6|LaGa2|LaGa|La5Ga3|La3Ga,,"O. B. Mykhalichko, 2013, 0413U005335, thesis abstract pp. 5–7, Fig. 1a, Table 1",https://nrat.ukrintei.ua/searchdoc/0413U005335/
+Cu-Ga-La,Cu-Ga-La,5,LaCu8.87Ga4.13|LaCu2.23Ga2.77|LaCu4.16Ga0.84|LaCu1.63Ga2.37|LaCu1.72Ga0.28,LaCu5.93Ga7.07|LaCu2.87Ga2.13|LaCu0.58Ga3.42|LaCu0.79Ga1.21,"O. B. Mykhalichko, 2013, 0413U005335, thesis abstract pp. 5–7, Fig. 1a, Table 1",https://nrat.ukrintei.ua/searchdoc/0413U005335/

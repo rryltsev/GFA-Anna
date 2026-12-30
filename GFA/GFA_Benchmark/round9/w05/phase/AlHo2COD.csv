@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-28T21:21:51+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " Ho[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Al[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 2 AND 2 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1535345","6.132","","6.132","","20.986","","90","","90","","120","","683.384","","","","","","","","","","","","","2","R -3 m :H","-R 3 2""","166","","Ho Al3 B0.45","","- Al3 Ho -","- Al3 Ho -","- Al27 Ho9 -","9","0.25","","Mikhalenko, S.I.; Kuz'ma, Yu.B.; Orishchin, S.V.","Crystalline structure of Ho Al3 Bx and Dy Al3 Bx compounds","Izvestiya Akademii Nauk SSSR, Metally","1990","1990","","212","214","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""

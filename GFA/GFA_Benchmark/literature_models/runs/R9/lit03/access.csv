@@ -1,0 +1,3 @@
+﻿dataset,source,sha256,use
+Z22,https://ars.els-cdn.com/content/image/1-s2.0-S0022309322004422-mmc1.csv,061912f43c30ea732e53ea0985c80493b32be6a540c33a0353918fd0afb412d7,historical_only
+GMR-Net,https://github.com/YongChaoLiang/GMR-Net/tree/f2714bea876eae687f19a26cf46ad64e8b47ba42,d03412dc1bb66e7f9484ad06ff8435cd1022a1699c3da35cbd0bf53a9b218c33,historical_and_architecture

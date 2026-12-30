@@ -1,0 +1,20 @@
+{
+ "utc": "2026-12-28T10:38:25.010771+00:00",
+ "sha256": {
+  "round5/phases/phases.csv": "a15dc81d974a2413384dd4c1d57786ac559317ee0bf1fa60e23c9cf7cd96549f",
+  "round5/phases/allowlist.csv": "2886ea5f7e11ea0ea2dfdacff2e56d31a8a5a574411698461d1443d04c07ff97",
+  "round4/phases/structural.csv": "b9a62f6f5e4737cb32c9eeaa744ed3557e287c74f8102bdaddacdfe341b7db03",
+  "round4/phases/structural_allowlist.csv": "d60c70008dcc7f9d7a419100ae3557d958d5bf570dcf0d39c20579c6d1588bb7",
+  "round4/phases/partial.csv": "c8ccb5b3ade7b70731bbc4ef930b6ab9791152e962074f18433ba5c99c35f910",
+  "round4/phases/partial_allowlist.csv": "21eac94388a441fa8bbb7121ebfd201d3e91ef72c8006f34d43612d3ba3cb241",
+  "round5/locked.json": "99932b94b6c5447b0e1815cd0ec7aba666799c1ba7d61eb309daea3325a5283b",
+  "branch_H/method/hphase.py": "c6bc93d7a6d999ceacf7e637a2501dbc56ef9865b76c75fff98e049cb3199683",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "round5/phasefit.py": "0208deff6309a149bcb17b77a61f54126ad062a237a18391e51829e24c8677a4",
+  "round5/phases/nrp7.jpg": "fe0e36b3ae401456267e06e51f0227cb5ce8e20b801b923410a8fc39e4acaf38",
+  "round5/phases/nrp8.jpg": "46538e3bc4d420e50bf9b5039d1d59b369334a4bde5d7b9d95ee19f2d64c119a",
+  "round5/phases/nrp9.jpg": "793cce56adee47be00a9bff11cae16b62ee8b5a7775d51834dc4185c587beb81",
+  "round5/phases/nd4.jpg": "5266978ac05026a778192818697ec328763d8ac262a72650a3b77768ed3d75de"
+ },
+ "design": "Core reviewed sections primary, binary and extended secondary. Alternative with Al-Fe-Nd, not pooled into target. Check all choices of endpoints, one representative per ternary field. Freeze before phase scores."
+}

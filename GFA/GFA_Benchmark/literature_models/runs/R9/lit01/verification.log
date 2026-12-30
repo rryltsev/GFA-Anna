@@ -1,0 +1,43 @@
+test_budget (test_lit.TestProtocol.test_budget) ... ok
+test_cross (test_lit.TestProtocol.test_cross) ... ok
+test_feature_invariance (test_lit.TestProtocol.test_feature_invariance) ... ok
+test_geom (test_lit.TestProtocol.test_geom) ... ok
+test_leakage (test_lit.TestProtocol.test_leakage) ... ok
+test_ties (test_lit.TestProtocol.test_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.686s
+
+OK
+G20 Pd40Ni40P20, K/s 7.116249392123489
+APE CuZr 0.00350879375125579 clusters 8
+Miedema ('Ti', 'Zr') [ 0.036636    0.07076588 -0.00344502]
+Miedema ('Mg', 'Cu', 'Ca') [-0.00357814 -0.16454185 -0.23512598]
+Permutation, equal radii and zero heats passed
+LMF15 <10,12,15> intercepts 0.3685739939868856 0.46029257932734025
+W14 Table1 no_latt peak [0.81 0.01 0.18] 4.645015251391572 at Al72Cu10Y18 [4.12449271]
+W14 matminer no_latt peak [0.32 0.27 0.41] 3.1715071681982074 at Al72Cu10Y18 [2.75695523]
+KIM Cu-Zr windows (at.% Zr) [[10.3, 16.21], [35.75, 36.87], [47.6, 58.3], [72.22, 79.7]]
+KIM B-Co-W C 56.0 / 82 inside 16
+KIM_mask B-Co-W C 44.5 / 82 inside 16
+R9 maximum absolute discrepancy X20_RF, X21_C, gamma1, gamma2, gamma3 [9.09494702e-13 3.55271368e-15 4.77048956e-18 3.05311332e-16
+ 6.66133815e-16]
+Appendix I classes 695 376 319
+Appendix I superset and exact overlaps {'Ag-Mg-Yb': [0, []], 'Al-C-La': [0, []], 'Al-Co-Ho': [2, [(243, '3000d8d117419cbbd4')]], 'B-Co-W': [0, []], 'Ca-Mg-Pd': [0, []], 'Ce-Cu-Ga': [0, []], 'Cu-Mg-Yb': [1, []], 'Mg-Pd-Yb': [0, []], 'Mg-Yb-Zn': [1, []]}
+Appendix I Hmix, S(R=8.314), S(R=8.31446...) count within 0.001; max abs [639 695 695] [4.71750000e+00 4.95578913e-05 8.40623501e-04]
+X21_C finite 695 of 695
+X21_C OOF diagnostic (split seed, score) 0 0.8258992805755395
+X21_C OOF diagnostic (split seed, score) 1 0.8215827338129497
+X21_C OOF diagnostic (split seed, score) 2 0.8244604316546763
+X21_R finite 319 of 319
+X21_R OOF diagnostic (split seed, score) 0 0.5743318175012845
+X21_R OOF diagnostic (split seed, score) 1 0.5404463768142895
+X21_R OOF diagnostic (split seed, score) 2 0.5147996923890954
+DU22 rows and most common labels 5906 [('0.2', 3752), ('0.0', 1569), ('2.0', 83)]
+DU22 superset and exact overlaps {'Ag-Mg-Yb': [0, []], 'Al-C-La': [0, []], 'Al-Co-Ho': [2, [(4114, '3000d8d117419cbbd4')]], 'B-Co-W': [0, []], 'Ca-Mg-Pd': [0, []], 'Ce-Cu-Ga': [0, []], 'Cu-Mg-Yb': [1, []], 'Mg-Pd-Yb': [0, []], 'Mg-Yb-Zn': [1, []]}
+compVec n,d,imputations, max |error| centroids k=2 [5549, 118, 0, 5.551115123125783e-16]
+magpie n,d,imputations, max |error| centroids k=2 [5549, 88, 440, 6.28642737865448e-09]
+oliynyk n,d,imputations, max |error| centroids k=2 [5549, 176, 880, 1.4202669262886047e-08]
+[{'variant': 'base', 'sha256': '59ef880274a57adf192f4635697665ac3ef44d8938462a07f70d8c7018800e0e', 'train_rows': 792, 'validation_rows': 198, 'r2_filename': 0.8811, 'r2_replay': np.float64(0.881055000432532), 'mae_mm': np.float64(1.5180243854570872), 'map_rows': 5151, 'map_max_abs_mm': np.float64(3.528611898422241), 'map_mae_mm': np.float64(0.9210331703338593)}, {'variant': 'mixup', 'sha256': 'df2d05a3ab10a4fa37b0c2c3f848eb61aee8af3b11ff4f59edfddf662de0982b', 'train_rows': 831, 'validation_rows': 198, 'r2_filename': 0.8941, 'r2_replay': np.float64(0.8940869771845621), 'mae_mm': np.float64(1.477731133831872), 'map_rows': 5151, 'map_max_abs_mm': np.float64(7.152557373046875e-06), 'map_mae_mm': np.float64(4.387901630523806e-07)}]
+{'n': 7604, 'n_class': 6858, 'kernel': 2.7999999999999985, 'n_unique_kernels': 1, 'mse_all': 0.6158973296093114, 'train': {'n': 7300, 'rmse_mm': 0.5843870573780698}, 'test': {'n': 152, 'rmse_mm': 3.773971282404272}, 'val': {'n': 152, 'rmse_mm': 0.40845174729722633}}
+SI3 reconstructed|discrepancies 7949 24 max 5.411493475548923e-11

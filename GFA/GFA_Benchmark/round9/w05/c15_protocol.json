@@ -1,0 +1,12 @@
+{
+ "utc": "2026-12-28T19:36:51.359291+00:00",
+ "purpose": "Additional structural test, after inactive Ho3 and Co5.5Ho perturbations. Keep nominal binary and add Ho3. Test every subset of seven C15 compositions at mask15, plus all six Ivanova points and all seven for every mask. Determine if ranking can change with the first centre alone. Project the second centre onto the whole C15 line as a mathematical bound for 72 scenarios, without assuming continuity or an isotherm.",
+ "sha256": {
+  "round9/w05/c15.py": "847011c5715dcebb80e50d9882ab48225e6647f1297943414f1e931429524d90",
+  "round9/w05/ho_replay.json": "1d8504a6699985920a76fd5fc4358dd91ab3db4d6292e554ea2c961aa06d4b2d",
+  "round9/w05/ho_certificate.csv": "aa684fb87395749e3965a06c9e7f44fa8877999e718723af16560cf0ecc9db2a",
+  "round9/w05/ho_predictions.csv": "7640bff933157919f0d7154fc857b07993e9829153ae0a291a608320bd550ada",
+  "round9/w05/ho_scores.csv": "6d9559ca8c1c140b8eeb692915375c1489821c80173e45708dab9264b4b60567",
+  "round9/w05/phase/solid_solution.csv": "5815d264a78d14bbcfa6211af6649351409fab123f9572eafcd35dcce52a4469"
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "snapshot": "R9",
+  "seeds": [
+    20261228,
+    20261229,
+    20261230
+  ],
+  "external_pool": 4341,
+  "class_counts": {
+    "Ribbon": 3422,
+    "None": 836,
+    "BMG": 83
+  },
+  "pool_hash": "9e9663b0428b7772603f8d1d38497ba2709f0fc64a8c1fd6ab6f89427de0e178",
+  "sampling": "PCG64 without replacement, BMG/Ribbon/None, sorted selected indices",
+  "each_class": 83,
+  "n_classifier_train": 249,
+  "classifier_fits": 3,
+  "classifier_inputs": 201,
+  "classifier_hash": {
+    "20261228": "8f69310044adc0380ec989bb5a234ad874a9bc91e61d9c227b1cd0d5e391fc37",
+    "20261229": "31425abe2fe6eb2cc54a2f892b8a42d27a22963fb4f0e17363d4b36220dc9bda",
+    "20261230": "127f8a8a14d29adfbaabb4420e4536cbccd237ad039763ad1fad08eb3cfec854"
+  },
+  "regression_fits": 30,
+  "regression_inputs": 213,
+  "disjoint_id_composition_source_superset": true,
+  "base_train_hashes_match": true,
+  "splits_match": true,
+  "max_export_error": 0.0,
+  "in_primary_ranking": false,
+  "rows": 1440,
+  "sha256": {
+    "pool.csv": "5f66dd8a540a20b9921a56af33c9b717bedf304934c0c5c29d52df125dd2c3eb",
+    "gfa_matrix.npz": "d5d69aedbf9ce4de0143e61edfb1f65eb005d764c862052263991b7f385aec33",
+    "features.csv": "b0ba2041aebeee7bdcb1a6337dcc31cbffabb4202109c2b454fd83f3e70dab0a",
+    "ward_seeds.csv": "9372350b034258d7b164d839c6cf124121751b57e11809d2b8f25c3368813c9a",
+    "Forests.java": "7598e18ae63199b87388cca1cf2c7aabcf5ea16ec09f491044dba39a6bbf8b27",
+    "fit.py": "7f620a3d5ef8765ad5994939b16fb1007ad611b68eedbaf38ccd80d44f864fb2",
+    "balanced.py": "1fb4f2ff275059c7df84f5c5f466b74360274a78094a73090d7a26a3c87fb997",
+    "weka.jar": "41ac002540c42e9d519f904ef13fb0f12e2b5313cdc31aa7e06de458176c88eb",
+    "Forests$Forest.class": "cf9a42fe547dda31ccc69ca13256db43556c3b70c8c741b4bf6262e082b007f6",
+    "Forests$Model.class": "59494a9b71ebb0cbc4d20796ff72c683ac50d58ead20e91daba73c93c0884b13",
+    "Forests.class": "172dd2f814495e2e272d83334be4ca5e8352b06e96598baeb70d5590af4abeac"
+  }
+}

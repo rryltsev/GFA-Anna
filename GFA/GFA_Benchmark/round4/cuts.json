@@ -1,0 +1,15 @@
+{
+ "target": "target = eligible primary numerical series not in registered exclusions, D06 prior RF exact systems, or landolt_previously_screened. No selection by C. Re-include prior supporting evidence only once with primary table and provenance. Retain direct critical diameters as reported and identify XRD/geometry limitations. Separate subsets for prior support and patent exclusions. Numerals are not assumed continuous measurements.",
+ "adjudication": {
+  "B-Co-Ta": "Wang et al. 2011 primary table, six dc with copper mould and author classification of glass. No individual XRD verified in that article. Cross-check separate 2015 XRD at B35 only. No pooling. Exclude as stricter alternative.",
+  "Mg-Yb-Zn": "CN101736209B examples 1 & 4-37, only 16 ternary entries. Same group article 10.1063/1.3075062 confirms rod protocol and overlaps. Author-reported critical diameters, XRD shown for exemplar, not verified individually. Exclude 38 by method statement, include for sensitivity. Exclude system for stricter alternative.",
+  "Al-Co-Er": "Hui series retained only as separate sensitivity, as before. Different language versions disagree on process and crystal fraction. Check H15 if accepted inventory present. Do not count as 16th numerical system.",
+  "B-Fe-Y": "A 3 point critical diameter study, different laboratory, cannot be stitched to patent threshold tests. Retain existing B-Fe-Y intervals as additional only."
+ },
+ "secondary": [
+  "drop all bounds and reapply 5 compositions, 3 pairs",
+  "exclude old support triple, exclude patents, exclude higher order supersets, compare prior 13, test composition rule W vs negP, ML variants and free grids unchanged",
+  "paired H15 vs H on admitted full inventories and eligible target intersection; like-for-like for fixed fraction and binary or extended sets. Structural and partial lists each analysed separately with overlaps explicitly marked. Additional Al-Co-Er and example 38 not pooled."
+ ],
+ "old_reproduction": "All old and new series are evaluated together on frozen records with chemistry + paper group disjoint folds for local RF and controls. ML previously seen test labels on supporting rows are disclosed, not claimed as a blind replication. The old physical predictions are verified by ID."
+}

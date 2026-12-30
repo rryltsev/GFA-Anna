@@ -1,0 +1,51 @@
+﻿parent,system,formula,source,locator,status,caution
+Al-Co-Gd,Co-Gd,Gd2Co17,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+Al-Co-Gd,Co-Gd,GdCo5,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+Al-Co-Gd,Co-Gd,Gd2Co7,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+Al-Co-Gd,Co-Gd,GdCo3,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+Al-Co-Gd,Co-Gd,GdCo2,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+Al-Co-Gd,Al-Co-Gd,GdCo0.74Al1.26,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+Al-Co-Gd,Al-Gd,GdAl2,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+Al-Co-Gd,Al-Gd,GdAl3,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+Al-Co-Gd,Al-Co,CoAl,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+Al-Co-Gd,Al-Co,Co2Al5,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+Al-Co-Gd,Al-Co,Co4Al13,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+Al-Co-Gd,Al-Co,Co2Al9,10.1016/j.jallcom.2006.04.061,"Table 1, p. 133",incomplete_section,Only Gd ≤ 33.3 at.%
+B-Co-Nb,B-Co,CoB,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+B-Co-Nb,B-Co,Co2B,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+B-Co-Nb,B-Co,Co3B,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+B-Co-Nb,Co-Nb,NbCo3,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+B-Co-Nb,Co-Nb,NbCo2,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+B-Co-Nb,Co-Nb,NbCo,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+B-Co-Nb,B-Nb,NbB2,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+B-Co-Nb,B-Nb,Nb3B4,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+B-Co-Nb,B-Nb,NbB,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+B-Co-Nb,B-Nb,Nb3B2,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+B-Co-Nb,B-Co-Nb,Nb2Co21B6,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+B-Co-Nb,B-Co-Nb,NbCoB,"B. B. Argent, Phase diagrams of alloys based on niobium",p. 338 Fig. 7,incomplete_section,"A and B unresolved, phase labels nominal at 800 °C"
+Ag-Ca-Mg,Ag-Mg,Mg54Ag17,10.1038/s41598-017-03643-7,Fig. 1a,partial_liquidus,Mg-rich region only
+Ag-Ca-Mg,Ag-Mg,Mg37Ag9,10.1038/s41598-017-03643-7,Fig. 1a,partial_liquidus,Mg-rich region only
+Ag-Ca-Mg,Ag-Mg,Mg5Ag17,10.1038/s41598-017-03643-7,Fig. 1a,partial_liquidus,Mg-rich region only
+Ag-Ca-Mg,Ag-Mg,MgAg,10.1038/s41598-017-03643-7,Fig. 1a,partial_liquidus,Mg-rich region only
+Ag-Ca-Mg,Ca-Mg,Mg2Ca,10.1038/s41598-017-03643-7,Fig. 1a,partial_liquidus,Mg-rich region only
+Ag-Mg-Yb,Ag-Mg,Mg54Ag17,10.1038/s41598-017-03643-7,Fig. 1b,partial_liquidus,Mg-rich region only
+Ag-Mg-Yb,Ag-Mg,Mg37Ag9,10.1038/s41598-017-03643-7,Fig. 1b,partial_liquidus,Mg-rich region only
+Ag-Mg-Yb,Ag-Mg,Mg5Ag17,10.1038/s41598-017-03643-7,Fig. 1b,partial_liquidus,Mg-rich region only
+Ag-Mg-Yb,Ag-Mg,MgAg,10.1038/s41598-017-03643-7,Fig. 1b,partial_liquidus,Mg-rich region only
+Ag-Mg-Yb,Mg-Yb,Mg2Yb,10.1038/s41598-017-03643-7,Fig. 1b,partial_liquidus,Mg-rich region only
+Ca-Mg-Pd,Mg-Pd,Mg6Pd,10.1038/s41598-017-03643-7,Fig. 1c,partial_liquidus,selected visible labels only
+Ca-Mg-Pd,Mg-Pd,Mg5Pd2,10.1038/s41598-017-03643-7,Fig. 1c,partial_liquidus,selected visible labels only
+Ca-Mg-Pd,Mg-Pd,MgPd,10.1038/s41598-017-03643-7,Fig. 1c,partial_liquidus,selected visible labels only
+Ca-Mg-Pd,Ca-Mg,Mg2Ca,10.1038/s41598-017-03643-7,Fig. 1c,partial_liquidus,selected visible labels only
+Mg-Pd-Yb,Mg-Pd,Mg6Pd,10.1038/s41598-017-03643-7,Fig. 1d,partial_liquidus,selected visible labels only
+Mg-Pd-Yb,Mg-Pd,Mg5Pd2,10.1038/s41598-017-03643-7,Fig. 1d,partial_liquidus,selected visible labels only
+Mg-Pd-Yb,Mg-Pd,MgPd,10.1038/s41598-017-03643-7,Fig. 1d,partial_liquidus,selected visible labels only
+Mg-Pd-Yb,Mg-Yb,Mg2Yb,10.1038/s41598-017-03643-7,Fig. 1d,partial_liquidus,selected visible labels only
+Cu-Mg-Yb,Mg-Yb,Mg2Yb,10.1016/j.actamat.2017.02.013,"pp. 190, 192–193",partial_liquidus,illustrative binary phases considered by authors
+Cu-Mg-Yb,Cu-Yb,CuYb,10.1016/j.actamat.2017.02.013,"pp. 190, 192–193",partial_liquidus,illustrative binary phases considered by authors
+Cu-Mg-Yb,Cu-Yb,Cu2Yb,10.1016/j.actamat.2017.02.013,"pp. 190, 192–193",partial_liquidus,illustrative binary phases considered by authors
+Cu-Mg-Yb,Cu-Yb,Cu7Yb2,10.1016/j.actamat.2017.02.013,"pp. 190, 192–193",partial_liquidus,illustrative binary phases considered by authors
+Cu-Mg-Yb,Cu-Mg,Mg2Cu,10.1016/j.actamat.2017.02.013,"pp. 190, 192–193",partial_liquidus,illustrative binary phases considered by authors
+Cu-Mg-Yb,Cu-Mg,Cu2Mg,10.1016/j.actamat.2017.02.013,"pp. 190, 192–193",partial_liquidus,illustrative binary phases considered by authors
+Al-Ce-Cu,Al-Cu,Cu5Al4,10.1007/s11669-010-9677-9,p. 275,conflict_with_archive,additional binary nominal points absent from fixed Al-Cu inventory
+Al-Ce-Cu,Al-Cu,Cu3Al,10.1007/s11669-010-9677-9,p. 275,conflict_with_archive,additional binary nominal points absent from fixed Al-Cu inventory

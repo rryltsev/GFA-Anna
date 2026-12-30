@@ -1,0 +1,4 @@
+﻿system,formula_as_reported,kind,diameter_mm,locator,reason,url,asset
+B-Nd-Ni,Ni4NdB,nominal only,6,"Gao et al. 2012 pp.229,233, abstracts. Fig.2 and §2.2","Likely Nd-1-1, no explicit crosswalk. Pr listed in §1.1.",https://www.hplpb.com.cn/cn/article/pdf/preview/5865.pdf#page=2,HPL_5865_zh.pdf
+B-Nd-Ni,Ni13Nd3B2,nominal only,6,"Gao et al. 2012 pp.229,233, abstracts. Fig.2 and §2.2","Likely Nd-2-1, no explicit crosswalk. Pr listed in §1.1.",https://www.hplpb.com.cn/cn/article/pdf/preview/5865.pdf#page=2,HPL_5865_zh.pdf
+Mg-Ni-Si,Mg75Ni15Si10,sample reported in indexed abstract only,3,"2006, 2, pp.73–76, indexed abstract W2262585810","Cylinders 3,4,5,6,7,8 mm. At 3 mm presence of amorphous material only. Full paper and composition units missing.",https://api.openalex.org/works/W2262585810,OA_MgNiSi.json

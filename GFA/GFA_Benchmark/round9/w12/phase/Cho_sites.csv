@@ -1,0 +1,4 @@
+﻿system,type,sg_number,Z,element,site,x,y,z,occupied,locator,DOI,URL,verification
+Ce-Cu-Ga,NaZn13,226,8,Ce,8a,0.25,0.25,0.25,1,"Table 2, Ce block, before printed p.3075",10.1021/cm803297q,https://electronicsandbooks.com/edt/manual/Magazine/C/Chemistry%20of%20Materials/2009%20%20Volume%2021/Issue%2014%2C%20Pages%203027-3468/3072-3078.pdf#page=3,indexed_text_only
+Ce-Cu-Ga,NaZn13,226,8,Cu,8b,0,0,0,0.836(9),"Table 2, Ce block, before printed p.3075",10.1021/cm803297q,https://electronicsandbooks.com/edt/manual/Magazine/C/Chemistry%20of%20Materials/2009%20%20Volume%2021/Issue%2014%2C%20Pages%203027-3468/3072-3078.pdf#page=3,indexed_text_only
+Ce-Cu-Ga,NaZn13,226,8,Cu+Ga,96i,0,0.17797(4),0.12153(4),1,"Table 2, Ce block, before printed p.3075",10.1021/cm803297q,https://electronicsandbooks.com/edt/manual/Magazine/C/Chemistry%20of%20Materials/2009%20%20Volume%2021/Issue%2014%2C%20Pages%203027-3468/3072-3078.pdf#page=3,indexed_text_only

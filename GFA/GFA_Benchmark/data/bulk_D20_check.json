@@ -1,0 +1,35 @@
+{
+  "xlrd": "2.0.2",
+  "sheet": "Sheet1",
+  "nrows": 6640,
+  "nonempty_xls": 6639,
+  "xls_code_counts": {
+    "0.0": 6616,
+    "BMG": 23
+  },
+  "csv_classes": {
+    "Crystal": 1700,
+    "Ribbon": 3763,
+    "BMG": 1174
+  },
+  "n_csv": 6637,
+  "same_formula_D": 6637,
+  "same_except_class": 6637,
+  "only_xls_first": [
+    [
+      "Cs100",
+      0.0,
+      null,
+      null,
+      301.7
+    ],
+    [
+      "Hg100",
+      0.0,
+      null,
+      null,
+      234.32
+    ]
+  ],
+  "only_csv_first": []
+}

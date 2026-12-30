@@ -1,0 +1,20 @@
+{
+  "system": "Ni_P1",
+  "stage": "NPT0",
+  "mode": "NPT",
+  "write": false,
+  "dt_fs": 1.0,
+  "duration_ps": 0.1,
+  "steps": 100,
+  "mean_T_K": 1461.7923102190734,
+  "mean_p_GPa": -0.25067573454023545,
+  "mean_v_A3": 19.56199194377251,
+  "v_tail_A3": 19.544419344808542,
+  "T_target": 2300,
+  "seconds": 14.576436968000053,
+  "rate": 6.860387090448237,
+  "warm_rate": 6.860387090448237,
+  "buffer_io_s": 0,
+  "trajectory_bytes": 0,
+  "completed": "2026-12-25T18:02:05+05:00"
+}

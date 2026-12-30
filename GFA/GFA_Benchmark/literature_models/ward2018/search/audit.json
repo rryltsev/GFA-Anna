@@ -1,0 +1,25 @@
+{
+  "archive_sha256": "bcd1d73cc4c771340d0f730b13e413743a6ae129691bdc3fa2c48d7b04aa7299",
+  "member": "Ward2018/data/run-search-lm105/results.csv",
+  "article_doi": "10.1016/j.actamat.2018.08.002",
+  "archive_doi": "10.18126/M2662X",
+  "unique_rows": {
+    "LM601": 2711547,
+    "LM105": 181401
+  },
+  "pareto_sizes": {
+    "LM601": 41,
+    "LM105": 38
+  },
+  "gfa_class_counts": {
+    "0": 2648376,
+    "1": 63155,
+    "2": 16
+  },
+  "candidate_matches": [
+    "LM601-Op2",
+    "LM105-Op1"
+  ],
+  "all_measured_and_Tg_predicted_empty": true,
+  "class_predicted_equals_p_none": true
+}

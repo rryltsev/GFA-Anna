@@ -1,0 +1,10 @@
+source,temperature_C,table,alloy,phase,nominal_Al,nominal_Ni,nominal_Er,measured_Al,measured_Ni,measured_Er,comment
+10.13264/j.cnki.ysjskx.2021.03.007,400,2,16,tau11,20,30,50,16.637,16.552,66.811,EPMA-WDS and Fig. 5
+10.13264/j.cnki.ysjskx.2021.03.007,400,2,18,tau8,19,61,20,18.289,54.565,27.146,
+10.13264/j.cnki.ysjskx.2021.03.007,400,2,23,tau12,10,40,50,4.047,30.641,65.312,Fig. 6
+10.13264/j.cnki.ysjskx.2021.03.007,400,2,40,tau8,8,52,40,18.592,54.167,27.241,
+10.13264/j.cnki.ysjskx.2021.03.007,400,2,41,tau8,12,53,35,18.470,53.861,27.669,
+10.13264/j.cnki.ysjskx.2021.03.007,400,2,42,tau11,30,30,40,16.114,16.860,67.026,
+10.13264/j.cnki.ysjskx.2021.03.007,400,2,43,Er2Ni17,3,87,10,0,88.015,11.985,
+10.13264/j.cnki.ysjskx.2021.03.007,400,2,43,(Ni),3,87,10,,,,No numerical values. All three fields shown as dashes
+10.13264/j.cnki.ysjskx.2021.03.007,400,2,45,tau8,10,60,30,17.957,54.812,27.231,

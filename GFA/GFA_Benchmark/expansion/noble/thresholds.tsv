@@ -1,0 +1,59 @@
+source	file	doi	page	location	method	formula	Dmm	Tg	Tx	Tl	temperature_unit
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.open.1.double_read	arc_Ni2P_B2O3_silica_water	Pd20Ni60P20	<10				
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.open.2.double_read	arc_Ni2P_B2O3_silica_water	Pd25Ni50P25	<10				
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.open.3.double_read	arc_Ni2P_B2O3_silica_water	Pd31Ni46P23	<10				
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.open.4.double_read	arc_Ni2P_B2O3_silica_water	Pd37Ni37P26	<10				
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.open.5.double_read	arc_Ni2P_B2O3_silica_water	Pd45Ni30P25	<10				
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.open.6.double_read	arc_Ni2P_B2O3_silica_water	Pd55Ni20P25	<10				
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.open.7.double_read	arc_Ni2P_B2O3_silica_water	Pd70Ni10P20	<10				
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.open.8.double_read	arc_Ni2P_B2O3_silica_water	Pd36Ni50P14	<10				
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.open.9.double_read	arc_Ni2P_B2O3_silica_water	Pd50Ni36P14	<10				
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.open.10.double_read	arc_Ni2P_B2O3_silica_water	Pd60Ni27P13	<10				
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.filled.1.Table2	arc_Ni2P_B2O3_silica_water	Pd25Ni57P18	>=10	285	377		C
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.filled.2.Table2	arc_Ni2P_B2O3_silica_water	Pd30Ni50P20	>=10	310	400		C
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.filled.3.Table2	arc_Ni2P_B2O3_silica_water	Pd35Ni45P20	>=10	308	410		C
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.filled.4.Table2	arc_Ni2P_B2O3_silica_water	Pd37Ni42P21	>=10	310	405		C
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.filled.5.Table2	arc_Ni2P_B2O3_silica_water	Pd40Ni40P20	>=10	303	405		C
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.filled.6.Table2	arc_Ni2P_B2O3_silica_water	Pd44Ni40P16	>=10	300	395		C
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.filled.7.Table2	arc_Ni2P_B2O3_silica_water	Pd46Ni36P18	>=10	300	389		C
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.filled.8.Table2	arc_Ni2P_B2O3_silica_water	Pd50Ni34P16	>=10	292	396		C
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.filled.9.Table2	arc_Ni2P_B2O3_silica_water	Pd50Ni28P22	>=10	311	403		C
+OSTI474905	474905.pdf	10.2172/474905	8	Fig2.filled.10.Table2	arc_Ni2P_B2O3_silica_water	Pd60Ni20P20	>=10	315	371		C
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.1.double_read	SPEX_B2O3_silica_water	Pd30Cu50P20	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.2.double_read	SPEX_B2O3_silica_water	Pd35Cu45P20	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.3.double_read	SPEX_B2O3_silica_water	Pd40Cu35P25	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.4.double_read	SPEX_B2O3_silica_water	Pd48Cu26P26	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.5.double_read	SPEX_B2O3_silica_water	Pd55Cu20P25	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.6.double_read	SPEX_B2O3_silica_water	Pd58Cu17P25	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.7.double_read	SPEX_B2O3_silica_water	Pd65Cu15P20	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.8.double_read	SPEX_B2O3_silica_water	Pd70Cu10P20	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.9.double_read	SPEX_B2O3_silica_water	Pd40Cu45P15	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.10.double_read	SPEX_B2O3_silica_water	Pd45Cu43P12	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.11.double_read	SPEX_B2O3_silica_water	Pd52Cu36P12	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.12.double_read	SPEX_B2O3_silica_water	Pd60Cu25P15	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.open.13.double_read	SPEX_B2O3_silica_water	Pd62Cu20P18	<7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.1.Table2	SPEX_B2O3_silica_water	Pd40Cu43P17	>=7	281	324		C
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.2.Table2	SPEX_B2O3_silica_water	Pd40Cu40P20	>=7	275	326		C
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.3.Table2	SPEX_B2O3_silica_water	Pd44Cu40P16	>=7	300	331		C
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.4.double_read	SPEX_B2O3_silica_water	Pd45Cu37P18	>=7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.5.Table2	SPEX_B2O3_silica_water	Pd45Cu35P20	>=7	287	360		C
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.6.double_read	SPEX_B2O3_silica_water	Pd45Cu34P21	>=7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.7.Table2	SPEX_B2O3_silica_water	Pd50Cu35P15	>=7	312	340		C
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.8.Table2	SPEX_B2O3_silica_water	Pd50Cu34P16	>=7	316	344		C
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.9.Table2	SPEX_B2O3_silica_water	Pd50Cu30P20	>=7	289	346		C
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.10.double_read	SPEX_B2O3_silica_water	Pd53Cu31P16	>=7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.11.Table2	SPEX_B2O3_silica_water	Pd50Cu27P23	>=7	292	319		C
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.12.double_read	SPEX_B2O3_silica_water	Pd52Cu29P19	>=7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.13.double_read	SPEX_B2O3_silica_water	Pd53Cu25P22	>=7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.14.double_read	SPEX_B2O3_silica_water	Pd55Cu27P18	>=7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.15.Table2	SPEX_B2O3_silica_water	Pd55Cu25P20	>=7	315	382		C
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.16.double_read	SPEX_B2O3_silica_water	Pd57Cu22P21	>=7				
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.17.Table2	SPEX_B2O3_silica_water	Pd58Cu20P22	>=7	323	372		C
+OSTI474905	474905.pdf	10.2172/474905	9	Fig3.filled.18.Table2	SPEX_B2O3_silica_water	Pd60Cu20P20	>=7	323	387		C
+He2017NiTa	ninta1.jpg	10.1016/j.jnoncrysol.2017.07.004		Fig1a.x5	suction_water_cooled_Cu_mold_Ar	Ni62Nb33Ta5	>=2				
+He2017NiTa	ninta1.jpg	10.1016/j.jnoncrysol.2017.07.004		Fig1a.x10	suction_water_cooled_Cu_mold_Ar	Ni62Nb28Ta10	>=2				
+He2017NiTa	ninta1.jpg	10.1016/j.jnoncrysol.2017.07.004		Fig1a.x15	suction_water_cooled_Cu_mold_Ar	Ni62Nb23Ta15	>=2				
+He2017NiTa	ninta1.jpg	10.1016/j.jnoncrysol.2017.07.004		Fig1a.x20	suction_water_cooled_Cu_mold_Ar	Ni62Nb18Ta20	>=2				
+He2017NiTa	ninta1.jpg	10.1016/j.jnoncrysol.2017.07.004		Fig1a.x25	suction_water_cooled_Cu_mold_Ar	Ni62Nb13Ta25	>=2				
+He2017NiTa	ninta1.jpg	10.1016/j.jnoncrysol.2017.07.004		Fig1a.x30	suction_water_cooled_Cu_mold_Ar	Ni62Nb8Ta30	<2				
+He2017NiTa	ninta1.jpg	10.1016/j.jnoncrysol.2017.07.004		Fig1a.x35	suction_water_cooled_Cu_mold_Ar	Ni62Nb3Ta35	<2				

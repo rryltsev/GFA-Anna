@@ -1,0 +1,11 @@
+﻿example,formula,sample_mm,patent_Tg_K,patent_Tx_K,patent_delta_K,patent_XRD,article_rod_mm,article_XRD,article_rod_Tg_K,article_rod_Tx_K,article_Table1_row,article_Tg_K,article_Tx_K,article_Fig2_ribbon,same_Table1_TgTx,relation,previous_reserve,proxy
+1,Ta42Ni40Co18,2,983,1023,40,Fig.1 bottom,2,halo only,983,1023,2,993,1032,True,False,"same nominal, same rod size",True,R21 587
+4,Ta42Ni38Co20,2,993,1023,30,not shown,2,crystalline peaks,,,3,1003,1038,True,False,crystals at same size in article,True,
+5,Ta42Ni42Co16,1,998,1038,40,not shown,2,crystalline peaks,,,1,998,1038,True,True,article tests larger rod with crystals,True,
+6,Ta42Ni36Co22,1,1005,1035,30,not shown,,,,,4,1005,1035,True,True,no rod test for formula in article,False,D20 5803|D12W 7401|D12W 7714
+7,Ta42Ni34Co24,1,1000,1032,32,not shown,,,,,,,,False,,no rod test for formula in article,False,
+8,Ta42Ni32Co26,1,1002,1028,26,not shown,,,,,,,,False,,no rod test for formula in article,False,
+9,Ta44Ni38Co18,1,996,1028,32,not shown,,,,,,,,False,,no rod test for formula in article,False,
+10,Ta46Ni36Co18,1,991,1027,36,not shown,,,,,5,991,1027,False,True,no rod test for formula in article,False,
+11,Ta48Ni34Co18,1,985,1019,34,not shown,,,,,,,,False,,no rod test for formula in article,False,
+12,Ta50Ni32Co18,1,980,1015,35,not shown,,,,,6,980,1015,False,True,no rod test for formula in article,False,

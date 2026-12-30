@@ -1,0 +1,41 @@
+{
+  "method": "builtin_vlm",
+  "reason": "No MINERU_API_TOKEN available. PDF viewed locally with Poppler renders and built-in vision.",
+  "file": "../../papers/1-s2.0-S0022309322004422-main.pdf",
+  "sha256": "f0894955fd1601bd37eebb42a25d173577cfb53941f5463fad1d4266b80ffe9d",
+  "pages": 7,
+  "requested_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "processed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "source_markdown": "document.md",
+  "blocks": "blocks.jsonl",
+  "schema": "One JSON object per selected source block. id, page (physical, one-based), order (one-based on that page), type, content; optional asset and caption_id.",
+  "renders": "render/p-{1..7}.png, 128 dpi",
+  "scope": "Selected methods, model, examples, metadata, validation and provenance only. All seven physical pages inspected. No full transcription or data digitization from plots.",
+  "gaps": [
+    "No original split IDs or optimizer settings in the paper.",
+    "Fig. 2 enlarged to 384 dpi. The serif lowercase i in Bi resembles a capital I. Bi follows Pb at atomic number 83. The upper schematic shows Ta twice. Only the lower input grid was used.",
+    "Poppler reported nameToUnicode lookup warnings for three non-Latin language resources. Page renderings were readable."
+  ],
+  "checks": [
+    "Read Fig. 2 row order and all 100 cells, Fig. 3 stage order, and sections 2.1–2.3 and 3.",
+    "Checked Table 1 and p. 4 examples visually. Training MAE and RMSE both printed as 0.2984.",
+    "Inspected pages 5–7 for extra model specifications, data and supplementary statements.",
+    "Validate SHA-256, ID and caption references, asset paths, coverage, seed examples and map order with check_source.py."
+  ]
+}

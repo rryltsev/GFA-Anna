@@ -1,0 +1,20 @@
+{
+ "utc": "2026-12-28T17:16:58.197847+00:00",
+ "design": "Retrospective sensitivity to two positions in the 1:13 family. Start from the combined R8 structural set (28 rows incl. pure elements). All four combinations, prior only as baseline. Keep H, f=0.15, scores, ties and strict rods unchanged. Report both centre and mean product locations relative to the Ce <= 1/3 coverage. No admission to structural registry or full equilibrium cohort, no selection of a preferred variant.",
+ "prior": "Cu6.80CeGa6.04",
+ "alternative": "CeCu5.68Ga7.32",
+ "sha256": {
+  "round9/w02/ce_test.py": "01b1fe1a093349bf4fff49aa378a258f70eb7f734e5814143ead671baf9032ce",
+  "round9/w02/phase/checked.csv": "0e2f72f2c136fa06611eff86aa86494966819e78d2fa099f6db8a74576108de2",
+  "round9/w02/phase/cma216.pdf": "61290b15558f5cf0880a423fdf977eaa8b3094530caf4849028076c194483380",
+  "round5/phases/nrp9.jpg": "793cce56adee47be00a9bff11cae16b62ee8b5a7775d51834dc4185c587beb81",
+  "round8/phase_points.csv": "3ee0484e22071576726ba9c5e11a7e57a2b3c0c4d6f87d988ffb3356a92bc6ef",
+  "round8/predictions.csv": "da76e20413fe21499a73e6704fdd8a48bacb209a0b77a7e54f8ec8f79c442d67",
+  "round8/phase_scores.csv": "1d6a50345b2ef5d1828d6672187fb580decfd9a448d9aff66a087167ae426921",
+  "round8/phase_centres.csv": "aac24070872b136bb2bc34e2f36050ee0d788df361fabf58cc88a85c55e88024",
+  "round8/observations.csv": "301703effbae93ee1248f277876aef9df74481ccdbbb8bdb4cc9aca1f69bdcf1",
+  "round7/structural/models.json": "976d194ca9e4cb3ff959f859f04299c0af368ea8c5e496e3da9168147c12d92a",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "gfa_bench/metrics.py": "52720750ca2414bd7f61e7c1754220c6cd530e22a9b068f8d7acfc1710f3571a"
+ }
+}

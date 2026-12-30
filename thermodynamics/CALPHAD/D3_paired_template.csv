@@ -1,0 +1,1 @@
+sample_id,appendix_idx,source_doi,source_locator,series_id,system,component_order,mole_fractions,T_K,T_star_K,pressure_Pa,phase,source_kind,H_ref,uncertainty_H,status,exclusion_reason,sample_set,model_a,version_a,model_b,version_b,independent_a,independent_b,evidence_a,evidence_b,T_match,H_a,H_b,delta_abs_error,n_starts,hardware,seconds_a,seconds_b

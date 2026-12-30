@@ -1,0 +1,165 @@
+﻿name,source,http,error,bytes,pages,sha256,timeUTC
+cas17.html,https://ir.imr.ac.cn/handle/321006/33908?mode=full,,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>,,,,2026-12-29T02:52:20.608688+00:00
+dc_103.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.intermet.2019.106603%22&page[size]=5,200,,203,,efdcd459362f2ffd4248e4b3054d240edb2c00cf5ac88bcdafb69c399e9ba6e0,2026-12-29T03:07:04.438635+00:00
+dc_106.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/S1359-6462%2800%2900652-7%22&page[size]=5,200,,206,,ea6d77a558a4bc6ed211b734ebf1947210c3459fc31a34004ca048d35f1c4289,2026-12-29T03:04:29.888019+00:00
+dc_107.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1109/TMAG.2008.2001994%22&page[size]=5,200,,198,,6f3596bf553b6019ca5692493fb42184c0f6bfed37d679cb5c6bbb68f7b175d3,2026-12-29T03:04:36.126594+00:00
+dc_108.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.intermet.2012.09.015%22&page[size]=5,200,,203,,0f215a5cbe4a4c25ce3ef0d6c0f7b9f627c06a42e8bbc412ee9b741f2c523d8d,2026-12-29T03:03:10.549417+00:00
+dc_11.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1007/s11434-011-4855-7%22&page[size]=5,200,,198,,1c39d126d9ac1a639700fed59c134de032ba447ac3c4a4d515dc68df36c7646d,2026-12-29T03:07:47.215864+00:00
+dc_12.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.jnoncrysol.2016.05.026%22&page[size]=5,200,,205,,5b8af1c221addd61c7be50ee9267d5ad80973efcf287095c5d832c07d8a41fec,2026-12-29T03:04:41.835810+00:00
+dc_13.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.intermet.2021.107135%22&page[size]=5,,HTTP Error 503: Service Unavailable,,,,2026-12-29T03:08:30.360958+00:00
+dc_14.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.jallcom.2006.07.105%22&page[size]=5,,The read operation timed out,,,,2026-12-29T03:08:33.198543+00:00
+dc_15.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.jallcom.2006.05.072%22&page[size]=5,200,,202,,01a86fffe8d1f2fc5e3d2f16c4f62552efeff4771eb80cfed6fdb4d6d4afc06d,2026-12-29T03:03:21.110666+00:00
+dc_16.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.4028/www.scientific.net/MSF.561-565.1267%22&page[size]=5,200,,216,,7ec41a2a9020edd069d2030c036c013f9c24b0b82915ec52f2d3522293d98309,2026-12-29T03:03:37.657172+00:00
+dc_17.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/S1005-8850%2807%2960108-X%22&page[size]=5,200,,206,,7f0b09e81304dd3a211047d7da77f59fba4f4c4c2070e2893a40633ef33e25cb,2026-12-29T03:03:44.816248+00:00
+dc_48.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.jallcom.2006.09.064%22&page[size]=5,200,,202,,e11c78c2b135ee00ec5a5b6d527a04a7165f9817d917fc732541d20d2cf60c07,2026-12-29T03:03:50.080880+00:00
+dc_49.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.jnoncrysol.2018.01.019%22&page[size]=5,200,,205,,f93ed6c45ec4db9cffffa59ea7c8b2735083934c53ec8c4ee90d6da92fb817a4,2026-12-29T03:04:46.343002+00:00
+dc_57.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/S0921-5093%2897%2980050-0%22&page[size]=5,200,,206,,4bad4c577a1e010cab2f2d72e67edd7210fdb720e3ce9f9329625cfd83686c9a,2026-12-29T03:03:53.930853+00:00
+dc_59.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1142/S0217984904007220%22&page[size]=5,200,,198,,761d94496832ef8a87fd8d3a7ab56faea918bb99cfad6d9f172acbc25cd56083,2026-12-29T03:04:58.550149+00:00
+dc_60.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.jnoncrysol.2022.121992%22&page[size]=5,200,,205,,1c35e0772bb145b78198601eba7b75f922e62523dfdf49da22bb1e0303bf3883,2026-12-29T03:05:01.397025+00:00
+dc_65.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.scriptamat.2005.11.074%22&page[size]=5,200,,205,,4c0efb68f968764553a5154569c896601cd2fb9e35642fc81c98fd71761e26d2,2026-12-29T03:03:57.891721+00:00
+dc_69.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.jnoncrysol.2008.07.012%22&page[size]=5,200,,205,,63bc4b806907fd3ef8cdb8f84bfb44fbd9d729afedde80bdee89494c7728be27,2026-12-29T03:05:12.493089+00:00
+dc_73.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.scriptamat.2005.11.023%22&page[size]=5,200,,205,,d08b2e465ef3ab710901e120df4a5ac6b3f6abd6076d706cb7ea2fe4146358bb,2026-12-29T03:05:16.514196+00:00
+dc_81.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.jallcom.2013.11.077%22&page[size]=5,200,,202,,e18fa1349e4aa7beaff189d4d03cb347687e9ecb1795f2b753e87260864df399,2026-12-29T03:05:26.337740+00:00
+dc_82.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.intermet.2014.09.003%22&page[size]=5,200,,203,,c64d9178b5b398e1b4aecd5c3fd89ef036cdcaea5076024e121151144bfd17aa,2026-12-29T03:05:34.117684+00:00
+dc_85.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.jallcom.2017.06.262%22&page[size]=5,200,,202,,9b4c4d90928f27fb69db4bbd687d24b57729fc206a96c8add3ad92eda79da33d,2026-12-29T03:04:10.852753+00:00
+dc_88.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/S1359-6454%2800%2900195-6%22&page[size]=5,200,,206,,2c2513ea4302d6cd50894fee2bfaca6af325ac8fbd92df0e6fd1f7f0a55c6ad3,2026-12-29T03:05:44.538543+00:00
+dc_89.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.intermet.2006.11.003%22&page[size]=5,200,,203,,3078ceec90c1095acdbce6c96a0b02ac009cb86e4147884798d62e22296b0f7e,2026-12-29T03:06:02.671213+00:00
+dc_90.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016/j.scriptamat.2006.08.021%22&page[size]=5,,The read operation timed out,,,,2026-12-29T03:06:18.998504+00:00
+dc_97.json,https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1063/1.4996269%22&page[size]=5,200,,190,,54765fecb922438ca72e54347c436fbcb4390b51a6d24cb549695764941735be,2026-12-29T03:04:18.793627+00:00
+er11_open.pdf,https://dev-openaire.d4science.org/RS/Springer-OA/data/Springer-OA/pdf/2e3/aHR0cDovL2xpbmsuc3ByaW5nZXIuY29tLzEwLjEwMDcvczExNDM0LTAxMS00ODU1LTcucGRm.pdf,,HTTP Error 403: Forbidden,,,,2026-12-29T03:06:19.982708+00:00
+er11_public.pdf,https://link.springer.com/content/pdf/10.1007%2Fs11434-011-4855-7.pdf,,HTTP Error 503: Backend is unhealthy,,,,2026-12-29T03:10:19.468101+00:00
+EX4_194.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2011032909150473499.pdf,200,,531389,5,2a17278223a9641f40273e792225a69ed1e95efa87ab8f0936280850ebbc2f5e,2026-12-29T02:57:06.425941+00:00
+EX4_247.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010012011045273499.pdf,200,,604606,12,d051e75258c1e709a57ae20630000c17fe4c57797a564b601de51bb75152889d,2026-12-29T02:57:06.425941+00:00
+EX4_256.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010011716244073499.pdf,200,,356202,3,936532c79b34ad73c1ead88cc1b26a5b1c3c7c9d3e80fe7dd1e6f316f7d1de27,2026-12-29T02:57:06.426453+00:00
+EX4_259.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010011716224473499.pdf,200,,422010,4,23b01ce3078862493a3de69936b5b2532086f6cad6577557578121b9930cde5a,2026-12-29T02:57:07.999368+00:00
+EX4_275.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010011716071173499.pdf,200,,207388,3,7c34d8463c3ebbefaa2905425856f94aa18c7781cd0ad971d80768183a93c1e8,2026-12-29T02:57:08.205524+00:00
+EX4_284.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010011716042073499.pdf,200,,375926,8,ca47540620b5db63e9230d6c8cd3887f2f01b3b7585df3ddd5d50f08f6354d0a,2026-12-29T02:57:08.297239+00:00
+EX4_289.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010011716013173499.pdf,200,,228523,3,491d48a8fad1babe98e87bf001ccb0e2b1be3ff1f30adcf09286f5e3c1daaaa7,2026-12-29T02:57:09.466473+00:00
+EX4_293.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010011715552673499.pdf,200,,162668,4,1203b3237377863b2d316724df5d9264dcb6f9b027e066aa5c9360ea152ea3d7,2026-12-29T02:57:09.484175+00:00
+EX4_66.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2017032920493273499.pdf,200,,1903732,6,081d6eabc55d5df8e39598a299a47f8ab9b49ed65b8151d202d3241ed2c90c34,2026-12-29T02:57:06.424885+00:00
+EX4_Dy_link.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010011715542873499.pdf,200,,162668,4,1203b3237377863b2d316724df5d9264dcb6f9b027e066aa5c9360ea152ea3d7,2026-12-29T03:10:19.468101+00:00
+EX4review1.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010012113111973499.pdf,200,,1699303,21,95bc2c59a5b158df4336abb801a338858ce59ba743f69226bdb4aae0e656c062,2026-12-29T03:06:19.983710+00:00
+EX4review2.pdf,https://mmp.iphy.ac.cn/UpLoadFile/2010012010524273499.pdf,200,,1978772,17,0c9513b4f1e7c2ed2da2736d4a056a6d4617e146be1d4afd034925119df4552b,2026-12-29T03:06:19.983710+00:00
+imr_17.html,https://ir.imr.ac.cn/handle/321006/33908,,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>,,,,2026-12-29T02:52:20.608688+00:00
+iphy.html,https://mmp.iphy.ac.cn/,200,,1596,,bc1ea3612e33b76aa864c5fb08d26ca8052a0b87adb82c0853489c486871c2ca,2026-12-29T02:52:21.918646+00:00
+iphy08.html,https://mmp.iphy.ac.cn/cn_down.php?id=1595,200,,13359,,e688c8f15ce4569e4841d41a498b9ce8a4f6f057796169455929e1cb8d856ebf,2026-12-29T02:53:34.294053+00:00
+iphy_02.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=2,200,,15018,,6dafaf00a39e7675f95f26f02b06aacc7af5cd7833c7272d1e941bd25de88643,2026-12-29T02:54:21.859140+00:00
+iphy_03.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=3,200,,14983,,a1c110ae85fa71e33355e80b7eccd39ec76c838c072ad58e95667b1a40a24489,2026-12-29T02:54:23.565718+00:00
+iphy_04.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=4,200,,14864,,c61e73e504bd8edd6eeb1a90c08380df0ac620b167b04083b813def0bcc29a9a,2026-12-29T02:54:25.336564+00:00
+iphy_05.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=5,200,,14366,,f6b222543b0667345ef525649bc502c9b56d99a5729834f93cf1e68b4efc7089,2026-12-29T02:54:26.973342+00:00
+iphy_06.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=6,200,,14654,,d02c0ee9c028da4eb4eb58e1935dd80eb6f10ae35b2c35a89d2d6596a7df493e,2026-12-29T02:54:28.567782+00:00
+iphy_07.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=7,200,,14782,,6da57d5ac9040195f8f07057bc091e24c7fe0476e9cce86bc0be0fed13bfe8f5,2026-12-29T02:54:30.236811+00:00
+iphy_08.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=8,200,,14398,,7fe4f82a44026c80b1f21c5fc06915b92504c878dede1efcf5b570b93babaaf6,2026-12-29T02:54:32.001349+00:00
+iphy_09.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=9,200,,14763,,ea7a2f0cdbb21b9f765ac81ece3d4de0c9efb94ba6220c5f2630465a62b87e24,2026-12-29T02:54:33.584034+00:00
+iphy_10.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=10,200,,14830,,bc5888ca4eb04d08520d658cab9146ef5962fed5411f931012006278148497e8,2026-12-29T02:54:35.442259+00:00
+iphy_11.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=11,200,,14642,,9a303dc91d56f2e6c870dc0fd16dee1da34f79b9909b56f1012039f2cf09bd72,2026-12-29T02:54:37.254494+00:00
+iphy_12.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=12,200,,14903,,d37127cb0152687faff4ed4f41617527851d5f2a3514961eb44be405ed990698,2026-12-29T02:54:39.024097+00:00
+iphy_13.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=13,200,,14541,,09761ebece93aed0cfa4d72bbb672b2ff68aa9338fb98b6211cfb55e817242fe,2026-12-29T02:54:40.636169+00:00
+iphy_14.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=14,200,,14819,,c77aec8873655ef04ef54503b2f6bb6a278ad696ca1c110649b2db4a0e1d304f,2026-12-29T02:54:42.425642+00:00
+iphy_15.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=15,200,,14442,,79e5c40eb4870f1220a2a4d0f43867b42c6675fafd7994e003128b11be5f9612,2026-12-29T02:54:44.195088+00:00
+iphy_16.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=16,200,,14620,,af82e594ee5249c632143675f1d47c51e0a3ecd9ce7896f220fa2847198b77c1,2026-12-29T02:54:45.962493+00:00
+iphy_17.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=17,200,,14790,,5ce8a3cb0f5c2f329ddf7fd387591fdc963fea3272798e077f49566d1766acbd,2026-12-29T02:54:47.555747+00:00
+iphy_18.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=18,200,,14820,,c0adffbdd2d69664e4aade269af2979fdc655b6909b6f01355276ee1cb80d7a3,2026-12-29T02:54:49.330478+00:00
+iphy_19.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=19,200,,14713,,5eec9d64d3557e6decaf90c7b0e27a366a72119faad688fdc545fba3a571f917,2026-12-29T02:54:51.087492+00:00
+iphy_20.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=20,200,,14926,,e50ef6b264717ddb4dd794dda1ba870afdd0ca812db0fd047e553a8dacb18b53,2026-12-29T02:54:52.704342+00:00
+iphy_21.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=21,200,,14785,,619570d7a26561955ae2858c6cf66bf243bd03c4ef1381721aab46c613e1a67c,2026-12-29T02:54:54.459656+00:00
+iphy_22.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=22,200,,14936,,7ddc4f6468ed8001f25d16ae9c6ea9de833207944e25273e599bed7d0cac605a,2026-12-29T02:54:56.449513+00:00
+iphy_23.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=23,200,,14811,,ba7d3ecb104b45ff5d208da28771d707a6ddb4174aed80d6a3bc8a4aebff3245,2026-12-29T02:54:58.272684+00:00
+iphy_24.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=24,200,,14902,,109e71c6771578bd15a7defd4b60a4258926f660bbd512abe12a75e5c1d08990,2026-12-29T02:54:59.904146+00:00
+iphy_25.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=25,200,,14639,,3f0224b26ca7be16c847c70e988cc03d28ddd17322d250f1cfa294d92dc089bd,2026-12-29T02:55:01.553058+00:00
+iphy_26.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=26,200,,14945,,e30ebde50e5c5614f71dc8a8251d4f49f844d0cfb71f31b54888af76cd8c3232,2026-12-29T02:55:03.181734+00:00
+iphy_27.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=27,200,,14790,,4ebbe2c1a854d94fb5b4ca62e588a07ab210f3d11d65e7a708f746a0e1cffd0b,2026-12-29T02:55:04.801482+00:00
+iphy_28.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=28,200,,15001,,7785fa9950c310860163bda17fb1085eb4beab06f4c7628f5b020c72c4d090a8,2026-12-29T02:55:06.570516+00:00
+iphy_29.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=29,200,,14808,,20b69540b9ff71b40f18c4e6fbb4f27bf17d3be3e786e2289c9eb81848829f71,2026-12-29T02:55:08.351302+00:00
+iphy_30.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=30,200,,14891,,18356c78119bcd5a51418aaadc319f7b2490435075e866589c15989f73f312df,2026-12-29T02:55:09.946996+00:00
+iphy_31.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=31,200,,14773,,f6e44b68a28ba38ffe86bbda2a3c5b29b229d53d3f3a81b1ae118c3d6233c525,2026-12-29T02:55:11.729502+00:00
+iphy_32.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=32,200,,14929,,cefaf9212b4ac3da942bf5cdeff186f82657fe4abf443e19563e9805e871c9de,2026-12-29T02:55:13.339976+00:00
+iphy_33.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=33,200,,14949,,bc924aa965352869a88956e4af2daa7732c9d29ba5a26673972754beef42a5fb,2026-12-29T02:55:14.918717+00:00
+iphy_34.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=34,200,,14777,,3d4bcd0ebceffbc8c6f0cd3b1def280d4c0a06cf4edde03bb1e67a975e3fc8c3,2026-12-29T02:55:16.846150+00:00
+iphy_35.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=35,200,,14587,,11a64dffcf22292e92aaec85db9d5d6d5a189b56c1d7d8bb7fc3e3ed9a243063,2026-12-29T02:55:18.641572+00:00
+iphy_36.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=36,200,,14900,,bd992d409e9dcc0c90734288e7a20fc0adeafa849bff742f3cc8faab702e41be,2026-12-29T02:55:20.248572+00:00
+iphy_37.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=37,200,,14934,,4c3415ff188b2a7bbd5eac4fa9f98ab6228214485b00d6ae0c8a29240c2f2938,2026-12-29T02:55:21.845678+00:00
+iphy_38.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=38,200,,14804,,46704c214e45ae50d521db4e1b82375dc0faf4e3dd34679d48197a9f6b58efbc,2026-12-29T02:55:23.591062+00:00
+iphy_39.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=39,200,,15006,,9cf6026e35b22ffa091ea740e17facf78f3fb97ad9555161f4ca5ba81fd2b9e9,2026-12-29T02:55:25.330202+00:00
+iphy_40.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=40,200,,14776,,41543c58803676f0d798c4f31f6834c682aeae6965ab2b184884caa20b670380,2026-12-29T02:55:26.951645+00:00
+iphy_41.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=41,200,,14801,,49a5666ec8c829925771f467aa37f8cd49d20d19f42ad007d1505a193e3edd29,2026-12-29T02:55:28.857444+00:00
+iphy_42.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=42,200,,14332,,7d66c32caeb5790f8f0940d5489c2023a0d3e767c1da602f20b2febc0a5b564a,2026-12-29T02:55:30.614056+00:00
+iphy_43.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=43,200,,14711,,88ee28280873465c55a58883dd1ecc4506c8382985fa4a0dd932a066bd7103f7,2026-12-29T02:55:32.399610+00:00
+iphy_44.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=44,200,,14608,,121b6662762df2a9aa317ee3777f6b71acd30f030efb2b2e062a199dcbbe6542,2026-12-29T02:55:33.978577+00:00
+iphy_45.html,https://mmp.iphy.ac.cn/cn_down.php?id=0&page=45,200,,13456,,c0ae21a16568d810e523d9a5c253766ce86c41f08a3398fe2da90fc42567fa2c,2026-12-29T02:55:35.869055+00:00
+iphycn.html,https://mmp.iphy.ac.cn/cn.php,200,,9777,,481d3d55294585192b7fe7f93eed708cad58e24d453c44d10e1299842d5e481c,2026-12-29T02:53:12.788663+00:00
+iphyen.html,https://mmp.iphy.ac.cn/en/,,HTTP Error 404: Not Found,,,,2026-12-29T02:52:21.922027+00:00
+iphyeng.html,https://mmp.iphy.ac.cn/en.php,200,,10454,,83e11449ed0fd483e1f71c02961b7d5a301e90996fc6058cdf3ce99d938adee8,2026-12-29T02:53:12.789704+00:00
+iphyenlist.html,https://mmp.iphy.ac.cn/en_down.php,200,,13734,,49a96270202aba58547aaaf29e94221db4c2868c2dde06c6f01cf08d9dbf6d09,2026-12-29T02:53:34.295054+00:00
+iphylist.html,https://mmp.iphy.ac.cn/cn_down.php,200,,14601,,23d3e39d77e1b9fea4fbb918ac377c51dcf3d11c37ba770aac9286249a5a94d0,2026-12-29T02:53:34.295054+00:00
+iphyw08.html,https://mmp.iphy.ac.cn/en_down.php?id=1625,200,,12624,,33153b8ba9042c52aab39c8a7d44d2de712426ee25e37a349ad977768653d8cb,2026-12-29T02:54:20.978014+00:00
+msf16.html,https://citeseerx.ist.psu.edu/document?doi=6f9a34577bc02d717d68bd2b5233a0268238e3ee,,HTTP Error 404: NOT FOUND,,,,2026-12-29T02:52:20.609689+00:00
+oa17.html,https://www.corc.ac.cn/handle/1471x/33908,,<urlopen error _ssl.c:993: The handshake operation timed out>,,,,2026-12-29T02:52:20.609689+00:00
+oaire_103.json,https://api.openaire.eu/search/publications?doi=10.1016/j.intermet.2019.106603&format=json,200,,13660,,568fabea611686ec8fca5b565b2495dd6336a3e9d89ec43a9a489126eca08f92,2026-12-29T03:04:10.169894+00:00
+oaire_106.json,https://api.openaire.eu/search/publications?doi=10.1016/S1359-6462%2800%2900652-7&format=json,200,,17455,,92353c5e743dab476b7059bf32d30c1b1566287c7fdf16027b221799a21d3b74,2026-12-29T03:03:34.577353+00:00
+oaire_107.json,https://api.openaire.eu/search/publications?doi=10.1109/TMAG.2008.2001994&format=json,200,,13202,,09226ab069d90f307258f7f2687bbcf5f52c75db774b5578f5e44028a881a868,2026-12-29T03:03:37.194110+00:00
+oaire_108.json,https://api.openaire.eu/search/publications?doi=10.1016/j.intermet.2012.09.015&format=json,200,,13042,,92ff9ba0ee1f669def1c78102570bb0c3bdda5c1b29535523b10840d96c569f1,2026-12-29T03:03:10.549417+00:00
+oaire_11.json,https://api.openaire.eu/search/publications?doi=10.1007/s11434-011-4855-7&format=json,200,,19871,,f3485588120560fdd42ba442ac3cb19db6994d325d71dc82c9bdd06e16deb8d4,2026-12-29T03:04:12.802929+00:00
+oaire_12.json,https://api.openaire.eu/search/publications?doi=10.1016/j.jnoncrysol.2016.05.026&format=json,200,,13767,,a8cd043675fb5b4003da0c75e240dff2540a84032339d1529f88958871845f1d,2026-12-29T03:03:39.954475+00:00
+oaire_13.json,https://api.openaire.eu/search/publications?doi=10.1016/j.intermet.2021.107135&format=json,200,,16216,,424fe0c7a8041470272dada4d8a342a917c6867dcbdde811a523892229a514b1,2026-12-29T03:04:15.577573+00:00
+oaire_14.json,https://api.openaire.eu/search/publications?doi=10.1016/j.jallcom.2006.07.105&format=json,200,,15186,,dd75b82514453dcdd90d48ec9239d222d704f4180079629731d0bcfe40bd3b7e,2026-12-29T03:04:18.314793+00:00
+oaire_15.json,https://api.openaire.eu/search/publications?doi=10.1016/j.jallcom.2006.05.072&format=json,200,,14757,,52eb0dc8212fa9dcdd1e2ee4fd195be3f7a64cfa954c95fa214426dfef2034a9,2026-12-29T03:03:13.312900+00:00
+oaire_16.json,https://api.openaire.eu/search/publications?doi=10.4028/www.scientific.net/MSF.561-565.1267&format=json,200,,17022,,23d4713766de4542d0b77659c0d37c962e0df31c2f9bbc2fac330f473df28bda,2026-12-29T03:03:15.911013+00:00
+oaire_17.json,https://api.openaire.eu/search/publications?doi=10.1016/S1005-8850%2807%2960108-X&format=json,200,,15796,,a4f6e15a6aaa5cd0f10dee7a189f2f4d156aedcd1902ae904a7c11bd4857cdbb,2026-12-29T03:03:18.812071+00:00
+oaire_48.json,https://api.openaire.eu/search/publications?doi=10.1016/j.jallcom.2006.09.064&format=json,200,,14840,,2a037d26a84357e99ef0008b4983f24c50367e6b2faa28c682ea180f0207bef4,2026-12-29T03:03:21.420605+00:00
+oaire_49.json,https://api.openaire.eu/search/publications?doi=10.1016/j.jnoncrysol.2018.01.019&format=json,200,,14709,,c9ff697d15ca449c8323e6a271833907671d30363f768703e6315585ed9184bc,2026-12-29T03:03:42.733321+00:00
+oaire_57.json,https://api.openaire.eu/search/publications?doi=10.1016/S0921-5093%2897%2980050-0&format=json,200,,14585,,02f849f341416d65121d7beea1fd2ee74c4e2197c773eef8a94181d9b2914550,2026-12-29T03:03:24.020684+00:00
+oaire_59.json,https://api.openaire.eu/search/publications?doi=10.1142/S0217984904007220&format=json,200,,13873,,ad8b7a2dfb2dcf096f202d5890e0bf917feeb9f74f599b9311aca011ec8992e5,2026-12-29T03:03:46.159547+00:00
+oaire_60.json,https://api.openaire.eu/search/publications?doi=10.1016/j.jnoncrysol.2022.121992&format=json,200,,12505,,f68b52d5a6dc225d4710f2901a1bc0b82a44639578bc4436511df04db7affe9e,2026-12-29T03:03:48.904614+00:00
+oaire_65.json,https://api.openaire.eu/search/publications?doi=10.1016/j.scriptamat.2005.11.074&format=json,200,,16618,,6cef43094daa9d494cd493ad1f11e3779b43bf786042cecbeebe64c5cf9d478d,2026-12-29T03:03:26.599680+00:00
+oaire_69.json,https://api.openaire.eu/search/publications?doi=10.1016/j.jnoncrysol.2008.07.012&format=json,200,,13623,,b38d1dcc2ae1e5c6489b29ad354aca6186985c204649242a8675a819ded15d6a,2026-12-29T03:03:51.663973+00:00
+oaire_73.json,https://api.openaire.eu/search/publications?doi=10.1016/j.scriptamat.2005.11.023&format=json,200,,13912,,eb7b4599981b4bca55a447a8d82e52309925d13e3a63650d1ca159d1b3e755d8,2026-12-29T03:03:54.254762+00:00
+oaire_81.json,https://api.openaire.eu/search/publications?doi=10.1016/j.jallcom.2013.11.077&format=json,200,,14547,,aec27ba323f86504e387e70634946e30ae801e218896f6041e1c2e4c380c4b1c,2026-12-29T03:03:56.855927+00:00
+oaire_82.json,https://api.openaire.eu/search/publications?doi=10.1016/j.intermet.2014.09.003&format=json,200,,14967,,3a0e5bf5b070901d10e44bad85ed9467138a0cd9814b8ab1babf850e096f1277,2026-12-29T03:03:59.467899+00:00
+oaire_85.json,https://api.openaire.eu/search/publications?doi=10.1016/j.jallcom.2017.06.262&format=json,200,,14759,,e71c31b50c7928c093fb69a7a01be2cabd5422bd744ed831ff7a846fac370b77,2026-12-29T03:03:29.199449+00:00
+oaire_88.json,https://api.openaire.eu/search/publications?doi=10.1016/S1359-6454%2800%2900195-6&format=json,200,,13058,,d92cc4a67076bf734b2f56dff4e1f58d05b34a710c9cade1ecbea88c46721003,2026-12-29T03:04:02.210639+00:00
+oaire_89.json,https://api.openaire.eu/search/publications?doi=10.1016/j.intermet.2006.11.003&format=json,200,,14261,,ec4e0f3dc6b3ccf061c7d6f3d737e2d5db2bb0ee30b12317adadeb7babd049d7,2026-12-29T03:04:04.828325+00:00
+oaire_90.json,https://api.openaire.eu/search/publications?doi=10.1016/j.scriptamat.2006.08.021&format=json,200,,14871,,8d0f175f83a018dde0b9a90f7d3a74d5e3e9846c31c025fff67ad8cc918ba5ed,2026-12-29T03:04:07.432409+00:00
+oaire_97.json,https://api.openaire.eu/search/publications?doi=10.1063/1.4996269&format=json,200,,13896,,b5dd956a5134d91c6fa8b41ff4af29937307c389b181f2e37ffaa8167bc3aab6,2026-12-29T03:03:31.795910+00:00
+p12g3.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0022309316301843-gr3.jpg,200,,82658,,e039d3b7db5c009dae6ff5f4f2e61b724511d671fcdebb6c6fdf4d9e26d225fc,2026-12-29T03:00:05.201362+00:00
+p12g4.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0022309316301843-gr4.jpg,200,,35998,,ab283bd174231ea6e75073ae1ddad0e64a5925977f69165cdf41ca6a0e49b9ee,2026-12-29T03:00:05.274449+00:00
+p12g5.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0022309316301843-gr5.jpg,,HTTP Error 404: Not Found,,,,2026-12-29T03:00:05.449851+00:00
+p14g1.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0925838806009777-gr1.gif,,HTTP Error 404: Not Found,,,,2026-12-29T03:00:02.306701+00:00
+p14g1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0925838806009777-gr1.jpg,200,,57058,,3eccf5bb3ac7f125e10ec5b4e372e705498682147767520142fb9b5712b1b0ee,2026-12-29T03:00:02.306171+00:00
+p14g2.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0925838806009777-gr2.gif,,HTTP Error 404: Not Found,,,,2026-12-29T03:00:02.308004+00:00
+p14g2.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0925838806009777-gr2.jpg,200,,47948,,54d4e909b8552aa648007df12f8780fface6a422e5053a61732e855b0561d947,2026-12-29T03:00:02.307208+00:00
+p14g3.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0925838806009777-gr3.gif,,HTTP Error 404: Not Found,,,,2026-12-29T03:00:03.556903+00:00
+p14g3.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0925838806009777-gr3.jpg,200,,64306,,2c5af0a4a6ce7461053dcfbb3495022834712a86fabbdf91430032554f262548,2026-12-29T03:00:03.457747+00:00
+p14g4.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0925838806009777-gr4.gif,,HTTP Error 404: Not Found,,,,2026-12-29T03:00:03.654132+00:00
+p14g4.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0925838806009777-gr4.jpg,200,,44890,,db61581484216c1bea1b2cc4e6551e7c014df99d3d1b70cdfe91426dea307cb6,2026-12-29T03:00:03.643181+00:00
+p17g2.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S100588500760108X-gr2.jpg,,HTTP Error 404: Not Found,,,,2026-12-29T03:00:05.492675+00:00
+p17g3.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S100588500760108X-gr3.jpg,,HTTP Error 404: Not Found,,,,2026-12-29T03:00:05.999054+00:00
+p57g1.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509397800500-gr1.gif,,HTTP Error 404: Not Found,,,,2026-12-29T03:00:04.420054+00:00
+p57g1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509397800500-gr1.jpg,,HTTP Error 404: Not Found,,,,2026-12-29T03:00:04.345308+00:00
+p57g2.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509397800500-gr2.gif,,HTTP Error 404: Not Found,,,,2026-12-29T03:00:04.591506+00:00
+p57g2.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509397800500-gr2.jpg,,HTTP Error 404: Not Found,,,,2026-12-29T03:00:04.453778+00:00
+s2_106.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/S1359-6462(00)00652-7?fields=title,openAccessPdf,url",200,,275,,ddf021992fb33a27fd9e456125f40f51025cc10972b93ed8fbf464cb74a78e40,2026-12-29T03:03:30.154615+00:00
+s2_107.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/TMAG.2008.2001994?fields=title,openAccessPdf,url",200,,346,,8aad30306280d2615248e85fd5033204323083d566bc7ee88d050ff66483b6ba,2026-12-29T03:03:32.245786+00:00
+s2_108.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.intermet.2012.09.015?fields=title,openAccessPdf,url",200,,340,,3f1ad98d5f6f8b310d59640b85a25dc2343d9a292231655df194f45feab1631f,2026-12-29T03:03:10.548417+00:00
+s2_12.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jnoncrysol.2016.05.026?fields=title,openAccessPdf,url",200,,294,,826a7558eccfac40858ec118485feeadfc9ccb72ac93877c3dd9eae5c1476c16,2026-12-29T03:03:34.341819+00:00
+s2_15.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jallcom.2006.05.072?fields=title,openAccessPdf,url",200,,303,,a77dcf86b55acaf80ef20e01c11dfe4fe6bc4cad7519b317d1e7c895712fc8c9,2026-12-29T03:03:12.945823+00:00
+s2_16.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.4028/www.scientific.net/MSF.561-565.1267?fields=title,openAccessPdf,url",200,,310,,cac3dfe7a98a88c29a92e5d4de462184150b5da7b24d387bd2ad274d25a4cacd,2026-12-29T03:03:15.146936+00:00
+s2_17.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/S1005-8850(07)60108-X?fields=title,openAccessPdf,url",200,,292,,b93ea9e7e7f3e1e020492eed9e5a58c9201ac8674ba3c3b1fe3a1dd887ce3de4,2026-12-29T03:03:17.247886+00:00
+s2_48.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jallcom.2006.09.064?fields=title,openAccessPdf,url",200,,310,,66ea67ea2c2d2091c40791cad7c1af8669de0ac4f397ca7c3d0ba9bc82c644e7,2026-12-29T03:03:19.344905+00:00
+s2_49.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jnoncrysol.2018.01.019?fields=title,openAccessPdf,url",200,,344,,dad252de39e9480c5661f499210daa91f668913f5804bf1023856d8f986f7724,2026-12-29T03:03:36.460777+00:00
+s2_57.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/S0921-5093(97)80050-0?fields=title,openAccessPdf,url",200,,321,,ab2cdebe9ae12327268068c8c5903a963631848094109c83fdfcabf7aac7dcce,2026-12-29T03:03:21.626847+00:00
+s2_59.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1142/S0217984904007220?fields=title,openAccessPdf,url",200,,334,,c2f9c07f40a3a917a3c714b1707adcb9da93f741faaeedd34813e26bf47b9e8a,2026-12-29T03:03:38.703016+00:00
+s2_60.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jnoncrysol.2022.121992?fields=title,openAccessPdf,url",200,,369,,efac9b81578ac45a840a5203ebe9a30112382f4950e90d28a28d2bf574032173,2026-12-29T03:03:41.018874+00:00
+s2_65.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.scriptamat.2005.11.074?fields=title,openAccessPdf,url",200,,363,,f9f03fb55b88e7cb152e89f79927bd3e4a0d94ea154fcfadb626e12856fd5141,2026-12-29T03:03:23.751053+00:00
+s2_69.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jnoncrysol.2008.07.012?fields=title,openAccessPdf,url",200,,284,,82751decc19462c47321cf199065743bbd2b34ea674912cea3b53ddff556d04c,2026-12-29T03:03:43.123051+00:00
+s2_73.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.scriptamat.2005.11.023?fields=title,openAccessPdf,url",200,,300,,30277457013a51941d708397afe223bc65347cd82e25355ce0b91a6195a28bd0,2026-12-29T03:03:45.227818+00:00
+s2_81.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jallcom.2013.11.077?fields=title,openAccessPdf,url",,HTTP Error 429: ,,,,2026-12-29T03:03:47.480365+00:00
+s2_85.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jallcom.2017.06.262?fields=title,openAccessPdf,url",200,,347,,fec8507ced7b635c7264a2b77fe17493598a39a1058c2b5fc311b8eea3e2989d,2026-12-29T03:03:25.975945+00:00
+s2_97.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1063/1.4996269?fields=title,openAccessPdf,url",200,,357,,c0dc57384e80826e779291888f1aab4ca03d8350a46631bc40f382ff51acb349,2026-12-29T03:03:28.071741+00:00
+sci11.html,https://www.sciengine.com/doi/10.1007/s11434-011-4855-7?lang=en,200,,3357,,f1491b788038ec8ded7f04e961274014e53ac396307e5728db44664543c59947,2026-12-29T02:52:22.724163+00:00
+sci11.pdf,https://cdn.sciengine.com/doi/pdfView/10.1007/s11434-011-4855-7,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>,,,,2026-12-29T02:52:24.203068+00:00
+ustb.html,https://ijmmm.ustb.edu.cn/,,<urlopen error _ssl.c:993: The handshake operation timed out>,,,,2026-12-29T02:52:22.708604+00:00
+Wu17_gr001.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S100588500760108X-gr001.jpg,,HTTP Error 404: Not Found,,,,2026-12-29T02:53:13.868126+00:00
+Wu17_gr1.gif,https://ars.els-cdn.com/content/image/1-s2.0-S100588500760108X-gr1.gif,,HTTP Error 404: Not Found,,,,2026-12-29T02:53:12.790237+00:00
+Wu17_gr1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S100588500760108X-gr1.jpg,,HTTP Error 404: Not Found,,,,2026-12-29T02:53:12.789704+00:00
+Wu17_gr1_lrg.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S100588500760108X-gr1_lrg.jpg,,HTTP Error 404: Not Found,,,,2026-12-29T02:53:14.020541+00:00

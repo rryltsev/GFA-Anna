@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-29T00:21:35+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " Ag[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " P[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 2 AND 2 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1509504","6.2167","","5.0587","","7.8059","","90","","113.48","","90","","225.157","","","","","","","","","","","","","2","P 1 21/c 1","-P 2ybc","14","","","","- Ag P2 -","- Ag P2 -","- Ag4 P8 -","4","1","","Jeitschko, W.; Moeller, M.H.","Darstellung,Eigenschaften und Kristallstruktur von Cu2 P7 und Strukturverfeinerungen von Cu P2 und Ag P2","Zeitschrift fuer Anorganische und Allgemeine Chemie","1982","491","","225","236","10.1002/zaac.19824910129","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"4331410","12.999","","7.555","","6.612","","90","","118.84","","90","","568.809","","","","","","","","","","","","","2","C 1 m 1","C -2y","8","","","","- Ag3 P11 -","- Ag3 P11 -","- Ag6 P22 -","2","0.5","","Jeitschko, W.; Moeller, M.H.","Preparation and crystal structure of trisilver undecaphosphide, Ag3 P11, an unusual defect tetrahedral compound","Inorganic Chemistry","1981","20","","833","839","10.1021/ic50217a040","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""

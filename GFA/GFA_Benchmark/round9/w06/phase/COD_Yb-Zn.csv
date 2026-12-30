@@ -1,0 +1,15 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-28T22:05:43+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " Yb[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Zn[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 2 AND 2 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1522898","9.0336","","9.0336","","13.2135","","90","","90","","120","","933.835","","","","","","","","","","","","","2","R -3 m :H","-R 3 2""","166","","","","- Yb2 Zn17 -","- Yb2 Zn17 -","- Yb6 Zn51 -","3","0.0833333","","Siegrist, T.; le Page, Y.","Crystal chemistry of some Th2 Zn17-type rare-earth-zinc phases","Journal of the Less-Common Metals","1987","127","","189","197","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"1523386","3.629","","3.629","","3.629","","90","","90","","90","","47.793","","","","","","","","","","","","","2","P m -3 m","-P 4 2 3","221","","","","- Yb Zn -","- Yb Zn -","- Yb Zn -","1","0.0208333","","Chao, C.C.; Duwez, P.","New Cs Cl-type intermediate phases in binary alloys involving rare-earth elements","Journal of Applied Physics","1966","37","","2631","2632","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"1527772","3.629","","3.629","","3.629","","90","","90","","90","","47.793","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Yb Zn -","- Yb Zn -","- Yb4 Zn4 -","4","0.0208333","","Mason, J.T.; Chiotti, B.","The ytterbium-zinc phase diagram","Transactions of the Metallurgical Society of Aime","1968","242","","1167","1171","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"2310443","4.573","","7.325","","7.569","","90","","90","","90","","253.54","","","","","","","","","","","","","2","I m m a","-I 2b 2","74","","","","- Yb Zn2 -","- Yb Zn2 -","- Yb4 Zn8 -","4","0.25","","Michel, D.J.; Ryba, E.","The crystal structure of Yb Zn2","Acta Crystallographica (1,1948-23,1967)","1965","19","","687","688","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""

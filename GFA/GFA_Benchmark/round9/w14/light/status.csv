@@ -1,0 +1,32 @@
+﻿url,locator,asset,scope,status,decision
+https://doi.org/10.1016/j.actamat.2017.02.013,"p. 193 Table 3, p. 194 Fig. 4b",ETHActa.pdf,Cu-Mg-Yb,primary,"Шаг 0,5. № 10 конфликт с XRD. Проверена карта, запись в conflicts.csv."
+https://doi.org/10.1038/s41598-017-03643-7,"pp. 5–7 Tables 2–4, Methods p. 9",ETHNature.pdf,"Ag-Mg-Yb, Ca-Mg-Pd, Mg-Pd-Yb",primary,14-й численный предел Mg-Pd-Yb находится на верхней границе испытаний 1–4.
+https://pmc-oa-opendata.s3.amazonaws.com/PMC5469752.1/PMC5469752.1.pdf,Tables 1–4,PMC.pdf,Laws 2017,copy,Текст проверен по ETH и локальной копии с обложкой. Та же статья.
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5469752/fullTextXML,JATS table-wrap/tbody,EU.txt,Laws 2017,copy,47 из 47 совпадений таблиц.
+https://pmc-oa-opendata.s3.amazonaws.com/PMC5469752.1/PMC5469752.1.xml,JATS table-wrap/tbody,PMC.txt,Laws 2017,copy,47 из 47 совпадений таблиц.
+https://doi.org/10.1016/j.scriptamat.2021.114120,reference 18,cr_2.json,Mg-Ni-Yb,index,"Указание на неопубликованное исследование ETH. Чисел в ссылке нет. Это другая тройка, не Mg-Pd-Yb."
+https://doi.org/10.26190/unsworks/3985,"pp. 160–163, PDF 186–189, Table 5.5",../../w03/light/Jilani.pdf,"Ca-Mg-Pd, Mg-Pd-Yb",primary,Клины и оценка по формуле 4.1. Иная концентрация Mg.
+https://doi.org/10.26190/unsworks/16647,"PDF 104, references",../../w03/light/Shamlaye.pdf,Mg-based,primary,Работа 2013 о композитах предшествует статьям 2017. Совпадающего набора не выявлено.
+https://api.datacite.org/dois?query=creators.name%3A%22Shamlaye%22&page%5Bsize%5D=70,creator Shamlaye,ETHauthor.json,Варианты ETH Zürich,index,"4 DOI, единственная найденная здесь диссертация UNSW 2013."
+https://data.snf.ch/grants/grant/153103,"153103, outputs, Euromat 17.09.2017",grant1.html,Cu-Mg-Yb,index,"Доклад о широкой области составов. Указаны название и мероприятие, таблица недоступна."
+https://data.snf.ch/grants/grant/153103,"153103, outputs, MRS Boston 27.11.2016",grant1.html,Mg–драгоценные металлы,index,Выступление о пластичности. Диаметры при отдельных составах не приведены.
+https://data.snf.ch/grants/grant/153103,"153103, outputs, Euromat Warsaw 21.09.2015",grant1.html,Mg-Ag-Y-(Cu),index,Название соответствует смежной работе 2021. Оснований разделять опыты нет.
+https://web.apollon.nta.co.jp/PRICM9/files/ORAL20160729.pdf,"p. 42, Track 9, B-2, 05.08.2016 13:35",pri9_42.jpg,Mg-based,index,"Shamlaye, Laws, Löffler. Приглашённый доклад, в программе чисел нет."
+https://www.proceedings.com/content/021/021489webtoc.pdf,"PDF 44, p. xlvi, entry 3221",pri8_44.jpg,Композиты,index,"Shamlaye, Laws, Ferry. Оглавление, без чисел."
+https://scholars.cityu.edu.hk/ws/portalfiles/portal/38270579/2016_MRS_Fall_Meeting_Symposium_Sessions_MB4_2_Dec_2016_Naeem.pdf,"PDF 4, MB4.10.10",MRS16_4.jpg,Ca-Cu-Mg,abstract,"Naeem и соавт. Ca75−xMg25Cux, x=18,27,35. Только три состава, нет Dc, маска 762."
+https://doi.org/10.1016/j.matdes.2021.110027,"Fig. 1a,b",YbAg21_gr1.jpg,Mg-Zn-Yb-Ag,figure,"Mg70−xZn28YbxAg2, x=2,4,6,8, только четверные."
+https://doi.org/10.1016/j.jnoncrysol.2022.122090,"Fig. 1a,b",YbAg22_gr1.jpg,Mg-Zn-Yb-Ag,figure,"Четыре позиции Yb2…8, на панели b Ø3 и видны пики. По подписи панели точные доли всех компонентов установить нельзя. Тройная основа не подтверждена."
+https://doi.org/10.1016/j.matchar.2015.10.034,"Fig. 1, Results",Tsarkov_gr1.jpg,Cu-Mg-Yb,figure,По тексту Mg65Cu25Yb10 в лентах. 8 кривых на рисунке без диаметра.
+https://doi.org/10.2139/ssrn.4611113,Crossref title,cr_17.json,Mg-Ni-Gd-Yb-Ag,index,Пять компонентов в названии. Текст SSRN 403. Убедительных данных о тройном контроле нет.
+https://doi.org/10.1016/j.msea.2006.02.429,"Experimental, Fig. 1",X26_gr1.jpg,Cu-Gd-Mg,figure,"Mg89−xCuxGd11, x=30.5,28.5,26.5,24.5. Ø8/8/8/6 на XRD сечений конуса 4–12. Не серия цилиндров, маска 762."
+https://doi.org/10.3390/met8100856,"pp. 2–3, Table 1 and Fig. 1",mdpi_3.jpg,Ca-Mg-Zn-(Ag/Nd/Yb),primary,Контроль Mg62.9Zn32.3Ca4.8 исключён. Остальные четверные. Карта по ссылке 9.
+https://doi.org/10.1016/j.jnoncrysol.2018.02.028,"Experimental, Fig. 1",Ringer18_gr1.jpg,Ca-Mg-Zn-(Yb),figure,Пластины 10×10×1. Без Yb два состава под маской. На нижней кривой отмечен CaO.
+https://doi.org/10.1016/j.actamat.2018.05.063,Fig. 2,Thermo18_gr2.jpg,Cu-Gd-Mg и Cu-Mg-Y,figure,Две тройки из маски 762 и два четверных состава с Ag.
+https://doi.org/10.20517/microstructures.2024.89,"Table 1, lines 1–9",review.html,Mg alloys,secondary,"В таблице из троек для стержней только Ca-Mg-Zn, Mg-Nd-Ni охарактеризована на лентах."
+https://doi.org/10.1016/j.intermet.2009.03.009,Fig. 1,AlGa09_gr1.jpg,Al-Ga-Mg,figure,На кривой Mg70Al15Ga15. Нет критических размеров.
+https://www.academia.edu/18791129/Corrosion_properties_of_glassy_Mg70Al15Ga15_in_0_1M_NaCl_solution,"Methods, melt spinning",open.json,Al-Ga-Mg,text,Образцы получены спиннингованием в виде лент при 25–30 м/с.
+https://doi.org/10.1063/1.473944,"Abstract, Crossref",cr_23.json,Ga-Mg-Zn,abstract,Расчёт молекулярной динамики.
+https://doi.org/10.1016/j.jmrt.2023.11.095,"Fig. 1c,d",Laser23_gr1.jpg,Ca-Mg-Zn-(Y),figure,Порошок и образцы после печати. Тройка в маске.
+https://doi.org/10.3390/jfb15090275,"pp. 3–4, 10, Table 1, §2.2, Fig. 5",Ga24.pdf,Ga-Mg-Zn,primary,"16 слитков Ø50×20. Для аморфизации только № 4, 8, 9, 13, спиннингование 12/25 м/с, XRD лент."
+https://doi.org/10.1016/s0022-3093(99)00182-9,Experimental and conclusions,cr_28.json,Ca-Ga-Mg,text,"По фрагментам издателя Ca10Mg90−xGax, x=0,10,15,20,30,40. После удаления бинарной 5 составов, применено одновалковое спиннингование."
+https://doi.org/10.1088/0305-4608/14/5/015,Cited as #58 by 10.3390/jfb15090275,cr_29.json,Ga-Mg-Zn,index,Вторичное упоминание Mg0.7Zn0.3−xGax. В доступных материалах Dc и стержни не подтверждены.

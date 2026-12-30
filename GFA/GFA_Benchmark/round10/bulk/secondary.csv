@@ -1,0 +1,27 @@
+﻿index;sheet;row;ref;formula;secondary_mm;old_state;id;mask;primary;locator;evidence
+4436;T1;837;[117];Mg84Ni9Ca7;0.61;candidate;9;open;Zc=610 µm;PDF 2 табл. 1, строка 4;Zc
+4436;T1;838;[117];Mg84Ni10Ca6;0.45;candidate;9;open;Zc=450 µm;PDF 2 табл. 1, строка 5;Zc
+4436;T1;839;[117];Mg85Ni5Ca10;0.41;candidate;9;open;Zc=410 µm;PDF 2 табл. 1, строка 6;Zc
+4436;T1;840;[117];Mg85Ni7.5Ca7.5;0.15;candidate;9;open;Zc=150 µm;PDF 2 табл. 1, строка 7;Zc
+4436;T1;841;[117];Mg85.35Ni9.09Ca5.56;0.87;candidate;9;open;Zc=870 µm;PDF 2 табл. 1, строка 8;Zc
+4436;T1;842;[117];Mg86Ni4Ca10;0.29;candidate;9;open;Zc=290 µm;PDF 2 табл. 1, строка 9;Zc
+4436;T1;843;[117];Mg86Ni6Ca8;0.13;candidate;9;open;Zc=130 µm;PDF 2 табл. 1, строка 11;Zc
+4436;T1;844;[117];Mg86Ni8Ca6;0.69;candidate;9;open;Zc=690 µm;PDF 2 табл. 1, строка 12;Zc
+4436;T1;845;[117];Mg86Ni9Ca5;0.78;candidate;9;open;Zc=780 µm;PDF 2 табл. 1, строка 13;Zc
+4436;T1;846;[117];Mg86Ni10Ca4;0.62;candidate;9;open;Zc=620 µm;PDF 2 табл. 1, строка 14;Zc
+4436;T1;847;[117];Mg88Ni5Ca7;0.05;candidate;9;open;Zc=50 µm;PDF 2 табл. 1, строка 16;Zc
+4436;T1;848;[117];Mg88Ni7Ca5;0.41;candidate;9;open;Zc=410 µm;PDF 2 табл. 1, строка 17;Zc
+4436;T1;849;[117];Mg88Ni8Ca4;0.1;candidate;9;open;Zc=100 µm;PDF 2 табл. 1, строка 18;Zc
+3579;Supplementary material;815;;Al70Fe20Zr10;0.02;excluded;91;blocked762;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Fe, столбец Zr;amorphous
+3579;Supplementary material;816;;Al70Ni20Zr10;0.02;excluded;91;blocked762;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Ni, столбец Zr;amorphous
+3579;Supplementary material;817;;Al70Fe20Hf10;0.02;candidate;91;open;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Fe, столбец Hf;amorphous
+3579;Supplementary material;818;;Al70Co20Zr10;0.02;excluded;91;blocked762;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Co, столбец Zr;amorphous
+3579;Supplementary material;819;;Al70Ni20Hf10;0.02;excluded;91;blocked762;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Ni, столбец Hf;amorphous
+3579;Supplementary material;821;;Al70Co20Hf10;0.02;candidate;91;open;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Co, столбец Hf;amorphous
+3579;Supplementary material;823;;Al70Cu20Zr10;0.02;excluded;91;blocked762;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Cu, столбец Zr;amorphous
+3579;Supplementary material;824;;Al70Cu20Hf10;0.02;excluded;91;blocked762;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Cu, столбец Hf;amorphous
+3579;Supplementary material;825;;Al70Ni20V10;0.02;candidate;91;open;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Ni, столбец V;amorphous
+3579;Supplementary material;826;;Al70Ni20Ti10;0.02;excluded;91;blocked762;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Ni, столбец Ti;amorphous
+3579;Supplementary material;829;;Al70Co20Ti10;0.02;candidate;91;open;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Co, столбец Ti;amorphous
+3579;Supplementary material;832;;Al70Cu20V10;0.02;excluded;91;blocked762;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Cu, столбец V;amorphous
+3579;Supplementary material;834;;Al70Cu20Mo10;0.02;candidate;91;open;thickness ~0.02 mm, width 1 mm;PDF 1 метод справа и PDF 2 рис. 1, строка Cu, столбец Mo;amorphous

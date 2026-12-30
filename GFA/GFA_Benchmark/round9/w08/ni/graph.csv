@@ -1,0 +1,786 @@
+﻿key,url,title,provenance,already_indexed
+10.1002/9781118792148.ch394,https://doi.org/10.1002/9781118792148.ch394,Correlation Between Internal States and Strength in Bulk Metallic Glass,YAgCu.s2,
+10.1002/adem.201200389,https://doi.org/10.1002/adem.201200389,From Eutectic Clusters to Bulk Metallic Glasses of Zr–Al–Cu System,YTa.oc|YTa.s2,
+10.1002/adem.201600066,https://doi.org/10.1002/adem.201600066,Bulk Metallic Glasses as Structural Materials: A Review,Howard.ref,round9/w06/minor/index.csv
+10.1002/adma.200901053,https://doi.org/10.1002/adma.200901053,Bulk Metallic Glasses with Functional Physical Properties,Meng.ref,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1002/adma.202300586,https://doi.org/10.1002/adma.202300586,Tailoring the Plasticity of Topologically Close‐Packed Phases via the Crystals’ Fundamental Building Blocks,Howard.ref,
+10.1002/advs.202503546,https://doi.org/10.1002/advs.202503546,Sparse Nanocrystals Enable Ultra‐Low Coercivity and Remarkable Mechanical Robustness in High‐Entropy Amorphous Alloy,YCo.oc|YCo.s2,
+10.1002/advs.202524294,https://doi.org/10.1002/advs.202524294,Annealing‐Induced Plasticity and Strengthening in Metallic Glasses,YAgCu.s2,
+10.1002/chin.200741009,https://doi.org/10.1002/chin.200741009,Ultrahigh Strength Binary Ni—Nb Bulk Glassy Alloy Composite with Good Ductility.,NbNi2.oc|NbNi2.s2,round9/w06/minor/index.csv
+10.1002/ijch.201100139,https://doi.org/10.1002/ijch.201100139,A Cluster-Resonance Criterion for Al-TM Quasicrystal Compositions,YCl.oc|YCl.s2|author.QiangJ,
+10.1002/mawe.201900008,https://doi.org/10.1002/mawe.201900008,Rapid solidification of ternary Nb‐Y‐Ni immiscible alloys,YAgCu.oc|YAgCu.s2,
+10.1002/rar2.70537,https://doi.org/10.1002/rar2.70537,Accessing Ultra‐Nano Phase‐Separated Metallic Glasses via Cryogenic Cycling,YAgCu.s2,
+10.1007/10510374_4,https://doi.org/10.1007/10510374_4,2 Composition Tables,Splat.oc,
+10.1007/10510374_5,https://doi.org/10.1007/10510374_5,3 References for 2,Splat.oc,
+10.1007/978-3-319-48764-9_394,https://doi.org/10.1007/978-3-319-48764-9_394,Correlation Between Internal States and Strength in Bulk Metallic Glass,YAgCu.oc,
+10.1007/978-3-540-77968-1_18,https://doi.org/10.1007/978-3-540-77968-1_18,Formation and Mechanical Properties of Bulk Glassy and Quasicrystalline Alloys in Zr-Al-Cu-Ti System,author.QiangJ,
+10.1007/978-981-19-3092-8_16,https://doi.org/10.1007/978-981-19-3092-8_16,"Data-Driven Phase Selection, Property Prediction and Force-Field Development in Multi-Principal Element Alloys",YCl.oc,
+10.1007/s00339-015-9059-6,https://doi.org/10.1007/s00339-015-9059-6,Solute redistribution during phase separation of ternary Fe–Cu–Si alloy,YAgCu.oc|YAgCu.s2,
+10.1007/s00339-024-08118-x,https://doi.org/10.1007/s00339-024-08118-x,Synergic effects of time dependence and thermodynamic driving on metastable phase separation of liquid Fe50Cu50 alloy,YAgCu.oc|YAgCu.s2,
+10.1007/s00339-026-09565-4,https://doi.org/10.1007/s00339-026-09565-4,Interpretable corrosion rate prediction and rational design of amorphous alloy coatings: a deep learning framework with DenseLoss and SHAP interpretability,YCo.s2,
+10.1007/s10853-010-4512-6,https://doi.org/10.1007/s10853-010-4512-6,Surface tension of liquid Al–Cu–Ag ternary alloys,AgNi.ref,
+10.1007/s10853-012-6306-5,https://doi.org/10.1007/s10853-012-6306-5,Ab initio molecular dynamics simulation of binary Ni62.5Nb37.5 bulk metallic glass: validation of the cluster-plus-glue-atom model,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1007/s10853-012-7091-x,https://doi.org/10.1007/s10853-012-7091-x,First-principles calculations of elastic moduli of Ti–Mo–Nb alloys using a cluster-plus-glue-atom model for stable solid solutions,YCl.oc|YCl.s2,
+10.1007/s10853-014-8213-4,https://doi.org/10.1007/s10853-014-8213-4,The effect of work-hardening and pile-up on nanoindentation measurements,Howard.ref,
+10.1007/s10853-014-8319-8,https://doi.org/10.1007/s10853-014-8319-8,Nanocrystallization in Ni60Ta40 and Ni60Nb40 metallic glasses below calorimetric glass transition,NiT.oc|NiT.s2|author.QiangJ,round9/w06/ni/exforward.csv
+10.1007/s10853-014-8433-7,https://doi.org/10.1007/s10853-014-8433-7,Interatomic potential to predict the glass-forming ability of Ni–Nb–Mo ternary alloys,NbNi2.oc|NbNi2.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1007/s10853-020-05431-7,https://doi.org/10.1007/s10853-020-05431-7,Thermodynamics and solidification kinetics of Ag–Ni–Co immiscible alloys,YAgCu.oc|YAgCu.s2,
+10.1007/s10853-020-05505-6,https://doi.org/10.1007/s10853-020-05505-6,Pressure effect on structure and properties of rapidly cooled Mg70Zn30 alloy,NiNFe.oc|NiNFe.s2,
+10.1007/s10853-023-08834-4,https://doi.org/10.1007/s10853-023-08834-4,Increased ductility of Ni-based metallic glass ribbon pre-annealed at β-relaxation temperature,AgNi.oc|AgNi.s2|AgNiNb.oc|AgNiNb.s2,
+10.1007/s10973-016-5786-y,https://doi.org/10.1007/s10973-016-5786-y,Study on crystallization phenomenon and thermal stability of binary Ni–Nb amorphous alloy,NbNi2.oc,round9/w03/transition/citing.csv|round9/w06/ni/exforward.csv
+10.1007/s10973-021-11054-0,https://doi.org/10.1007/s10973-021-11054-0,Amorphous alloys and differential scanning calorimetry (DSC),AgNi.oc|AgNi.s2|Howard.ref,
+10.1007/s11433-007-0045-7,https://doi.org/10.1007/s11433-007-0045-7,Simulated evolution process of core-shell microstructures,AgNi.ref,
+10.1007/s11433-010-0151-9,https://doi.org/10.1007/s11433-010-0151-9,Ni-based Ni-Fe-B-Si-Ta bulk metallic glasses,author.QiangJ,
+10.1007/s11433-013-5056-y,https://doi.org/10.1007/s11433-013-5056-y,Local structure of Co55Ta10B35 amorphous alloy investigated by ab-initio molecular dynamics,YCl.oc|YCl.s2,
+10.1007/s11433-013-5104-7,https://doi.org/10.1007/s11433-013-5104-7,Ti-based glassy alloys in Ti-Cu-Zr-Sn system,author.QiangJ,
+10.1007/s11433-013-5342-8,https://doi.org/10.1007/s11433-013-5342-8,Metallic glassy fibers,Meng.oc|Meng.s2,
+10.1007/s11433-016-5801-0,https://doi.org/10.1007/s11433-016-5801-0,"Complex fields in heterogeneous materials under shock: modeling, simulation and analysis",YHf.s2,
+10.1007/s11434-011-4763-x,https://doi.org/10.1007/s11434-011-4763-x,Effect of Sn addition on the glass-forming ability and mechanical properties of Ni-Nb-Zr bulk metallic glasses,NbNi2.oc,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1007/s11434-011-4842-z,https://doi.org/10.1007/s11434-011-4842-z,Revisiting Al-Ni-Zr bulk metallic glasses using the ‘cluster-resonance’ model,YCl.oc|YCl.s2|author.QiangJ,
+10.1007/s11661-000-0115-1,https://doi.org/10.1007/s11661-000-0115-1,Study of microstructure of low-temperature plasma-nitrided AISI 304 stainless steel,author.QiangJ,
+10.1007/s11661-011-0812-y,https://doi.org/10.1007/s11661-011-0812-y,The Effect of Purification on the Glass-Forming Ability of a Pd-Cu-Si Alloy,NiT.oc|NiT.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1007/s11661-011-0913-7,https://doi.org/10.1007/s11661-011-0913-7,Cu-Containing Fe-Ni Corrosion-Resistant Alloys Designed by a Cluster-Based Stable Solid Solution Model,author.QiangJ,
+10.1007/s11661-012-1523-8,https://doi.org/10.1007/s11661-012-1523-8,β-Ti Alloys with Low Young’s Moduli Interpreted by Cluster-Plus-Glue-Atom Model,author.QiangJ,
+10.1007/s11661-022-06833-9,https://doi.org/10.1007/s11661-022-06833-9,Experimental Explorations and Lattice-Boltzmann Simulations for Macrosegregation Evolution Kinetics of Glass-Fluxed Immiscible Alloys,YAgCu.oc|YAgCu.s2,
+10.1007/s11663-026-04207-9,https://doi.org/10.1007/s11663-026-04207-9,An X-ray Computed Tomography Study of Electromagnetic Stirring Effects on the Metastable Phase Separation Behavior in Undercooled Liquid Cu–Fe Alloys,YAgCu.s2,
+10.1007/s11665-017-2855-8,https://doi.org/10.1007/s11665-017-2855-8,Fabrication and Properties of Novel NiWFeB Amorphous Alloys,Howard.ref,
+10.1007/s11665-018-3473-9,https://doi.org/10.1007/s11665-018-3473-9,Fabrication of Ta-Reinforced Cu-Based Bulk Metallic Glass Composites by High-Pressure Torsion,Meng.oc|Meng.s2,
+10.1007/s11837-005-0110-5,https://doi.org/10.1007/s11837-005-0110-5,Phase transformations in ternary monotectic aluminum alloys,AgNi.ref,
+10.1007/s11837-012-0359-4,https://doi.org/10.1007/s11837-012-0359-4,A Physical Model for Metallic Glass Structures: An Introduction and Update,Howard.ref,
+10.1007/s11837-014-1002-3,https://doi.org/10.1007/s11837-014-1002-3,High-Entropy Metallic Glasses,Meng.oc|Meng.s2,round9/w06/minor/index.csv
+10.1007/s12540-019-00586-8,https://doi.org/10.1007/s12540-019-00586-8,Thermodynamic Prediction of Phase Formation in Ni–P Alloy System During Mechanical Alloying: Comparison with Electroless Plating Technique,NiWB.oc|NiWB.s2,
+10.1007/s12598-015-0498-1,https://doi.org/10.1007/s12598-015-0498-1,Electronic transport and magnetic performance of Ni–Nb–Zr metallic glasses,YZr.oc|YZr.s2,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1007/s12598-020-01644-6,https://doi.org/10.1007/s12598-020-01644-6,Zr–Ti–Al–Fe–Cu bulk metallic glasses for biomedical device application,YDual.oc|YDual.s2|author.QiangJ,
+10.1007/s12598-024-03026-8,https://doi.org/10.1007/s12598-024-03026-8,Ultra-stable metallic glass generated by modulation of melt state,YAgCu.oc|YAgCu.s2,
+10.1007/s12613-013-0737-0,https://doi.org/10.1007/s12613-013-0737-0,Formation and properties of high Fe-content Fe-(B-Si)-Zr bulk amorphous alloys,author.QiangJ,round9/w06/minor/index.csv
+10.1007/s12613-013-0749-9,https://doi.org/10.1007/s12613-013-0749-9,Correlation between the glass-forming ability and activation energy of crystallization for Zr75−xNi25Alx metallic glasses,author.QiangJ,
+10.1007/s12666-011-0059-8,https://doi.org/10.1007/s12666-011-0059-8,Ni-Nb-Ta bulk metallic glasses designed by a cluster-plus-glue atom model,NiT.oc|NiT.s2|YZr.oc|YZr.s2|author.PangChang|author.QiangJ|author.YuanLiang,round9/w03/transition/citing.csv|round9/w06/ni/exforward.csv
+10.1007/s12666-012-0189-7,https://doi.org/10.1007/s12666-012-0189-7,A Zr–Co–Al Bulk Metallic Glass Derived from the Atomic-Cluster-Plus-Glue-Atom Model and Its Mechanical Properties,YCl.oc|YCl.s2|author.QiangJ,
+10.1007/s12666-015-0729-z,https://doi.org/10.1007/s12666-015-0729-z,Ta/Zr-Alloyed V–Cr–Ti Alloys via a Cluster-Plus-Glue-Atom Model for BCC Solid Solutions,author.PangChang,
+10.1007/s12666-021-02309-3,https://doi.org/10.1007/s12666-021-02309-3,"High-Density Bulk Metallic Glasses and Their Composites for Kinetic Energy Penetrator Applications: Process, Structure and Properties",Meng.oc|Meng.s2,round9/w06/ni/forward.csv
+10.1007/s12666-023-02949-7,https://doi.org/10.1007/s12666-023-02949-7,Study on Glass Transition Temperatures in Metallic Glass Formers,NiNb.oc|NiNb.s2,round9/w06/minor/index.csv
+10.1007/s40195-015-0254-4,https://doi.org/10.1007/s40195-015-0254-4,Effects of Tungsten and Boron Contents on Crystallization Temperature and Microhardness of Tungsten Based Metallic Glasses,Howard.ref,
+10.1007/s40195-016-0416-z,https://doi.org/10.1007/s40195-016-0416-z,Direct TEM Observation of Phase Separation and Crystallization in Cu45Zr45Ag10 Metallic Glass,AgNi.oc|AgNi.s2,
+10.1007/s40195-016-0523-x,https://doi.org/10.1007/s40195-016-0523-x,Solidification of Immiscible Alloys: A Review,AgNi.oc|AgNi.s2|YAgCu.oc|YAgCu.s2,
+10.1007/s40195-017-0576-5,https://doi.org/10.1007/s40195-017-0576-5,"Mechanical and Magnetic Properties of New (Fe,Co,Ni)–B–Si–Ta Bulk Glassy Alloys",author.QiangJ,round9/w06/minor/index.csv
+10.1007/s40195-018-0756-y,https://doi.org/10.1007/s40195-018-0756-y,Ni-Based Metallic Glass Composites Containing Cu-Rich Crystalline Nanospheres,AgNi.oc|AgNi.s2|YAgCu.oc|YAgCu.s2|YTa.oc|YTa.s2,round9/w06/ni/forward.csv
+10.1007/s40195-018-0842-1,https://doi.org/10.1007/s40195-018-0842-1,Hot Corrosion Behavior of SiO2–Al2O3–Glass Composite Coating on Ti–47Al–2Cr–2Nb Alloy: Diffusion Barrier for S and Cl,AgNiNb.oc|AgNiNb.s2,
+10.1007/s40195-019-00882-7,https://doi.org/10.1007/s40195-019-00882-7,Novel Crystallization Behaviors of Zr-Based Metallic Glass Under Thermo-Mechanical Coupled Fatigue Loading Condition,AgNiNb.oc|AgNiNb.s2,
+10.1007/s40195-020-01006-2,https://doi.org/10.1007/s40195-020-01006-2,First-Principles Calculations for Stable β-Ti–Mo Alloys Using Cluster-Plus-Glue-Atom Model,author.PangChang,
+10.1007/s40195-021-01304-3,https://doi.org/10.1007/s40195-021-01304-3,In Situ Scattering Studies of Crystallization Kinetics in a Phase-Separated Zr–Cu–Fe–Al Bulk Metallic Glass,AgNiNb.oc|AgNiNb.s2,
+10.1007/s40843-015-0049-y,https://doi.org/10.1007/s40843-015-0049-y,Composition formulas of Cu-Ni industrial alloy specifications,YCl.s2,
+10.1007/s40843-017-9161-4,https://doi.org/10.1007/s40843-017-9161-4,Spherical periodicity as structural homology of crystalline and amorphous states,Howard.ref|YCl.oc|YCl.s2,round9/w06/ni/forward.csv
+10.1007/s40843-023-2510-5,https://doi.org/10.1007/s40843-023-2510-5,High-strength and malleable dual-phase nanostructured Ta-based metallic glass via atomic manufacturing,Meng.oc|Meng.s2,round9/w06/ni/forward.csv
+10.1007/s40843-025-4020-x,https://doi.org/10.1007/s40843-025-4020-x,Enthalpy-guided structural-lubricating hierarchical self-assembly in high-entropy alloys for durable solid-liquid lubrication,YCo.s2,
+10.1007/s42243-018-0085-4,https://doi.org/10.1007/s42243-018-0085-4,Zr55.8Al19.4(Co1−xCux)24.8 (x = 0–0.8 at.%) bulk metallic glasses for surgical devices applications,author.QiangJ,
+10.1016/0022-3093(78)90097-2,https://doi.org/10.1016/0022-3093(78)90097-2,"Direct methods for the determination of atomic-scale structure of amorphous solids (X-ray, electron, and neutron scattering)",Splat.ref,
+10.1016/0022-3093(95)00506-4,https://doi.org/10.1016/0022-3093(95)00506-4,Size effect on glass-forming ability in the AuTa system upon ion mixing,Meng.ref,round9/w06/minor/index.csv
+10.1016/0025-5416(76)90184-1,https://doi.org/10.1016/0025-5416(76)90184-1,Refractory amorphous inter-transition metal alloys,Howard.ref,
+10.1016/0036-9748(76)90148-4,https://doi.org/10.1016/0036-9748(76)90148-4,"Comportement du fer, du cobalt et du nickel au voisanage des dislocations dans l'argent et le cuivre monocristallins",AgNi.ref,
+10.1016/0092-640x(91)90012-s,https://doi.org/10.1016/0092-640x(91)90012-s,Neutron scattering lengths: A survey of experimental data and methods,Splat.ref,
+10.1016/0168-9002(90)90141-r,https://doi.org/10.1016/0168-9002(90)90141-r,A versatile double-axis multicounter neutron powder diffractometer,Splat.ref,
+10.1016/0378-4363(80)90054-6,https://doi.org/10.1016/0378-4363(80)90054-6,Cohesion in alloys — fundamentals of a semi-empirical model,Howard.ref,
+10.1016/0921-5093(94)90553-3,https://doi.org/10.1016/0921-5093(94)90553-3,Crystallization of highly undercooled metallic melts and metallic glasses around the glass transition temperature,Howard.ref,
+10.1016/0927-796x(95)00180-8,https://doi.org/10.1016/0927-796x(95)00180-8,Liquid immiscible alloys,AgNi.ref,
+10.1016/j.actamat.2004.01.036,https://doi.org/10.1016/j.actamat.2004.01.036,In situ formed two-phase metallic glass with surface fractal microstructure,AgNi.ref,
+10.1016/j.actamat.2005.12.020,https://doi.org/10.1016/j.actamat.2005.12.020,Phase separation and enhancement of plasticity in Cu–Zr–Al–Y bulk metallic glasses,AgNi.ref,round9/w06/ni/forward.csv
+10.1016/j.actamat.2005.12.023,https://doi.org/10.1016/j.actamat.2005.12.023,Solidification microstructure and dynamics of metastable phase transformation in undercooled liquid Cu–Fe alloys,AgNi.ref,
+10.1016/j.actamat.2006.02.044,https://doi.org/10.1016/j.actamat.2006.02.044,Formation of cerium-based bulk metallic glasses,Meng.ref,round9/w06/minor/index.csv
+10.1016/j.actamat.2008.04.002,https://doi.org/10.1016/j.actamat.2008.04.002,Alloy compositions of metallic glasses and eutectics from an idealized structural model,Howard.ref,round9/w06/ni/exforward.csv
+10.1016/j.actamat.2009.12.034,https://doi.org/10.1016/j.actamat.2009.12.034,Synthesis of metallic glass composites using phase separation phenomena,AgNi.ref,
+10.1016/j.actamat.2010.07.047,https://doi.org/10.1016/j.actamat.2010.07.047,Enhanced mechanical properties due to structural changes induced by devitrification in Fe–Co–B–Si–Nb bulk metallic glass,Howard.ref,
+10.1016/j.actamat.2011.05.065,https://doi.org/10.1016/j.actamat.2011.05.065,The e/a values of ideal metallic glasses in relation to cluster formulae,YZr.oc|YZr.s2|author.QiangJ|author.YuanLiang,round9/w06/ni/exforward.csv
+10.1016/j.actamat.2012.03.014,https://doi.org/10.1016/j.actamat.2012.03.014,Effect of structural relaxation on plastic flow in a Ni–Nb metallic glassy film,NbNi2.oc|NbNi2.s2,
+10.1016/j.actamat.2012.04.028,https://doi.org/10.1016/j.actamat.2012.04.028,Stress-state-dependent deformation behavior in Ni–Nb metallic glassy film,NbNi2.oc|NbNi2.s2,
+10.1016/j.actamat.2012.12.031,https://doi.org/10.1016/j.actamat.2012.12.031,"A bridge from monotectic alloys to liquid-phase-separated bulk metallic glasses: Design, microstructure and phase evolution",AgNi.oc|AgNi.s2,
+10.1016/j.actamat.2013.03.005,https://doi.org/10.1016/j.actamat.2013.03.005,Effect of the continuous stiffness measurement on the mechanical properties extracted using spherical nanoindentation,Howard.ref,
+10.1016/j.actamat.2013.08.047,https://doi.org/10.1016/j.actamat.2013.08.047,Anomalous structural evolution and liquid fragility signatures in Cu-Zr and Cu-Hf liquids and glasses,NiT.oc|NiT.s2,
+10.1016/j.actamat.2014.04.052,https://doi.org/10.1016/j.actamat.2014.04.052,Determining characteristic principal clusters in the “cluster-plus-glue-atom” model,NiT.oc|NiT.s2|YCl.oc|YCl.s2|YZr.oc|YZr.s2,
+10.1016/j.actamat.2014.06.003,https://doi.org/10.1016/j.actamat.2014.06.003,Atomic modeling to design favored compositions for the ternary Ni–Nb–Zr metallic glass formation,YZr.oc|YZr.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.actamat.2015.01.005,https://doi.org/10.1016/j.actamat.2015.01.005,Probing the structure of a liquid metal during vitrification,YCl.oc|YCl.s2,
+10.1016/j.actamat.2015.03.045,https://doi.org/10.1016/j.actamat.2015.03.045,Hydrodynamic coarsening in phase-separated silicate melts,YAgCu.oc|YAgCu.s2,
+10.1016/j.actamat.2016.01.060,https://doi.org/10.1016/j.actamat.2016.01.060,"Revealing the relationships between chemistry, topology and stiffness of ultrastrong Co-based metallic glass thin films: A combinatorial approach",YAgCu.oc|YAgCu.s2,
+10.1016/j.actamat.2016.02.012,https://doi.org/10.1016/j.actamat.2016.02.012,Designing aluminum-rich bulk metallic glasses via electronic-structure-guided microalloying,YCl.oc|YCl.s2,round9/w06/minor/index.csv
+10.1016/j.actamat.2016.03.046,https://doi.org/10.1016/j.actamat.2016.03.046,In situ TEM investigation on the precipitation behavior of μ phase in Ni-base single crystal superalloys,Howard.ref,
+10.1016/j.actamat.2016.03.072,https://doi.org/10.1016/j.actamat.2016.03.072,Composition design procedures of Ti-based bulk metallic glasses using the cluster-plus-glue-atom model,Howard.ref|NiT.oc|NiT.s2|YCl.oc|YCl.s2|YTa.oc|YTa.s2|author.QiangJ,
+10.1016/j.actamat.2017.02.071,https://doi.org/10.1016/j.actamat.2017.02.071,Microstructure evolution during the liquid-liquid phase transformation of Al-Bi alloys under the effect of TiC particles,YAgCu.oc|YAgCu.s2,
+10.1016/j.actamat.2017.06.061,https://doi.org/10.1016/j.actamat.2017.06.061,Stick-slip dynamics in a Ni62Nb38 metallic glass film during nanoscratching,NiNb.oc|NiNb.s2,
+10.1016/j.actamat.2020.02.017,https://doi.org/10.1016/j.actamat.2020.02.017,Dynamics of core–shell particle formation in drop-tube processed metastable monotectic alloys,AgNi.oc|AgNi.s2,
+10.1016/j.actamat.2020.09.042,https://doi.org/10.1016/j.actamat.2020.09.042,Improving glass forming ability of off-eutectic metallic glass formers by manipulating primary crystallization reactions,Howard.ref,round9/w06/minor/index.csv
+10.1016/j.actamat.2025.121206,https://doi.org/10.1016/j.actamat.2025.121206,Computational design and experimental verification of Ta-Ni-Co metallic glasses produced via gas atomization,Meng.oc|Meng.s2|NWb2.oc|NWb2.s2|NiT.oc|NiT.s2|NiWB.oc|NiWB.s2,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.apmt.2017.01.003,https://doi.org/10.1016/j.apmt.2017.01.003,Composition-structure-property correlations of complex metallic alloys described by the “cluster-plus-glue-atom” model,YCl.oc|YCl.s2|YZr.oc|YZr.s2,round9/w06/ni/exforward.csv
+10.1016/j.apsusc.2014.06.106,https://doi.org/10.1016/j.apsusc.2014.06.106,Effects on structure and properties of Zr55Al10Cu30Ni5 metallic glass irradiated by high intensity pulsed ion beam,author.QiangJ,
+10.1016/j.apsusc.2016.05.004,https://doi.org/10.1016/j.apsusc.2016.05.004,Resistance to He 2+ irradiation damage in metallic glass Ta 38 Ni 62,NiT.oc|NiT.s2|author.QiangJ,
+10.1016/j.apsusc.2017.08.065,https://doi.org/10.1016/j.apsusc.2017.08.065,Promising Ta-Ti-Zr-Si metallic glass coating without cytotoxic elements for bio-implant applications,Meng.oc|Meng.s2,
+10.1016/j.apsusc.2018.02.245,https://doi.org/10.1016/j.apsusc.2018.02.245,Deformation behaviors of Cu29Zr32Ti15Al5Ni19 high entropy bulk metallic glass during nanoindentation,NiT.oc|NiT.s2,round9/w06/minor/index.csv
+10.1016/j.calphad.2017.03.006,https://doi.org/10.1016/j.calphad.2017.03.006,Experimental investigation and thermodynamic calculation of the Fe–Si–Sn system,YAgCu.oc|YAgCu.s2,
+10.1016/j.calphad.2017.05.004,https://doi.org/10.1016/j.calphad.2017.05.004,Design of Laves-phase-packed spheres in wear-resistant Cu alloy by controlled liquid immiscibility,AgNi.oc|AgNi.s2,
+10.1016/j.calphad.2023.102547,https://doi.org/10.1016/j.calphad.2023.102547,"Thermodynamic modeling of the Al–Co–W, Al–Ni–Ta and Co–Ni–W ternary systems",NWb2.oc|NWb2.s2,
+10.1016/j.calphad.2025.102804,https://doi.org/10.1016/j.calphad.2025.102804,Experimental investigation and thermodynamic modeling of the Co-Ni-B system,Meng.oc|Meng.s2,round9/w06/ni/exforward.csv
+10.1016/j.cap.2018.02.005,https://doi.org/10.1016/j.cap.2018.02.005,Unusual flow behavior of Fe-based soft magnetic amorphous ribbons under high temperature tensile loading,Meng.oc|Meng.s2,
+10.1016/j.ceramint.2022.09.158,https://doi.org/10.1016/j.ceramint.2022.09.158,Toughness mechanism and plastic insensitivity of submicron second phase Ta in a novel Ta–Hf6Ta2O17 composite ceramic,Meng.oc|Meng.s2,
+10.1016/j.chphma.2022.04.001,https://doi.org/10.1016/j.chphma.2022.04.001,Corrosion behavior of Ni62Nb33Zr5 bulk metallic glasses after annealing and cryogenic treatments,NiWB.oc|NiWB.s2,round9/w06/ni/exforward.csv
+10.1016/j.commatsci.2015.03.039,https://doi.org/10.1016/j.commatsci.2015.03.039,Cluster characteristics and physical properties of binary Al–Zr intermetallic compounds from first principles studies,YCl.oc|YCl.s2,
+10.1016/j.compositesb.2024.111453,https://doi.org/10.1016/j.compositesb.2024.111453,Room-temperature plasticity of metallic glass composites: A review,YAgCu.oc|YAgCu.s2,
+10.1016/j.corsci.2022.110904,https://doi.org/10.1016/j.corsci.2022.110904,Effect of trace impurity elements on the high-temperature oxidation resistance of a high-purity nickel-based superalloy,author.QiangJ,
+10.1016/j.corsci.2023.111370,https://doi.org/10.1016/j.corsci.2023.111370,Effect of trace impurity elements on the wettability and interfacial reaction between DZ125 alloy and ceramic shell,author.QiangJ,
+10.1016/j.eml.2021.101258,https://doi.org/10.1016/j.eml.2021.101258,Impact resistance of single-layer metallic glass nanofilms to high-velocity micro-particle penetration,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.eml.2023.102067,https://doi.org/10.1016/j.eml.2023.102067,Excellent impact resistance of multilayer metallic glass films subjected to micro-ballistic impact by overcoming dynamic size effects,NiT.oc|NiT.s2,
+10.1016/j.fusengdes.2018.11.017,https://doi.org/10.1016/j.fusengdes.2018.11.017,Microstructure of the tungsten and reduced activation ferritic-martensitic steel joint brazed with an Fe-based amorphous alloy,author.QiangJ,
+10.1016/j.fusengdes.2020.111635,https://doi.org/10.1016/j.fusengdes.2020.111635,Study on the irradiation damage in Fe-based metallic glasses induced by Ne10+ ions,author.QiangJ,
+10.1016/j.ijhydene.2021.12.039,https://doi.org/10.1016/j.ijhydene.2021.12.039,"Immersion corrosion behavior, electrochemical performance and corrosion mechanism of subsonic flame sprayed FeCoCrMoSi amorphous coating in 3.5% NaCl solution",NiNFe.oc|NiNFe.s2,
+10.1016/j.ijplas.2008.02.003,https://doi.org/10.1016/j.ijplas.2008.02.003,The role of dislocation walls for nanoindentation to shallow depths,Howard.ref,
+10.1016/j.ijplas.2023.103810,https://doi.org/10.1016/j.ijplas.2023.103810,"Heterogeneous metallic glass composites with a unique combination of strength, plasticity and conductivity",YCo.s2,
+10.1016/j.intermet.2004.07.002,https://doi.org/10.1016/j.intermet.2004.07.002,Composition optimization of the Cu-based Cu–Zr–Al alloys,author.QiangJ,
+10.1016/j.intermet.2004.07.004,https://doi.org/10.1016/j.intermet.2004.07.004,Optimum Zr–Al–Co bulk metallic glass composition Zr53Al23.5Co23.5,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.intermet.2006.10.007,https://doi.org/10.1016/j.intermet.2006.10.007,Ternary Sm-Al-Ni bulk metallic glasses,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.intermet.2006.10.025,https://doi.org/10.1016/j.intermet.2006.10.025,Cu-Zr-Al (Ti) bulk metallic glasses: Cluster selection rules and glass formation,author.QiangJ,
+10.1016/j.intermet.2007.02.008,https://doi.org/10.1016/j.intermet.2007.02.008,An in situ bulk Zr58Al9Ni9Cu14Nb10 quasicrystal-glass composite with superior room temperature mechanical properties,author.QiangJ,
+10.1016/j.intermet.2008.11.008,https://doi.org/10.1016/j.intermet.2008.11.008,Ni-(Zr/Hf)-(Nb/Ta)-Al bulk metallic glasses with high thermal stabilities,author.QiangJ,round9/w06/ni/exforward.csv
+10.1016/j.intermet.2009.10.010,https://doi.org/10.1016/j.intermet.2009.10.010,Thermal and mechanical characterizations of a Zr-based bulk metallic glass composite toughened by in-situ precipitated Ta-rich particles,Meng.ref,
+10.1016/j.intermet.2009.12.007,https://doi.org/10.1016/j.intermet.2009.12.007,"Ni-based B–Fe–Ni–Si–Ta bulk metallic glasses designed using cluster line, minor alloying, and element substitutions",author.QiangJ,round9/w06/minor/index.csv|round9/w06/ni/forward.csv
+10.1016/j.intermet.2009.12.025,https://doi.org/10.1016/j.intermet.2009.12.025,Identify the best glass forming ability criterion,Meng.ref,round9/w06/minor/index.csv
+10.1016/j.intermet.2009.12.027,https://doi.org/10.1016/j.intermet.2009.12.027,Correlation between thermodynamics and glass forming ability in the Al–Ce–Ni system,NiNb.oc|NiNb.s2,round9/w06/minor/index.csv
+10.1016/j.intermet.2010.01.023,https://doi.org/10.1016/j.intermet.2010.01.023,Understanding the Ni–Nb–Zr BMG composition from a binary eutectic Ni–Nb icosahedral cluster,author.PangChang|author.QiangJ|author.YuanLiang,round9/w06/ni/exforward.csv
+10.1016/j.intermet.2010.03.041,https://doi.org/10.1016/j.intermet.2010.03.041,Formation and mechanical properties of Zr–Ni–Al glassy alloys with high glass-forming ability,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.intermet.2010.06.005,https://doi.org/10.1016/j.intermet.2010.06.005,Continuously manufacturing of bulk metallic glass-coated wire composite,AgNi.ref,round9/w06/minor/index.csv
+10.1016/j.intermet.2011.10.008,https://doi.org/10.1016/j.intermet.2011.10.008,Laser solid forming Zr-based bulk metallic glass,Howard.ref,round9/w06/minor/index.csv
+10.1016/j.intermet.2012.03.029,https://doi.org/10.1016/j.intermet.2012.03.029,Best metallic glass former Al2Ni4Zr9 optimized by cluster-plus-glue-atom model,author.QiangJ,
+10.1016/j.intermet.2012.11.017,https://doi.org/10.1016/j.intermet.2012.11.017,Signature of properties in elastic constants of no-metalloid bulk metallic glasses,Meng.oc|Meng.s2,round9/w06/minor/index.csv
+10.1016/j.intermet.2012.11.020,https://doi.org/10.1016/j.intermet.2012.11.020,A new thermodynamic parameter to predict glass forming ability in iron based multi-component systems containing zirconium,Howard.ref,
+10.1016/j.intermet.2013.03.008,https://doi.org/10.1016/j.intermet.2013.03.008,Efficient atomic packing-chemistry coupled model and glass formation in ternary Al-based metallic glasses,YCl.oc|YCl.s2,round9/w06/minor/index.csv
+10.1016/j.intermet.2014.04.017,https://doi.org/10.1016/j.intermet.2014.04.017,Amorphous phase formation in the Ni–Ti–Ta system studied by thermodynamic calculation and ion beam mixing,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.intermet.2015.02.012,https://doi.org/10.1016/j.intermet.2015.02.012,Mg67Zn28Ca5 bulk metallic glass formation understood via close-packed icosahedron Zn2Mg11 eutectic cluster,YCl.oc|YCl.s2|YZr.oc|YZr.s2,
+10.1016/j.intermet.2015.08.006,https://doi.org/10.1016/j.intermet.2015.08.006,Fe–B–Si–Zr soft magnetic bulk glassy alloys,NiT.oc|NiT.s2|YCl.oc|YCl.s2|YZr.oc|YZr.s2|author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.intermet.2015.09.001,https://doi.org/10.1016/j.intermet.2015.09.001,Smearing-type wear behavior of Al62Cu25.5Fe12.5 quasicrystal abrasive on soft metals,author.QiangJ,
+10.1016/j.intermet.2017.02.019,https://doi.org/10.1016/j.intermet.2017.02.019,"Composition formulas of Ni-(Nb, Ta) bulk metallic glasses",Howard.ref|NiT.oc|NiT.s2|YZr.oc|YZr.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.intermet.2017.03.015,https://doi.org/10.1016/j.intermet.2017.03.015,Liquid phase separation in transition element high entropy alloys,YAgCu.oc|YAgCu.s2,
+10.1016/j.intermet.2017.03.021,https://doi.org/10.1016/j.intermet.2017.03.021,Liquid-phase separation in undercooled CoCrCuFeNi high entropy alloy,AgNi.oc|AgNi.s2,
+10.1016/j.intermet.2017.05.005,https://doi.org/10.1016/j.intermet.2017.05.005,"Evaluation of glass forming ability in ternary Ni62(Nb, Ta)38 alloys",NiT.oc|NiT.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.intermet.2017.06.012,https://doi.org/10.1016/j.intermet.2017.06.012,Enhancement on GFA and mechanical properties of Ni-based bulk metallic glasses through Fe addition,YTa.oc|YTa.s2,round9/w06/minor/index.csv|round9/w06/ni/forward.csv
+10.1016/j.intermet.2018.04.004,https://doi.org/10.1016/j.intermet.2018.04.004,Liquid phase separation phenomena in Al 2.2 CrCuFeNi 2 HEA,AgNi.oc|AgNi.s2|YAgCu.oc|YAgCu.s2,
+10.1016/j.intermet.2018.04.021,https://doi.org/10.1016/j.intermet.2018.04.021,Local structure orders and glass forming ability of Ni-Nb liquids,NiNb.oc|NiNb.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.intermet.2020.106834,https://doi.org/10.1016/j.intermet.2020.106834,Preparation and properties of CoFeMoPB bulk metallic glasses,NiNFe.oc|NiNFe.s2,round9/w06/minor/index.csv
+10.1016/j.intermet.2022.107485,https://doi.org/10.1016/j.intermet.2022.107485,"Effect of W on the thermal stability, mechanical properties and corrosion resistance of Fe-based bulk metallic glass",Meng.oc|Meng.s2,round9/w06/ni/exforward.csv
+10.1016/j.intermet.2023.108126,https://doi.org/10.1016/j.intermet.2023.108126,A novel criterion for predicting the glass-forming ability in Zr–Cu–Al ternary alloys: A molecular dynamics study,NiNFe.oc|NiNFe.s2,
+10.1016/j.intermet.2025.108706,https://doi.org/10.1016/j.intermet.2025.108706,In-situ study of FeCoCrMoCBTm high entropy bulk metallic glasses with high thermal stability via high-energy synchrotron X-ray diffraction,NWb2.oc|NWb2.s2,
+10.1016/j.intermet.2025.108856,https://doi.org/10.1016/j.intermet.2025.108856,Synergistic effects of Mo and Cu on glass forming ability in mechanically alloyed FeCrNiSiWNbB complex metallic compound,NiNFe.oc|NiNFe.s2,
+10.1016/j.intermet.2026.109192,https://doi.org/10.1016/j.intermet.2026.109192,Effects of minor Cu content addition on mechanical properties of Co-Ta-B-Si bulk metallic glasses,NiNFe.oc|NiNFe.s2|NiWB.oc|NiWB.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.jallcom.2004.06.077,https://doi.org/10.1016/j.jallcom.2004.06.077,Elastic modulus and hardness of Cu–Ta amorphous films,Meng.ref,
+10.1016/j.jallcom.2006.08.182,https://doi.org/10.1016/j.jallcom.2006.08.182,The best glass-forming compositions in Al-Co(or Ni)-Y ternary systems,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.jallcom.2006.09.066,https://doi.org/10.1016/j.jallcom.2006.09.066,Nanoindentation studies of Zr-based bulk metallic glasses,Howard.ref,round9/w06/minor/index.csv
+10.1016/j.jallcom.2007.09.063,https://doi.org/10.1016/j.jallcom.2007.09.063,Formation of bulk metallic glasses in the Fe–M–Y–B (M = transition metal) system,NbNi2.oc|NbNi2.s2,
+10.1016/j.jallcom.2008.07.087,https://doi.org/10.1016/j.jallcom.2008.07.087,A new criterion for predicting the glass-forming ability of bulk metallic glasses,Howard.ref,round9/w06/minor/index.csv
+10.1016/j.jallcom.2008.07.213,https://doi.org/10.1016/j.jallcom.2008.07.213,Correlation between Poisson ratio and Mohr―Coulomb coefficient in metallic glasses,NiNb.oc|NiNb.s2,
+10.1016/j.jallcom.2008.12.045,https://doi.org/10.1016/j.jallcom.2008.12.045,High-temperature dynamic compressive properties of two monolithic Zr-based amorphous alloys,NbNi2.oc|NbNi2.s2,
+10.1016/j.jallcom.2009.09.102,https://doi.org/10.1016/j.jallcom.2009.09.102,Liquid phase separation and microstructure characterization in a designed Al-based amorphous matrix composite with spherical crystalline particles,AgNi.ref,
+10.1016/j.jallcom.2010.02.069,https://doi.org/10.1016/j.jallcom.2010.02.069,Unusual compressive plasticity of a centimeter-diameter Zr-based bulk metallic glass with high Zr content,author.QiangJ,
+10.1016/j.jallcom.2010.03.162,https://doi.org/10.1016/j.jallcom.2010.03.162,TEM study of the cooling rate dependent crystallization behavior of (Zr65Al10Ni10Cu15)98Nb2 metallic glass,author.QiangJ,
+10.1016/j.jallcom.2010.04.065,https://doi.org/10.1016/j.jallcom.2010.04.065,Co–B–Si–Ta bulk metallic glasses designed using cluster line and alloying,author.QiangJ,
+10.1016/j.jallcom.2010.06.092,https://doi.org/10.1016/j.jallcom.2010.06.092,Formation of macroscopic phase-separated dual-layer melt-spun ribbon from Co–Si–B–Cu alloy,AgNi.ref,
+10.1016/j.jallcom.2010.12.111,https://doi.org/10.1016/j.jallcom.2010.12.111,Predicting glass-forming compositions in the Al–La and Al–La–Ni systems,NiNb.oc|NiNb.s2|NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.jallcom.2011.03.120,https://doi.org/10.1016/j.jallcom.2011.03.120,Enhanced glass forming ability and refrigerant capacity of a Gd55Ni22Mn3Al20 bulk metallic glass,NiNb.oc|NiNb.s2,round9/w06/minor/index.csv
+10.1016/j.jallcom.2011.11.034,https://doi.org/10.1016/j.jallcom.2011.11.034,Understanding the relationship between atomic structures and transport properties in (Cu0.5Zr0.5)100−xAlx (≤10) glass forming liquids: Molecular dynamics simulations,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.jallcom.2011.11.073,https://doi.org/10.1016/j.jallcom.2011.11.073,Glass-forming ability and corrosion resistance of Zr-based Zr–Ni–Al bulk metallic glasses,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.jallcom.2012.07.015,https://doi.org/10.1016/j.jallcom.2012.07.015,Stable miscibility gap in liquid Cu–Zr–Ag ternary alloy,AgNi.oc|AgNi.s2,
+10.1016/j.jallcom.2013.12.087,https://doi.org/10.1016/j.jallcom.2013.12.087,Effect of Y and Ni addition on liquid immiscibility in Cu–Zr–Ag ternary alloys,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2014.07.022,https://doi.org/10.1016/j.jallcom.2014.07.022,Structural and dynamical heterogeneity of undercooled Fe75Cu25 melts with miscibility gap,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2014.08.226,https://doi.org/10.1016/j.jallcom.2014.08.226,Enhancement of glass-forming ability and mechanical behavior of zirconium–lanthanide two-phase bulk metallic glasses,YAgCu.oc|YAgCu.s2,round9/w06/minor/index.csv
+10.1016/j.jallcom.2015.03.005,https://doi.org/10.1016/j.jallcom.2015.03.005,Yield strength and yield strain of metallic glasses and their correlations with glass transition temperature,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.jallcom.2015.03.194,https://doi.org/10.1016/j.jallcom.2015.03.194,High-efficiency control of phase separation in Al-based immiscible alloys by TiC particles,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2015.07.226,https://doi.org/10.1016/j.jallcom.2015.07.226,Ta-based amorphous metal thin films,Meng.oc|Meng.s2,
+10.1016/j.jallcom.2015.08.209,https://doi.org/10.1016/j.jallcom.2015.08.209,Cluster-plus-glue-atom model and universal composition formulas [cluster](glue atom)x for BCC solid solution alloys,author.PangChang,
+10.1016/j.jallcom.2016.05.124,https://doi.org/10.1016/j.jallcom.2016.05.124,Stable U-based metallic glasses,NiT.oc|NiT.s2,round9/w06/minor/index.csv
+10.1016/j.jallcom.2016.06.094,https://doi.org/10.1016/j.jallcom.2016.06.094,In situ HEXRD study of a Ca61Al39 metallic glass,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.jallcom.2017.01.040,https://doi.org/10.1016/j.jallcom.2017.01.040,Microstructure and properties of Ti-Fe-Zr-Y alloys prepared by laser rapid prototyping,author.QiangJ,
+10.1016/j.jallcom.2017.02.255,https://doi.org/10.1016/j.jallcom.2017.02.255,Composition range of semiconducting amorphous Fe-Si thin films interpreted using a cluster-based short-range-order model,NiT.oc|NiT.s2|YZr.oc|YZr.s2,
+10.1016/j.jallcom.2017.04.096,https://doi.org/10.1016/j.jallcom.2017.04.096,Composition dependence of mechanically-induced structural rejuvenation in Zr-Cu-Al-Ni metallic glasses,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.jallcom.2017.06.262,https://doi.org/10.1016/j.jallcom.2017.06.262,Effect of element types on the glass forming ability of Al-TM-RE ternary metallic glasses using electron structure guiding,YCl.oc|YCl.s2,
+10.1016/j.jallcom.2017.07.074,https://doi.org/10.1016/j.jallcom.2017.07.074,Hume-Rothery for HEA classification and self-organizing map for phases and properties prediction,YCl.oc|YCl.s2,
+10.1016/j.jallcom.2017.09.144,https://doi.org/10.1016/j.jallcom.2017.09.144,Zr-Al-Co-Cu bulk metallic glasses for biomedical devices applications,author.QiangJ,
+10.1016/j.jallcom.2018.02.341,https://doi.org/10.1016/j.jallcom.2018.02.341,Large-sized quasi-crystals with continuously adjustable compositions,author.QiangJ,
+10.1016/j.jallcom.2018.06.022,https://doi.org/10.1016/j.jallcom.2018.06.022,Evolution kinetics of microgravity facilitated spherical macrosegregation within immiscible alloys,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2018.08.213,https://doi.org/10.1016/j.jallcom.2018.08.213,Atomic structure evolution of (CuZr)100-xAgx glass under compression deformation,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2018.11.215,https://doi.org/10.1016/j.jallcom.2018.11.215,Enhanced corrosion resistance of Kirkendall-effect-induced hollow Fep-reinforced Cu-matrix immiscible alloys by laser powder deposition,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2018.12.005,https://doi.org/10.1016/j.jallcom.2018.12.005,Formation of two-glassy-phase bulk metallic glass in Zr-Co-Al-Y immiscible system,YAgCu.oc|YAgCu.s2,round9/w06/minor/index.csv
+10.1016/j.jallcom.2018.12.097,https://doi.org/10.1016/j.jallcom.2018.12.097,Determination of internal residual strain induced by cryogenic thermal cycling in partially-crystalized Fe-based metallic glasses,author.DingD,
+10.1016/j.jallcom.2019.02.183,https://doi.org/10.1016/j.jallcom.2019.02.183,Effect of minor Si additions and cooling rate on the phase formation and properties of glass former Ni57Nb33Zr5Co5 alloy,NiNFe.oc|NiNFe.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.jallcom.2019.03.388,https://doi.org/10.1016/j.jallcom.2019.03.388,Effect of Sn addition on morphology evolution of secondary phase in hypomonotectic Cu-Pb-Sn alloy during solidification,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2019.06.090,https://doi.org/10.1016/j.jallcom.2019.06.090,An opposite trend for collision intensity of minor-phase globules within an immiscible alloy droplet,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2019.151661,https://doi.org/10.1016/j.jallcom.2019.151661,A novel Ni-based bulk metallic glass containing high amount of tungsten and boron,Howard.ref,
+10.1016/j.jallcom.2020.155514,https://doi.org/10.1016/j.jallcom.2020.155514,Composition formula of transparent conductive tin doped indium oxide in terms of cluster plus glue atom model,YCl.oc|YCl.s2,
+10.1016/j.jallcom.2020.156775,https://doi.org/10.1016/j.jallcom.2020.156775,Short range order and crystallization of Cu–Hf metallic glasses,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.jallcom.2020.156876,https://doi.org/10.1016/j.jallcom.2020.156876,Nanoporous metallic-glass electrocatalysts for highly efficient oxygen evolution reaction,Howard.ref,
+10.1016/j.jallcom.2020.157068,https://doi.org/10.1016/j.jallcom.2020.157068,"Thermal stability, phase transformations and mechanical properties of a Fe64B24Y4Nb6 metallic glass",NiNFe.oc|NiNFe.s2,
+10.1016/j.jallcom.2020.158398,https://doi.org/10.1016/j.jallcom.2020.158398,"Ultra-high strength Co–Ta–B bulk metallic glasses: Glass formation, thermal stability and crystallization",Howard.ref,
+10.1016/j.jallcom.2021.160057,https://doi.org/10.1016/j.jallcom.2021.160057,Processing of Hf based bulk metallic glass through Spark Plasma Sintering (SPS) process,Howard.ref|Meng.oc|Meng.s2,
+10.1016/j.jallcom.2021.161220,https://doi.org/10.1016/j.jallcom.2021.161220,Chemical heterogeneous structure and internal record of deformation behavior in Cu-Fe-Zr metallic glasses,AgNiNb.oc|AgNiNb.s2,round9/w06/ni/exforward.csv
+10.1016/j.jallcom.2021.161874,https://doi.org/10.1016/j.jallcom.2021.161874,"Novel Ta46.5W35Co18.5 thin film metallic glass with excellent corrosion resistance, high hardness and good thermal stability",Meng.oc|Meng.s2|NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.jallcom.2022.165268,https://doi.org/10.1016/j.jallcom.2022.165268,Metastable phase separation kinetics controlled by superheating and undercooling of liquid Fe-Cu peritectic alloys,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2022.165539,https://doi.org/10.1016/j.jallcom.2022.165539,Enhanced plasticity in laser additive manufactured Nb-reinforced bulk metallic glass composite,Howard.ref,
+10.1016/j.jallcom.2022.166411,https://doi.org/10.1016/j.jallcom.2022.166411,Study on the damage of Zr63.5Cu23Al9Fe4.5 amorphous and crystalline alloys irradiated by high intensity pulsed ion beam,YDual.oc|YDual.s2|author.QiangJ,
+10.1016/j.jallcom.2022.166771,https://doi.org/10.1016/j.jallcom.2022.166771,"Cluster-model-based design and synthesis for rutile-type Ti-Sn-Nb-Ta-Me-O (Me=Ga, Fe, Cr) high/medium entropy oxides",NiT.oc|NiT.s2,
+10.1016/j.jallcom.2023.169565,https://doi.org/10.1016/j.jallcom.2023.169565,Observations and simulations for phase separation process of immiscible Fe50Sn50 alloy droplets placed on a chilling surface,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2023.169842,https://doi.org/10.1016/j.jallcom.2023.169842,Comparative study on microstructure and properties of Fe-based amorphous coatings prepared by conventional and high-speed laser cladding,NiNFe.oc|NiNFe.s2,
+10.1016/j.jallcom.2023.170618,https://doi.org/10.1016/j.jallcom.2023.170618,Separate primary crystallization of three crystalline phases in a nearly eutectic Cu58Y37Sc5 metallic glass on heating and deformation,Howard.ref,
+10.1016/j.jallcom.2023.171791,https://doi.org/10.1016/j.jallcom.2023.171791,Relationship between structural heterogeneity and serrated flow in nanoscale phase separated Zr-Cu-Fe-Al bulk metallic glasses,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2024.177007,https://doi.org/10.1016/j.jallcom.2024.177007,Optimizing Ni-Zr-Ti metallic glasses: cluster design and molecular dynamics evaluation of glass forming ability,NbNi2.oc|NbNi2.s2|NiT.oc|NiT.s2,round9/w06/minor/index.csv|round9/w06/ni/forward.csv
+10.1016/j.jallcom.2025.179668,https://doi.org/10.1016/j.jallcom.2025.179668,Monotectic four-phase reaction and self-lubricating performance of directionally solidified Ni-Nb-Cu ternary immiscible alloys,YAgCu.oc|YAgCu.s2,
+10.1016/j.jallcom.2026.189419,https://doi.org/10.1016/j.jallcom.2026.189419,Nb-regulated metastable phase separation and glass formation in rapidly solidified Ni-Nb-Y alloys,AgNi.s2|YAgCu.s2,
+10.1016/j.jallcom.2026.189973,https://doi.org/10.1016/j.jallcom.2026.189973,Effects of minor Cr addition on properties of Ni-Co-Nb-P-B bulk metallic glasses,NiNFe.s2,round9/w06/minor/index.csv|round9/w06/ni/forward.csv
+10.1016/j.jallcom.2026.192172,https://doi.org/10.1016/j.jallcom.2026.192172,Unveiling atomic-scale divergent deformation mechanisms in Ni-Ta binary metallic glass fabricated by in-situ cryogenic laser surface remelting,NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.jcrysgro.2016.05.038,https://doi.org/10.1016/j.jcrysgro.2016.05.038,"First-principles study on stability, and growth strategies of small AlnZr (n=1–9) clusters",YCl.oc|YCl.s2,
+10.1016/j.jeurceramsoc.2015.03.027,https://doi.org/10.1016/j.jeurceramsoc.2015.03.027,Effect of metallic dopants on the microstructure and mechanical properties of TiB2,NiT.oc|NiT.s2,
+10.1016/j.jhazmat.2018.10.022,https://doi.org/10.1016/j.jhazmat.2018.10.022,Liquid-liquid hierarchical separation and metal recycling of waste printed circuit boards.,YAgCu.oc|YAgCu.s2,
+10.1016/j.jmrt.2021.06.074,https://doi.org/10.1016/j.jmrt.2021.06.074,Synthesis of Cr50Fe6Co7Mo14C15B6Y2 bulk metallic glass with integrated merits by high-content solvent element substitution and the structural origin,Meng.oc|Meng.s2,round9/w06/ni/exforward.csv
+10.1016/j.jmrt.2021.12.003,https://doi.org/10.1016/j.jmrt.2021.12.003,Combined data-driven model for the prediction of thermal properties of Ni-based amorphous alloys,NiNFe.oc|NiNFe.s2|YZr.oc|YZr.s2,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.jmrt.2023.08.062,https://doi.org/10.1016/j.jmrt.2023.08.062,Ductile Ni-based bulk metallic glasses at room temperature,NiNFe.oc|NiNFe.s2|NiWB.oc|NiWB.s2,round9/w06/minor/index.csv
+10.1016/j.jmrt.2023.08.080,https://doi.org/10.1016/j.jmrt.2023.08.080,Effect of laser energy density on microstructure and properties Cu-Fe-P immiscible alloys fabricated by laser selective melting: Heterogeneous and high strength and magnetic,YAgCu.oc|YAgCu.s2,
+10.1016/j.jmrt.2024.03.035,https://doi.org/10.1016/j.jmrt.2024.03.035,High stability and high corrosion resistance of a class of Co–Cr–Mo–Nb–B high-entropy metallic glasses,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.jmrt.2024.06.226,https://doi.org/10.1016/j.jmrt.2024.06.226,Fe-based amorphous reinforced CoCrFeNi HEA composite coating prepared by laser cladding,NiNFe.oc|NiNFe.s2,
+10.1016/j.jmrt.2024.07.183,https://doi.org/10.1016/j.jmrt.2024.07.183,Non-isothermal crystallization behavior of Cr50Fe6Co7Mo14C15B6Y2 metallic glass with super high content of Cr and integrated merits,NWb2.oc|NWb2.s2,
+10.1016/j.jmrt.2026.01.032,https://doi.org/10.1016/j.jmrt.2026.01.032,A review on WE43-metallic glass composites produced by friction stir processing: A new path towards biocompatible materials,NiNFe.oc|NiNFe.s2,
+10.1016/j.jmrt.2026.01.093,https://doi.org/10.1016/j.jmrt.2026.01.093,Preliminarily investigating the influence of Cu content in CuAg seeds on the electrical and optical performance promotion of ITO/CuAg/Ag/ITO transparent electrode,YDual.oc|YDual.s2,
+10.1016/j.jmst.2017.11.053,https://doi.org/10.1016/j.jmst.2017.11.053,Solute-homogenization model and its experimental verification in Mg-Gd-based alloys,YCl.oc|YCl.s2,
+10.1016/j.jmst.2018.12.013,https://doi.org/10.1016/j.jmst.2018.12.013,Design of near-α Ti alloys via a cluster formula approach and their high-temperature oxidation resistance,YCl.oc|YCl.s2,
+10.1016/j.jmst.2020.08.029,https://doi.org/10.1016/j.jmst.2020.08.029,Structural homology of the strength for metallic glasses,YCl.oc|YCl.s2,
+10.1016/j.jmst.2020.08.041,https://doi.org/10.1016/j.jmst.2020.08.041,Composition optimization of high-strength Mg-Gd-Y-Zr alloys based on the structural unit of Mg-Gd solid solution,YCl.oc|YCl.s2,
+10.1016/j.jmst.2020.12.004,https://doi.org/10.1016/j.jmst.2020.12.004,Corrosion protection of NiNb metallic glass coatings for 316SS by magnetron sputtering,Howard.ref,
+10.1016/j.jmst.2021.06.038,https://doi.org/10.1016/j.jmst.2021.06.038,A strategy to design eutectic high-entropy alloys based on binary eutectics,YDual.oc|YDual.s2,
+10.1016/j.jmst.2022.08.037,https://doi.org/10.1016/j.jmst.2022.08.037,Composition optimization of Inconel 718 via cluster formula and experimental verification,YCl.oc|YCl.s2,
+10.1016/j.jmst.2023.05.074,https://doi.org/10.1016/j.jmst.2023.05.074,The precipitation and effect of topologically close-packed phases in Ni-based single crystal superalloys,Howard.ref,
+10.1016/j.jmst.2023.11.028,https://doi.org/10.1016/j.jmst.2023.11.028,Liquid-solid phase separation and recycling of permalloys in liquid Mg,YAgCu.oc|YAgCu.s2,
+10.1016/j.jmst.2026.01.060,https://doi.org/10.1016/j.jmst.2026.01.060,"Spinodal Zr-Ta alloys with superior strength, notable elastic admissible strain, and low magnetic susceptibility for bone implants",Meng.s2,
+10.1016/j.jmst.2026.09.039,https://doi.org/10.1016/j.jmst.2026.09.039,Cooperative elemental variations: A novel composition control strategy based on the cluster formula approach,YCl.s2,
+10.1016/j.jnoncrysol.2003.11.046,https://doi.org/10.1016/j.jnoncrysol.2003.11.046,Quasicrystals in the Ti-Zr-Ni alloy system,author.QiangJ,
+10.1016/j.jnoncrysol.2004.03.102,https://doi.org/10.1016/j.jnoncrysol.2004.03.102,Thermophysical properties of Ni–Nb and Ni–Nb–Sn bulk metallic glass-forming melts by containerless electrostatic levitation processing,AgNi.ref,round9/w06/ni/exforward.csv
+10.1016/j.jnoncrysol.2007.01.034,https://doi.org/10.1016/j.jnoncrysol.2007.01.034,"Effect of Co substitution for Ni on the Ti–Zr–(Ni, Co) pseudo-ternary quasicrystal formation",author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2007.03.022,https://doi.org/10.1016/j.jnoncrysol.2007.03.022,The thermal stability and activation energy of crystallization of (Cu61.8Zr38.2)1−xAlx bulk metallic glasses,author.QiangJ,
+10.1016/j.jnoncrysol.2007.05.093,https://doi.org/10.1016/j.jnoncrysol.2007.05.093,Bulk metallic glass formation in Cu–Zr–Ti ternary system,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2007.05.162,https://doi.org/10.1016/j.jnoncrysol.2007.05.162,Formation of quasicrystals and metallic glasses in relation to icosahedral clusters,author.QiangJ,
+10.1016/j.jnoncrysol.2007.08.022,https://doi.org/10.1016/j.jnoncrysol.2007.08.022,"Formation and properties of RE55Al25Co20 (RE = Y, Ce, La, Pr, Nd, Gd, Tb, Dy, Ho and Er) bulk metallic glasses",Meng.ref,
+10.1016/j.jnoncrysol.2007.11.002,https://doi.org/10.1016/j.jnoncrysol.2007.11.002,Effect of Ti addition on the crystallization behavior and glass-forming ability of Zr–Al–Cu alloys,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2009.02.006,https://doi.org/10.1016/j.jnoncrysol.2009.02.006,Rare earth based bulk metallic glasses,Meng.ref,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2009.04.009,https://doi.org/10.1016/j.jnoncrysol.2009.04.009,Hf–Cu–Ni–Al bulk metallic glasses: Optimization of glass-forming ability and plasticity,Meng.ref,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2009.09.011,https://doi.org/10.1016/j.jnoncrysol.2009.09.011,Characterization of immiscible Ni78Ag2P20 alloy and formation of amorphous/crystalline composite,AgNi.ref,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2010.07.017,https://doi.org/10.1016/j.jnoncrysol.2010.07.017,Zinc-based bulk metallic glasses,Meng.ref,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2010.08.023,https://doi.org/10.1016/j.jnoncrysol.2010.08.023,Mechanical behavior under nanoindentation of a new Ni-based glassy alloy produced by melt-spinning and copper mold casting ☆,NiNb.oc|NiNb.s2,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2010.12.040,https://doi.org/10.1016/j.jnoncrysol.2010.12.040,Enhanced plasticity of a Zr50Cu48Al2 bulk metallic glass,NiNb.oc|NiNb.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.jnoncrysol.2011.01.020,https://doi.org/10.1016/j.jnoncrysol.2011.01.020,Tantalum based bulk metallic glasses,Howard.ref|NiT.oc|NiT.s2|author.DingD|author.MengD|author.YiJ,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.jnoncrysol.2011.04.017,https://doi.org/10.1016/j.jnoncrysol.2011.04.017,Tensile properties of ZrCu-based bulk metallic glasses at ambient and cryogenic temperatures,author.DingD,
+10.1016/j.jnoncrysol.2011.07.016,https://doi.org/10.1016/j.jnoncrysol.2011.07.016,High mixing entropy bulk metallic glasses,author.DingD,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2011.10.033,https://doi.org/10.1016/j.jnoncrysol.2011.10.033,Effect of free electron concentration on glass-forming ability of Ca–Mg–Cu system,YCl.oc|YCl.s2|author.DingD,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2012.04.014,https://doi.org/10.1016/j.jnoncrysol.2012.04.014,First-principles study of the binary Ni60Ta40 metallic glass: The atomic structure and elastic properties,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.jnoncrysol.2012.11.022,https://doi.org/10.1016/j.jnoncrysol.2012.11.022,Structural evolution in Ni–Nb and Ni–Nb–Ta liquids and glasses — A measure of liquid fragility?,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.jnoncrysol.2013.01.022,https://doi.org/10.1016/j.jnoncrysol.2013.01.022,High entropy Ti20Zr20Cu20Ni20Be20 bulk metallic glass,NiT.oc|NiT.s2,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2013.05.027,https://doi.org/10.1016/j.jnoncrysol.2013.05.027,Estimation of glass forming ability of Mg-based alloys based on thermodynamics,YHf.oc|YHf.s2,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2014.10.013,https://doi.org/10.1016/j.jnoncrysol.2014.10.013,"From closed-packed B3(Fe, Co, Ni)8 clusters to bulk metallic glass formation",YCl.oc|YCl.s2,
+10.1016/j.jnoncrysol.2014.12.006,https://doi.org/10.1016/j.jnoncrysol.2014.12.006,Corrosion resistant Cr-based bulk metallic glasses with high strength and hardness,Meng.oc|Meng.s2,round9/w06/ni/forward.csv
+10.1016/j.jnoncrysol.2015.05.035,https://doi.org/10.1016/j.jnoncrysol.2015.05.035,"Nanoindentation response of Cu–Ti based metallic glasses: Comparison between as-cast, relaxed and devitrified states",Howard.ref,
+10.1016/j.jnoncrysol.2015.07.031,https://doi.org/10.1016/j.jnoncrysol.2015.07.031,An improved method to estimate Young's modulus of Zr-based BMGs accounting for pile-up during nanoindentation,Howard.ref,
+10.1016/j.jnoncrysol.2015.11.004,https://doi.org/10.1016/j.jnoncrysol.2015.11.004,Composition formulas of Fe–B binary amorphous alloys,NiT.oc|NiT.s2|YZr.oc|YZr.s2|author.QiangJ,
+10.1016/j.jnoncrysol.2016.07.032,https://doi.org/10.1016/j.jnoncrysol.2016.07.032,Magnetic properties and a structure model for high Fecontent Fe–B–Si–Zr bulk glassy alloys,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2016.12.017,https://doi.org/10.1016/j.jnoncrysol.2016.12.017,Synthesis and characterization of Zr-based in situ crystal precipitated and liquid phase separated bulk metallic glass composite,YAgCu.oc|YAgCu.s2,
+10.1016/j.jnoncrysol.2017.01.035,https://doi.org/10.1016/j.jnoncrysol.2017.01.035,Composition interpretation procedures of bulk metallic glasses via example of Cu64Zr36,YCl.oc|YCl.s2,
+10.1016/j.jnoncrysol.2017.04.041,https://doi.org/10.1016/j.jnoncrysol.2017.04.041,Nanoindentation study on the room temperature creep characteristics of a senary Ti 16.7 Zr 16.7 Hf 16.7 Cu 16.7 Ni 16.7 Be 16.7 high entropy bulk metallic glass,NiT.oc|NiT.s2,
+10.1016/j.jnoncrysol.2017.07.004,https://doi.org/10.1016/j.jnoncrysol.2017.07.004,Enhanced mechanical properties of Ni 62 Nb 38 bulk metallic glasses by Ta substitution,NiNb.oc|NiNb.s2|NiT.oc|NiT.s2|YTa.oc|YTa.s2,round9/w06/ni/exforward.csv
+10.1016/j.jnoncrysol.2018.05.017,https://doi.org/10.1016/j.jnoncrysol.2018.05.017,Stress effects on magnetic property of Fe-based metallic glasses,author.DingD,
+10.1016/j.jnoncrysol.2019.03.001,https://doi.org/10.1016/j.jnoncrysol.2019.03.001,"Theoretical prediction and experimental evaluation of glass forming ability, density and equilibrium point of Ta based bulk metallic glass alloys",Howard.ref|Meng.oc|Meng.s2,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2019.03.040,https://doi.org/10.1016/j.jnoncrysol.2019.03.040,Effect of mutual substitution of Fe and Ni elements on the plasticity of Fe/Ni-based amorphous alloys: Ab initio molecular dynamics simulations,NiNFe.oc|NiNFe.s2,
+10.1016/j.jnoncrysol.2019.05.018,https://doi.org/10.1016/j.jnoncrysol.2019.05.018,Low-cost Zr-based bulk metallic glasses for biomedical devices applications,author.QiangJ,
+10.1016/j.jnoncrysol.2019.119718,https://doi.org/10.1016/j.jnoncrysol.2019.119718,"Microstructure, mechanical properties and corrosion performance of Fe44Cr15Mo14Co7C10B5Si5 thin film metallic glass deposited by DC magnetron sputtering",Howard.ref,
+10.1016/j.jnoncrysol.2020.120194,https://doi.org/10.1016/j.jnoncrysol.2020.120194,Ternary Co-W-B bulk metallic glasses with ultrahigh strength,NiWB.oc|NiWB.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.jnoncrysol.2020.120351,https://doi.org/10.1016/j.jnoncrysol.2020.120351,Microstructure and properties of laser clad Fe-based amorphous alloy coatings containing Nb powder,NiNFe.oc|NiNFe.s2,
+10.1016/j.jnoncrysol.2020.120501,https://doi.org/10.1016/j.jnoncrysol.2020.120501,Origin of structural heterogeneity in Zr-Co-Al metallic glasses from the point of view of liquid structures,YCl.oc|YCl.s2,
+10.1016/j.jnoncrysol.2021.120827,https://doi.org/10.1016/j.jnoncrysol.2021.120827,Antimicrobial Zr-based bulk metallic glasses for surgical devices applications,YDual.oc|YDual.s2|author.QiangJ,
+10.1016/j.jnoncrysol.2021.120834,https://doi.org/10.1016/j.jnoncrysol.2021.120834,Structural origin of the enhancement in glass-forming ability of binary Ni-Nb metallic glasses,NiNFe.oc|NiNFe.s2|NiT.oc|NiT.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.jnoncrysol.2021.120884,https://doi.org/10.1016/j.jnoncrysol.2021.120884,High structural stability and hydrogen storage properties of nano-porous Zr-Al-Ni-Pd glassy alloy produced by electrochemical dealloying,AgNiNb.oc|AgNiNb.s2,
+10.1016/j.jnoncrysol.2021.120886,https://doi.org/10.1016/j.jnoncrysol.2021.120886,Cluster-based composition interpretation of dual-phase glass-crystal alloys via the example of Mg49Cu42Y9,NiT.oc|NiT.s2|YCl.oc|YCl.s2|YDual.oc|YDual.s2|YTa.oc|YTa.s2|author.QiangJ,round9/w06/ni/forward.csv
+10.1016/j.jnoncrysol.2021.121089,https://doi.org/10.1016/j.jnoncrysol.2021.121089,"The effects of tantalum addition on the glass forming ability, thermal stability, and mechanical properties of Ni-Co-W-B bulk metallic glasses",Meng.oc|Meng.s2|NiNFe.oc|NiNFe.s2|NiWB.oc|NiWB.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.jnoncrysol.2021.121232,https://doi.org/10.1016/j.jnoncrysol.2021.121232,Exploration of the icosahedral clusters in Ni–Nb binary metallic glasses via first-principles theory,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.jnoncrysol.2022.121635,https://doi.org/10.1016/j.jnoncrysol.2022.121635,Composition origin of Cu-Zr bulk metallic glasses understood via a “dual-cluster” model of binary eutectics,YCl.oc|YCl.s2,
+10.1016/j.jnoncrysol.2022.121679,https://doi.org/10.1016/j.jnoncrysol.2022.121679,Crystallization and thermal stability of Ni-based metallic glass with high tungsten and boron,Howard.ref|NiWB.oc|NiWB.s2,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.jnoncrysol.2022.121772,https://doi.org/10.1016/j.jnoncrysol.2022.121772,Composition optimization of Zr55Cu30Al10Ni5 bulk metallic glass using cluster formula approach,YCl.oc|YCl.s2|YDual.s2|author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2023.122354,https://doi.org/10.1016/j.jnoncrysol.2023.122354,Effect of topologically close-packed clusters on the pair distribution function of amorphous Zr under different pressures,NiNFe.oc|NiNFe.s2,
+10.1016/j.jnoncrysol.2023.122442,https://doi.org/10.1016/j.jnoncrysol.2023.122442,Revealing the key structural characteristics governing the glass forming ability in Ca50Mg50-xZnx alloys,NiNFe.oc|NiNFe.s2,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2023.122474,https://doi.org/10.1016/j.jnoncrysol.2023.122474,Effects of He ion irradiation on the structural stability and deformation behavior in Zr63.5Cu23Al9Fe4.5 and Fe80B13Si7 metallic glasses,author.QiangJ,
+10.1016/j.jnoncrysol.2024.123043,https://doi.org/10.1016/j.jnoncrysol.2024.123043,Distinct mechanical properties and stability in Zr-based metallic glasses fabricated by conventional quenching and atomic manufacturing,YCo.oc|YCo.s2,
+10.1016/j.jnoncrysol.2024.123343,https://doi.org/10.1016/j.jnoncrysol.2024.123343,Crystallization of CoWB ternary boride in nickel-based metallic glass,NWb2.oc|NWb2.s2|NiWB.oc|NiWB.s2,round9/w06/minor/index.csv
+10.1016/j.jnoncrysol.2025.123615,https://doi.org/10.1016/j.jnoncrysol.2025.123615,In-depth investigation of the effect of cooling rate on structural and dynamic properties of Cu54Hf46 alloy by molecular dynamics simulations,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.jnoncrysol.2025.123690,https://doi.org/10.1016/j.jnoncrysol.2025.123690,Effect of Nb on thermal stability of Ni-Co-W-B metallic glasses: A kinetic study,NWb2.oc|NWb2.s2|NiWB.oc|NiWB.s2,round9/w06/ni/forward.csv
+10.1016/j.jnoncrysol.2025.123902,https://doi.org/10.1016/j.jnoncrysol.2025.123902,Effect of Si addition on mechanical properties of Ni40Zr28.5Ti16.5Al10Cu5 bulk metallic glasses,NiNFe.oc|NiNFe.s2,round9/w06/minor/index.csv|round9/w06/ni/forward.csv
+10.1016/j.jnoncrysol.2026.124362,https://doi.org/10.1016/j.jnoncrysol.2026.124362,A fivefold-related volume descriptor for evaluating glass-forming ability and screening compositions in metallic glasses,Meng.s2,round9/w06/minor/index.csv|round9/w06/ni/forward.csv
+10.1016/j.jnucmat.2012.05.046,https://doi.org/10.1016/j.jnucmat.2012.05.046,Stable reflectivity of bulk metallic glass mirrors for ITER optical diagnostic through an irradiation-induced self-recovery mechanism,author.QiangJ,
+10.1016/j.jnucmat.2017.03.021,https://doi.org/10.1016/j.jnucmat.2017.03.021,Damage induced by helium ion irradiation in Fe-based metallic glass,author.QiangJ,
+10.1016/j.jnucmat.2017.05.051,https://doi.org/10.1016/j.jnucmat.2017.05.051,Phase stability and electronic structure of UMo 2 Al 20 : A first-principles study,YCl.oc|YCl.s2,
+10.1016/j.jpcs.2022.110995,https://doi.org/10.1016/j.jpcs.2022.110995,Unusual effect of high pressures on phase transformations in Ni62Nb38 alloy,NiNb.oc|NiNb.s2,round9/w06/ni/exforward.csv
+10.1016/j.jssc.2024.125113,https://doi.org/10.1016/j.jssc.2024.125113,Reaching medium entropy oxides with rocksalt structure based on cluster-plus-glue-atom model: A case study of Co-Ni-Cu-Zn-O system with tunable optoelectrical properties,NiT.oc|NiT.s2,
+10.1016/j.matchar.2012.04.002,https://doi.org/10.1016/j.matchar.2012.04.002,Cluster formula of Fe-containing Monel alloys with high corrosion-resistance,author.QiangJ,
+10.1016/j.matchar.2021.110914,https://doi.org/10.1016/j.matchar.2021.110914,Effect of residual nanocrystals on thermal stability and mechanical properties of metalloid-containing amorphous alloys,NiWB.oc|NiWB.s2,
+10.1016/j.matchar.2022.111815,https://doi.org/10.1016/j.matchar.2022.111815,"Structures, interfaces and thermodynamic stability of nanocrystalline phases in rapidly solidified Fe-based amorphous nanocomposite ribbon, powder and coating",YAgCu.oc,
+10.1016/j.matchar.2024.113847,https://doi.org/10.1016/j.matchar.2024.113847,Study on the structural origins of glass-forming ability and crystallization behaviors in Ni Nb binary alloys,NiT.oc,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.matchar.2024.113858,https://doi.org/10.1016/j.matchar.2024.113858,High temperature oxidation behavior of MoCoB metallic glass,Meng.oc|Meng.s2,round9/w06/ni/exforward.csv
+10.1016/j.matchemphys.2014.11.060,https://doi.org/10.1016/j.matchemphys.2014.11.060,"Effect of Ni substitution on glass forming ability, mechanical, electrical and thermal properties of Cu–Zr–Ti glass forming alloys",author.DingD,round9/w06/minor/index.csv
+10.1016/j.matchemphys.2018.05.047,https://doi.org/10.1016/j.matchemphys.2018.05.047,“Order” in metallic glass: Maximum uniformity distribution of cluster electrochemical potential,YCl.oc|YCl.s2,
+10.1016/j.matchemphys.2022.126180,https://doi.org/10.1016/j.matchemphys.2022.126180,The influence of annealing treatment on the electrocatalytic oxidation performance of Cu46Zr44·5Al7.5Gd2 amorphous alloy,YDual.oc,
+10.1016/j.matchemphys.2024.129908,https://doi.org/10.1016/j.matchemphys.2024.129908,Crystallization kinetics and corrosion resistance of Ni50Nb14Ta14P9Fe13 amorphous alloy,NWb2.s2|NiNFe.oc|NiNFe.s2,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.matdes.2011.09.028,https://doi.org/10.1016/j.matdes.2011.09.028,"Metallic glasses from “alchemy” to pure science: Present and future of design, processing and applications of glassy metals",Meng.oc|Meng.s2,
+10.1016/j.matdes.2012.04.006,https://doi.org/10.1016/j.matdes.2012.04.006,A ferrite stainless steel Cr27Mo6Al3Cu with oxidation resistance,author.QiangJ,
+10.1016/j.matdes.2014.04.021,https://doi.org/10.1016/j.matdes.2014.04.021,Correlation between glass transition temperature and melting temperature in metallic glasses,author.DingD,
+10.1016/j.matdes.2014.05.049,https://doi.org/10.1016/j.matdes.2014.05.049,Design of Zr–Al–Ni–Cu bulk metallic glasses with network structures,author.DingD,
+10.1016/j.matdes.2014.10.057,https://doi.org/10.1016/j.matdes.2014.10.057,Atomic bond proportions and relations to physical properties in metallic glasses,Splat.oc|Splat.s2,
+10.1016/j.matdes.2015.11.090,https://doi.org/10.1016/j.matdes.2015.11.090,"Effect of TiC particles on the liquid-liquid decomposition of Al-Pb alloys (vol 91, pg 361, 2016)",YAgCu.oc|YAgCu.s2,
+10.1016/j.matdes.2016.02.090,https://doi.org/10.1016/j.matdes.2016.02.090,Development of Mo‐Ni‐Si‐B metallic glass with high thermal stability and H versus E ratios,Howard.ref,
+10.1016/j.matdes.2016.05.102,https://doi.org/10.1016/j.matdes.2016.05.102,Formation and structure-property correlation of new bulk Fe-B-Si-Hf metallic glasses,NiT.oc|NiT.s2|YZr.oc|YZr.s2|author.QiangJ,
+10.1016/j.matdes.2016.12.087,https://doi.org/10.1016/j.matdes.2016.12.087,"3D printing of large, complex metallic glass structures",Howard.ref,
+10.1016/j.matdes.2017.03.060,https://doi.org/10.1016/j.matdes.2017.03.060,A Ti-Fe-Sn thin film assembly for joining tungsten and reduced activation ferritic-martensitic steels,author.QiangJ,
+10.1016/j.matdes.2018.07.062,https://doi.org/10.1016/j.matdes.2018.07.062,U-involved sphere-dispersed metallic glass matrix composites,YAgCu.oc|YAgCu.s2,
+10.1016/j.matdes.2019.108142,https://doi.org/10.1016/j.matdes.2019.108142,Dual-cluster formulas for eutectic-type bulk metallic glasses and experimental verification in Zr-Al-Fe-Cu system,YCl.oc|YCl.s2|author.QiangJ,round9/w06/ni/forward.csv
+10.1016/j.matdes.2020.109043,https://doi.org/10.1016/j.matdes.2020.109043,"Fabrication, microstructure and wear properties of novel Fe-Mo-Cr-C-B metallic glass coating layers manufactured by various thermal spray processes",NiWB.oc|NiWB.s2,
+10.1016/j.matdes.2021.109976,https://doi.org/10.1016/j.matdes.2021.109976,Influence of powder characteristics on the structural and the mechanical properties of additively manufactured Zr-based bulk metallic glass,Howard.ref,
+10.1016/j.matdes.2022.110562,https://doi.org/10.1016/j.matdes.2022.110562,The preliminary exploration of composition origin of solid solution alloys used in thermocouple by cluster-plus-glue-atom model,YDual.oc|YDual.s2,
+10.1016/j.matdes.2022.110827,https://doi.org/10.1016/j.matdes.2022.110827,"Combinatorial design of amorphous TaNiSiC thin films with enhanced hardness, thermal stability, and corrosion resistance",NiT.oc,round9/w06/ni/exforward.csv
+10.1016/j.matdes.2025.115138,https://doi.org/10.1016/j.matdes.2025.115138,Elastic signatures of stability in Ir–Ni–Ta bulk metallic glasses,Meng.oc|Meng.s2,round9/w06/ni/exforward.csv
+10.1016/j.matlet.2006.08.017,https://doi.org/10.1016/j.matlet.2006.08.017,The bulk metallic glass formation in Zr–Al–Ni–Ti quaternary system,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.matlet.2013.09.120,https://doi.org/10.1016/j.matlet.2013.09.120,High strength CoFe-based glassy alloy with high thermal stability,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.matlet.2013.11.055,https://doi.org/10.1016/j.matlet.2013.11.055,Formation of Cu-rich crystalline/NiNb-rich amorphous composite induced by liquid phase separation,AgNi.oc|AgNi.s2,round9/w06/ni/exforward.csv
+10.1016/j.matlet.2015.10.112,https://doi.org/10.1016/j.matlet.2015.10.112,Atomic-scale structural evolution of Ta–Ni–Si amorphous metal thin films,Meng.oc|Meng.s2,
+10.1016/j.matlet.2017.06.032,https://doi.org/10.1016/j.matlet.2017.06.032,Concurrent solid-state amorphization and structural rejuvenation in Zr-Cu-Al alloy by high-pressure torsion,author.QiangJ,
+10.1016/j.matlet.2018.08.140,https://doi.org/10.1016/j.matlet.2018.08.140,Dual-cluster interpretation of binary eutectics associated with hexagonal close-packed solid solution phases,YCl.oc|YCl.s2,
+10.1016/j.matlet.2019.07.076,https://doi.org/10.1016/j.matlet.2019.07.076,In situ investigation of minor-phase globule collision and the structure in a droplet-shaped immiscible alloy,YAgCu.oc|YAgCu.s2,
+10.1016/j.matlet.2020.127746,https://doi.org/10.1016/j.matlet.2020.127746,Twins and polytypic stacking faults in the ν phase formed in rapidly quenched Mn-Si alloys,author.QiangJ,
+10.1016/j.matlet.2021.129383,https://doi.org/10.1016/j.matlet.2021.129383,Formation of a Ni- and Be-free Zr-based glassy alloy in centimeter scale,YCl.oc|YCl.s2,round9/w06/minor/index.csv
+10.1016/j.mattod.2018.07.001,https://doi.org/10.1016/j.mattod.2018.07.001,3D printing metals like thermoplastics: Fused filament fabrication of metallic glasses,Howard.ref,
+10.1016/j.molliq.2019.111336,https://doi.org/10.1016/j.molliq.2019.111336,Novel insight into mechanism of secondary phase's morphology evolution in hypomonotectic Cu-Pb-Sn alloy during solidification,YAgCu.oc|YAgCu.s2,
+10.1016/j.molliq.2020.113285,https://doi.org/10.1016/j.molliq.2020.113285,Investigations on collision intensity of minor-phase globule and the resulting morphology in Fe-58 wt% Sn powder,YAgCu.oc|YAgCu.s2,
+10.1016/j.msea.2003.10.032,https://doi.org/10.1016/j.msea.2003.10.032,Nanoindentation studies of shear banding in fully amorphous and partially devitrified metallic alloys,Howard.ref,
+10.1016/j.msea.2003.10.215,https://doi.org/10.1016/j.msea.2003.10.215,RETRACTED: The e/a criterion of Zr-based bulk metallic glasses,author.QiangJ,
+10.1016/j.msea.2005.11.073,https://doi.org/10.1016/j.msea.2005.11.073,Cu–Zr–Ag bulk metallic glasses based on Cu8Zr5 icosahedron,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.msea.2006.02.271,https://doi.org/10.1016/j.msea.2006.02.271,Cluster line criterion and Cu-Zr-Al bulk metallic glass formation,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.msea.2006.02.440,https://doi.org/10.1016/j.msea.2006.02.440,Formation of e/a-constant phases in the Ti-Zr-Ni-Cu system,author.QiangJ,
+10.1016/j.msea.2006.06.053,https://doi.org/10.1016/j.msea.2006.06.053,A new criterion for evaluating the glass-forming ability of bulk metallic glasses,Howard.ref,round9/w06/minor/index.csv
+10.1016/j.msea.2007.11.003,https://doi.org/10.1016/j.msea.2007.11.003,Formation and properties of new Ni–Ta-based bulk glassy alloys with large supercooled liquid region,NbNi2.oc|NbNi2.s2,round9/w06/minor/index.csv|round9/w06/ni/forward.csv
+10.1016/j.msea.2009.11.042,https://doi.org/10.1016/j.msea.2009.11.042,"Glass forming ability, mechanical and magnetic properties in Fe–W–Y–B alloys",NbNi2.oc|NbNi2.s2,round9/w06/minor/index.csv
+10.1016/j.msea.2011.07.077,https://doi.org/10.1016/j.msea.2011.07.077,"Effects of Ni addition on the glass-forming ability, mechanical properties and corrosion resistance of Zr–Cu–Al bulk metallic glasses",author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.msea.2012.05.059,https://doi.org/10.1016/j.msea.2012.05.059,Ductile Fe-based amorphous alloy,NiT.oc|NiT.s2,round9/w06/minor/index.csv
+10.1016/j.msea.2013.08.043,https://doi.org/10.1016/j.msea.2013.08.043,Multi-layer laminated Pd-based metallic glass with enhanced plasticity,NbNi2.oc|NbNi2.s2,
+10.1016/j.msea.2013.09.042,https://doi.org/10.1016/j.msea.2013.09.042,Effect of mechanical tension on corrosive and thermal properties of Cu50Zr40Ti10 metallic glass,author.DingD,
+10.1016/j.msea.2013.10.033,https://doi.org/10.1016/j.msea.2013.10.033,Retraction notice to “The e/a criterion of Zr-based bulk metallic glasses” [Mater. Sci. Eng. A 375–377 (2004) 411–416],author.QiangJ,
+10.1016/j.msea.2014.08.060,https://doi.org/10.1016/j.msea.2014.08.060,Fracture morphology pattern transition dominated by the crack tip curvature radius in brittle metallic glasses,author.DingD,
+10.1016/j.msea.2014.12.048,https://doi.org/10.1016/j.msea.2014.12.048,"Tuning glass formation and brittle behaviors by similar solvent element substitution in (Mn,Fe)-based bulk metallic glasses",YAgCu.oc|YAgCu.s2,
+10.1016/j.msea.2014.12.082,https://doi.org/10.1016/j.msea.2014.12.082,β Zr–Nb–Ti–Mo–Sn alloys with low Young׳s modulus and low magnetic susceptibility optimized via a cluster-plus-glue-atom model,author.PangChang,
+10.1016/j.msea.2015.04.045,https://doi.org/10.1016/j.msea.2015.04.045,Hierarchical amorphous structures in a Zr50Cu42Al8 bulk metallic glass,YAgCu.oc|YAgCu.s2,round9/w06/minor/index.csv
+10.1016/j.msea.2015.08.023,https://doi.org/10.1016/j.msea.2015.08.023,Hard rhenium–boron–cobalt amorphous alloys with a wide supercooled liquid region,NiT.oc|NiT.s2,
+10.1016/j.msea.2016.11.041,https://doi.org/10.1016/j.msea.2016.11.041,Amorphization and nanocrystallization of Ni–Nb-Si Alloys,NiT.oc|NiT.s2,round9/w06/ni/forward.csv
+10.1016/j.msea.2016.12.130,https://doi.org/10.1016/j.msea.2016.12.130,Decoding flow unit evolution upon annealing from fracture morphology in metallic glasses,author.DingD,
+10.1016/j.msea.2019.138881,https://doi.org/10.1016/j.msea.2019.138881,Tuning the mechanical properties of Fex(CoMoNi)100-x high-entropy alloys via controlled formation of hard μ phase,Howard.ref,
+10.1016/j.msea.2020.140479,https://doi.org/10.1016/j.msea.2020.140479,A Ni–CoWB composite developed by devitrification of Ni–Co–W–B bulk metallic glass,NiWB.oc|NiWB.s2,
+10.1016/j.msea.2024.146803,https://doi.org/10.1016/j.msea.2024.146803,Soft solution state and hard aging state of Inconel 718 reached via optimized precipitation elements using cluster formula approach,YCl.oc|YCl.s2,
+10.1016/j.msea.2025.148281,https://doi.org/10.1016/j.msea.2025.148281,Improving the plasticity of transition-metal-based high-entropy bulk metallic glasses via Ag-induced phase separation,NiNFe.oc|NiNFe.s2,
+10.1016/j.mseb.2007.09.036,https://doi.org/10.1016/j.mseb.2007.09.036,"Effects of Al and Ti additions on the thermal stability, glass-forming ability and mechanical properties of Ni60Nb20Zr20 glassy alloy",author.QiangJ,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.mser.2004.03.001,https://doi.org/10.1016/j.mser.2004.03.001,Bulk metallic glasses,Meng.ref,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.mser.2010.09.002,https://doi.org/10.1016/j.mser.2010.09.002,Atomistic theory for predicting the binary metallic glass formation,Splat.oc|Splat.s2,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.mtadv.2023.100462,https://doi.org/10.1016/j.mtadv.2023.100462,Rapidly screening out refractory metallic alloys with high glass-forming ability by laser surface remelting,NiNb.oc|NiNb.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.mtcomm.2016.06.001,https://doi.org/10.1016/j.mtcomm.2016.06.001,"Formation and phase evolution of liquid phase-separated metallic glasses with double glass transition, crystallization and melting",YAgCu.oc|YAgCu.s2,
+10.1016/j.mtcomm.2023.105757,https://doi.org/10.1016/j.mtcomm.2023.105757,Intuitive graphical presentation of cluster-plus-glue-atom model to obtain composition formulas of industrial alloys,YCl.oc|YCl.s2,
+10.1016/j.mtla.2018.06.006,https://doi.org/10.1016/j.mtla.2018.06.006,"Improvement of mechanical, thermal, and corrosion properties of Ni- and Al-free Cu–Zr–Ti metallic glass with yttrium addition",NiNFe.oc|NiNFe.s2,
+10.1016/j.mtla.2019.100551,https://doi.org/10.1016/j.mtla.2019.100551,Effect of deformation and post-annealing on microstructure and mechanical properties of long-period stacking ordered phase in Mg88Ni5Y7 alloy,author.QiangJ,
+10.1016/j.mtla.2023.101739,https://doi.org/10.1016/j.mtla.2023.101739,Structural decomposition retarded crystal growth in the undercooled liquid of Zr70Al12.5Fe17.5 metallic glass-forming alloy,author.QiangJ,
+10.1016/j.mtla.2024.102306,https://doi.org/10.1016/j.mtla.2024.102306,Resolving β relaxation and enhancing thermal stability of the medium-entropy metallic glass Zr35Ti30Be27.5Fe7.5 through modulating initial cooling temperature,NWb2.oc|NWb2.s2,
+10.1016/j.mtphys.2022.100964,https://doi.org/10.1016/j.mtphys.2022.100964,Structural transformation induced twinning for enhanced conversion reaction of vacancy-ordered metal oxides with Li ions,author.QiangJ,
+10.1016/j.nimb.2016.03.015,https://doi.org/10.1016/j.nimb.2016.03.015,H+-induced irradiation damage resistance in Fe- and Ni-based metallic glass,NiT.oc|NiT.s2,round9/w06/ni/forward.csv
+10.1016/j.nimb.2017.03.121,https://doi.org/10.1016/j.nimb.2017.03.121,Study of irradiation damage induced by He 2+ ion irradiation in Ni 62 Ta 38 metallic glass and W metal,NiT.oc|NiT.s2,
+10.1016/j.nimb.2018.08.045,https://doi.org/10.1016/j.nimb.2018.08.045,The study of irradiation damage induced by proton in metallic glass Ni62Ta38 and metal W,NiT.oc|NiT.s2,
+10.1016/j.nocx.2023.100183,https://doi.org/10.1016/j.nocx.2023.100183,Structural stability and oxidation resistance of amorphous TaSi-based ternary alloy coatings,Meng.oc|Meng.s2,
+10.1016/j.pce.2023.103373,https://doi.org/10.1016/j.pce.2023.103373,Design and analysis of bridge microstructure under the condition of large-scale geographical environment,YAgCu.oc|YAgCu.s2,
+10.1016/j.physb.2019.411888,https://doi.org/10.1016/j.physb.2019.411888,"First-principles study on the mechanical, vibrational and thermodynamic characteristics of intermetallic compound Ni2Ta",NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1016/j.physb.2021.413416,https://doi.org/10.1016/j.physb.2021.413416,Thermodynamic model to predict bulk metallic glass forming composition in Zr-Cu-Fe-Al system and understanding the role of Dy addition,Howard.ref,round9/w06/minor/index.csv
+10.1016/j.pmatsci.2006.07.003,https://doi.org/10.1016/j.pmatsci.2006.07.003,Roles of minor additions in formation and properties of bulk metallic glasses,Meng.ref,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.pmatsci.2010.04.002,https://doi.org/10.1016/j.pmatsci.2010.04.002,Mechanical properties of bulk metallic glasses,Howard.ref,round9/w06/minor/index.csv
+10.1016/j.pmatsci.2010.12.002,https://doi.org/10.1016/j.pmatsci.2010.12.002,Atomic-level structure and structure–property relationship in metallic glasses,Howard.ref,
+10.1016/j.pmatsci.2011.07.001,https://doi.org/10.1016/j.pmatsci.2011.07.001,"The elastic properties, elastic models and elastic perspectives of metallic glasses",Meng.oc|Meng.s2,
+10.1016/j.pnsc.2014.01.010,https://doi.org/10.1016/j.pnsc.2014.01.010,Composition design of superhigh strength maraging stainless steels using a cluster model,author.QiangJ,
+10.1016/j.pnsc.2014.06.007,https://doi.org/10.1016/j.pnsc.2014.06.007,"Glass forming ability of Zr–Al–Ni(Co,Cu) understood via cluster sharing model",YCl.oc|YCl.s2,round9/w06/minor/index.csv
+10.1016/j.progsurf.2018.08.002,https://doi.org/10.1016/j.progsurf.2018.08.002,Nitride layers on uranium surfaces,YCl.oc|YCl.s2,
+10.1016/j.scib.2020.08.008,https://doi.org/10.1016/j.scib.2020.08.008,Understanding angle-resolved polarized Raman scattering from black phosphorus at normal and oblique laser incidences.,author.MengD,
+10.1016/j.scib.2026.02.029,https://doi.org/10.1016/j.scib.2026.02.029,Atomic manufacturing enables order modulation in nanostructured alloys for ultrahigh strength-ductility synergy.,YCo.oc|YCo.s2,
+10.1016/j.scriptamat.2003.12.014,https://doi.org/10.1016/j.scriptamat.2003.12.014,Composition optimization of the Al-Co-Zr bulk metallic glasses,author.QiangJ,round9/w06/minor/index.csv
+10.1016/j.scriptamat.2005.04.018,https://doi.org/10.1016/j.scriptamat.2005.04.018,Microstructure and thermal behavior of two-phase amorphous Ni–Nb–Y alloy,AgNi.ref,
+10.1016/j.scriptamat.2006.06.008,https://doi.org/10.1016/j.scriptamat.2006.06.008,Formation of glassy and icosahedral phases in as-cast (Zr9Ni4)75(Al1−xTix)25 alloys,author.QiangJ,
+10.1016/j.scriptamat.2006.10.020,https://doi.org/10.1016/j.scriptamat.2006.10.020,In situ formation of two glassy phases in the Nd–Zr–Al–Co alloy system,AgNi.ref,
+10.1016/j.scriptamat.2008.01.060,https://doi.org/10.1016/j.scriptamat.2008.01.060,Formation of nonequilibrium phases and associated structural transitions in the Rh–Ta system induced by ion beam mixing,Meng.ref,
+10.1016/j.scriptamat.2009.08.042,https://doi.org/10.1016/j.scriptamat.2009.08.042,Degradable Sr-based bulk metallic glasses,Meng.ref,round9/w06/minor/index.csv
+10.1016/j.scriptamat.2010.03.044,https://doi.org/10.1016/j.scriptamat.2010.03.044,Ni-Ta binary bulk metallic glasses,Howard.ref|Meng.ref,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.scriptamat.2012.02.032,https://doi.org/10.1016/j.scriptamat.2012.02.032,Estimation of the shear transformation zone size in a bulk metallic glass through statistical analysis of the first pop-in stresses during spherical nanoindentation,Howard.ref,
+10.1016/j.scriptamat.2013.07.002,https://doi.org/10.1016/j.scriptamat.2013.07.002,A new CoFe-based bulk metallic glasses with high thermoplastic forming ability,author.QiangJ,
+10.1016/j.scriptamat.2021.114095,https://doi.org/10.1016/j.scriptamat.2021.114095,High-temperature Mo-based bulk metallic glasses,Meng.oc|Meng.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.scriptamat.2022.114883,https://doi.org/10.1016/j.scriptamat.2022.114883,High-temperature malleable Ta-Co metallic glass developed by combinatorial method,Meng.oc|NiT.oc,round9/w06/ni/exforward.csv
+10.1016/j.scriptamat.2023.115336,https://doi.org/10.1016/j.scriptamat.2023.115336,OsCo-based high-temperature bulk metallic glasses with robust mechanical properties,Meng.oc|Meng.s2,round9/w06/ni/exforward.csv
+10.1016/j.scriptamat.2025.116540,https://doi.org/10.1016/j.scriptamat.2025.116540,High-temperature Mo-based bulk metallic glass with enhanced glass forming ability,Meng.oc|Meng.s2|NiT.oc|NiT.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.snb.2019.03.082,https://doi.org/10.1016/j.snb.2019.03.082,An acetone gas sensor based on nanosized Pt-loaded Fe2O3 nanocubes,author.MengD,
+10.1016/j.snb.2020.127686,https://doi.org/10.1016/j.snb.2020.127686,Pt/WN based fuel cell type methanol sensor,author.MengD,
+10.1016/j.snb.2020.127713,https://doi.org/10.1016/j.snb.2020.127713,Platinum decorated mesoporous titanium nitride for fuel-cell type methanol gas sensor,author.MengD,
+10.1016/j.ssc.2023.115158,https://doi.org/10.1016/j.ssc.2023.115158,Glass forming ability in Gd–Co–Al system: Is vitrification triggered by competing multiple frustrated phases?,NiT.oc,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.surfcoat.2003.09.011,https://doi.org/10.1016/j.surfcoat.2003.09.011,Design criteria for wear-resistant nanostructured and glassy-metal coatings,Howard.ref,
+10.1016/j.surfcoat.2013.12.076,https://doi.org/10.1016/j.surfcoat.2013.12.076,Amorphous-based B-C-Mg thin films obtained through a composition design using cluster-plus-glue-atom model,YCl.oc|YCl.s2,
+10.1016/j.surfcoat.2020.126326,https://doi.org/10.1016/j.surfcoat.2020.126326,Performance and local structure evolution of NbMoTaWV entropy-stabilized oxide thin films with variable oxygen content,YCl.oc|YCl.s2,
+10.1016/j.surfcoat.2021.127029,https://doi.org/10.1016/j.surfcoat.2021.127029,ZrCuAlNi thin film metallic glass grown by high power impulse and direct current magnetron sputtering,Howard.ref,
+10.1016/j.surfcoat.2021.127081,https://doi.org/10.1016/j.surfcoat.2021.127081,"Influence of laser remelting on organization, mechanical properties and corrosion resistance of Fe-based amorphous composite coating",NiNFe.oc|NiNFe.s2,
+10.1016/j.surfcoat.2022.128272,https://doi.org/10.1016/j.surfcoat.2022.128272,The influence of the H/E ratio on wear resistance of coating systems – Insights from small-scale testing,Howard.ref,
+10.1016/j.surfcoat.2024.131108,https://doi.org/10.1016/j.surfcoat.2024.131108,Effect of Ta on the high temperature oxidation behavior of Mo-based bulk metallic glasses,Meng.oc|Meng.s2,round9/w06/ni/exforward.csv
+10.1016/j.surfcoat.2025.132036,https://doi.org/10.1016/j.surfcoat.2025.132036,Development of Cr-based bulk metallic glass and amorphous alloy coatings via HVOF spraying with exceptional corrosion and wear resistance,NWb2.oc|NWb2.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1016/j.surfcoat.2025.132613,https://doi.org/10.1016/j.surfcoat.2025.132613,Microstructural evolution and mechanical performance of AlNiCe amorphous thin films under proton irradiation,YCo.oc|YCo.s2,round9/w06/ni/exforward.csv
+10.1016/j.tca.2018.06.011,https://doi.org/10.1016/j.tca.2018.06.011,Thermodynamic optimization of the Ni–Ta system supported by the key experiments,NiT.oc|NiT.s2,round9/w06/ni/forward.csv
+10.1016/j.tramat.2026.100420,https://doi.org/10.1016/j.tramat.2026.100420,Cooling-rate-controlled transformation pathways in rapidly solidified Ni-Nb-Y alloys,YAgCu.s2,
+10.1016/j.triboint.2022.108016,https://doi.org/10.1016/j.triboint.2022.108016,Tribological Behavior of Ni-Nb Amorphous Coating Fabricated by Mechanical Alloying Method,NbNi2.oc|NbNi2.s2,
+10.1016/j.tsf.2013.05.176,https://doi.org/10.1016/j.tsf.2013.05.176,Effect of temperature and strain rate on deformation behavior in metallic glassy films,NbNi2.oc|NbNi2.s2,
+10.1016/j.vacuum.2015.09.025,https://doi.org/10.1016/j.vacuum.2015.09.025,TiZrNi quasicrystal film prepared by magnetron sputtering,author.QiangJ,
+10.1016/j.vacuum.2020.109362,https://doi.org/10.1016/j.vacuum.2020.109362,Properties of a rapidly solidified Ni–Nb layer prepared using a high-current pulsed electron beam,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1016/j.wavemoti.2016.02.003,https://doi.org/10.1016/j.wavemoti.2016.02.003,Resonance-coupling effect on broad band gap formation in locally resonant sonic metamaterials,author.MengD,
+10.1016/s0022-3093(96)00576-5,https://doi.org/10.1016/s0022-3093(96)00576-5,Chemical and interface effects on glass forming ability under ion mixing in ZrTa system of positive heat of formation,Meng.ref,
+10.1016/s0022-3093(98)00479-7,https://doi.org/10.1016/s0022-3093(98)00479-7,EXAFS studies of amorphous Fe50Ta50 powders during mechanical alloying,Meng.ref,round9/w06/minor/index.csv
+10.1016/s0040-6031(01)00438-5,https://doi.org/10.1016/s0040-6031(01)00438-5,Influence of the emissivity of the sample on differential scanning calorimetry measurements,Howard.ref,
+10.1016/s0043-1648(00)00488-9,https://doi.org/10.1016/s0043-1648(00)00488-9,On the significance of the H/E ratio in wear control: a nanocomposite coating approach to optimised tribological behaviour,Howard.ref,
+10.1016/s0257-8972(01)01670-x,https://doi.org/10.1016/s0257-8972(01)01670-x,Structural characteristics of low-temperature plasma-nitrided layers on AISI 304 stainless steel with an α'-martensite layer,author.QiangJ,
+10.1016/s0257-8972(02)00670-9,https://doi.org/10.1016/s0257-8972(02)00670-9,Phase depth distribution characteristics of the plasma nitrided layer on AISI 304 stainless steel,author.QiangJ,
+10.1016/s0921-5093(00)01587-2,https://doi.org/10.1016/s0921-5093(00)01587-2,Highly corrosion-resistant Ni-based bulk amorphous alloys,Meng.ref,round9/w06/minor/index.csv
+10.1016/s0921-5093(01)01329-6,https://doi.org/10.1016/s0921-5093(01)01329-6,Model and experiments on strain gradient hardening in metallic glass,Howard.ref,
+10.1016/s0925-8388(02)00928-3,https://doi.org/10.1016/s0925-8388(02)00928-3,Mechanically induced crystalline–glassy phase transformations of mechanically alloyed Ta55Zr10Al10Ni10Cu15 multicomponent alloy powders,Meng.ref,
+10.1016/s1001-0521(07)60084-9,https://doi.org/10.1016/s1001-0521(07)60084-9,Cluster-based composition rule for Laves phase-related BCC solid solution hydrogen storage alloys,author.QiangJ,
+10.1016/s1003-6326(14)63213-1,https://doi.org/10.1016/s1003-6326(14)63213-1,Compositional optimization of glass forming alloys based on critical dimension by using artificial neural network,YHf.s2,round9/w06/minor/index.csv
+10.1016/s1003-6326(16)64391-1,https://doi.org/10.1016/s1003-6326(16)64391-1,Liquid phase separation and subsequent dendritic solidification of ternary Fe35Cu35Si30 alloy,YAgCu.oc|YAgCu.s2,
+10.1016/s1003-6326(19)64988-5,https://doi.org/10.1016/s1003-6326(19)64988-5,Preparation and electro-catalytic activity of nanoporous palladium by dealloying rapidly-quenched Al70Pd17Fe13 quasicrystalline alloy,author.QiangJ,
+10.1016/s1003-6326(24)66672-0,https://doi.org/10.1016/s1003-6326(24)66672-0,Predictor−corrector inverse design scheme for property−composition prediction of amorphous alloys,YCo.oc|YCo.s2,
+10.1016/s1005-8850(07)60096-6,https://doi.org/10.1016/s1005-8850(07)60096-6,Cluster-based composition rules for ternary alloy systems,author.QiangJ,
+10.1016/s1005-8850(07)60102-9,https://doi.org/10.1016/s1005-8850(07)60102-9,A cluster line approach to finding new Fe-B-Y-Nb-Zr bulk metallic glasses,author.QiangJ,
+10.1016/s1005-8850(07)60105-4,https://doi.org/10.1016/s1005-8850(07)60105-4,Bulk metallic glasses formed by alloying the Cu6Zr5 cluster,author.QiangJ,round9/w06/minor/index.csv
+10.1016/s1005-8850(07)60108-x,https://doi.org/10.1016/s1005-8850(07)60108-x,Glass formation of ternary Sin-based Sm-AI-Co bulk metallic glasses,author.QiangJ,round9/w06/minor/index.csv
+10.1016/s1044-5803(02)00192-4,https://doi.org/10.1016/s1044-5803(02)00192-4,A review of nanoindentation continuous stiffness measurement technique and its applications,Howard.ref,
+10.1016/s1359-6454(01)00263-4,https://doi.org/10.1016/s1359-6454(01)00263-4,Study of mechanical deformation in bulk metallic glass through instrumented indentation,Howard.ref,round9/w06/minor/index.csv
+10.1016/s1359-6454(02)00303-8,https://doi.org/10.1016/s1359-6454(02)00303-8,A nanoindentation study of serrated flow in bulk metallic glasses,Howard.ref,
+10.1016/s1359-6454(02)00596-7,https://doi.org/10.1016/s1359-6454(02)00596-7,Bulk metallic glasses in the Zr-Al-Ni-Cu system,author.QiangJ,
+10.1016/s1359-6454(99)00300-6,https://doi.org/10.1016/s1359-6454(99)00300-6,Stabilization of metallic supercooled liquid and bulk amorphous alloys,Meng.ref,round9/w06/minor/index.csv
+10.1016/s1359-6462(01)01116-2,https://doi.org/10.1016/s1359-6462(01)01116-2,Serrated plastic flow during nanoindentation of a bulk metallic glass,Howard.ref,round9/w06/minor/index.csv
+10.1016/s1359-6462(03)00129-5,https://doi.org/10.1016/s1359-6462(03)00129-5,The e/a factor governing the formation and stability of (Zr76Ni24)1−xAlx bulk metallic glasses,author.QiangJ,
+10.1016/s1369-7021(09)70039-2,https://doi.org/10.1016/s1369-7021(09)70039-2,Nanoindentation of metallic glasses,Howard.ref,round9/w06/minor/index.csv
+10.1017/s0885715619000812,https://doi.org/10.1017/s0885715619000812,The Powder Diffraction File: a quality materials characterization database,Howard.ref,
+10.1021/acs.inorgchem.7b00020,https://doi.org/10.1021/acs.inorgchem.7b00020,Insights into the Phase Relations in a U-N System Using a Cluster Formula.,YCl.oc|YCl.s2,
+10.1021/acs.inorgchem.7b02549,https://doi.org/10.1021/acs.inorgchem.7b02549,Composition Formulas of Inorganic Compounds in Terms of Cluster Plus Glue Atom Model,YCl.oc,
+10.1021/acs.jpclett.5b02759,https://doi.org/10.1021/acs.jpclett.5b02759,Electrochemical Potential Derived from Atomic Cluster Structures.,YCl.oc|YCl.s2,
+10.1021/acs.jpclett.8b02862,https://doi.org/10.1021/acs.jpclett.8b02862,Phonon-Assisted Photoluminescence Up-Conversion of Silicon-Vacancy Centers in Diamond.,author.MengD,
+10.1021/acsami.2c19719,https://doi.org/10.1021/acsami.2c19719,Scaling Law for Impact Resistance of Amorphous Alloys Connecting Atomistic Molecular Dynamics with Macroscale Experiments.,NiT.oc|NiT.s2,
+10.1021/jz3014425,https://doi.org/10.1021/jz3014425,Predicted Optimum Composition for the Glass-Forming Ability of Bulk Amorphous Alloys: Application to Cu–Zr–Al,Howard.ref,round9/w06/minor/index.csv
+10.1023/a:1014245231698,https://doi.org/10.1023/a:1014245231698,Amorphous Ni30Ta70 powders produced by mechanical alloying,Meng.ref,round9/w06/minor/index.csv
+10.1038/278700a0,https://doi.org/10.1038/278700a0,Short-range structure for amorphous intertransition metal alloys,Splat.ref,
+10.1038/ncomms12315,https://doi.org/10.1038/ncomms12315,Spectral descriptors for bulk metallic glasses based on the thermodynamics of competing crystalline phases,NiT.oc|NiT.s2,
+10.1038/ncomms3204,https://doi.org/10.1038/ncomms3204,Chemical influence on β-relaxations and the formation of molecule-like metallic glasses,YAgCu.oc|YAgCu.s2,
+10.1038/nmat982,https://doi.org/10.1038/nmat982,Cobalt-based bulk glassy alloy with ultrahigh strength and soft magnetic properties,Meng.ref,round9/w06/minor/index.csv
+10.1038/s41524-017-0007-1,https://doi.org/10.1038/s41524-017-0007-1,Computational modeling sheds light on structural evolution in metallic glasses and supercooled liquids,YCl.oc|YCl.s2,
+10.1038/s41586-019-1145-z,https://doi.org/10.1038/s41586-019-1145-z,High-temperature bulk metallic glasses developed by combinatorial methods,Howard.ref|NiT.oc|NiT.s2,round9/w06/minor/index.csv
+10.1038/s41598-019-40302-5,https://doi.org/10.1038/s41598-019-40302-5,Exploration of phase structure evolution induced by alloying elements in Ti alloys via a chemical-short-range-order cluster model,YCl.oc|YCl.s2,
+10.1038/s41598-019-51644-5,https://doi.org/10.1038/s41598-019-51644-5,Pop-in behavior and elastic-to-plastic transition of polycrystalline pure iron during sharp nanoindentation,Howard.ref,
+10.1038/s41598-020-58748-3,https://doi.org/10.1038/s41598-020-58748-3,Crystallization Mechanism in Spark Plasma Sintered Bulk Metallic Glass Analyzed using Small Angle Neutron Scattering,Howard.ref,
+10.1038/s41598-022-06893-2,https://doi.org/10.1038/s41598-022-06893-2,Composition formulas of solid-solution alloys derived from chemical-short-range orders,YCl.oc|YCl.s2,
+10.1038/srep00852,https://doi.org/10.1038/srep00852,Super elastic strain limit in metallic glass films,NbNi2.oc|NbNi2.s2,
+10.1038/srep07065,https://doi.org/10.1038/srep07065,Understanding the Cu-Zn brass alloys using a short-range-order cluster model: significance of specific compositions of industrial alloys,YCl.oc|YCl.s2,
+10.1038/srep12137,https://doi.org/10.1038/srep12137,Inherent structure length in metallic glasses: simplicity behind complexity,YCl.oc|YCl.s2,
+10.1038/srep17880,https://doi.org/10.1038/srep17880,Composition formulas of binary eutectics,YCl.oc|YCl.s2|author.QiangJ,
+10.1038/srep25832,https://doi.org/10.1038/srep25832,Local microstructure evolution at shear bands in metallic glasses with nanoscale phase separation,YAgCu.oc|YAgCu.s2,
+10.1038/srep33672,https://doi.org/10.1038/srep33672,Hidden electronic rule in the “cluster-plus-glue-atom” model,YCl.oc|YCl.s2,
+10.1038/srep37773,https://doi.org/10.1038/srep37773,Castable Bulk Metallic Glass Strain Wave Gears: Towards Decreasing the Cost of High-Performance Robotics,Howard.ref,
+10.1038/srep38098,https://doi.org/10.1038/srep38098,Structural mechanism of the enhanced glass-forming ability in multicomponent alloys with positive heat of mixing,NiT.oc|NiT.s2,round9/w06/minor/index.csv
+10.1039/c4ra08852b,https://doi.org/10.1039/c4ra08852b,Atomic approach to the optimized compositions of Ni–Nb–Ti glassy alloys with large glass-forming ability,NbNi2.oc|NbNi2.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1039/d1nr01309b,https://doi.org/10.1039/d1nr01309b,Intrinsic effect of interfacial coupling on the high-frequency intralayer modes in twisted multilayer MoTe2.,author.MengD,
+10.1039/d2nr02581g,https://doi.org/10.1039/d2nr02581g,Phase stability and the interface structure of a nanoscale Si crystallite in Al-based alloys.,author.QiangJ,
+10.1039/d6ra03618j,https://doi.org/10.1039/d6ra03618j,Enhanced degradation of tetracycline (TC) by FeCoNiCuAl high-entropy alloy powders through ball milling,Howard.s2,
+10.1051/metal/2025150,https://doi.org/10.1051/metal/2025150,Evolution of microstructure and texture in strip-cast non-oriented electrical steel,author.YuanLiang,
+10.1063/1.120512,https://doi.org/10.1063/1.120512,Bulk metallic glass matrix composites,AgNi.ref,round9/w06/minor/index.csv
+10.1063/1.126872,https://doi.org/10.1063/1.126872,Ductility of bulk nanocrystalline composites and metallic glasses at room temperature,AgNi.ref,
+10.1063/1.1467707,https://doi.org/10.1063/1.1467707,ZrNbCuNiAl bulk metallic glass matrix composites containing dendritic bcc phase precipitates,AgNi.ref,round9/w06/minor/index.csv
+10.1063/1.1588367,https://doi.org/10.1063/1.1588367,A highly glass-forming alloy with low glass transition temperature,Meng.ref,
+10.1063/1.1675048,https://doi.org/10.1063/1.1675048,Equilibrium Thermodynamic Properties of the Mixture of Hard Spheres,Howard.ref,
+10.1063/1.1729034,https://doi.org/10.1063/1.1729034,Numerical Evaluation of X-Ray Absorption Factors for Cylindrical Samples and Annular Sample Cells,Splat.ref,
+10.1063/1.1763639,https://doi.org/10.1063/1.1763639,Hard metallic glass of tungsten-based alloy,Howard.ref,round9/w06/minor/index.csv
+10.1063/1.1842360,https://doi.org/10.1063/1.1842360,"<i>In situ</i>
+                    formation of two amorphous phases by liquid phase separation in Y–Ti–Al–Co alloy",AgNi.ref,
+10.1063/1.2158130,https://doi.org/10.1063/1.2158130,Binary Ni–Nb bulk metallic glasses,AgNi.ref|Meng.ref,round9/w06/minor/index.csv
+10.1063/1.2183367,https://doi.org/10.1063/1.2183367,Ternary bulk metallic glasses formed by minor alloying of Cu8Zr5 icosahedron,author.QiangJ,round9/w06/minor/index.csv
+10.1063/1.2193060,https://doi.org/10.1063/1.2193060,Correlations between elastic moduli and properties in bulk metallic glasses,Meng.ref,round9/w06/minor/index.csv
+10.1063/1.2198830,https://doi.org/10.1063/1.2198830,Thermodynamic modeling of glass formation in metallic glasses,Howard.ref,
+10.1063/1.2735670,https://doi.org/10.1063/1.2735670,Observation of largely enhanced hardness in nanomultilayers of the Ag–Nb system with positive enthalpy of formation,AgNi.ref,
+10.1063/1.2746071,https://doi.org/10.1063/1.2746071,Unusual room temperature ductility of a Zr-based bulk metallic glass containing nanoparticles,author.QiangJ,
+10.1063/1.2993342,https://doi.org/10.1063/1.2993342,Al-based metallic glass composites containing fcc Pb-rich crystalline spheres,AgNi.ref,
+10.1063/1.2998262,https://doi.org/10.1063/1.2998262,CaLi-based bulk metallic glasses with multiple superior properties,Meng.ref,round9/w06/minor/index.csv
+10.1063/1.3081028,https://doi.org/10.1063/1.3081028,Correlation between average melting temperature and glass transition temperature in metallic glasses,NbNi2.oc|NbNi2.s2,
+10.1063/1.3157136,https://doi.org/10.1063/1.3157136,A model of atom dense packing for metallic glasses with high-solute concentration,NbNi2.oc|NbNi2.s2,round9/w06/ni/exforward.csv
+10.1063/1.3563099,https://doi.org/10.1063/1.3563099,Prediction of good glass formers in the Al-Ni-La and Al-Ni-Gd systems using topological instability and electronegativity,NiNb.oc|NiNb.s2|NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1063/1.3591157,https://doi.org/10.1063/1.3591157,Self-organization of core-shell and core-shell-corona structures in small liquid droplets,AgNi.ref,
+10.1063/1.3599882,https://doi.org/10.1063/1.3599882,Ab initio molecular dynamics simulation of binary Cu64Zr36 bulk metallic glass: Validation of the cluster-plus-glue-atom model,NiT.s2,round9/w06/ni/exforward.csv
+10.1063/1.3606642,https://doi.org/10.1063/1.3606642,Enhancement of glass-forming ability and corrosion resistance of Zr-based Zr-Ni-Al bulk metallic glasses with minor addition of Nb,author.QiangJ,round9/w06/minor/index.csv
+10.1063/1.3693303,https://doi.org/10.1063/1.3693303,Study of direct relationship between atomic structures and glass forming abilities of Cu100-x Zrx (0≤x≤10) liquids by molecular dynamics simulations,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1063/1.4757945,https://doi.org/10.1063/1.4757945,Local structure origin of higher glass forming ability in Ta doped Co65B35 amorphous alloy,YCl.oc|YCl.s2,round9/w06/minor/index.csv
+10.1063/1.4794806,https://doi.org/10.1063/1.4794806,Phase formation in rapid solidified Ag–Y alloys,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1063/1.4812323,https://doi.org/10.1063/1.4812323,Commentary: The Materials Project: A materials genome approach to accelerating materials innovation,Howard.ref,
+10.1063/1.4817500,https://doi.org/10.1063/1.4817500,Local structures and structural phase change in Ni-Zr-Nb glassy alloys composed of Ni5Zr5Nb3 icosahedral clusters,YCl.oc|YCl.s2,
+10.1063/1.4822018,https://doi.org/10.1063/1.4822018,The heterogeneous structure of metallic glasses revealed by superconducting transitions,author.DingD,
+10.1063/1.4823816,https://doi.org/10.1063/1.4823816,Characterization of flow units in metallic glass through density variation,author.DingD,
+10.1063/1.4826619,https://doi.org/10.1063/1.4826619,"Comment on “Comparative analysis of glass-formation in binary, ternary, and multicomponent alloys” [J. Appl. Phys. 108, 103511 (2010)]",YCl.oc|YCl.s2,
+10.1063/1.4829028,https://doi.org/10.1063/1.4829028,Structural perspectives on the elastic and mechanical properties of metallic glasses,author.DingD,
+10.1063/1.4869548,https://doi.org/10.1063/1.4869548,Understanding the correlations between Poisson's ratio and plasticity based on microscopic flow units in metallic glasses,author.DingD,
+10.1063/1.4874275,https://doi.org/10.1063/1.4874275,Superhydrophobic metallic glass surface with superior mechanical stability and corrosion resistance,author.DingD,
+10.1063/1.4895055,https://doi.org/10.1063/1.4895055,Giant magnetoimpedance effect enhanced by thermoplastic drawing,author.QiangJ,
+10.1063/1.4898018,https://doi.org/10.1063/1.4898018,The equipment for the preparation of micro and nanoscale metallic glassy fibers.,author.DingD,
+10.1063/1.4914370,https://doi.org/10.1063/1.4914370,The glass-forming ability of model metal-metalloid alloys.,NiT.oc|NiT.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1063/1.4935002,https://doi.org/10.1063/1.4935002,"Beyond packing of hard spheres: The effects of core softness, non-additivity, intermediate-range repulsion, and many-body interactions on the glass-forming ability of bulk metallic glasses.",NiT.oc|NiT.s2,round9/w06/minor/index.csv
+10.1063/1.5052708,https://doi.org/10.1063/1.5052708,Stress relief by annealing under external stress in Fe-based metallic glasses,author.DingD,
+10.1063/1.5087721,https://doi.org/10.1063/1.5087721,Transformation pathway from alpha to omega and texture evolution in Zr via high-pressure torsion,author.QiangJ,
+10.1063/1.555523,https://doi.org/10.1063/1.555523,"Atomic form factors, incoherent scattering functions, and photon scattering cross sections",Splat.ref,
+10.1063/5.0044627,https://doi.org/10.1063/5.0044627,Dual-cluster model of Ti–Cu binary eutectic and composition interpretation of relevant amorphous alloys,YCl.oc|YCl.s2|YZr.oc|YZr.s2,
+10.1063/5.0293053,https://doi.org/10.1063/5.0293053,"Molecular dynamics simulation on glass formation, microstructural evolution, and transport properties of Cu54Hf46 alloy during rapid solidification.",NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1080/00018737500101361,https://doi.org/10.1080/00018737500101361,Slow-neutron multiple scattering,Splat.ref,
+10.1080/00107516908204405,https://doi.org/10.1080/00107516908204405,Under what conditions can a glass be formed?,Meng.ref,
+10.1080/02670836.2017.1337298,https://doi.org/10.1080/02670836.2017.1337298,Effect of addition of elements on two-glass-forming ability of Zr–Ce–Co–Cu immiscible alloys,AgNi.oc|AgNi.s2|YAgCu.oc|YAgCu.s2,round9/w06/minor/index.csv
+10.1080/02670836.2021.1987703,https://doi.org/10.1080/02670836.2021.1987703,Tungsten/reduced activation ferritic–martensitic steel joints made with an Fe–Si–B amorphous filler,author.QiangJ,
+10.1080/0950083031000110298,https://doi.org/10.1080/0950083031000110298,Ti-Zr-Ni bulk quasicrystals prepared by casting,author.QiangJ,round9/w06/minor/index.csv
+10.1080/09500839.2010.495356,https://doi.org/10.1080/09500839.2010.495356,Cluster formulae for alloy phases,author.QiangJ,
+10.1080/09506608.2019.1638581,https://doi.org/10.1080/09506608.2019.1638581,Review of structural models for the compositional interpretation of metallic glasses,Howard.ref|YCl.oc|YCl.s2,
+10.1080/10408436.2017.1358149,https://doi.org/10.1080/10408436.2017.1358149,Recent Advancements in Bulk Metallic Glasses and Their Applications: A Review,NbNi2.oc|NbNi2.s2,round9/w06/ni/exforward.csv
+10.1080/14786430500281308,https://doi.org/10.1080/14786430500281308,"Cluster-based composition rule for stable ternary quasicrystals in Al-(Cu, Pd, Ni)-TM systems",author.QiangJ,round9/w06/minor/index.csv
+10.1080/14786435.2010.502144,https://doi.org/10.1080/14786435.2010.502144,Composition rule for Al–transition metal binary quasicrystals,author.QiangJ,
+10.1080/14786435.2011.558031,https://doi.org/10.1080/14786435.2011.558031,A generalized polytetrahedral cluster approach to partial coordination numbers in binary metallic glasses,Splat.oc|Splat.s2,
+10.1080/14786435.2011.558524,https://doi.org/10.1080/14786435.2011.558524,Composition formulae of ideal metallic glasses and their relevant eutectics established by a cluster-resonance model,author.QiangJ,
+10.1080/14786435.2012.705041,https://doi.org/10.1080/14786435.2012.705041,Cluster formulae for metallic glasses derived from devitrification phases,author.QiangJ,
+10.1080/14786435.2014.887863,https://doi.org/10.1080/14786435.2014.887863,Hardness of Al-based quasicrystals evaluated via cluster-plus-glue-atom model,YCl.oc|YCl.s2|author.QiangJ,
+10.1080/14786435.2014.920542,https://doi.org/10.1080/14786435.2014.920542,24 electron cluster formulas as the ‘molecular’ units of ideal metallic glasses,NiT.oc|NiT.s2|YCl.oc|YCl.s2|YZr.oc|YZr.s2|author.QiangJ,round9/w06/ni/exforward.csv
+10.1080/14786435.2018.1456690,https://doi.org/10.1080/14786435.2018.1456690,Dual self-organised shear banding behaviours and enhanced ductility in phase separating Zr-based bulk metallic glasses,YAgCu.oc|YAgCu.s2,
+10.1080/14786435.2020.1798538,https://doi.org/10.1080/14786435.2020.1798538,Structural heritage of metallic glasses and relevant crystals understood via the principal cluster,YCl.oc|YCl.s2,round9/w06/ni/forward.csv
+10.1080/14786435.2021.2002959,https://doi.org/10.1080/14786435.2021.2002959,Microstructure correlation between eutectic and bulk metallic glass interpreted via dual-cluster formulas model,YCl.oc|YCl.s2|YDual.oc|YDual.s2,
+10.1080/14786435.2023.2248041,https://doi.org/10.1080/14786435.2023.2248041,Nanoporous palladium synthesised by dealloying Al72Pd20Mn8 quasicrystal for electrochemical applications,author.QiangJ,
+10.1080/14786436508211931,https://doi.org/10.1080/14786436508211931,A theory of the electrical properties of liquid metals,Splat.ref,
+10.1080/20565607.2025.2545240,https://doi.org/10.1080/20565607.2025.2545240,"Understanding tourism as a problem on the public agenda in tourism destinations: consequences, intensity and urgency",YCl.oc|YCl.s2,
+10.1080/21663831.2025.2520562,https://doi.org/10.1080/21663831.2025.2520562,Precise microstructural tailoring in high-entropy alloys for superior mechanical performances,YCo.oc|YCo.s2,
+10.1088/0022-3727/40/15/r01,https://doi.org/10.1088/0022-3727/40/15/r01,From clusters to phase diagrams: composition rules of quasicrystals and bulk metallic glasses,Howard.ref|author.QiangJ,
+10.1088/0256-307x/21/5/039,https://doi.org/10.1088/0256-307x/21/5/039,Binary Cu–Zr Bulk Metallic Glasses,Meng.ref,round9/w06/minor/index.csv
+10.1088/0256-307x/25/1/082,https://doi.org/10.1088/0256-307x/25/1/082,Long-Term Thermal Stability of Binary Cu 50.3 Zr 49.7 Bulk Metallic Glass,NiNb.oc|NiNb.s2,
+10.1088/0256-307x/32/2/026801,https://doi.org/10.1088/0256-307x/32/2/026801,Ar12+ Induced Irradiation Damage in Bulk Metallic Glass (Cu47Zr45Al8)98.5Y1.5,author.QiangJ,
+10.1088/0256-307x/34/2/026401,https://doi.org/10.1088/0256-307x/34/2/026401,Up-Hill Diffusion of Phase-Separated FeCu Melt by Molecular Dynamics Simulation,YAgCu.oc|YAgCu.s2,
+10.1088/0305-4608/17/3/003,https://doi.org/10.1088/0305-4608/17/3/003,A diffraction investigation of some NiTa metallic alloy glasses,Splat.ref,
+10.1088/1361-651x/ad15a9,https://doi.org/10.1088/1361-651x/ad15a9,"Predicting multi-component, high-temperature metallic glasses by coupling empirical models, CALPHAD, and a genetic algorithm",Meng.oc|Meng.s2|NiT.oc|NiT.s2,round9/w06/ni/forward.csv
+10.1088/1402-4896/ac698a,https://doi.org/10.1088/1402-4896/ac698a,Force constant disorder in the Ni44Nb56 bulk metallic glass as observed by deep inelastic neutron scattering augmented by isotopic substitution,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1088/1402-4896/ad5f01,https://doi.org/10.1088/1402-4896/ad5f01,On the structure and icosahedral interconnectivity in Tantalum monatomic glass produced under pressure,Meng.oc,round9/w06/ni/forward.csv
+10.1088/1674-1056/abfd9d,https://doi.org/10.1088/1674-1056/abfd9d,Accurate prediction method for the microstructure of amorphous alloys without non-metallic elements*,Splat.oc,
+10.1088/1674-1056/acd5c2,https://doi.org/10.1088/1674-1056/acd5c2,Geometries and electronic structures of Zr n Cu (n = 2–12) clusters: A joint machine-learning potential density functional theory investigation,NiT.oc,round9/w06/ni/exforward.csv
+10.1088/1674-1056/ad9ff9,https://doi.org/10.1088/1674-1056/ad9ff9,Intensity enhancement of Raman active and forbidden modes induced by naturally occurred hot spot at GaAs edge,author.MengD,
+10.1088/1742-6596/98/1/012015,https://doi.org/10.1088/1742-6596/98/1/012015,A cluster line approach for composition rules of quasicrystals and bulk metallic glasses,author.QiangJ,
+10.1088/1742-6596/98/1/012017,https://doi.org/10.1088/1742-6596/98/1/012017,Formation and soft magnetic properties of Co (-Fe)-Si-B-Nb bulk metallic glasses in relation to clusters,author.QiangJ,
+10.1088/2053-1591/ac64e9,https://doi.org/10.1088/2053-1591/ac64e9,Compositions design of Co-Fe-based bulk metallic alloys,YCl.oc,round9/w06/minor/index.csv
+10.1088/2058-6272/ad1db4,https://doi.org/10.1088/2058-6272/ad1db4,Effect of high-energy Ne ions irradiation on mechanical properties difference between Zr63.5Cu23Al9Fe4.5 metallic glass and crystalline W,author.QiangJ,
+10.1088/2752-5724/ac7fad,https://doi.org/10.1088/2752-5724/ac7fad,Inheritance factor on the physical properties in metallic glasses,YCl.oc|YCl.s2,round9/w06/ni/exforward.csv
+10.1088/2752-5724/adcfb6,https://doi.org/10.1088/2752-5724/adcfb6,Metallic glass roadmap,YCl.oc|YCo.oc,round9/w03/transition/citing.csv|round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1088/3050-287x/ae424c,https://doi.org/10.1088/3050-287x/ae424c,Towards intelligent design of metallic glasses: a data-driven pathway for closing the theory-experiment loop,YDual.s2,round9/w06/ni/exforward.csv
+10.1093/nsr/nwaf398,https://doi.org/10.1093/nsr/nwaf398,Constructing material network representations for intelligent amorphous alloy design,Howard.oc|Howard.s2,round9/w06/ni/exforward.csv
+10.1103/physrev.86.377,https://doi.org/10.1103/physrev.86.377,The Scattering of Neutrons by Systems of Heavy Nuclei,Splat.ref,
+10.1103/physrevb.103.224104,https://doi.org/10.1103/physrevb.103.224104,"Atomic dynamics of metallic glass melts 
+La50Ni15Al35
+ and 
+Ce70Cu19Al11
+ studied by quasielastic neutron scattering",author.DingD,
+10.1103/physrevb.103.l100203,https://doi.org/10.1103/physrevb.103.l100203,Effect of high-temperature up-quenching on stabilizing off-eutectic metallic glasses,NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1103/physrevb.2.3004,https://doi.org/10.1103/physrevb.2.3004,Structural Aspects of the Electrical Resistivity of Binary Alloys,Splat.ref,
+10.1103/physrevb.74.014208,https://doi.org/10.1103/physrevb.74.014208,Measurement of low-temperature transport properties of Cu-based Cu-Zr-Ti bulk metallic glass,author.QiangJ,
+10.1103/physrevb.83.094116,https://doi.org/10.1103/physrevb.83.094116,Rapid chemical and topological ordering in supercooled liquid Cu 46 Zr 54,NiT.oc,round9/w06/ni/exforward.csv
+10.1103/physrevb.97.064104,https://doi.org/10.1103/physrevb.97.064104,Local-structure change rendered by electronic localization-delocalization transition in cerium-based metallic glasses,YCl.oc|YCl.s2,
+10.1103/physreve.90.032311,https://doi.org/10.1103/physreve.90.032311,Connection between the packing efficiency of binary hard spheres and the glass-forming ability of bulk metallic glasses,NiT.oc,round9/w06/ni/exforward.csv
+10.1103/physrevlett.84.2901,https://doi.org/10.1103/physrevlett.84.2901,Microstructure Controlled Shear Band Pattern Formation and Enhanced Plasticity of Bulk Metallic Glasses Containing<i>in situ</i>Formed Ductile Phase Dendrite Dispersions,AgNi.ref,
+10.1103/physrevlett.93.255506,https://doi.org/10.1103/physrevlett.93.255506,Ductile Bulk Metallic Glass,Meng.ref,round9/w06/minor/index.csv
+10.1103/physrevlett.94.205502,https://doi.org/10.1103/physrevlett.94.205502,Amorphous Metallic Plastic,Meng.ref,
+10.1103/physrevmaterials.4.034002,https://doi.org/10.1103/physrevmaterials.4.034002,"Growth mechanism for vertically oriented layered 
+In2Se3
+ nanoplates",author.MengD,
+10.1103/physrevmaterials.5.040301,https://doi.org/10.1103/physrevmaterials.5.040301,"High-temperature metallic glasses: Status, needs, and opportunities",Meng.oc|Meng.s2|NiNb.oc|NiNb.s2|NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.1107/s0365110x56002655,https://doi.org/10.1107/s0365110x56002655,A method for converting experimental X-ray intensities to an absolute scale,Splat.ref,
+10.1107/s1600576725001359,https://doi.org/10.1107/s1600576725001359,Chemical units of binary solid-solution alloys directly derived from short-range-order parameters,YCl.oc,
+10.1109/tps.2018.2855206,https://doi.org/10.1109/tps.2018.2855206,High-Intensity Pulsed Ion Beam Irradiation for Structural Stability of Metallic Glass Ni62Ta38,NiT.oc|NiT.s2,
+10.1116/6.0003103,https://doi.org/10.1116/6.0003103,Fabrication and characterization of a hybrid magnetic structure based on highly ordered metallic nanotube arrays,NiWB.oc|NiWB.s2,
+10.1126/science.1073050,https://doi.org/10.1126/science.1073050,Formation of Immiscible Alloy Powders with Egg-Type Microstructure,AgNi.ref,
+10.1126/science.1136726,https://doi.org/10.1126/science.1136726,Super Plastic Bulk Metallic Glasses at Room Temperature,Meng.ref,round9/w06/minor/index.csv
+10.1134/s1027451020020147,https://doi.org/10.1134/s1027451020020147,Submicrostructure and Characteristics of the Short-Range Atomic Order in an Amorphous Ti–Ni–Ta–Zr-Based Surface Alloy Formed on a TiNi Substrate by the Electron-Beam Method,YtaX.oc|YtaX.s2,
+10.1142/s021797921744012x,https://doi.org/10.1142/s021797921744012x,"On the crystallization kinetics of Zr–(Co,Ni)–Al bulk metallic glasses",YAgCu.oc|YAgCu.s2,
+10.1142/s0217984921410098,https://doi.org/10.1142/s0217984921410098,A two-nearest-neighbor structure model and analysis of low-expansion Fe–Ni alloys,YCl.oc,
+10.1142/s0217984921410153,https://doi.org/10.1142/s0217984921410153,Composition analysis of AU–AG and AU–CU solid solution alloys by Friedel’s periodic spherical oscillation model,YZr.oc|YZr.s2,
+10.1146/annurev.matsci.38.060407.130226,https://doi.org/10.1146/annurev.matsci.38.060407.130226,Mechanical Behavior of Metallic Glasses: Microscopic Understanding of Strength and Ductility,Meng.ref,
+10.1149/1945-7111/ac2d3f,https://doi.org/10.1149/1945-7111/ac2d3f,Stable SEI Formation on Al-Si-Mn Metallic Glass Li-Ion Anode,Howard.ref,
+10.1155/2018/1369858,https://doi.org/10.1155/2018/1369858,Investigation on the Band Gap and Negative Properties of Concentric Ring Acoustic Metamaterial,author.MengD,
+10.1179/095066010x12646898728200,https://doi.org/10.1179/095066010x12646898728200,"An assessment of binary metallic glasses: correlations between structure, glass forming ability and stability",Splat.oc|Splat.s2,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1179/174328408x393431,https://doi.org/10.1179/174328408x393431,Theoretical study on behaviour of superplastic forming/diffusion bonding of bulk metallic glasses,NbNi2.oc|NbNi2.s2,
+10.1179/1743284715y.0000000104,https://doi.org/10.1179/1743284715y.0000000104,Critical evaluation of glass forming ability criteria,Howard.ref,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1179/mst.1993.9.2.114,https://doi.org/10.1179/mst.1993.9.2.114,Overheat of Al–Li–Cu–Mg–Zr alloy,author.QiangJ,
+10.11900/0412.1961.2014.00615,https://doi.org/10.11900/0412.1961.2014.00615,COMPOSITION DESIGN OF Fe-B-Si-Ta BULK AMORPHOUS ALLOYS BASED ON CLUSTER+ GLUE ATOM MODEL,author.QiangJ,
+10.11900/0412.1961.2016.00392,https://doi.org/10.11900/0412.1961.2016.00392,准晶磨料的“碾抹”特性对软金属表面的平整性、硬度及耐蚀性的影响 *,author.QiangJ,
+10.11900/0412.1961.2016.00546,https://doi.org/10.11900/0412.1961.2016.00546,Dual-Cluster Characteristic and Composition Optimization of Finemet Soft Magnetic Nanocrystalline Alloys,author.QiangJ,
+10.1201/9781315151618-11,https://doi.org/10.1201/9781315151618-11,Skutterudites for Thermoelectric Applications,Splat.oc|YZr.oc,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.1201/b18971-12,https://doi.org/10.1201/b18971-12,Low-Dimensional Carbons and Two-Dimensional Nanomaterials Physical Properties,NbNi2.oc|NbNi2.s2,
+10.12677/ms.2012.23021,https://doi.org/10.12677/ms.2012.23021,Curved Continuous Casting of Glassy Alloy Sheets,NiT.oc|NiT.s2,round9/w06/minor/index.csv
+10.12693/aphyspola.126.446,https://doi.org/10.12693/aphyspola.126.446,Compositions of Al-Based Quasicrystals Interpreted by Cluster Formulae,YCl.oc|YCl.s2|author.QiangJ,
+10.1360/132012-289,https://doi.org/10.1360/132012-289,Ni-Hf metallic glasses and their atomic cluster formulas,author.PangChang|author.QiangJ,round9/w06/minor/index.csv
+10.1360/sspma-2024-0408,https://doi.org/10.1360/sspma-2024-0408,Research progress of high-temperature amorphous alloys,Meng.oc,round9/w06/ni/exforward.csv
+10.1360/sspma-2024-0538,https://doi.org/10.1360/sspma-2024-0538,High-throughput experimental screening method for alloys with high glass-forming ability,NiNb.oc,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1360/sst-2024-0002,https://doi.org/10.1360/sst-2024-0002,Solidification mechanism and micromechanical properties of quaternary Gd&amp;lt;sub&amp;gt;55&amp;minus;&amp;lt;italic&amp;gt;x&amp;lt;/italic&amp;gt;&amp;lt;/sub&amp;gt;Zr&amp;lt;italic&amp;gt;&amp;lt;sub&amp;gt;x&amp;lt;/sub&amp;gt;&amp;lt;/italic&amp;gt;Al&amp;lt;sub&amp;gt;23&amp;lt;/sub&amp;gt;Ni&amp;lt;sub&amp;gt;22&amp;lt;/sub&amp;gt; amorphous alloy,YAgCu.oc,
+10.1515/htmp-2016-0186,https://doi.org/10.1515/htmp-2016-0186,Effect of Sulfur and Chlorine on Fireside Corrosion Behavior of Inconel 740 H Superalloy,YZr.oc,
+10.1557/jmr.1992.1564,https://doi.org/10.1557/jmr.1992.1564,An improved technique for determining hardness and elastic modulus using load and displacement sensing indentation experiments,Howard.ref,
+10.1557/jmr.1998.0146,https://doi.org/10.1557/jmr.1998.0146,Influences of pileup on the measurement of mechanical properties by load and depth sensing indentation techniques,Howard.ref,
+10.1557/jmr.2001.0364,https://doi.org/10.1557/jmr.2001.0364,Formation rule for Al-based ternary quasi-crystals: Example of Al–Ni–Fe decagonal phase,author.QiangJ,
+10.1557/jmr.2003.0084,https://doi.org/10.1557/jmr.2003.0084,Composition rule of bulk metallic glasses and quasicrystals using electron concentration criterion,author.QiangJ,
+10.1557/jmr.2006.0157,https://doi.org/10.1557/jmr.2006.0157,Lead-free solders: Enthalpies of mixing of liquid alloys in the Ag–Ni and Ag–Ni–Sn systems,AgNi.ref,
+10.1557/jmr.2007.0086,https://doi.org/10.1557/jmr.2007.0086,Sm-based Sm-Al-Ni ternary bulk metallic glasses,author.QiangJ,round9/w06/minor/index.csv
+10.1557/jmr.2007.0130,https://doi.org/10.1557/jmr.2007.0130,"The effect of Ti, Nb, and Ta additions to ZrAlCu metallic glass on the crystallization and formation of the icosahedral phase",author.QiangJ,
+10.1557/jmr.2008.0205,https://doi.org/10.1557/jmr.2008.0205,Effects of dynamic indentation on the mechanical response of materials,Howard.ref,
+10.1557/jmr.2008.0210,https://doi.org/10.1557/jmr.2008.0210,Co- and Fe-based multicomponent bulk metallic glasses designed by cluster line and minor alloying,author.QiangJ,round9/w06/minor/index.csv
+10.1557/jmr.2008.0242,https://doi.org/10.1557/jmr.2008.0242,Formation and compression mechanical properties of Ni–Zr–Nb–Pd bulk metallic glasses,author.QiangJ,round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.1557/jmr.2010.54,https://doi.org/10.1557/jmr.2010.54,Glass-forming ability and mechanical properties of Zr_75−xNi_25Al_x bulk glassy alloys,author.QiangJ,round9/w06/minor/index.csv
+10.1557/jmr.2013.318,https://doi.org/10.1557/jmr.2013.318,Structural origin of the pinpoint-composition effect on the glass-forming ability in the NiNb alloy system,NiNb.oc|NiNb.s2,round9/w06/ni/exforward.csv
+10.1557/mrs2007.121,https://doi.org/10.1557/mrs2007.121,Bulk Metallic Glasses: At the Cutting Edge of Metals Research,Meng.ref,
+10.1557/s43578-021-00131-7,https://doi.org/10.1557/s43578-021-00131-7,Measurement of hardness and elastic modulus by load and depth sensing indentation: Improvements to the technique based on continuous stiffness measurement,Howard.ref,
+10.1590/1980-5373-mr-2022-0225,https://doi.org/10.1590/1980-5373-mr-2022-0225,Elastic Modulus and Hardness of Potassium Tantalum Germanate Glasses and Glass-Ceramics,Meng.oc|Meng.s2,
+10.17222/mit.2022.462,https://doi.org/10.17222/mit.2022.462,"EFFECT OF SIMILAR ATOM SUBSTITUTION ON THE GLASS FORMING ABILITY OF Al86Ni9(Y, Sm)5 METALLIC GLASSES",YCl.s2,
+10.17341/gazimmfd.1656203,https://doi.org/10.17341/gazimmfd.1656203,"Ni-Co-W-B iri hacimli metalik cam alaşımına Nb ilavesinin alaşımın camlaşma kabiliyeti, termal stabilitesi ve sertlik özelliklerine etkisinin incelenmesi",NiWB.s2,
+10.20517/jmi.2021.04,https://doi.org/10.20517/jmi.2021.04,Composition genes in materials,YCl.s2|YDual.s2,round9/w06/ni/forward.csv
+10.21203/rs.3.rs-349393/v1,https://doi.org/10.21203/rs.3.rs-349393/v1,Design and characterization of novel zirconium-based amorphous alloys containing scandium for biomedical application,NiNFe.s2,
+10.21203/rs.3.rs-3550502/v1,https://doi.org/10.21203/rs.3.rs-3550502/v1,Controllable Structure and Superior Mechanical Properties of Metallic Glasses through Atomic Manufacturing,YCo.oc|YCo.s2,
+10.2139/ssrn.4049622,https://doi.org/10.2139/ssrn.4049622,"Combinatorial Design of Amorphous Tanisic Thin Films with Enhanced Hardness, Thermal Stability, and Corrosion Resistance",NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.2139/ssrn.4095729,https://doi.org/10.2139/ssrn.4095729,High-Temperature Malleable TaCo Metallic Glass Developed by Combinatorial Method,Meng.oc|NiT.oc,round9/w06/ni/exforward.csv
+10.2139/ssrn.4153569,https://doi.org/10.2139/ssrn.4153569,Structural Transformation Induced Twinning for High Capacity in Conversion Reaction of Vacancy-Ordered Metal Oxides with Li Ions,author.QiangJ,
+10.2139/ssrn.4341221,https://doi.org/10.2139/ssrn.4341221,Glass Forming Ability in Gd-Co-Al System: Is Vitrification Triggered by Competing Multiple Frustrated Phases?,NiT.s2,round9/w06/ni/exforward.csv
+10.2139/ssrn.4357902,https://doi.org/10.2139/ssrn.4357902,Room Temperature Ductile W-Y2o3 Alloy with High Thermal Shock Resistance,author.QiangJ,
+10.2139/ssrn.4621881,https://doi.org/10.2139/ssrn.4621881,Crystallization Kinetic Behavior of Ni50nb14ta14p9fe13 Amorphous Alloy,NiNFe.oc,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.2139/ssrn.4675906,https://doi.org/10.2139/ssrn.4675906,Crystallization Kinetic Behavior of Ni50nb14ta14p9fe13 Amorphous Alloy,NiNFe.oc,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.2139/ssrn.4790087,https://doi.org/10.2139/ssrn.4790087,Crystallization Kinetics and Corrosion Resistance of Ni50nb14ta14p9fe13 Amorphous Alloy,NiNFe.oc,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.2139/ssrn.5165129,https://doi.org/10.2139/ssrn.5165129,Computational Design and Experimental Verification of Ta-Ni-Co Metallic Glasses Produced Via Gas Atomization,Meng.oc|NWb2.oc|NiT.oc|NiWB.oc,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.2320/matertrans.45.1177,https://doi.org/10.2320/matertrans.45.1177,Composition Rules from Electron Concentration and Atomic Size Factors in Zr-Al-Cu-Ni Bulk Metallic Glasses,author.QiangJ,
+10.2320/matertrans.45.1180,https://doi.org/10.2320/matertrans.45.1180,The e/a Criterion for the Largest Glass-forming Abilities of the Zr-Al-Ni(Co) Alloys,author.QiangJ,
+10.2320/matertrans.46.48,https://doi.org/10.2320/matertrans.46.48,"Tungsten-Based Metallic Glasses with High Crystallization Temperature, High Modulus and High Hardness",Howard.ref,
+10.2320/matertrans.47.1105,https://doi.org/10.2320/matertrans.47.1105,Formation of Nanocrystalline Globules and Metallic Glass in Fe&lt;SUB&gt;70&amp;minus;&lt;I&gt;x&lt;/I&gt;&lt;/SUB&gt;Cu&lt;I&gt;&lt;SUB&gt;x&lt;/SUB&gt;&lt;/I&gt;Zr&lt;SUB&gt;10&lt;/SUB&gt;B&lt;SUB&gt;20&lt;/SUB&gt; (&lt;I&gt;x&lt;/I&gt;=0&amp;ndash;70) Alloys,AgNi.ref,
+10.2320/matertrans.m2009157,https://doi.org/10.2320/matertrans.m2009157,Enhancement of Strength and Corrosion Resistance of Copper Wires by Metallic Glass Coating,AgNi.ref,
+10.2320/matertrans.maw200705,https://doi.org/10.2320/matertrans.maw200705,Formation and Thermal Stability of Ni-Based Bulk Metallic Glasses in Ni-Zr-Nb-Al System,author.QiangJ,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.2320/matertrans.me200804,https://doi.org/10.2320/matertrans.me200804,Thermal Stability and Hydrogen Permeation of Ni42Zr30Nb28―xTax Amorphous Alloys,author.QiangJ,
+10.2320/matertrans.me200809,https://doi.org/10.2320/matertrans.me200809,Glass-Forming Ability and Properties of New Au-Based Glassy Alloys with Low Au Concentrations,author.QiangJ,round9/w06/minor/index.csv
+10.2320/matertrans.mf201310,https://doi.org/10.2320/matertrans.mf201310,Hydrogen Permeable Nb-Based Amorphous Alloys with High Thermal Stability,Meng.oc|Meng.s2,
+10.2320/matertrans.mj200760,https://doi.org/10.2320/matertrans.mj200760,Bulk Glassy and Quasicrystalline (Zr65Al7.5Cu27.5)100−xTix Alloys and Their Mechanical Properties,author.QiangJ,
+10.2320/matertrans.mra2008453,https://doi.org/10.2320/matertrans.mra2008453,Ni-Rich Bulk Metallic Glasses with High Glass-Forming Ability and Good Metallic Properties,NiNb.oc|NiNb.s2,round9/w06/minor/index.csv|round9/w06/ni/forward.csv
+10.2320/matertrans.mra2008467,https://doi.org/10.2320/matertrans.mra2008467,"Formation, Thermal Stability and Mechanical Properties of Ni60Zr20Nb15Al5−xPdx (x=0∼5 at%) Bulk Metallic Glasses",author.QiangJ,round9/w06/ni/exforward.csv
+10.2320/matertrans.z-m2019857,https://doi.org/10.2320/matertrans.z-m2019857,Solidification Microstructure and Magnetic Properties of Ag-Rich Ag–Cu–La–Fe Immiscible Alloys,AgNi.oc,
+10.2320/matertrans1989.38.179,https://doi.org/10.2320/matertrans1989.38.179,Preparation and Thermal Stability of Bulk Amorphous Pd&lt;SUB&gt;40&lt;/SUB&gt;Cu&lt;SUB&gt;30&lt;/SUB&gt;Ni&lt;SUB&gt;10&lt;/SUB&gt;P&lt;SUB&gt;20&lt;/SUB&gt; Alloy Cylinder of 72 mm in Diameter,Meng.ref,
+10.2320/matertrans1989.38.793,https://doi.org/10.2320/matertrans1989.38.793,Synthesis and Mechanical Properties of Bulk Amorphous Zr&amp;ndash;Al&amp;ndash;Ni&amp;ndash;Cu Alloys Containing ZrC Particles,AgNi.ref,
+10.2320/matertrans1989.41.1372,https://doi.org/10.2320/matertrans1989.41.1372,Calculations of Mixing Enthalpy and Mismatch Entropy for Ternary Amorphous Alloys,AgNi.ref,
+10.2472/jsms.68.205,https://doi.org/10.2472/jsms.68.205,Solidification Microstructure and Magnetic Properties of Ag-rich Ag-Cu-La-Fe Immiscible Alloys,AgNi.oc|AgNi.s2,
+10.26599/jac.2023.9220802,https://doi.org/10.26599/jac.2023.9220802,"Oxidation behavior of boron-containing (Zr,Ti)C
+                    <sub>
+                      <i>x</i>
+                    </sub>
+                    B
+                    <sub>
+                      <i>y</i>
+                    </sub>
+                    solid solution ceramics at 1600 °C in air",YCl.oc,
+10.2991/ame-16.2016.35,https://doi.org/10.2991/ame-16.2016.35,"Geometries, Stability and Growth Strategies of Small AlnCu (n=1-9) Clusters",YCl.s2,
+10.30728/boron.1573965,https://doi.org/10.30728/boron.1573965,Ni-Co-Ta-W-B metalik cam alaşımının metal matrisli kompozit üretiminde kullanım potansiyelinin arttırılması için camlaşma kabiliyetinin geliştirilmesi,NiWB.oc|NiWB.s2,
+10.3103/s1062873822701532,https://doi.org/10.3103/s1062873822701532,Mechanical Response of Amorphous Ni_62Nb_38 Metallic Alloy under Uniaxial Strain,NiNb.oc|NiNb.s2|NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.3139/146.110805,https://doi.org/10.3139/146.110805,"Formation and microstructure of Ni62-xNb38Tix (x = 3, 6, 10 at.%) bulk metallic glasses",NbNi2.oc|NbNi2.s2|NiNb.oc|NiNb.s2,
+10.31857/s0367676522701022,https://doi.org/10.31857/s0367676522701022,Mechanical response of amorphous Ni62Nb38 metallic alloy under uniaxial deformation,NiNb.oc|NiNb.s2|NiT.oc|NiT.s2,round9/w06/ni/exforward.csv
+10.3390/coatings10060515,https://doi.org/10.3390/coatings10060515,Effect of Tantalum Addition on Properties of Cu–Zr–Based Thin Film Metallic Glasses (TFMGs),Meng.oc|Meng.s2,
+10.3390/e20110890,https://doi.org/10.3390/e20110890,Liquid Phase Separation in High-Entropy Alloys—A Review,YAgCu.oc|YAgCu.s2,
+10.3390/jfb13040245,https://doi.org/10.3390/jfb13040245,Review on Biocompatibility and Prospect Biomedical Applications of Novel Functional Metallic Glasses,Meng.oc|Meng.s2,
+10.3390/ma10091005,https://doi.org/10.3390/ma10091005,Numerical Simulation of Droplets Behavior of Cu-Pb Immiscible Alloys Solidifying under Magnetic Field,YAgCu.oc|YAgCu.s2,
+10.3390/ma14216523,https://doi.org/10.3390/ma14216523,The Effect of Phase Separation on the Mechanical Behavior of the Co–Cr–Cu–Fe–Ni High-Entropy Alloy,AgNi.oc|AgNi.s2,
+10.3390/ma15134446,https://doi.org/10.3390/ma15134446,Structural Strength Analyses for Low Brass Filler Biomaterial with Anti-Trauma Effects in Articular Cartilage Scaffold Design,YCl.oc|YCl.s2,
+10.3390/ma17071699,https://doi.org/10.3390/ma17071699,Effect of Chemical Composition on the Thermoplastic Formability and Nanoindentation of Ti-Based Bulk Metallic Glasses,NiNFe.oc|NiNFe.s2,
+10.3390/ma17153733,https://doi.org/10.3390/ma17153733,"Preparation, Magnetic and Mechanical Properties of Fe/Ni-Based Amorphous Fibers",NiT.oc|NiT.s2,
+10.3390/ma3125320,https://doi.org/10.3390/ma3125320,Role of Alloying Additions in Glass Formation and Properties of Bulk Metallic Glasses,NiT.oc|NiT.s2,round9/w03/transition/citing.csv|round9/w06/minor/index.csv|round9/w06/ni/exforward.csv
+10.3390/met12050700,https://doi.org/10.3390/met12050700,Effect of Vacuum Heat Treatment on the Microstructure of a Laser Powder-Bed Fusion-Fabricated NiTa Alloy,NiT.oc|NiT.s2,
+10.3390/met5010162,https://doi.org/10.3390/met5010162,A New Ni-Based Metallic Glass with High Thermal Stability and Hardness,Meng.oc|Meng.s2|NiT.oc|NiT.s2,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.3390/met7040144,https://doi.org/10.3390/met7040144,New Low-Sn Zr Cladding Alloys with Excellent Autoclave Corrosion Resistance and High Strength,author.PangChang,
+10.3390/met9050585,https://doi.org/10.3390/met9050585,Grain Refinement of Hypereutectic Immiscible Cu-50Cr Alloy during Rapid Melting and Solidification Induced by High Power Density Laser Beams,YAgCu.oc|YAgCu.s2,
+10.3390/microorganisms11040891,https://doi.org/10.3390/microorganisms11040891,Use of Microbial Consortia in Bioremediation of Metalloid Polluted Environments,NiWB.oc|NiWB.s2,
+10.3390/nano12234310,https://doi.org/10.3390/nano12234310,Electrochemical Performance and Hydrogen Storage of Ni–Pd–P–B Glassy Alloy,NiWB.oc|NiWB.s2,round9/w06/minor/index.csv
+10.3390/photonics10091027,https://doi.org/10.3390/photonics10091027,Optical Bistability and Thermal Mode Hopping in External Cavity Feedback Semiconductor Lasers,author.MengD,
+10.3724/sp.j.1037.2011.00074,https://doi.org/10.3724/sp.j.1037.2011.00074,"COMPOSITION DESIGN OF Ni–Nb–(Zr, Ta, Ag) TERNARY BULK METALLIC GLASSES BASED ON CLUSTER FORMULA OF Ni–Nb EUTECTIC",author.PangChang|author.QiangJ|author.YuanLiang,
+10.3788/hplpb20112312.3329,https://doi.org/10.3788/hplpb20112312.3329,Surface characteristics of bulk metallic glasses as first mirror materials for fusion veactor,author.QiangJ,
+10.4028/p-ypdzs9,https://doi.org/10.4028/p-ypdzs9,Machine Learning Approach to Develop Novel Metallic Glasses and Predict Glass-Forming Ability,NiNFe.oc|NiNFe.s2,round9/w06/minor/index.csv
+10.4028/www.scientific.net/amr.774-776.799,https://doi.org/10.4028/www.scientific.net/amr.774-776.799,Effect of Specimen Preparation Method on Transmission Electron Microscope Investigation in a Bulk Metallic Glass,YAgCu.oc|YAgCu.s2,
+10.4028/www.scientific.net/kem.510-511.137,https://doi.org/10.4028/www.scientific.net/kem.510-511.137,"Synthesis, Crystallization Behavior and Surface Modification of Ni-Cr-Si-Fe Amorphous Alloy",NiNb.oc|NiNb.s2,round9/w06/ni/exforward.csv
+10.4028/www.scientific.net/msf.475-479.3381,https://doi.org/10.4028/www.scientific.net/msf.475-479.3381,Formation and Optimization of Cu-Based Cu-Zr-Al Bulk Metallic Glasses,author.QiangJ,
+10.4028/www.scientific.net/msf.561-565.1267,https://doi.org/10.4028/www.scientific.net/msf.561-565.1267,Ternary Sm-Al-Co Bulk Metallic Glass Formation Designed Using a Cluster Line Approach,author.QiangJ,round9/w06/minor/index.csv
+10.4028/www.scientific.net/msf.561-565.1275,https://doi.org/10.4028/www.scientific.net/msf.561-565.1275,Cluster-based bulk metallic glass formation in Fe-Si-B-Nb alloy systems,author.QiangJ,round9/w06/minor/index.csv
+10.4028/www.scientific.net/msf.561-565.1329,https://doi.org/10.4028/www.scientific.net/msf.561-565.1329,Quasicrystallization of (Zr65Al7.5Cu27.5)95Ti5 Glassy Alloy,author.QiangJ,
+10.4028/www.scientific.net/msf.561-565.1421,https://doi.org/10.4028/www.scientific.net/msf.561-565.1421,Synthesis of New Ni-Ta-Based Bulk Glassy Alloy with High Fracture Strength of over 3000 MPa,author.QiangJ,round9/w06/minor/index.csv
+10.4028/www.scientific.net/msf.633-634.675,https://doi.org/10.4028/www.scientific.net/msf.633-634.675,Room-Temperature Mechanical Characterization of Bulk Glassy and Partially Crystallized Zr63Al9.7Ni9.7Cu14.6Nb3 Alloys,author.QiangJ,
+10.4028/www.scientific.net/msf.688.395,https://doi.org/10.4028/www.scientific.net/msf.688.395,Binary Ni-Ta Bulk Metallic Glasses Designed by Using a Cluster-Plus-Glue-Atom Model,YZr.oc|YZr.s2|author.QiangJ|author.YuanLiang,round9/w06/ni/exforward.csv
+10.4028/www.scientific.net/msf.727-728.222,https://doi.org/10.4028/www.scientific.net/msf.727-728.222,On the Phase Transformation in Mechanically Alloyed Ni-Nb and Ni-Ta and Ni-Nb-Ta Powders,NiT.oc|NiT.s2,
+10.4028/www.scientific.net/msf.790-791.473,https://doi.org/10.4028/www.scientific.net/msf.790-791.473,Designing Amorphous/Crystalline Composites by Liquid-Liquid Phase Separation,YAgCu.oc|YAgCu.s2,
+10.4028/www.scientific.net/msf.849.100,https://doi.org/10.4028/www.scientific.net/msf.849.100,Liquid Phase Separation and Dual Glassy Structure Formation of Designed Zr-Ce-Co-Cu Alloys,AgNi.s2|YAgCu.s2,
+10.4028/www.scientific.net/msf.978.436,https://doi.org/10.4028/www.scientific.net/msf.978.436,Evaluation of Ni62Nb38 Bimetallic Glass Formation under Hydrostatically Pressurised Quenching,NiNb.oc|NiNb.s2,
+10.48550/arxiv.2612.21314,https://doi.org/10.48550/arxiv.2612.21314,Tungsten-based bulk metallic glasses,Meng.s2|YCl.s2,round9/w06/ni/exforward.csv|round9/w06/ni/forward.csv
+10.55546/jmm.1820164,https://doi.org/10.55546/jmm.1820164,Ni–Co–W–B Metalik Cam Alaşımlarında Üçlü Borür Kristallenme Davranışına Nb Elementinin Etkisi,NiWB.oc|NiWB.s2,
+10.7121/msi-eureka-10.11738.1.8,https://doi.org/10.7121/msi-eureka-10.11738.1.8,Co-Ni-Ta Ternary Phase Diagram Evaluation,Meng.oc|Meng.s2,
+10.7121/msi-eureka-10.17306.1.6,https://doi.org/10.7121/msi-eureka-10.17306.1.6,Ni-Ta-Ti Ternary Phase Diagram Evaluation,YtaX.oc,
+10.7121/msi-eureka-20.23791.1.4,https://doi.org/10.7121/msi-eureka-20.23791.1.4,Nb-Ni Binary Phase Diagram Evaluation,NbNi2.oc|NiNb.oc,round9/w06/ni/exforward.csv
+10.7121/msi-eureka-20.23791.2.3,https://doi.org/10.7121/msi-eureka-20.23791.2.3,Nb-Ni Binary Phase Diagram Evaluation,NbNi2.oc|NbNi2.s2|NiNb.oc|NiNb.s2,round9/w06/ni/exforward.csv
+10.7494/mafe.2017.43.1.57,https://doi.org/10.7494/mafe.2017.43.1.57,MICROSTRUCTURE AND MECHANICAL PROPERTIES OF AMORPHOUS/CRYSTALLINE DUCTILE LIQUID IMMISCIBLE Fe-Si-B-In ALLOY PRODUCED BY TWO-COMPONENT MELT-SPINNING,AgNi.s2,
+10.7498/aps.54.1909,https://doi.org/10.7498/aps.54.1909,Mechanical properties of the single-phase Ti-Zr-Ni quasicrystalline alloy at roo m-temperature,author.QiangJ,
+10.7498/aps.55.378,https://doi.org/10.7498/aps.55.378,Formation and composition optimization of Cu-based bulk metallic glasses in Cu-Zr-Ti ternary system,author.QiangJ,round9/w06/minor/index.csv
+10.7498/aps.60.116101,https://doi.org/10.7498/aps.60.116101,"体心立方固溶体合金中的""团簇+连接原子""结构模型",author.QiangJ,
+10.7498/aps.61.036402,https://doi.org/10.7498/aps.61.036402,Electrochemical potential equilibrium of electrons in ideal metallic glasses based on the cluster-resonance model,NiT.oc|YZr.oc,
+10.7498/aps.61.046102,https://doi.org/10.7498/aps.61.046102,Defining nearest neighbor clusters in alloy phases using radial distribution of atomic density,author.QiangJ,
+10.7498/aps.63.066101,https://doi.org/10.7498/aps.63.066101,"Local atomic short-range-order features of NiZr, AlZr and BCr crystalline phases",YCl.oc,
+10.7498/aps.65.036101,https://doi.org/10.7498/aps.65.036101,Cluster-plus-glue-atom model of FCC solid solutions and composition explanation of typical industrial alloys,YCl.oc,
+10.7498/aps.66.026102,https://doi.org/10.7498/aps.66.026102,A cluster-formula composition design approach based on the local short-range order in solid solution structure,YCl.oc,
+10.7498/aps.66.136103,https://doi.org/10.7498/aps.66.136103,Composition formulas for Mg-Al industrial alloy specifications,NiT.oc|YCl.oc|YZr.oc,
+10.7498/aps.66.176411,https://doi.org/10.7498/aps.66.176411,Research progress of metallic plastic,Meng.oc,
+10.7498/aps.67.20172256,https://doi.org/10.7498/aps.67.20172256,Effects of adding Ti on microstructure and properties of Al-Bi immiscible alloy,YAgCu.oc,
+10.7498/aps.68.20181030,https://doi.org/10.7498/aps.68.20181030,Cluster formulas of Co-Al-W-base superalloys,NiT.oc|YCl.oc|YZr.oc,
+10.7498/aps.69.20191892,https://doi.org/10.7498/aps.69.20191892,Molecule-like structural units in silicate-glass-forming oxides,YCl.oc,
+10.7498/aps.69.20200696,https://doi.org/10.7498/aps.69.20200696,Resonant Multi-phonon Raman scattering of black phosphorus,author.MengD,
+10.7566/jpsj.82.124603,https://doi.org/10.7566/jpsj.82.124603,Glass-Forming Region of Ni–Nb–Ag System and the Corresponding Atomic Configuration Studied by Monte Carlo Simulation,AgNi.oc|AgNi.s2,round9/w06/ni/exforward.csv
+s2:01b19967980d96bc9631af9768748696e9568827,https://www.semanticscholar.org/paper/01b19967980d96bc9631af9768748696e9568827,Super elastic strain limit in metallic glass,NbNi2.s2,
+s2:05c4412e600bbe6e1f5032b7a7a498be6764d7e8,https://www.semanticscholar.org/paper/05c4412e600bbe6e1f5032b7a7a498be6764d7e8,块状非晶态合金Zr_65Al_7.5Ni_10Cu_17.5的室温单轴压缩断裂行为,author.QiangJ,
+s2:06600912dbe9a9783d30eb104d39fdd0434fa466,https://www.semanticscholar.org/paper/06600912dbe9a9783d30eb104d39fdd0434fa466,Cu-Zr-Nb系铜基块体非晶合金的形成,author.QiangJ,
+s2:197a09830ae316d220a4f2ae5d68144e8253f07c,https://www.semanticscholar.org/paper/197a09830ae316d220a4f2ae5d68144e8253f07c,Mechanical Properties Of The As--Cast Ti--Zr--Ni Bulk Quasicrystalline Alloys,author.QiangJ,
+s2:23ec2cd9802626ba9c99d5c01ded0f5d5bb96761,https://www.semanticscholar.org/paper/23ec2cd9802626ba9c99d5c01ded0f5d5bb96761,Spin Correlations and Excitations in Spin-frustrated Molecular and Molecule-based Magnets,NbNi2.s2,
+s2:2ffb0d2236b543041319e90d6431cd9208c1a4bf,https://www.semanticscholar.org/paper/2ffb0d2236b543041319e90d6431cd9208c1a4bf,合金相的“团簇＋连接原子”模型与成分设计,author.QiangJ,
+s2:3c468de7cb15bb0194a868975a58c55517b75693,https://www.semanticscholar.org/paper/3c468de7cb15bb0194a868975a58c55517b75693,Cu基Cu—Zr—Al块体非晶合金的成分设计,author.QiangJ,
+s2:3d27c6b3b9088d7aee151b843bbe156ec51d4899,https://www.semanticscholar.org/paper/3d27c6b3b9088d7aee151b843bbe156ec51d4899,Al—Ni—Fe系铸态合金中的准晶相,author.QiangJ,
+s2:4e0af8b64cafeda279d7d21b8b56f1e677619606,https://www.semanticscholar.org/paper/4e0af8b64cafeda279d7d21b8b56f1e677619606,一种低弹性模量高强度的BCC Zr-Ti-Nb合金,author.QiangJ,
+s2:55a317cfa140fe13b04f96207a5a928564b60703,https://www.semanticscholar.org/paper/55a317cfa140fe13b04f96207a5a928564b60703,Al_(62)Cu_(25.5)Fe_(12.5)准晶磨料的制备及性能,author.QiangJ,
+s2:5aedb624ef7011a1e5e2602f8e36a3865e086ff5,https://www.semanticscholar.org/paper/5aedb624ef7011a1e5e2602f8e36a3865e086ff5,COMPOSITIONAL CHARACTERISTIC OF TERNARY QUASICRYSTALS IN Ti--Zr--Ni SYSTEM,author.QiangJ,
+s2:5b4b50b2a8116d2d09b25e7b081699fa2bcc1961,https://www.semanticscholar.org/paper/5b4b50b2a8116d2d09b25e7b081699fa2bcc1961,Model Construction and Band Gap Analysis of Elliptical Sonic Metamaterial,author.MengD,
+s2:5b7a2e0b3816559ab918f8fc6dace1a7a18619b9,https://www.semanticscholar.org/paper/5b7a2e0b3816559ab918f8fc6dace1a7a18619b9,Zr—Al—Ni—Cu大块非晶合金的电化学腐蚀行为研究,author.QiangJ,
+s2:682d037ce2a466875a99693008e5a5443c863790,https://www.semanticscholar.org/paper/682d037ce2a466875a99693008e5a5443c863790,GROWTH PROCESS OF LOW-TEMPERATURE PLASMA-NITRIDING LAYER ON AUSTENITIC STAINLESS STEEL,author.QiangJ,
+s2:6b7dea4c113b30220105fccd6c8a387a3fb2ad7a,https://www.semanticscholar.org/paper/6b7dea4c113b30220105fccd6c8a387a3fb2ad7a,"準金属研磨剤の「碾抹」特性が軟金属表面の平坦性,硬さおよび耐食性に及ぼす影響【JST・京大機械翻訳】",author.QiangJ,
+s2:703975512f927c714c4e01cb0d2598fd744beed8,https://www.semanticscholar.org/paper/703975512f927c714c4e01cb0d2598fd744beed8,"Formation, Thermal Stability and Mechanical Properties of Ni 60 Zr 20 Nb 15 Al 5 (cid:1) x Pd x ( x ¼ 0 (cid:2) 5 at%) Bulk Metallic Glasses",author.QiangJ,
+s2:7148da5eb4335a6f18b4ae43e6cd8dfe2be05fc0,https://www.semanticscholar.org/paper/7148da5eb4335a6f18b4ae43e6cd8dfe2be05fc0,Hume-Rothery 相的团簇式,author.QiangJ,
+s2:71afbf27e142d5c24f711de588b8cccda630350f,https://www.semanticscholar.org/paper/71afbf27e142d5c24f711de588b8cccda630350f,Cluster-based composition rule for stable ternary quasicrystals in Al--TM systems,author.QiangJ,
+s2:7c2570da932b033bd49e6f1f2c45109ef1adbeb5,https://www.semanticscholar.org/paper/7c2570da932b033bd49e6f1f2c45109ef1adbeb5,Curved Continuous Casting of Glassy Alloy Sheets,NiT.s2,
+s2:7fbacd55a2d4b3eedd5fa96e79698a06a7c1efb1,https://www.semanticscholar.org/paper/7fbacd55a2d4b3eedd5fa96e79698a06a7c1efb1,Ti 40 Zr 40 Ni 20 合金急冷薄带的组织与相变行为,author.QiangJ,
+s2:80ae461dda78ed8022f6f5f0a1cabee76a93e5d4,https://www.semanticscholar.org/paper/80ae461dda78ed8022f6f5f0a1cabee76a93e5d4,Preparation of Nano-sized Hydroxyl Magnesium Silicate by a Reverse Microemulsion Method,author.YiJ,
+s2:8211c2a309b65afb0b4cb1723e6675f99dca41c8,https://www.semanticscholar.org/paper/8211c2a309b65afb0b4cb1723e6675f99dca41c8,Microstructural dependence of magnetic properties of Nd-based bulk metallic glasses,NiNb.s2,
+s2:8fa44dac0dbcc44b7246650496ec8ea472c08e1a,https://www.semanticscholar.org/paper/8fa44dac0dbcc44b7246650496ec8ea472c08e1a,Cu基Cu-Hf-Al（Ti）系三元块体非晶合金成分设计,author.QiangJ,
+s2:92341ccf233035d2ba8ca8f5bfe819f5e2207eb3,https://www.semanticscholar.org/paper/92341ccf233035d2ba8ca8f5bfe819f5e2207eb3,Effect of Brazing Temperature on Properties of W/CuCrZr Alloy Joints Brazed with Cu-based Amorphous Brazing Filler,author.QiangJ,
+s2:9f5f871354be7f66e0e5a4c989daf76fe67da525,https://www.semanticscholar.org/paper/9f5f871354be7f66e0e5a4c989daf76fe67da525,kabiliyetinin geliştirilmesi,NiWB.s2,
+s2:a18b1278fb4d7f9078bdd33671fbfa47b33a4236,https://www.semanticscholar.org/paper/a18b1278fb4d7f9078bdd33671fbfa47b33a4236,Sm-Al-Co system Sm base ternary block amorphous alloy,author.QiangJ,
+s2:a74c363c5f0351273b1e7f44a194f9a8a4f1c01f,https://www.semanticscholar.org/paper/a74c363c5f0351273b1e7f44a194f9a8a4f1c01f,Ni 60 Nb 40与Ni 40 Nb 60非晶合金的低温晶化行为,author.QiangJ,
+s2:aa5046f55af4bda46c6bc160a07870e44682cdd0,https://www.semanticscholar.org/paper/aa5046f55af4bda46c6bc160a07870e44682cdd0,准晶：奇特而又平凡的晶体—— 2011年诺贝尔化学奖简介,author.QiangJ,
+s2:aba0362aa0f45633638a1516286b0caa23d0d3c8,https://www.semanticscholar.org/paper/aba0362aa0f45633638a1516286b0caa23d0d3c8,吸铸法制备Zr—Al—Ni—Cu—Mo大块非晶合金,author.QiangJ,
+s2:b08fbbcd618f03c93677644b82051f8c0249ffa5,https://www.semanticscholar.org/paper/b08fbbcd618f03c93677644b82051f8c0249ffa5,低熔点Sn—Ag—Cu合金成分的优化,author.QiangJ,
+s2:b2550e219277223460fa40e5f7df7ffe108f4ab7,https://www.semanticscholar.org/paper/b2550e219277223460fa40e5f7df7ffe108f4ab7,High-strength high-elasticity high-plasticity block nano metallic glass material and preparation method thereof,YAgCu.s2,
+s2:b37da4ea57df9a6b95b2bfa5934d54c10d9a4da6,https://www.semanticscholar.org/paper/b37da4ea57df9a6b95b2bfa5934d54c10d9a4da6,Study of Irradiation Damage Induced by Helium Ion in Fe-based Metallic Glass,author.QiangJ,
+s2:bfdd28f22ce3cf30a80e452d6b5dfc35e2e769b1,https://www.semanticscholar.org/paper/bfdd28f22ce3cf30a80e452d6b5dfc35e2e769b1,吸铸法制备Ti—Zr—Co／Fe准晶及其类似相,author.QiangJ,
+s2:c8a67a367f523917aa3189ffba7d5f328a5ddf73,https://www.semanticscholar.org/paper/c8a67a367f523917aa3189ffba7d5f328a5ddf73,e/a-CONSTANT CHARACTERISTICS IN Ti-Zr-Ni-Cu GLASS-FORMING SYSTEM,author.QiangJ,
+s2:c8cd105a614439c2ab8530b00bf6ae81a0e0f577,https://www.semanticscholar.org/paper/c8cd105a614439c2ab8530b00bf6ae81a0e0f577,Accelerating Amorphous Alloy Discovery: Data-Driven Property Prediction via General-Purpose Machine Learning Interatomic Potential,NiT.s2,
+s2:ca47f966322b95c7c41fa8302e30149ac8d242b4,https://www.semanticscholar.org/paper/ca47f966322b95c7c41fa8302e30149ac8d242b4,E/A-CONSTANT PHENOMENA IN TI-ZR-NI-CU GLASS-FORMING SYSTEM,author.QiangJ,
+s2:e4f588671b2c8084fe7d0da589ade6e5eb5a3cfb,https://www.semanticscholar.org/paper/e4f588671b2c8084fe7d0da589ade6e5eb5a3cfb,VALENCE ELECTRON CONCENTRATION FEATURES OF Al-BASED TERNARY QUASICRYSTALLINE PHASE DIAGRAMS,author.QiangJ,
+s2:e62cd3f7552bb04cfc64b48615c3cedc9768b046,https://www.semanticscholar.org/paper/e62cd3f7552bb04cfc64b48615c3cedc9768b046,Glass forming ability of binary Ni60+xNb40-x (x=0;1;2) alloys,NbNi2.s2|NiNb.s2,
+s2:ed8b171209c2f44a0f39035b41801e41367ca417,https://www.semanticscholar.org/paper/ed8b171209c2f44a0f39035b41801e41367ca417,源于“团簇-共振”模型的理想金属玻璃电子化学势均衡,author.QiangJ,
+s2:ee1f52a7cd794099f3800e28fcd9bc7644c6d354,https://www.semanticscholar.org/paper/ee1f52a7cd794099f3800e28fcd9bc7644c6d354,铸态Ti-Zr-（Ni，Co）伪三元准晶合金研究,author.QiangJ,
+s2:eee92da74e42bbddbeb79c543fff372189481505,https://www.semanticscholar.org/paper/eee92da74e42bbddbeb79c543fff372189481505,"Synthesis, properties and XPS analysis of Cu-, Ni-, Ti-based metallic glasses",YtaX.s2,
+s2:f90be1f8f0d55dc134f2765641220b41a068f38b,https://www.semanticscholar.org/paper/f90be1f8f0d55dc134f2765641220b41a068f38b,铸态Ti--Zr--Ni准晶基合金的室温力学性能,author.QiangJ,
+s2:f9ae1da42097372d74113fd98545de3f754c455d,https://www.semanticscholar.org/paper/f9ae1da42097372d74113fd98545de3f754c455d,18 Formation and Mechanical Properties of Bulk Glassy and Quasicrystalline Alloys in Zr-Al-CuTi System,author.QiangJ,

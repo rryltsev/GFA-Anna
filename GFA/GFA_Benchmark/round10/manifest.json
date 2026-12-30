@@ -1,0 +1,1287 @@
+{
+  "method": "builtin_vlm",
+  "reason": "Local-only analysis. Selective visual verification of figures, tables and text. No external PDF transfer.",
+  "scope": "Embedded text layer and coordinates for search only. No full visual transcription.",
+  "visual_pages": 217,
+  "files": [
+    {
+      "id": 7,
+      "source": "../papers-new-2/7.pdf",
+      "doi": "10.1016/j.jallcom.2009.10.259",
+      "pages": 4,
+      "sha256": "d9efc5a6c96db250b11a6b72c8f4c93c416cbcdf908abcd99eeb300036ab7d3c",
+      "index": "index/7/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 65
+    },
+    {
+      "id": 8,
+      "source": "../papers-new-2/8.pdf",
+      "doi": "10.1016/j.jnoncrysol.2026.124153",
+      "pages": 11,
+      "sha256": "45eecc250383644cbb8ecc19d92c24b32d5bf656a767bdf5fd9c645a0e767014",
+      "index": "index/8/",
+      "checked_visually": [
+        2,
+        6,
+        7,
+        10
+      ],
+      "low_text": [],
+      "blocks": 269
+    },
+    {
+      "id": 9,
+      "source": "../papers-new-2/9.pdf",
+      "doi": "10.1016/j.scriptamat.2014.06.002",
+      "pages": 4,
+      "sha256": "ba5560706d5d9346cd1a65e473fa66f70ca8064c0d713166e0df2a343f3e9c24",
+      "index": "index/9/",
+      "checked_visually": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 70
+    },
+    {
+      "id": 10,
+      "source": "../papers-new-2/10.pdf",
+      "doi": "10.1016/j.actamat.2023.119064",
+      "pages": 10,
+      "sha256": "8847ff0b65126074804622dc53d1fe52919cf20a9e92847902e02dfc5583f381",
+      "index": "index/10/",
+      "checked_visually": [
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 193
+    },
+    {
+      "id": 11,
+      "source": "../papers-new-2/11.pdf",
+      "doi": "10.1007/s11434-011-4855-7",
+      "pages": 6,
+      "sha256": "9390dfe08b6fcee17ca6656a8ceac955b82671c5328b84208c0d0f3b6293c714",
+      "index": "index/11/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 114
+    },
+    {
+      "id": 12,
+      "source": "../papers-new-2/12.pdf",
+      "doi": "10.1016/j.jnoncrysol.2016.05.026",
+      "pages": 4,
+      "sha256": "6e5cafd602f647fc89ebc5a29583052bee5ee9fe46d4e89da008a0de1b80122d",
+      "index": "index/12/",
+      "checked_visually": [
+        2
+      ],
+      "low_text": [],
+      "blocks": 78
+    },
+    {
+      "id": 13,
+      "source": "../papers-new-2/13.pdf",
+      "doi": "10.1016/j.intermet.2021.107135",
+      "pages": 8,
+      "sha256": "d39b2bb608a4a00ae7fa040f18864fd00417f6dbde5cdfc9299cd6b99da86e5a",
+      "index": "index/13/",
+      "checked_visually": [
+        3,
+        4,
+        5
+      ],
+      "low_text": [],
+      "blocks": 146
+    },
+    {
+      "id": 14,
+      "source": "../papers-new-2/14.pdf",
+      "doi": "10.1016/j.jallcom.2006.07.105",
+      "pages": 7,
+      "sha256": "fc43b887b8ab5dcb6a426b6b98314d80d24812dac0ced9ef2851835933ae298f",
+      "index": "index/14/",
+      "checked_visually": [
+        2
+      ],
+      "low_text": [],
+      "blocks": 153
+    },
+    {
+      "id": 15,
+      "source": "../papers-new-2/15.pdf",
+      "doi": "10.1016/j.jallcom.2006.05.072",
+      "pages": 4,
+      "sha256": "6464b610e67e103b5313fa0539e861af1641b82e8961f1cbe33a64decdba705b",
+      "index": "index/15/",
+      "checked_visually": [
+        2,
+        4
+      ],
+      "low_text": [],
+      "blocks": 90
+    },
+    {
+      "id": 16,
+      "source": "../papers-new-2/16.pdf",
+      "doi": "10.4028/www.scientific.net/MSF.561-565.1267",
+      "pages": 5,
+      "sha256": "ae431c6a7d07e02eaad379281d44c75a11b24c5a965be765ab1938bb9ab539e1",
+      "index": "index/16/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 116
+    },
+    {
+      "id": 17,
+      "source": "../papers-new-2/17.pdf",
+      "doi": "10.1016/S1005-8850(07)60108-X",
+      "pages": 4,
+      "sha256": "58b756121c04e8b3f106cdc8407d670ee5b438ea9a29006dcc141721a120b02a",
+      "index": "index/17/",
+      "checked_visually": [
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 90
+    },
+    {
+      "id": 18,
+      "source": "../papers-new-2/18.pdf",
+      "doi": "10.1016/j.calphad.2021.102354",
+      "pages": 14,
+      "sha256": "5cb78fc208b61b40ddc1502f098616644f79665c846cb0889da216a6f6e62f49",
+      "index": "index/18/",
+      "checked_visually": [
+        2,
+        6,
+        8,
+        11
+      ],
+      "low_text": [],
+      "blocks": 498
+    },
+    {
+      "id": 19,
+      "source": "../papers-new-2/19.pdf",
+      "doi": "10.1016/j.jallcom.2009.10.155",
+      "pages": 8,
+      "sha256": "8c8b5a18624b92be7b67e56f9cefac188cb67725587149d4203e22e2a81d1293",
+      "index": "index/19/",
+      "checked_visually": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "low_text": [],
+      "blocks": 246
+    },
+    {
+      "id": 20,
+      "source": "../papers-new-2/20.pdf",
+      "doi": "10.1016/j.jallcom.2005.01.025",
+      "pages": 9,
+      "sha256": "7f59a42389f805fc1013c45ae243b60c83a288aa8cc00a44009f56c8a457b413",
+      "index": "index/20/",
+      "checked_visually": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "low_text": [],
+      "blocks": 158
+    },
+    {
+      "id": 21,
+      "source": "../papers-new-2/21.pdf",
+      "doi": "10.1016/j.intermet.2008.08.004",
+      "pages": 7,
+      "sha256": "0edf92bf61b937a97a8836ec9da3f040c02f7e4f4dca5e2496845d064bc511c9",
+      "index": "index/21/",
+      "checked_visually": [
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 132
+    },
+    {
+      "id": 22,
+      "source": "../papers-new-2/22.pdf",
+      "doi": "10.1016/j.jallcom.2010.07.133",
+      "pages": 5,
+      "sha256": "a42e0c6ea22e7f242021d07fc3ee73ee96e808ebe47f4efbcff3ccc37ac7ef2c",
+      "index": "index/22/",
+      "checked_visually": [
+        4
+      ],
+      "low_text": [],
+      "blocks": 86
+    },
+    {
+      "id": 23,
+      "source": "../papers-new-2/23.pdf",
+      "doi": "10.1021/ic901422v",
+      "pages": 8,
+      "sha256": "5ba1eb263704f4acd539b922e28127215b441d51ec0640a4484bc9443ac49d91",
+      "index": "index/23/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 115
+    },
+    {
+      "id": 24,
+      "source": "../papers-new-2/24.pdf",
+      "doi": "10.1016/j.mtcomm.2024.109883",
+      "pages": 7,
+      "sha256": "6dc665076f0d5e2a292e46689fb40bb6604e4b958ca2f79b8a8e42ca45a02ca7",
+      "index": "index/24/",
+      "checked_visually": [
+        2
+      ],
+      "low_text": [],
+      "blocks": 135
+    },
+    {
+      "id": 29,
+      "source": "../papers-new-2/29.pdf",
+      "doi": "10.1515/znb-2012-0111",
+      "pages": 9,
+      "sha256": "8e4455a3be1c23755aa5d465cdcdc02f6f2b62a4643b8588da83656e3f0e251a",
+      "index": "index/29/",
+      "checked_visually": [
+        3
+      ],
+      "low_text": [],
+      "blocks": 130
+    },
+    {
+      "id": 47,
+      "source": "../papers-new-2/47.pdf",
+      "doi": "10.1063/1.2183367",
+      "pages": 4,
+      "sha256": "5884233c3afa3e6ab871434760564d2693e35213a9c6b23cd8f578ca61da1001",
+      "index": "index/47/",
+      "checked_visually": [
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 54
+    },
+    {
+      "id": 48,
+      "source": "../papers-new-2/48.pdf",
+      "doi": "10.1016/j.jallcom.2006.09.064",
+      "pages": 5,
+      "sha256": "42456904207aed4da8b65a5af1c31bc097db21054af6cfd3024f3f2c41b57739",
+      "index": "index/48/",
+      "checked_visually": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "low_text": [],
+      "blocks": 75
+    },
+    {
+      "id": 49,
+      "source": "../papers-new-2/49.pdf",
+      "doi": "10.1016/j.jnoncrysol.2018.01.019",
+      "pages": 7,
+      "sha256": "d276dddaf50bc9bf1b85c69e3548658e97081a35dd26dfb415016658943dd810",
+      "index": "index/49/",
+      "checked_visually": [
+        4,
+        5
+      ],
+      "low_text": [],
+      "blocks": 299
+    },
+    {
+      "id": 50,
+      "source": "../papers-new-2/50.pdf",
+      "doi": "10.1016/j.jallcom.2015.12.187",
+      "pages": 10,
+      "sha256": "4b2b358c78c1dfc61de991c5ebf0f1f40762c7df1f3b27ab96f8a2d60e04a3ba",
+      "index": "index/50/",
+      "checked_visually": [
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 221
+    },
+    {
+      "id": 51,
+      "source": "../papers-new-2/51.pdf",
+      "doi": "10.1021/acs.inorgchem.6b01315",
+      "pages": 10,
+      "sha256": "4dd18bf4fe35733a2fac6303006c1bf78ef19deabdcab6f6c0dcde7f10cd06ff",
+      "index": "index/51/",
+      "checked_visually": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 163
+    },
+    {
+      "id": 52,
+      "source": "../papers-new-2/52.pdf",
+      "doi": "10.1080/14786430500256375",
+      "pages": 7,
+      "sha256": "cccd8b1310591403f03df060402d1114efd18e8351ed974a606b6561781430b8",
+      "index": "index/52/",
+      "checked_visually": [
+        3,
+        4,
+        5
+      ],
+      "low_text": [
+        7
+      ],
+      "blocks": 50
+    },
+    {
+      "id": 53,
+      "source": "../papers-new-2/53.pdf",
+      "doi": "10.1361/105497102770332216",
+      "pages": 4,
+      "sha256": "4b55ced1f6deebd8e82f77f2efba3959d39149f9a56f2b1c0ca1f394fa582ca2",
+      "index": "index/53/",
+      "checked_visually": [
+        2
+      ],
+      "low_text": [],
+      "blocks": 75
+    },
+    {
+      "id": 54,
+      "source": "../papers-new-2/54.pdf",
+      "doi": "10.1016/j.jmmm.2018.04.037",
+      "pages": 22,
+      "sha256": "6c74e371095d26baaba6d91bfc1e347ceb20c3e0c5b61fc0a6d2796eb18bf167",
+      "index": "index/54/",
+      "checked_visually": [
+        9
+      ],
+      "low_text": [
+        3
+      ],
+      "blocks": 481
+    },
+    {
+      "id": 55,
+      "source": "../papers-new-2/55.pdf",
+      "doi": "10.1016/j.intermet.2026.109639",
+      "pages": 15,
+      "sha256": "83c99cb2ab73f4dce4895f41e5cf8780ba2338bbc277575a5517734e90f2bb23",
+      "index": "index/55/",
+      "checked_visually": [
+        12,
+        13
+      ],
+      "low_text": [],
+      "blocks": 317
+    },
+    {
+      "id": 56,
+      "source": "../papers-new-2/56.pdf",
+      "doi": "10.1016/j.vacuum.2025.114373",
+      "pages": 9,
+      "sha256": "177dca8111050f9f751e0e0b79413544beea55493a23afd48e351f84bc85ec6a",
+      "index": "index/56/",
+      "checked_visually": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "low_text": [],
+      "blocks": 159
+    },
+    {
+      "id": 57,
+      "source": "../papers-new-2/57.pdf",
+      "doi": "10.1016/S0921-5093(97)80050-0",
+      "pages": 4,
+      "sha256": "7153c93322891882add85b623637f5539d837fa8749a34918cc11d95b9beccf8",
+      "index": "index/57/",
+      "checked_visually": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 67
+    },
+    {
+      "id": 58,
+      "source": "../papers-new-2/58.pdf",
+      "doi": "10.1016/S1005-8850(07)60105-4",
+      "pages": 4,
+      "sha256": "17fd6a0c3645b1a034167e718df802552306f5d9b88115d1774c2fd3f61d8751",
+      "index": "index/58/",
+      "checked_visually": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 85
+    },
+    {
+      "id": 59,
+      "source": "../papers-new-2/59.pdf",
+      "doi": "10.1142/S0217984904007220",
+      "pages": 7,
+      "sha256": "fc0934bf73b02899cb8b2f85e407c4344e058ec3a8c436315506caadf0759b73",
+      "index": "index/59/",
+      "checked_visually": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "low_text": [],
+      "blocks": 150
+    },
+    {
+      "id": 60,
+      "source": "../papers-new-2/60.pdf",
+      "doi": "10.1016/j.jnoncrysol.2022.121992",
+      "pages": 13,
+      "sha256": "2c400da71e4aa5df82edf897edd3ea4515fe5701e82f6b4df52b6328479b4c85",
+      "index": "index/60/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 357
+    },
+    {
+      "id": 61,
+      "source": "../papers-new-2/61.pdf",
+      "doi": "10.1016/j.jallcom.2018.05.123",
+      "pages": 35,
+      "sha256": "2487afadc3c50a1321518ece42648d0cd16cbba59af5b8431f19f2a89f9c14d3",
+      "index": "index/61/",
+      "checked_visually": [
+        5,
+        14,
+        16,
+        18,
+        20,
+        22
+      ],
+      "low_text": [
+        2,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "blocks": 603
+    },
+    {
+      "id": 62,
+      "source": "../papers-new-2/62.pdf",
+      "doi": "10.1515/znb-2018-0153",
+      "pages": 17,
+      "sha256": "0a8e6a236e9b33e630af103187cd6b63aab33e5e223375a9af182da7fa44189b",
+      "index": "index/62/",
+      "checked_visually": [
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 216
+    },
+    {
+      "id": 63,
+      "source": "../papers-new-2/63.pdf",
+      "doi": "10.1515/znb-2018-0196",
+      "pages": 11,
+      "sha256": "d6e979ecef485313b5c37bf7c6cd63dce18d308267397fa48eef75a7469dd02c",
+      "index": "index/63/",
+      "checked_visually": [
+        3
+      ],
+      "low_text": [],
+      "blocks": 149
+    },
+    {
+      "id": 64,
+      "source": "../papers-new-2/64.pdf",
+      "doi": "10.1016/j.jallcom.2017.04.321",
+      "pages": 17,
+      "sha256": "3d4a76778e38357903ee8e8f57960163d71c8c1662360a3e454dadb8af0d3d6c",
+      "index": "index/64/",
+      "checked_visually": [
+        4,
+        10,
+        11
+      ],
+      "low_text": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "blocks": 358
+    },
+    {
+      "id": 65,
+      "source": "../papers-new-2/65.pdf",
+      "doi": "10.1016/j.scriptamat.2005.11.074",
+      "pages": 4,
+      "sha256": "f068ab298a0d3e8f2262a5e3355a077fbf01cc0d5e2909154bc71cfac6e4b889",
+      "index": "index/65/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 52
+    },
+    {
+      "id": 66,
+      "source": "../papers-new-2/66.pdf",
+      "doi": "10.1007/s11669-013-0222-5",
+      "pages": 6,
+      "sha256": "3cef14d84dbf8c988b8ca972154f35452584ac50d8ce9f0737169097f03787c2",
+      "index": "index/66/",
+      "checked_visually": [
+        4,
+        5
+      ],
+      "low_text": [],
+      "blocks": 175
+    },
+    {
+      "id": 67,
+      "source": "../papers-new-2/67.pdf",
+      "doi": "10.1063/1.1931832",
+      "pages": 4,
+      "sha256": "43589991e0a5827929582122afc2e0734fe485e4107f87deb2e066bc0cc24329",
+      "index": "index/67/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 72
+    },
+    {
+      "id": 68,
+      "source": "../papers-new-2/68.pdf",
+      "doi": "10.1016/s0966-9795(02)00189-9",
+      "pages": 8,
+      "sha256": "cd4399eba6b0138949b2380f76fd34a8de8ee5924f03902d56c07d3068a9cb7f",
+      "index": "index/68/",
+      "checked_visually": [
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 135
+    },
+    {
+      "id": 69,
+      "source": "../papers-new-2/69.pdf",
+      "doi": "10.1016/j.jnoncrysol.2008.07.012",
+      "pages": 4,
+      "sha256": "1b79951f4741bea1c01e4cbdd24b9df76f8911bf7584ebfe2d250c115ffecca8",
+      "index": "index/69/",
+      "checked_visually": [
+        1,
+        2
+      ],
+      "low_text": [],
+      "blocks": 140
+    },
+    {
+      "id": 70,
+      "source": "../papers-new-2/70.pdf",
+      "doi": "10.1016/s0925-8388(03)00292-5",
+      "pages": 4,
+      "sha256": "843f5cd06ed00115f7a5726775fb9111c632bfe08b75e129f2ef4db0897446b9",
+      "index": "index/70/",
+      "checked_visually": [
+        1,
+        2
+      ],
+      "low_text": [],
+      "blocks": 66
+    },
+    {
+      "id": 71,
+      "source": "../papers-new-2/71.pdf",
+      "doi": "10.1016/s0921-5093(00)01587-2",
+      "pages": 5,
+      "sha256": "ae4ba493cc4c8b1cd36d5b87b16abe58db37ada4a605aad0ebeeb3ac655e0946",
+      "index": "index/71/",
+      "checked_visually": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "low_text": [],
+      "blocks": 59
+    },
+    {
+      "id": 72,
+      "source": "../papers-new-2/72.pdf",
+      "doi": "10.1016/j.scriptamat.2017.11.011",
+      "pages": 4,
+      "sha256": "91ff12a160b6763cab1427ab6e19a23a837ce004992d494a068a742386846a2e",
+      "index": "index/72/",
+      "checked_visually": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 69
+    },
+    {
+      "id": 73,
+      "source": "../papers-new-2/73.pdf",
+      "doi": "10.1016/j.scriptamat.2005.11.023",
+      "pages": 5,
+      "sha256": "097d184571c816c99455ea50f96bbce7f6b7742163cc3e13bfc5b982e171a686",
+      "index": "index/73/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 90
+    },
+    {
+      "id": 74,
+      "source": "../papers-new-2/74.pdf",
+      "doi": "10.1016/0022-5088(82)90078-9",
+      "pages": 6,
+      "sha256": "f2c5c63d3c215bc27047ac2a2ef722d536b5a4e57e3cc2aea684a3ab42d1e5c3",
+      "index": "index/74/",
+      "checked_visually": [
+        3,
+        4,
+        5
+      ],
+      "low_text": [],
+      "blocks": 66
+    },
+    {
+      "id": 75,
+      "source": "../papers-new-2/75.pdf",
+      "doi": "10.1515/znb-1997-0205",
+      "pages": 7,
+      "sha256": "7afdfbc147e0d5808a470e8321f88c60c6fd8ddf47613da76060403c7bdc66e0",
+      "index": "index/75/",
+      "checked_visually": [
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 119
+    },
+    {
+      "id": 76,
+      "source": "../papers-new-2/76.pdf",
+      "doi": "10.1103/PhysRevB.8.3194",
+      "pages": 12,
+      "sha256": "1fa0eb6a89faa815fb4f75d0ecb7fa438c928258b67a6380ab1f99bab0d76e75",
+      "index": "index/76/",
+      "checked_visually": [
+        5
+      ],
+      "low_text": [],
+      "blocks": 288
+    },
+    {
+      "id": 77,
+      "source": "../papers-new-2/77.pdf",
+      "doi": "10.1002/zaac.200400226",
+      "pages": 8,
+      "sha256": "76c42145ebfe8cc18b3191a01170a091b0517f9b2171e2a03b9742bf1246ea75",
+      "index": "index/77/",
+      "checked_visually": [
+        2,
+        3,
+        7
+      ],
+      "low_text": [],
+      "blocks": 138
+    },
+    {
+      "id": 78,
+      "source": "../papers-new-2/78.pdf",
+      "doi": "10.1515/ijmr-1996-870202",
+      "pages": 6,
+      "sha256": "2046a85b24f0a15e93337b5bb0dadcc09dbe9c4f9dcd03246e6037b9cc3392f6",
+      "index": "index/78/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 200
+    },
+    {
+      "id": 79,
+      "source": "../papers-new-2/79.pdf",
+      "doi": "10.1016/j.jallcom.2016.12.397",
+      "pages": 51,
+      "sha256": "65af052c3e05c47176df47b3efc0f6d74d4d03462ad7062e21065ac91bf56ae6",
+      "index": "index/79/",
+      "checked_visually": [
+        22,
+        30,
+        31
+      ],
+      "low_text": [
+        34,
+        36,
+        38,
+        39,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "blocks": 1331
+    },
+    {
+      "id": 80,
+      "source": "../papers-new-2/80.pdf",
+      "doi": "10.1016/j.intermet.2019.02.002",
+      "pages": 18,
+      "sha256": "2e76029a1ee2f2196eb695844f709d02a2139dcd69c87197c16647a6bfce3ca2",
+      "index": "index/80/",
+      "checked_visually": [
+        15
+      ],
+      "low_text": [
+        11,
+        12
+      ],
+      "blocks": 187
+    },
+    {
+      "id": 81,
+      "source": "../papers-new-2/81.pdf",
+      "doi": "10.1016/j.jallcom.2013.11.077",
+      "pages": 4,
+      "sha256": "67833cce99a326b13f26e35103c9920e4ec9cf899a62453b398ad220f12c1ea3",
+      "index": "index/81/",
+      "checked_visually": [
+        1,
+        2
+      ],
+      "low_text": [],
+      "blocks": 123
+    },
+    {
+      "id": 82,
+      "source": "../papers-new-2/82.pdf",
+      "doi": "10.1016/j.intermet.2014.09.003",
+      "pages": 7,
+      "sha256": "0602fbff4be7a5b72e8c25e6f1afa8517ff45bb7d0b4d87c3a6a3547247e5662",
+      "index": "index/82/",
+      "checked_visually": [
+        2,
+        5
+      ],
+      "low_text": [],
+      "blocks": 97
+    },
+    {
+      "id": 84,
+      "source": "../papers-new-2/84.pdf",
+      "doi": "10.1016/j.calphad.2021.102353",
+      "pages": 17,
+      "sha256": "38940461e22cdc58be59cc8f7aab2e6ca13a6111b051e93ca078bf718399cc37",
+      "index": "index/84/",
+      "checked_visually": [
+        5,
+        6,
+        8,
+        9,
+        13,
+        15,
+        16
+      ],
+      "low_text": [],
+      "blocks": 392
+    },
+    {
+      "id": 85,
+      "source": "../papers-new-2/85.pdf",
+      "doi": "10.1016/j.jallcom.2017.06.262",
+      "pages": 6,
+      "sha256": "9231965af0216117c031ce8ebdc9514009e29197b1dd017c8187fa8a0f6fc0ed",
+      "index": "index/85/",
+      "checked_visually": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "low_text": [],
+      "blocks": 145
+    },
+    {
+      "id": 86,
+      "source": "../papers-new-2/86.pdf",
+      "doi": "10.1016/j.jallcom.2020.158122",
+      "pages": 39,
+      "sha256": "6bcb9623a65deaf978c816c7b1c25a7e1d39c428c1c37e5d2ceb89e44d69d7b1",
+      "index": "index/86/",
+      "checked_visually": [
+        27,
+        29
+      ],
+      "low_text": [],
+      "blocks": 1021
+    },
+    {
+      "id": 87,
+      "source": "../papers-new-2/87.pdf",
+      "doi": "10.1007/s10789-005-0281-z",
+      "pages": 6,
+      "sha256": "81d7ede71d4d7fa54e022b0f521eae13052f52d2dda4c198ebf5a42607119e02",
+      "index": "index/87/",
+      "checked_visually": [
+        1,
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 647
+    },
+    {
+      "id": 88,
+      "source": "../papers-new-2/88.pdf",
+      "doi": "10.1016/S1359-6454(00)00195-6",
+      "pages": 9,
+      "sha256": "7e5219f90ee4c9629f023f5b7aa9e7b4c22a21db8d6ad3a045a6448369064b77",
+      "index": "index/88/",
+      "checked_visually": [
+        1,
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 115
+    },
+    {
+      "id": 89,
+      "source": "../papers-new-2/89.pdf",
+      "doi": "10.1016/j.intermet.2006.11.003",
+      "pages": 5,
+      "sha256": "9cc4d8797da6443030c449b0aab1033921056cc994d375558b703fc937a45b43",
+      "index": "index/89/",
+      "checked_visually": [
+        2
+      ],
+      "low_text": [],
+      "blocks": 155
+    },
+    {
+      "id": 90,
+      "source": "../papers-new-2/90.pdf",
+      "doi": "10.1016/j.scriptamat.2006.08.021",
+      "pages": 4,
+      "sha256": "fd0454f1c82e266db04225110a4957a5c6fb0b65e57645114d6987c0e031ca15",
+      "index": "index/90/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 120
+    },
+    {
+      "id": 91,
+      "source": "../papers-new-2/91.pdf",
+      "doi": "10.1007/BF02662599",
+      "pages": 3,
+      "sha256": "62b256678cdcb1c83a58fdb1b6a5675b506b270354759668bb5536b98c66c4c7",
+      "index": "index/91/",
+      "checked_visually": [
+        1,
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 98
+    },
+    {
+      "id": 92,
+      "source": "../papers-new-2/92.pdf",
+      "doi": "10.1016/j.jallcom.2018.01.256",
+      "pages": 42,
+      "sha256": "bfc55f63732604da3855b946371a07659d08ceb3d8447d4dedbb9315c3da4699",
+      "index": "index/92/",
+      "checked_visually": [
+        21,
+        23,
+        34,
+        40,
+        41
+      ],
+      "low_text": [
+        30,
+        31,
+        33,
+        34,
+        37,
+        38,
+        39,
+        40
+      ],
+      "blocks": 1044
+    },
+    {
+      "id": 93,
+      "source": "../papers-new-2/93.pdf",
+      "doi": "10.1007/s11661-020-05963-2",
+      "pages": 20,
+      "sha256": "047b2edde5e829d8606aac804beac4e187fe03a170042334b442d0d7377363eb",
+      "index": "index/93/",
+      "checked_visually": [
+        4,
+        10
+      ],
+      "low_text": [],
+      "blocks": 624
+    },
+    {
+      "id": 94,
+      "source": "../papers-new-2/94.pdf",
+      "doi": "10.1016/j.jmmm.2019.165983",
+      "pages": 19,
+      "sha256": "472fabfbb26d9c7f009cc9c48cc5485a1381175177741b677856230b78b2f171",
+      "index": "index/94/",
+      "checked_visually": [
+        15
+      ],
+      "low_text": [],
+      "blocks": 589
+    },
+    {
+      "id": 95,
+      "source": "../papers-new-2/95.pdf",
+      "doi": "10.1016/j.calphad.2026.102976",
+      "pages": 13,
+      "sha256": "8f0473733fa9434faa19fc45af617c022a6360c6a6bf106f3f64b676f047a4a6",
+      "index": "index/95/",
+      "checked_visually": [
+        10
+      ],
+      "low_text": [],
+      "blocks": 416
+    },
+    {
+      "id": 96,
+      "source": "../papers-new-2/96.pdf",
+      "doi": "10.1016/j.tca.2018.06.011",
+      "pages": 39,
+      "sha256": "290d5a8ab2e98d93062718709ef117e2c47a0d7a59cc1c0cdaf81bcbd65282d3",
+      "index": "index/96/",
+      "checked_visually": [
+        35
+      ],
+      "low_text": [
+        26
+      ],
+      "blocks": 1010
+    },
+    {
+      "id": 97,
+      "source": "../papers-new-2/97.pdf",
+      "doi": "10.1063/1.4996269",
+      "pages": 8,
+      "sha256": "fbced23de5dce9502c8667b872acac3692da13fe6475d02541dac2de6d59de8c",
+      "index": "index/97/",
+      "checked_visually": [
+        4
+      ],
+      "low_text": [],
+      "blocks": 147
+    },
+    {
+      "id": 98,
+      "source": "../papers-new-2/98.pdf",
+      "doi": "10.1016/j.jallcom.2009.07.154",
+      "pages": 5,
+      "sha256": "6b27ed891e7a349e2e7cb7260f0ff08c2b71ae1c5fe0afe71c45b4f18eab5c76",
+      "index": "index/98/",
+      "checked_visually": [
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 77
+    },
+    {
+      "id": 99,
+      "source": "../papers-new-2/99.pdf",
+      "doi": "10.1007/s11669-010-9747-z",
+      "pages": 2,
+      "sha256": "5a4b7142abd6b7612f19a4ba2753305a8e892a4ea8012c1b7da476d9ff4948ff",
+      "index": "index/99/",
+      "checked_visually": [
+        2
+      ],
+      "low_text": [],
+      "blocks": 22
+    },
+    {
+      "id": 100,
+      "source": "../papers-new-2/100.pdf",
+      "doi": "10.1016/0022-5088(90)90352-K",
+      "pages": 7,
+      "sha256": "a13df6d30465609f1a3339cd35d3883a0ebe1528a61b67c58260eac404febea5",
+      "index": "index/100/",
+      "checked_visually": [
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 82
+    },
+    {
+      "id": 101,
+      "source": "../papers-new-2/101.pdf",
+      "doi": "10.1021/cm803297q",
+      "pages": 7,
+      "sha256": "d7cf8841829a10c7048fcafd23c53cd4cf1abbe989b894d9b6a09c323c88954e",
+      "index": "index/101/",
+      "checked_visually": [
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 127
+    },
+    {
+      "id": 102,
+      "source": "../papers-new-2/102.pdf",
+      "doi": "10.1016/j.jpcs.2014.07.001",
+      "pages": 5,
+      "sha256": "1f4377982881b4093fef258a27265e1d405e5e3c29efee2202743d87a9ab5bb4",
+      "index": "index/102/",
+      "checked_visually": [
+        2
+      ],
+      "low_text": [],
+      "blocks": 83
+    },
+    {
+      "id": 103,
+      "source": "../papers-new-2/103.pdf",
+      "doi": "10.1016/j.intermet.2019.106603",
+      "pages": 5,
+      "sha256": "37d8e6721fa84b77a936209e8609cbf11589621bc401847eb1a7ea42fc2fa19f",
+      "index": "index/103/",
+      "checked_visually": [
+        2,
+        4
+      ],
+      "low_text": [],
+      "blocks": 91
+    },
+    {
+      "id": 104,
+      "source": "../papers-new-2/104.pdf",
+      "doi": "10.1007/BF00902597",
+      "pages": 10,
+      "sha256": "b9a0d8c3022d7e63c6462aa616eae6a3c54e22302bfb7bc86183267863217fc2",
+      "index": "index/104/",
+      "checked_visually": [
+        1,
+        2,
+        8,
+        9,
+        10
+      ],
+      "low_text": [],
+      "blocks": 90
+    },
+    {
+      "id": 105,
+      "source": "../papers-new-2/105.pdf",
+      "doi": "10.1007/BF00900567",
+      "pages": 7,
+      "sha256": "0e57c12a02121dcb640cc04f49275bf8f5c74ce02fe177a5fd97f01821b3693b",
+      "index": "index/105/",
+      "checked_visually": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "low_text": [],
+      "blocks": 82
+    },
+    {
+      "id": 106,
+      "source": "../papers-new-2/106.pdf",
+      "doi": "10.1016/S1359-6462(00)00652-7",
+      "pages": 6,
+      "sha256": "925cb4957973a968beaf2e8d268676d761c29792d74ff33259096c454fd600d6",
+      "index": "index/106/",
+      "checked_visually": [
+        1,
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 49
+    },
+    {
+      "id": 107,
+      "source": "../papers-new-2/107.pdf",
+      "doi": "10.1109/TMAG.2008.2001994",
+      "pages": 4,
+      "sha256": "fd4e1c9ae3cd498c920dd3522862f3a154331440bb052a32718b41f72ec9cbb2",
+      "index": "index/107/",
+      "checked_visually": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 63
+    },
+    {
+      "id": 108,
+      "source": "../papers-new-2/108.pdf",
+      "doi": "10.1016/j.intermet.2012.09.015",
+      "pages": 5,
+      "sha256": "2a8c183345b42479b8866f2275e4f12f92d0371ef2e6ece3ed45cb9e9494f46b",
+      "index": "index/108/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 99
+    },
+    {
+      "id": 109,
+      "source": "../papers-new-2/109.pdf",
+      "doi": "10.1016/S0925-8388(00)00800-8",
+      "pages": 3,
+      "sha256": "5bc616991b9250bec5d5391b5e7891224dc8b2e9e7842ee5f9defe7039b379a6",
+      "index": "index/109/",
+      "checked_visually": [
+        2
+      ],
+      "low_text": [],
+      "blocks": 52
+    },
+    {
+      "id": 110,
+      "source": "../papers-new-2/110.pdf",
+      "doi": "10.1016/j.jallcom.2010.08.058",
+      "pages": 6,
+      "sha256": "9281b8521eb106d88bed963e8dcfc73aa433b4e32ffabcc3d3c2d7762f15a95f",
+      "index": "index/110/",
+      "checked_visually": [
+        2,
+        3,
+        4
+      ],
+      "low_text": [],
+      "blocks": 127
+    },
+    {
+      "id": 111,
+      "source": "../papers-new-2/111.pdf",
+      "doi": "10.1088/0022-3727/26/10/043",
+      "pages": 5,
+      "sha256": "92bcc317fc03e57d6923a0ba6ce28cdca663a54992c4d10365d32051657b6dc6",
+      "index": "index/111/",
+      "checked_visually": [
+        4
+      ],
+      "low_text": [],
+      "blocks": 131
+    },
+    {
+      "id": 112,
+      "source": "../papers-new-2/112.pdf",
+      "doi": "10.1016/j.jallcom.2009.12.004",
+      "pages": 5,
+      "sha256": "d4bbfb5a32f48e15b7c91e12e9045183ea12b2ffb3a113fa29de91996912aec8",
+      "index": "index/112/",
+      "checked_visually": [
+        2,
+        3
+      ],
+      "low_text": [],
+      "blocks": 73
+    }
+  ]
+}

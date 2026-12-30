@@ -1,0 +1,244 @@
+name,source,status,error,size,sha256,time
+check001.json,https://api.openalex.org/works/https://doi.org/10.1007/978-3-642-14133-1_116,200,,10794,f19f54b631608139831d43f17f7eaa84fd65611bb2ade8481d920205a45d05ae,2026-12-28T20:11:23.072651+00:00
+check002.json,https://api.openalex.org/works/https://doi.org/10.1016/j.jallcom.2023.170614,200,,28458,83f75cad37cc4b471dcabb77a4e71d6aa21f848efc84cb926de1bb2d855aaa09,2026-12-28T20:11:23.073173+00:00
+check012.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4630880,200,,23954,25998ad416be8bf5e6f46af02f773ed209359baa0003ac9eab829769e588ddc1,2026-12-28T20:11:23.086813+00:00
+check015.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.5165129,200,,21731,02edbdf9b9224e20e6685a4dd25210d9b0e7a0b4a9819711e5e0081c9011aa3b,2026-12-28T20:11:24.300978+00:00
+CuNiSn_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1063/1.1544434,200,,73850,bb6355c6263588712df5ecec470423b2c212989f17ce5ad6f72abd510b5fded2,2026-12-28T20:14:42.470267+00:00
+CuNiSn_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1063/1.1544434?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,59159,41e2b701034c2dea46f2f4d0904c45877c5c6aa3dd4933c27b06487ba226dfed,2026-12-28T20:14:37.689204+00:00
+excheck000.json,https://api.openalex.org/works/https://doi.org/10.1002/adem.202200659,200,,19002,a601ab007794da056e89021c3ca896e77e4647e0b80824d8067e460ced5b23df,2026-12-28T20:15:14.298169+00:00
+excheck001.json,https://api.openalex.org/works/https://doi.org/10.1002/adfm.200304422,200,,17688,2f49c0f518e8d8ce914c559b524641cb30ba5e117ec87e962734a07b49618bb9,2026-12-28T20:15:16.220255+00:00
+excheck002.json,https://api.openalex.org/works/https://doi.org/10.1002/adma.202106787,200,,38524,9becdc6dd1bf33e2e62c901e4100bbc778e88a838f9c326fe357292e0fd10b90,2026-12-28T20:15:18.177261+00:00
+excheck003.json,https://api.openalex.org/works/https://doi.org/10.1002/adma.202305099,200,,29422,40a8a5667acfd3fb0b96e9f4abfe2cfa34c8d31df3836c15e10792e6da55cb71,2026-12-28T20:15:20.130049+00:00
+excheck004.json,https://api.openalex.org/works/https://doi.org/10.1002/adma.202309956,200,,36023,3655e237995cadf1be2faa26e9b9884cbe228e9dad88b741741eed867a58b3b8,2026-12-28T20:15:22.213638+00:00
+excheck005.json,https://api.openalex.org/works/https://doi.org/10.1002/adma.202311406,200,,29531,c1a959d2a6838ef0e4e9ddd45fc260ca963d4b6987ce5f28f7aaf19efb41767e,2026-12-28T20:15:24.483342+00:00
+excheck006.json,https://api.openalex.org/works/https://doi.org/10.1002/ange.202216504,200,,18378,710967b09ad06293c05e70a20a944cca865a403d5fb50689c11643c45dd970d7,2026-12-28T20:15:26.354496+00:00
+excheck007.json,https://api.openalex.org/works/https://doi.org/10.1002/ange.202300446,200,,20875,f26820d0aa77406acc9d1ad91926df588de18d1af283706c4395646b2a64a11f,2026-12-28T20:15:28.340289+00:00
+excheck008.json,https://api.openalex.org/works/https://doi.org/10.1002/ange.202504658,200,,25897,4431b344dd63b57bcef88ae4ba2665d42b9d3fe4fd7799f0132cfba4417f299b,2026-12-28T20:15:30.218745+00:00
+excheck009.json,https://api.openalex.org/works/https://doi.org/10.1002/anie.202216504,200,,19714,08ddad8b72be5b3c40054754a8729cac2d31116e7f9083cbc94e45affc4a7741,2026-12-28T20:15:32.056727+00:00
+excheck010.json,https://api.openalex.org/works/https://doi.org/10.1002/anie.202300446,200,,20998,b5b9aa3e6efd9e760b936de340f3f0403909c2690c7adf051a07ab36093788cb,2026-12-28T20:15:33.638254+00:00
+excheck014.json,https://api.openalex.org/works/https://doi.org/10.1007/s11431-025-2997-0,200,,26335,93f6d2d3065307abfa1ecbadf1a58430caf89cdd2ecc273aef811808cf2435c9,2026-12-28T20:15:35.680147+00:00
+excheck015.json,https://api.openalex.org/works/https://doi.org/10.1016/b978-0-443-33395-8.00002-1,200,,16150,5356c3031d186e6c676f239b90625b18e0424315229511bfc990c63799a7eaed,2026-12-28T20:15:37.764697+00:00
+excheck016.json,https://api.openalex.org/works/https://doi.org/10.1016/j.addma.2023.103458,200,,24531,ee4e2685f8759950b1850fb532c91d0e86c237a11e333fdffdf80d654b12a2fd,2026-12-28T20:15:39.751057+00:00
+excheck017.json,https://api.openalex.org/works/https://doi.org/10.1016/j.commatsci.2021.111181,200,,18696,b90dbd7a94c62f9f06cc34a8ebfad39e7a4134982f1d518ddf09412150d993fc,2026-12-28T20:15:41.562799+00:00
+excheck018.json,https://api.openalex.org/works/https://doi.org/10.1016/j.electacta.2023.142053,200,,17793,dc4a86cb2b54aa5099d05d17c6cfe189eb9eb8c49167e9ba7fa798d6ed0da374,2026-12-28T20:15:43.574954+00:00
+excheck019.json,https://api.openalex.org/works/https://doi.org/10.1016/j.matchar.2024.113847,200,,18846,f0d087536ea84dd5b86d5e1744ac91215aeec3bbaf3cd575c801b3a98949b149,2026-12-28T20:15:45.583775+00:00
+excheck020.json,https://api.openalex.org/works/https://doi.org/10.1016/j.matdes.2022.110827,200,,26832,e3f9b459a16e9ba640eaac017d9c0d1fe35c8cfaf2130d98d50a30b42ee2bcf2,2026-12-28T20:15:47.563608+00:00
+excheck021.json,https://api.openalex.org/works/https://doi.org/10.1016/j.msea.2022.143624,200,,18610,245cf9d0bdf027386ee80d5d803ab4f00abaa6666d5b28a34884f83c4d42eccb,2026-12-28T20:15:49.577608+00:00
+excheck022.json,https://api.openalex.org/works/https://doi.org/10.1016/j.mtla.2022.101496,200,,23995,db6af7a5f6dcdbefda99195a1a0651b94394adf10b898491540bf93e7a241d26,2026-12-28T20:15:51.395331+00:00
+excheck023.json,https://api.openalex.org/works/https://doi.org/10.1016/j.scriptamat.2017.11.011,200,,16023,27ba2d2c65d538c67d3e1d55d1269d5d3f03bcd5b56c26056c9679c980a68bd2,2026-12-28T20:15:53.360568+00:00
+excheck024.json,https://api.openalex.org/works/https://doi.org/10.1016/j.scriptamat.2022.114883,200,,32386,4a94027dab4bd96c7ba3bdf8fb8a6f693acd992e5531e0b52d7113d9b1a74998,2026-12-28T20:15:55.341120+00:00
+excheck025.json,https://api.openalex.org/works/https://doi.org/10.1016/j.sna.2022.113968,200,,18586,73dddd9fa07b0ebd02c2b190eeee5276aac443e129ccc376c2d9f8b26e66b21f,2026-12-28T20:15:57.364321+00:00
+excheck026.json,https://api.openalex.org/works/https://doi.org/10.1016/j.ssc.2023.115158,200,,19973,74bba11f26344a05dd11c574138edf8aa7532c87559a3a3539c59654cf19f25d,2026-12-28T20:15:59.363851+00:00
+excheck027.json,https://api.openalex.org/works/https://doi.org/10.1016/j.surfcoat.2022.128144,200,,26969,d2b552a58099de5e9a90add0b338661d9ce8f030ce17597dd789d3714d8fd223,2026-12-28T20:16:01.381787+00:00
+excheck028.json,https://api.openalex.org/works/https://doi.org/10.1016/j.xcrp.2022.100945,200,,23001,d64c39e49a90d07be0d2ba07bb4d5e7c29a4ce4df64367dce9308145f08fd510,2026-12-28T20:16:03.287584+00:00
+excheck029.json,https://api.openalex.org/works/https://doi.org/10.1039/9781837673940-00380,200,,12812,1b5ac00d6dca34093ce847a3e5ad47f432f7992a24ea7a1363d96ead2aed0f00,2026-12-28T20:16:05.280539+00:00
+excheck030.json,https://api.openalex.org/works/https://doi.org/10.1039/d1mh01912k,200,,27558,f32b893b068644a1d8a98cbfb168571494cb4dfaeea0f240f9deb51540c6d417,2026-12-28T20:16:07.009608+00:00
+excheck031.json,https://api.openalex.org/works/https://doi.org/10.1039/d4mh00815d,200,,35670,54ee64582867ed60d4efa45d8e4fee538a2d47ab0dd8eb5a39ab1bb147cb360d,2026-12-28T20:16:08.844067+00:00
+excheck032.json,https://api.openalex.org/works/https://doi.org/10.1039/d4ta01418a,200,,18991,80ec16e55bf8997fbdc1565defe8e16186754274830f2255733c8e44da332047,2026-12-28T20:16:10.739378+00:00
+excheck033.json,https://api.openalex.org/works/https://doi.org/10.1088/0256-307x/39/11/119902,200,,20960,504f785a79a04e05c4d7cb6cd9e5027d53c596f60f4dc0598071f544b4eba5c9,2026-12-28T20:16:12.601824+00:00
+excheck034.json,https://api.openalex.org/works/https://doi.org/10.1088/1402-4896/ac698a,200,,25215,090d358fab36fff64515d0df990ce61759d81ecbd8d177d618a40a3f683fc087,2026-12-28T20:16:14.453541+00:00
+excheck035.json,https://api.openalex.org/works/https://doi.org/10.1088/1674-1056/acd5c2,200,,21773,a2de11d57221badf02464394a565ba9351937a2490f387b863d851a536b15dac,2026-12-28T20:16:16.582983+00:00
+excheck036.json,https://api.openalex.org/works/https://doi.org/10.1088/1674-1056/ad8ec8,200,,18168,41af7bff8e01bcbaabe8267cf9276b7356a796028682795f0cae8ce52f447810,2026-12-28T20:16:18.549893+00:00
+excheck037.json,https://api.openalex.org/works/https://doi.org/10.1088/1741-4326/ac8fa5,200,,24481,99cd7198a03557899fa013e11f7301e89eb33bbc4a6db373b37cfe41f3377ab7,2026-12-28T20:16:20.521817+00:00
+excheck038.json,https://api.openalex.org/works/https://doi.org/10.1088/2515-7639/ad229b,200,,23477,d89347ef4a7846d7db662ae10505a2606db4e976d262b8abbe49186ae73656f0,2026-12-28T20:16:22.388383+00:00
+excheck039.json,https://api.openalex.org/works/https://doi.org/10.1088/2752-5724/adcfb6,200,,142242,334c44fe0c882d31ddbc2d59be872a8911d4ee112c57e4a2ed9541b7ad759958,2026-12-28T20:16:24.036211+00:00
+excheck040.json,https://api.openalex.org/works/https://doi.org/10.1103/physrevb.72.092102,200,,20000,ab07564159e1bf49140ef5b6b54ae1fca60364c73d8ebd2f72b0b3afc812aaa1,2026-12-28T20:16:26.410952+00:00
+excheck041.json,https://api.openalex.org/works/https://doi.org/10.1103/physrevb.83.094116,200,,26009,e4c6013d54e12ffc85871cd03575a5d28731fbdb7fee27a41c59fdc5584777fa,2026-12-28T20:16:28.282876+00:00
+excheck042.json,https://api.openalex.org/works/https://doi.org/10.1103/physrevb.94.144207,200,,23907,2e118c7dae8fd1493efb6292772125ec9703919733786d7ff64e63ec4b3b3c4c,2026-12-28T20:16:30.143080+00:00
+excheck043.json,https://api.openalex.org/works/https://doi.org/10.1103/physreve.90.032311,200,,32946,287c99925d305fe0f5227299d59eaa651ad8e48762adc0f76c9b1a07862ecaee,2026-12-28T20:16:31.991684+00:00
+excheck044.json,https://api.openalex.org/works/https://doi.org/10.1201/9781315151618-11,200,,24577,d665b1af0a16f46365ee7f033fa91e1201ce7d00437d07d57dae2c363fc811de,2026-12-28T20:16:33.833508+00:00
+excheck045.json,https://api.openalex.org/works/https://doi.org/10.12794/metadc1944219,200,,22768,e5fea8db32b544d7c78289c0771dbee1f0244ab61515b6addd17a53e72881036,2026-12-28T20:16:35.705518+00:00
+excheck046.json,https://api.openalex.org/works/https://doi.org/10.12794/metadc1944366,200,,19239,e10a0ed9922a3995d5eddb6e04d3299eb02eb4ac059de457a1904483a78f6c59,2026-12-28T20:16:38.576893+00:00
+excheck047.json,https://api.openalex.org/works/https://doi.org/10.1360/sspma-2019-0345,200,,19005,c516da4d502804332ed12b8d38bfd3bccafaebe4a859990d5f8b532e7128a5ce,2026-12-28T20:16:40.418374+00:00
+excheck048.json,https://api.openalex.org/works/https://doi.org/10.1360/sspma-2024-0349,200,,12894,94f75c50fdc94c7bd257e8d0eaf7baef69bb566e9969fef095b22296b14486ee,2026-12-28T20:16:42.393886+00:00
+excheck049.json,https://api.openalex.org/works/https://doi.org/10.1360/sspma-2024-0408,200,,15326,34f626a84f77e529da435d8bf414c21df5ee521e5fde9f5d7c81b138517334b3,2026-12-28T20:16:44.144506+00:00
+excheck050.json,https://api.openalex.org/works/https://doi.org/10.1360/sspma-2024-0538,200,,14583,3c477e3e73fba55a8b5d658747764ca0aa731a0f664a8fa2c374860825b86d35,2026-12-28T20:16:45.993331+00:00
+excheck051.json,https://api.openalex.org/works/https://doi.org/10.1360/tb-2024-0946,200,,19561,685c01c31fc43ac5483039ecda8d143568b4cf357b14dcd9b6d2deceef49ec1a,2026-12-28T20:16:47.831821+00:00
+excheck052.json,https://api.openalex.org/works/https://doi.org/10.1557/jmr.2004.0087,200,,13476,9b972a736a57d3e27f4f5e3e569048ca76a6f2c4f3544b78f37fb0064bc45cf9,2026-12-28T20:16:49.812357+00:00
+excheck053.json,https://api.openalex.org/works/https://doi.org/10.21203/rs.3.rs-5786055/v1,200,,23979,70da3a9d7fb8918d1ee17aaffb582ca8b9bd5c4e70affde04029db00a3c6657d,2026-12-28T20:16:51.786592+00:00
+excheck054.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.3991597,200,,29464,92caa7bfcac92a6721c2a2de903e7a13247649a384c885bee53efa16a751b6bb,2026-12-28T20:16:53.633363+00:00
+excheck055.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4080965,200,,13943,f27b3a0eb93e9fbcd3396e5a8a308c39d6a555984b1d82bac99befa75d2fdad1,2026-12-28T20:16:55.657975+00:00
+excheck056.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4095729,200,,32386,4a94027dab4bd96c7ba3bdf8fb8a6f693acd992e5531e0b52d7113d9b1a74998,2026-12-28T20:16:58.921943+00:00
+excheck057.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4479301,200,,20434,5bbbc9f27fe14c982e054ba64a1a2ffd614c5fc4a7f0d32220e22ea269c18434,2026-12-28T20:17:00.874699+00:00
+excheck058.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4514296,200,,17491,ed56b66cc082894830f9ef3339e18a9cac745a72dfec3aa2f5f394c8adf42ce4,2026-12-28T20:17:02.869465+00:00
+excheck059.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4621881,200,,17244,a4a3dbf089739f568e5760858c2e9aa6c419a0cfa5c28e76d8095f4419144e17,2026-12-28T20:17:04.846176+00:00
+excheck060.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4663964,200,,14325,8159de38ba6929801581730b3b5a3c9bf4caaeec2b706db1c10ca28c11da77db,2026-12-28T20:17:06.872207+00:00
+excheck061.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4675906,200,,17244,a4a3dbf089739f568e5760858c2e9aa6c419a0cfa5c28e76d8095f4419144e17,2026-12-28T20:17:08.951119+00:00
+excheck062.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4747811,200,,15568,b6f2be42194c111c47749f9e76ceb76539bb42ca732d32161348547936316d08,2026-12-28T20:17:11.457247+00:00
+excheck063.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4790087,200,,20071,b85d501b7d82faed8fa8082a36caf8794c11c068930f48a425d0523d786d5e44,2026-12-28T20:17:13.355278+00:00
+excheck064.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4819774,200,,26029,12e1666b36606c0692c7685940bfd46cb056a52d95a2989c58e45007f2d37143,2026-12-28T20:17:15.356195+00:00
+excheck065.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.4884562,200,,22832,10290fb73054225aadc67330f207095b43efa60db19129b1d6cf393dfd898dac,2026-12-28T20:17:17.329245+00:00
+excheck066.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.5040866,200,,32845,492bad232416a23e4d7d278bf0eaf4ef3d702be12f95b2dfff6041deeceee7d3,2026-12-28T20:17:19.218973+00:00
+excheck067.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.5165129,200,,21731,eb9f94d1a6b3563da6710a08526a617d3019ac7efc6469242aaf1d35cd5b5b56,2026-12-28T20:17:21.205113+00:00
+excheck068.json,https://api.openalex.org/works/https://doi.org/10.2139/ssrn.5576130,200,,19760,505c93d9671d668471a2c289a8a36a40a82d1b8f279c6d67d08e41a3b9fb4736,2026-12-28T20:17:23.429387+00:00
+excheck069.json,https://api.openalex.org/works/https://doi.org/10.2207/jjws.78.103,200,,11735,cc8055469ff92564f6b0ebe3bcafded8293ecd4e99e1939dc9fd04d7011ed97e,2026-12-28T20:17:25.405324+00:00
+excheck070.json,https://api.openalex.org/works/https://doi.org/10.26599/jac.2023.9220788,200,,27903,32bb5ad61bf423dad91952c536593e5073c677d77e35c3eaf48236ade94729fd,2026-12-28T20:17:27.425576+00:00
+excheck071.json,https://api.openalex.org/works/https://doi.org/10.3390/cryst13010032,200,,23128,8d32b05df47ab583fc8ddc568f51efd3c7f7ae3d4cc39810c6dd539bd6aaed13,2026-12-28T20:17:29.445908+00:00
+excheck072.json,https://api.openalex.org/works/https://doi.org/10.3390/met6110289,200,,19337,dd913614a401bd8122623c197a83089ae7645f362b0251b0aa5eb6a5f245cc03,2026-12-28T20:17:31.431427+00:00
+excheck073.json,https://api.openalex.org/works/https://doi.org/10.35848/1347-4065/ade7df,200,,17064,cdcbbad10692a9fdbdbff9acdd5fba0a1b80897ec4ee17cba8eab224095e67c5,2026-12-28T20:17:33.426361+00:00
+excheck074.json,https://api.openalex.org/works/https://doi.org/10.3724/sp.j.7101866519,200,,9024,d8181fab5ba864b3118f9628ebe34ae480281e1382df324f2a0f234cb748c23e,2026-12-28T20:17:35.252280+00:00
+excheck075.json,https://api.openalex.org/works/https://doi.org/10.5151/2594-5327-0409,200,,18447,284f02d0a753f0d300fc743c737dfd775df9f5d0f1b15b9469fa1d736c1727c0,2026-12-28T20:17:37.241993+00:00
+excheck076.json,https://api.openalex.org/works/https://doi.org/10.56646/jjapcp.9.0_011105,200,,16551,240bed20bb3155552c392208a16f37588a80d1ae68b589ca24443af4a5443849,2026-12-28T20:17:39.003446+00:00
+excheck077.json,https://api.openalex.org/works/https://doi.org/10.7121/msi-eureka-20.23791.1.4,200,,12221,5d8aa3f2267a077ec22df35d9d75d1bf4ad9bb60906b15b941d1d3fe2c1f14c5,2026-12-28T20:17:41.019184+00:00
+excheck078.json,https://api.openalex.org/works/https://doi.org/10.7498/aps.68.20190910,200,,20122,34ed7f3a07f7a1befb70cd313d64c9610bab37876e9e4102c2c6e44a993289ef,2026-12-28T20:17:42.780732+00:00
+excheck079.json,https://api.openalex.org/works/https://doi.org/10.7498/aps.69.20191870,200,,18505,2044a224322df74f4b2f9ee9e1ccfde7be85595a6274ca899e0214eb5c7c9fc0,2026-12-28T20:17:44.821005+00:00
+excheck080.json,https://api.openalex.org/works/https://doi.org/10.7498/aps.69.20200185,200,,18199,0f7799bb5aa5a43722155aff43178f730053dffab2e105d58c74a9e0ce2a9bf6,2026-12-28T20:17:46.804527+00:00
+excheck081.json,https://api.openalex.org/works/https://doi.org/10.7498/aps.69.20200707,200,,24419,0cff681388f1553c50cf39c6640792983f7b1613755fb1e228c9e50287e79411,2026-12-28T20:17:48.936020+00:00
+exreftitle011.json,https://api.crossref.org/works/10.1007/978-3-642-14133-1_114,200,,3146,75f589461e4899ac227ca70248070ac77167932460ba1e8b8d64aa7c21de5e2f,2026-12-28T20:18:38.433820+00:00
+exreftitle012.json,https://api.crossref.org/works/10.1007/978-981-96-3932-8_5,200,,8219,ce6f6ed341fc8222b2acb04ca407f7c0ed1527bb27d403d937471c826033a7cb,2026-12-28T20:18:43.987582+00:00
+exreftitle013.json,https://api.crossref.org/works/10.1007/978-981-96-5784-1_9,200,,39942,5f41e585241ea176c262dd605e995e9ed7d81316cb2257e47725956edef52291,2026-12-28T20:18:49.627843+00:00
+exreftitle053.json,https://api.crossref.org/works/10.21203/rs.3.rs-5786055/v1,200,,23408,a619bde39e6658e54b32398bab7d602f86a72eb4c1903d3a490b1295d647d205,2026-12-28T20:18:55.413790+00:00
+exreftitle054.json,https://api.crossref.org/works/10.2139/ssrn.3991597,200,,17656,73ca2d7efd1bf8fbeb588d82179248977a7690335ce01aa784dcc259c74f4bd6,2026-12-28T20:19:01.166805+00:00
+exreftitle055.json,https://api.crossref.org/works/10.2139/ssrn.4080965,200,,3791,0b3bc49531e6ebcca6f6a1991f45dbed2b4a28fd075e71be0e6a46a6c499ff91,2026-12-28T20:19:06.909770+00:00
+exreftitle056.json,https://api.crossref.org/works/10.2139/ssrn.4095729,200,,12238,0b7f4a1475ec6b883160975ca96801314ef9cedae70b06cf3c73a78da4f73d9e,2026-12-28T20:19:12.426862+00:00
+exreftitle057.json,https://api.crossref.org/works/10.2139/ssrn.4479301,200,,8045,1aaf82a9d55d530750c16c572289a061cd60e732d99c613b6e0456273298d810,2026-12-28T20:19:17.843358+00:00
+exreftitle058.json,https://api.crossref.org/works/10.2139/ssrn.4514296,200,,11302,5c83bc43afdcdd0c1b7adc5af25ab7cd83bac22433b1f722b964d39a59936599,2026-12-28T20:19:23.406334+00:00
+exreftitle059.json,https://api.crossref.org/works/10.2139/ssrn.4621881,200,,15516,5e253605be81753f64314c7a1df796db87f3116032c74355b186e072d6b0b053,2026-12-28T20:19:29.047140+00:00
+exreftitle060.json,https://api.crossref.org/works/10.2139/ssrn.4663964,200,,11769,ec7c2e6b886243cbb946928139802bbbb7d9a94c54b048e463d0022921ed2d35,2026-12-28T20:19:34.773464+00:00
+exreftitle063.json,https://api.crossref.org/works/10.2139/ssrn.4790087,200,,15785,db2133be8db951c8c18a641429632ff9f2b0529859d1bb64e7458e04e4a63d11,2026-12-28T20:19:40.335373+00:00
+exreftitle064.json,https://api.crossref.org/works/10.2139/ssrn.4819774,200,,25570,746d364577ddb8461114d22e6498069bc331e35a46be099edb68f7b746fd8748,2026-12-28T20:19:46.076820+00:00
+exreftitle065.json,https://api.crossref.org/works/10.2139/ssrn.4884562,200,,17178,8527fca04e35d1e6330d0de0f10faaa0d3ea4374f6943a02141e26a4ee488dfc,2026-12-28T20:19:51.817606+00:00
+exreftitle066.json,https://api.crossref.org/works/10.2139/ssrn.5040866,200,,10653,e400942c1f7fa13cec26bcca09f93664ad921119580aec55bd00b1bc2bec90e4,2026-12-28T20:19:57.560851+00:00
+exreftitle067.json,https://api.crossref.org/works/10.2139/ssrn.5165129,200,,23801,a3360723a286cc3904af6ff3d9fbd1f2b634fc643d4c72a4de3e2ce45039c856,2026-12-28T20:20:03.085825+00:00
+exreftitle068.json,https://api.crossref.org/works/10.2139/ssrn.5576130,200,,19200,1c5ba16d4e8ca838aa2427e31d1ba8bc8feda921b8f8e65465432dba75edbbe5,2026-12-28T20:20:08.853361+00:00
+exreftitle075.json,https://api.crossref.org/works/10.5151/2594-5327-0409,200,,5997,c742cadb7f537027149ff6f96450e468a08831a61a61c71ebca317e23d2c92e1,2026-12-28T20:20:14.588635+00:00
+JP2007247037A.html,https://patents.google.com/patent/JP2007247037A/ja,200,,118102,199fe428095c13b713baa3ad4ef657391b77d342e5b7f9e89e7733cad6c0ff2a,2026-12-28T20:14:52.245919+00:00
+JP4346192B2.html,https://patents.google.com/patent/JP4346192B2/ja,200,,85374,b50db7f4847e0554348ac3aad85079a3f5999d0e6f97bbede9fb68856067ed2c,2026-12-28T20:14:52.244918+00:00
+JP4346192B2.pdf,https://patentimages.storage.googleapis.com/83/db/69/bf50d26b1dc7f4/JP4346192B2.pdf,200,,82236,31bb0f6b65fced7e5e48ee3b716aabb5ac53aa35e2753a0c050c17622b2e52b1,2026-12-28T20:15:59.519964+00:00
+JP4346192B2_en.html,https://patents.google.com/patent/JP4346192B2/en,200,,114947,45334d613048b3af70b30a64847e5161aca853c3a753473b37cc996ddc5e51d2,2026-12-28T20:15:59.520963+00:00
+JS53.pdf,https://www.jstage.jst.go.jp/article/jjspm/53/1/53_1_79/_pdf,200,,1266361,8078a705a5dcaf2132a58e3de6ebe05e3c4f8dccb28742adecc0d76ac281d80a,2026-12-28T20:14:52.245919+00:00
+Kawa01.json,https://api.crossref.org/works/10.1016/S0921-5093(00)01587-2,200,,5520,17dcc567792ddb8a1d04228c53c1a7189c73bfd13f85fe24d54382976215b481,2026-12-28T20:19:43.713905+00:00
+Kawa01_1.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr1.gif,200,,12238,d40e76a22493fc893b568b3c259866076b9a228973d051b6ba8d2ea389e88d68,2026-12-28T20:19:39.878947+00:00
+Kawa01_1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr1.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:19:41.150678+00:00
+Kawa01_2.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr2.gif,200,,11635,8cfd5ec0c8ff6701ec8d0f0f018a4268d0a0ae7442fa8af6dcabdb6bbc677271,2026-12-28T20:19:39.879947+00:00
+Kawa01_2.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr2.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:19:42.112791+00:00
+Kawa01_3.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr3.gif,,HTTP Error 404: Not Found,,,2026-12-28T20:19:39.879947+00:00
+Kawa01_3.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr3.jpg,200,,108029,db784ba973d65846017d7a22e2f784ea45ab718b4ecb31c05416aa05fda44b71,2026-12-28T20:19:42.121014+00:00
+Kawa01_4.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr4.gif,200,,11196,b880440dfde8dcf61c6cf72744673c95de9ffb974f374c98f05c5bf61d3ced81,2026-12-28T20:19:39.879947+00:00
+Kawa01_4.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr4.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:19:42.184950+00:00
+Kawa01_5.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr5.gif,200,,11047,6ca080346f87b93f10f967dbd45c4682d21fd467cc69e675ffcd47576c4180c3,2026-12-28T20:19:39.880948+00:00
+Kawa01_5.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr5.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:19:42.489636+00:00
+Kawa01_6.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr6.gif,200,,11133,e147a588477d30bd49e6817a54ae79b0fe885bd1ab948df2354e63dbe02994b3,2026-12-28T20:19:41.090610+00:00
+Kawa01_6.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr6.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:19:42.709479+00:00
+Kawa01_7.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr7.gif,,HTTP Error 404: Not Found,,,2026-12-28T20:19:41.128951+00:00
+Kawa01_7.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr7.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:19:43.129506+00:00
+Kawa01_8.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr8.gif,,HTTP Error 404: Not Found,,,2026-12-28T20:19:41.129479+00:00
+Kawa01_8.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr8.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:19:43.186447+00:00
+Kawa01_9.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr9.gif,,HTTP Error 404: Not Found,,,2026-12-28T20:19:41.139212+00:00
+Kawa01_9.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509300015872-gr9.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:19:43.680147+00:00
+Kawa01Aug.html,https://patents.google.com/patent/JP2001234306A/ja,200,,91818,d5887c589a5d931838d8097fcb7dbe8e24451078e83ebc672cf133489bd0603d,2026-12-28T20:20:42.287183+00:00
+Kawa01oa.json,https://api.openalex.org/works/https://doi.org/10.1016/S0921-5093(00)01587-2,200,,13414,cd557b085e5d2993c849f28d8bcd57a7b89bd3cbb2d602e3fd29f0f98410078c,2026-12-28T20:19:44.181104+00:00
+Kawa01s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/S0921-5093(00)01587-2?fields=title,authors,openAccessPdf,citations.title,citations.externalIds",200,,20471,feaeb56e499f8e3f39651858ad1aa6ab1ced77fd9b633869a82d3c3216b39357,2026-12-28T20:19:44.129306+00:00
+Kawa04.pdf,https://www.jstage.jst.go.jp/article/matertrans/45/1/45_1_131/_pdf,200,,316836,5830caab9f8a6206f7d8b5e5c76d36ea290d645564bfdeaf0d9478ec69bc88b6,2026-12-28T20:20:40.775014+00:00
+Kawa04cr.json,https://api.crossref.org/works/10.2320/matertrans.45.131,200,,6776,4c17ef60f6efc5aa3c3429c2eef31a9634d380e215ff5095a3af940a6ac5b161,2026-12-28T20:20:40.789572+00:00
+Lee96.json,https://api.crossref.org/works/10.2320/matertrans1989.37.383,200,,7907,32278a677b9428e65c095c1d264376fcd15b21caec8d370c8a55d6a9cfb53d01,2026-12-28T20:20:40.776014+00:00
+Lee96.pdf,https://www.jstage.jst.go.jp/article/matertrans1989/37/3/37_3_383/_pdf,200,,958148,d492a9b9486d09f1ba998e4c1cb21c140dc3c5ee0460b39f47aa9a84cc0dfad8,2026-12-28T20:20:40.776014+00:00
+Lee96oa.json,https://api.openalex.org/works/https://doi.org/10.2320/matertrans1989.37.383,200,,16997,cf08834531d2fe9f4046fedc81d6ce9e05446f1ea58db0853cd7dfb7db9846b1,2026-12-28T20:20:40.777014+00:00
+MT4403.pdf,https://www.jstage.jst.go.jp/article/matertrans/44/11/44_11_2322/_pdf,200,,102332,2977072ae28bcc86999047405e4f2ed61cbcd5c50cb99715d5e8cc2d4c08bdcd,2026-12-28T20:07:06.838391+00:00
+MT4706.pdf,https://www.jstage.jst.go.jp/article/matertrans/47/9/47_9_2358/_pdf,200,,146854,98e64c27c77e78845f1392e414be9e81d87bb4a20cc8cc2a578087e547a6b975,2026-12-28T20:07:06.837385+00:00
+NbNi06_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1063/1.2158130,200,,65707,b08237fabbc4b8a4297e68a5b8439cc92462c331c15642362ca9c8e2d65fd11e,2026-12-28T20:14:22.234344+00:00
+NbNi06_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1063/1.2158130?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,55282,317e2faf9ece132bc84ce453aa62b96d08eb09f4378588d1ceac426a1e48ef98,2026-12-28T20:14:17.548367+00:00
+NbNi13_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1557/jmr.2013.318,200,,3930,49c97b72a3ba20bfb783e8b8a7210c89bf51966f38642b290ce1ebef855d2f15,2026-12-28T20:14:12.716549+00:00
+NbNi13_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1557/jmr.2013.318?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,3849,c189d9c6ccc8b0fb5d53f5f78c49fde7925cc337287e2dc5f95d37c064515f08,2026-12-28T20:14:08.542597+00:00
+NbNiSi_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.jnoncrysol.2021.120834,200,,9431,200e425e0c487a9c5c5b39fda45742a17326505fe1be65ca6ffbe735cb7ca2f8,2026-12-28T20:14:24.083788+00:00
+NbNiSi_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jnoncrysol.2021.120834?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,9917,9d7bfdcfdd17c8047e3ac32f9892a8cb573f7fd42ccdb9ba6f4cdf0b9fcec383,2026-12-28T20:14:19.720139+00:00
+NiNbAg_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1088/1742-6596/144/1/012008,200,,2848,46ee143a79ebda059b64039b39ca8a4bd154ef6b1488ccd035bb1d45363ce5e9,2026-12-28T20:14:32.144129+00:00
+NiNbAg_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1088/1742-6596/144/1/012008?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,3182,4b594a802cfefcee2376afa76665709559e9e414f32b487966a68a92ce50cb49,2026-12-28T20:14:27.986029+00:00
+NiNbP25_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.jmrt.2025.02.070,200,,663,0a045bb147e5232da955b48f09e429321eb704bc520934595785fb1964cf789f,2026-12-28T20:14:32.976802+00:00
+NiNbP25_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jmrt.2025.02.070?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,2711,31025e347e5a1484f469713d3c44a54b8ca2781484bec3b20ea4105f780b1031,2026-12-28T20:14:28.769678+00:00
+NiNS_cr.json,https://api.crossref.org/works/10.1063/5.0205058,200,,24431,42da1aa566033cf194f64ed620af1fad00c8ac510c811185008875332af4ee34,2026-12-28T20:08:40.605483+00:00
+NiNS_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1063/5.0205058,200,,1025,eef093e3b2e7259650b6a5d79bebb19766472b0a47be25ee93c7118872b43166,2026-12-28T20:08:36.573525+00:00
+NiNS_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1063/5.0205058?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,2151,4f3ffae6216e5a36df1f28a649395595a8e1083645660cb10f905bb719406177,2026-12-28T20:08:33.030621+00:00
+NiPS_cr.json,https://api.crossref.org/works/10.1016/j.actamat.2023.118968,200,,30391,62f5438b6c4158d5aea34afa58bf743fa23eaa2b87de7496bd803666e9cd3976,2026-12-28T20:08:40.377976+00:00
+NiPS_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.actamat.2023.118968,200,,7045,082b02b4906621409d6d464faf98d3e1877661487de2e7e8144c502326fd5aed,2026-12-28T20:08:36.322436+00:00
+NiPS_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.actamat.2023.118968?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,8587,a50e4e2e93d9828578a73e52633e717cc47a73709507c62a8926e61be148c18d,2026-12-28T20:08:32.831834+00:00
+NiTa17_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.intermet.2017.05.005,200,,1370,9a1afcbe717efd2e67f90b546913088ae0888e231d9741d39bd285ac58613b02,2026-12-28T20:14:03.772825+00:00
+NiTa17_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.intermet.2017.05.005?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,771,a2ecd61986130c02dfe3a6fe957160399eed9bc6373c32c7c7df7b56f1169078,2026-12-28T20:13:59.476185+00:00
+NiTaB_cr.json,https://api.crossref.org/works/10.1016/j.jnoncrysol.2019.03.001,200,,9533,260bf9c6c66307326abe4ea3f55bf66682515f75a1037f3827026f53448dc5d8,2026-12-28T20:08:51.831224+00:00
+NiTaB_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.jnoncrysol.2019.03.001,200,,7923,4155cde87f6968b6f10200953adfde772d687086e57ea270ab85954a7af78392,2026-12-28T20:08:47.696291+00:00
+NiTaB_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jnoncrysol.2019.03.001?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,6996,ed27c05feffcd78147fb7528b12dae6dd4074629d403b0b79d94ea3151fa930d,2026-12-28T20:08:44.371285+00:00
+NiTaNb_cr.json,https://api.crossref.org/works/10.2320/matertrans.44.2084,,HTTP Error 429: Too Many Requests,,,2026-12-28T20:09:04.561073+00:00
+NiTaNb_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.2320/matertrans.44.2084,200,,24956,e82230d2cd50fe4a7f68fed6bd5713263c2dfe7e60c44b4e0aa702120fbc7401,2026-12-28T20:08:59.799398+00:00
+NiTaNb_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.2320/matertrans.44.2084?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,21889,d4e17a8b268da76961bd4fa1b0f659f5e662147ee42590cfa701c208aa19b78e,2026-12-28T20:08:56.115156+00:00
+NiTaP26_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.actamat.2026.121918,200,,2,4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945,2026-12-28T20:14:41.442377+00:00
+NiTaP26_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.actamat.2026.121918?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,1253,3879f2768104578263d3bd30574e304e9c3c0e3fcfdc60e447170898406b5355,2026-12-28T20:14:36.943601+00:00
+NiTaSn_cr.json,https://api.crossref.org/works/10.1016/j.intermet.2006.01.042,200,,5485,e590f8efbb9be5072596351c470b8d48e23fc1a570e1449794e7fe1741244d7d,2026-12-28T20:08:52.196842+00:00
+NiTaSn_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.intermet.2006.01.042,200,,4322,bd5a64a5ad01928bb2914bad208b982be271d9b377d956086c8783ec8e9d8e51,2026-12-28T20:08:48.058696+00:00
+NiTaSn_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.intermet.2006.01.042?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,3884,3bcf0a80f28c5c4a027e431624f2bf9f7fc6c1997d99034ed2197cb780fee707,2026-12-28T20:08:44.726369+00:00
+NiTaX_cr.json,https://api.crossref.org/works/10.1016/j.intermet.2017.02.019,200,,11275,df3514e185fe7ac7853d44b08aaa43dbef7c6935007a1fef4a611eb553613c74,2026-12-28T20:08:29.163872+00:00
+NiTaX_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.intermet.2017.02.019,200,,4661,92b08b109aa86c42c25b50cf119859837a576ee68fedfb4c9ac14e32368c823b,2026-12-28T20:08:25.109979+00:00
+NiTaX_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.intermet.2017.02.019?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,4123,93cae60082d936f107d409f309fd38de8088bda36fe651ee14dc1d8fc42104ef,2026-12-28T20:08:21.612783+00:00
+NiTiNb_cr.json,https://api.crossref.org/works/10.2320/matertrans.43.2342,200,,7205,2da2d41c91d5164222820ffbcaa3231d3ace58aae93a8f4d18b3780fbd44f8d4,2026-12-28T20:09:04.242468+00:00
+NiTiNb_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.2320/matertrans.43.2342,200,,26299,6bd394b0f8073af151992d5b4b2030ad3355fbe009ad42b569acbd5722f3104d,2026-12-28T20:08:59.490320+00:00
+NiTiNb_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.2320/matertrans.43.2342?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,21331,d439796cacb3bd626be3e30b95912cc9030c8dcca451c27d97ed8e31c6f4b4ad,2026-12-28T20:08:55.771955+00:00
+PS23_2desy.pdf,https://bib-pubdb1.desy.de/record/583985/files/1-s2.0-S1359645423002999-main.pdf?version=1,,Non-PDF,,,2026-12-28T20:10:53.315692+00:00
+PS23_DESY.pdf,https://bib-pubdb1.desy.de/record/583985/files/1-s2.0-S1359645423002999-main.pdf,,Non-PDF,,,2026-12-28T20:10:53.315692+00:00
+PS23_DLR.pdf,https://elib.dlr.de/201043/1/1-s2.0-S1359645423002999-main.pdf,200,,6239766,42d45e01c88536d45344615f4b12c4876770479538b5da9e709d39725e9c55ed,2026-12-28T20:11:23.072114+00:00
+PS23_mmc1.doc,https://ars.els-cdn.com/content/image/1-s2.0-S1359645423002999-mmc1.doc,,HTTP Error 404: Not Found,,,2026-12-28T20:27:05.620906+00:00
+PS23_mmc1.docx,https://ars.els-cdn.com/content/image/1-s2.0-S1359645423002999-mmc1.docx,200,,9437574,80565039876bfe2ae9bbf71ef80187727632fa67e3ec4421c2b49de621414062,2026-12-28T20:27:05.620906+00:00
+PS23_mmc1.pdf,https://ars.els-cdn.com/content/image/1-s2.0-S1359645423002999-mmc1.pdf,,HTTP Error 404: Not Found,,,2026-12-28T20:26:48.869254+00:00
+PS23_open.json,https://api.openalex.org/works/W4367302888,200,,32794,f54049efed137b46a9fc670e1d58560833d0b49f1fb9a6458d0d6621abbb2d90,2026-12-28T20:10:53.314691+00:00
+PS23_UNSW.pdf,https://unsworks.unsw.edu.au/bitstreams/d42d2c89-ab2e-47ba-93d3-f32514f7223a/download,,Non-PDF,,,2026-12-28T20:11:23.072651+00:00
+PS23cr.json,https://api.datacite.org/dois?query=actamat.2023.118968,200,,129,284681950dea4e5a90c8d021306c634103492e676eff68bcd7dadc489cf42b65,2026-12-28T20:10:53.316692+00:00
+PS23html.html,https://www.sciencedirect.com/science/article/pii/S1359645423002999,,HTTP Error 403: Forbidden,,,2026-12-28T20:10:53.316692+00:00
+reftitle012.json,https://api.crossref.org/works/10.2139/ssrn.4630880,200,,6290,8041b134e075bab044cb2d7510b6d89f79b46a99cd0fec5ecd45c224e994a176,2026-12-28T20:20:20.101899+00:00
+reftitle015.json,https://api.crossref.org/works/10.2139/ssrn.5165129,200,,23801,a3360723a286cc3904af6ff3d9fbd1f2b634fc643d4c72a4de3e2ce45039c856,2026-12-28T20:20:25.641780+00:00
+Ruschel2025.pdf,https://publikationen.sulb.uni-saarland.de/bitstream/20.500.11880/40702/1/2025_09_26_Dissertation_Ruschel_FINAL.pdf,,HTTP Error 403: Forbidden,,,2026-12-28T20:11:30.915889+00:00
+RuschelDNB.pdf,https://d-nb.info/1378887891/34,200,,32174485,874c7185b8a94abae19b54fce1f5be8c8c0fc2f925cff4a0cbc1cbff784d3194,2026-12-28T20:12:06.214652+00:00
+RuschelDNB.xml,https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=urn%3D%22urn%3Anbn%3Ade%3Absz%3A291--ds-463730%22&recordSchema=MARC21-xml,200,,385,61a7d293fa032312d33ccc50ccd3e0224855b5131e1183ff02420304ba316f85,2026-12-28T20:11:30.916915+00:00
+RuschelDNB2.xml,https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=tit%3D%22Ni-Nb-P-Based%20Bulk%20Metallic%20Glasses%22&recordSchema=MARC21-xml,200,,13312,d708725ee67f74bc607065d2f09908cda4aec1bae53d6bf12746c69d759a6a38,2026-12-28T20:11:30.916915+00:00
+RuschelS25.pdf,https://scidok.sulb.uni-saarland.de/bitstream/20.500.11880/40702/1/2025_09_26_Dissertation_Ruschel_FINAL.pdf,,HTTP Error 403: Forbidden,,,2026-12-28T20:11:30.915889+00:00
+Ta11_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.4028/www.scientific.net/MSF.688.395,200,,740,9af496fbc2c874a58bfb6d4c2aa24f56021dd182dcc2376afc0f04d2edba21d2,2026-12-28T20:13:54.469653+00:00
+Ta11_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.4028/www.scientific.net/MSF.688.395?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,1108,71c7b3b9d2d08e140d21785d09e726da91b54cf17c407f24be227138aa39cf86,2026-12-28T20:13:50.245859+00:00
+Ta12_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.jnoncrysol.2012.04.014,200,,2892,df4c13249a86fc28b0f2238d641a43c28a0359ca96c7cef0f31aea15e87db785,2026-12-28T20:13:54.867174+00:00
+Ta12_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jnoncrysol.2012.04.014?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,2997,8aae0e9f02085afa17f54333e3b7bc16bf041cddb121caa281a94415812e7233,2026-12-28T20:13:50.246390+00:00
+Tai03_cr.json,https://api.crossref.org/works/10.2320/matertrans.44.2322,200,,5832,0472eeec0f95c5cdd38e73e44b2ae9c5c0d56c9077ad9b26894bf21419aaeaa5,2026-12-28T20:08:17.648784+00:00
+Tai03_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.2320/matertrans.44.2322,200,,4983,5d50d2b41220829ac299c4ff132715da66eff99b0d438a0752954ac037d442ca,2026-12-28T20:08:13.693018+00:00
+Tai03_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.2320/matertrans.44.2322?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,4655,5890b4e95e487f5f8d839e43b7dc5f118f033a888eeeb54adf61e1d6a719e40f,2026-12-28T20:08:10.268571+00:00
+Tai06_cr.json,https://api.crossref.org/works/10.2320/matertrans.47.2358,200,,8357,1ceec24fc0e134b9a693f46ab0ba29256133352434f9b9aea9a4f549303250e2,2026-12-28T20:08:17.678244+00:00
+Tai06_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.2320/matertrans.47.2358,200,,3178,7af54abb5a3777979c76acfe3853b3b3851a242179e3f58f38d36ad43454754f,2026-12-28T20:08:13.657811+00:00
+Tai06_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.2320/matertrans.47.2358?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,2485,e1cecb0a1e7ce361260fa784b3d450d84bb777601103cd8b9dcca603a7f9cd67,2026-12-28T20:08:10.267564+00:00
+Tai08_cr.json,https://api.crossref.org/works/10.1016/j.msea.2007.11.003,200,,7673,a7703b8e46ac0bac34fa2fd55dd76c83586a7f43934399ccd37aa8d3b1f76683,2026-12-28T20:08:28.901215+00:00
+Tai08_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.msea.2007.11.003,200,,4924,249496825746a961bf5fec458c96c81008b5fc79b1b08d90c5e76691ad48dec1,2026-12-28T20:08:24.817130+00:00
+Tai08_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.msea.2007.11.003?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,3132,e84dc624015c1747a31d9a68b0b09efed127051383ca510dc59f80e3bc245d56,2026-12-28T20:08:21.452352+00:00
+TaIr_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1038/s41586-019-1145-z,200,,114596,018da417c9fc12d1fd6a193d3b06ebc820226595cb8dea425f3e42fb2f5be73f,2026-12-28T20:14:13.328619+00:00
+TaIr_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41586-019-1145-z?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,81821,bce8b98d41d23ee3be52902348fafdfb162ca00e623d31b513fc939bc1c8041d,2026-12-28T20:14:08.487645+00:00
+TaNb17_oc.json,https://api.opencitations.net/index/v2/citations/doi:10.1016/j.jnoncrysol.2017.07.004,200,,3265,1eb94625c91246f5612db06c7287c19e59bd1e0b562d5fbb5254cac181eef80a,2026-12-28T20:14:03.731068+00:00
+TaNb17_s2.json,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jnoncrysol.2017.07.004?fields=title,authors,openAccessPdf,citations.title,citations.externalIds,citations.year",200,,2825,57e2aef9e2313c4896a4019a9316752836f0c7bd837465bf99346bd9736ae7a0,2026-12-28T20:13:59.219543+00:00
+TaTi_1.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr1.gif,200,,15241,9be36c2ac9a6cfd3114ea328d76360e18ea4e2e03fb33d66b20b94930d9678a8,2026-12-28T20:06:58.130840+00:00
+TaTi_1.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr1.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:06:40.089993+00:00
+TaTi_2.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr2.gif,200,,12537,ce273fe7d48b51d6d51262380b0e350120c9a7eb5059e900be6b312cf7cef018,2026-12-28T20:06:58.131362+00:00
+TaTi_2.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr2.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:06:40.091046+00:00
+TaTi_3.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr3.gif,200,,9928,a8b2e6b144a7097e142b00652ce0229ffeac6b93f21d99f2bc1862abca731729,2026-12-28T20:06:58.131362+00:00
+TaTi_3.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr3.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:06:40.091573+00:00
+TaTi_4.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr4.gif,,HTTP Error 404: Not Found,,,2026-12-28T20:06:58.131875+00:00
+TaTi_4.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr4.jpg,200,,51198,a1166dc717cd363ead6746bc212fd8ae2eb53af90e3a51d6df62476bf6064dd8,2026-12-28T20:06:40.092080+00:00
+TaTi_5.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr5.gif,200,,9943,a8b6f971b7ad80cb0970cf5e461dadd2f161bb3b9e17b0409defc0489e7c64cd,2026-12-28T20:06:58.132474+00:00
+TaTi_5.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr5.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:06:40.099678+00:00
+TaTi_6.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr6.gif,,HTTP Error 404: Not Found,,,2026-12-28T20:06:59.410399+00:00
+TaTi_6.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr6.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:06:41.109773+00:00
+TaTi_7.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr7.gif,,HTTP Error 404: Not Found,,,2026-12-28T20:06:59.420124+00:00
+TaTi_7.jpg,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr7.jpg,,HTTP Error 404: Not Found,,,2026-12-28T20:06:41.109773+00:00
+TaTi_8.gif,https://ars.els-cdn.com/content/image/1-s2.0-S0921509307018102-gr8.gif,,HTTP Error 404: Not Found,,,2026-12-28T20:06:59.420124+00:00
+title000.json,https://api.crossref.org/works/10.1007/978-3-642-14133-1_115,200,,2841,7a8343bb76d39a03199a21bd9e1994da20e6279d58fe99af66d92ebe87819b09,2026-12-28T20:10:11.190212+00:00
+title001.json,https://api.crossref.org/works/10.1007/978-3-642-14133-1_116,,HTTP Error 429: Too Many Requests,,,2026-12-28T20:10:13.468312+00:00
+title002.json,https://api.crossref.org/works/10.1016/j.jallcom.2023.170614,,HTTP Error 429: Too Many Requests,,,2026-12-28T20:10:15.660766+00:00
+title003.json,https://api.crossref.org/works/10.1016/j.jallcom.2025.182099,200,,35161,4bad842230b8e0803372a52ced1867b9e877d60fc28409b9df6b6e35e30ecd6d,2026-12-28T20:10:17.865778+00:00
+title004.json,https://api.crossref.org/works/10.1016/j.matchar.2024.113847,200,,25121,30d395b3ccd15f7543b890840d298319f1663cb6ba57082b5af2588b8f17b3a2,2026-12-28T20:10:20.316331+00:00
+title005.json,https://api.crossref.org/works/10.1021/jp900907z,200,,10709,7ef84f51b789c914ce51ce62dd4b8c36b458c8ee942c271d4255d99c63050d3d,2026-12-28T20:10:22.825530+00:00
+title006.json,https://api.crossref.org/works/10.1088/1402-4896/ad5f01,200,,17789,56927bd1e5e55de789e7d93d37b8eaf27dfa1124a23f875f9ab2b456e8ef7788,2026-12-28T20:10:24.901930+00:00
+title007.json,https://api.crossref.org/works/10.1201/9781315151618-11,200,,2805,92788176473d5d6aa352890517139758b23a7d43662c19babc094633e9ea95c5,2026-12-28T20:10:27.214339+00:00
+title008.json,https://api.crossref.org/works/10.1201/9781420085976-8,200,,7082,2bf203dcfb570a5643b477624566002bf4e49b2789c9b31467ed1565e20d486f,2026-12-28T20:10:29.274841+00:00
+title009.json,https://api.crossref.org/works/10.12677/mp.2018.84023,200,,3615,bda83b71d5ee19efb5abcb6782d407dc0e266bd1210403f461d19c7d827bae63,2026-12-28T20:10:31.540906+00:00
+title010.json,https://api.crossref.org/works/10.1557/jmr.2004.0087,200,,3603,49efcdbb3463becf813a2c52b8861638e4124b7b0d247810f71dbf3e2a16e6a2,2026-12-28T20:10:33.791828+00:00
+title011.json,https://api.crossref.org/works/10.2139/ssrn.4621881,200,,15516,5e253605be81753f64314c7a1df796db87f3116032c74355b186e072d6b0b053,2026-12-28T20:10:35.994278+00:00
+title012.json,https://api.crossref.org/works/10.2139/ssrn.4630880,,HTTP Error 429: Too Many Requests,,,2026-12-28T20:10:38.425349+00:00
+title013.json,https://api.crossref.org/works/10.2139/ssrn.4675906,200,,15537,e8b2ac88e026ae9453a0ca7d8b1e95dc6e2d0e667ffa4ee1ecc987e015a142d4,2026-12-28T20:10:40.505703+00:00
+title014.json,https://api.crossref.org/works/10.2139/ssrn.4790087,200,,15785,db2133be8db951c8c18a641429632ff9f2b0529859d1bb64e7458e04e4a63d11,2026-12-28T20:10:42.944498+00:00
+title015.json,https://api.crossref.org/works/10.2139/ssrn.5165129,,HTTP Error 429: Too Many Requests,,,2026-12-28T20:10:45.361304+00:00
+title016.json,https://api.crossref.org/works/10.2139/ssrn.6037464,200,,8646,9c268b18ea58e5c1068ee8cbb38a824c4b717ccac131505c2a44cf6c6282ec66,2026-12-28T20:10:47.767280+00:00
+title017.json,https://api.crossref.org/works/10.2207/jjws.78.103,200,,13374,3700842007ae431c4f8264a3d225bf29bd6b0ac7abad62bb51a2deb0d6420667,2026-12-28T20:10:49.983089+00:00
+title018.json,https://api.crossref.org/works/10.2207/jjws.78.115,200,,7301,c83b98bf07f8a95f912ea1af7e1733d4156202a05c2626f6c2773fe498d6424b,2026-12-28T20:10:52.240004+00:00
+title019.json,https://api.crossref.org/works/10.2320/matertrans.46.2920,200,,11183,49449b6c59da78235cdc827a5bd85f99f4363a2d69ab1a1f20aa2b4e6e2bd5f3,2026-12-28T20:10:54.225284+00:00
+title020.json,https://api.crossref.org/works/10.2320/matertrans.mb200713,200,,11095,2b23dbb8862e170d10c07b51b9d98652fd4ad57fd10ce3f2be5c1377c5985236,2026-12-28T20:10:56.592247+00:00
+TohokuThes.pdf,https://tohoku.repo.nii.ac.jp/record/91581/files/T1H122684.pdf,200,,338198,4746e9007c9424e38d57f3ea4b0706024d68d1c00107dd5ee9b2259386e656ab,2026-12-28T20:14:52.245919+00:00

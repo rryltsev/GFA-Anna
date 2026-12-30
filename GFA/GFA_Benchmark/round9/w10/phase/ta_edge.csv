@@ -1,0 +1,13 @@
+﻿phase,index,treatment,x_at_y1065_px,projected_x_px,Ni_atpct,source
+(Ta),0,axis vertex,,52,0.0,TaP_large1.jpg
+(Ta),1,project gray edge to P=0,95.5,95.5,2.58007,TaP_large1.jpg
+Ta2Ni,0,"white interval, not a measured boundary",546.5,550.252,29.55229,TaP_large1.jpg
+Ta2Ni,1,"white interval, not a measured boundary",604.0,608.665,33.01693,TaP_large1.jpg
+TaNi,0,project gray edge to P=0,827.5,827.5,45.99644,TaP_large1.jpg
+TaNi,1,project gray edge to P=0,892.5,892.5,49.85172,TaP_large1.jpg
+TaNi2,0,project gray edge to P=0,1143.0,1143.0,64.70937,TaP_large1.jpg
+TaNi2,1,project gray edge to P=0,1195.0,1195.0,67.79359,TaP_large1.jpg
+TaNi3,0,project gray edge to P=0,1301.5,1301.5,74.11032,TaP_large1.jpg
+TaNi3,1,project gray edge to P=0,1348.5,1348.5,76.89798,TaP_large1.jpg
+(Ni),0,project gray edge to P=0,1679.0,1679.0,96.50059,TaP_large1.jpg
+(Ni),1,axis vertex,,1738,100.0,TaP_large1.jpg

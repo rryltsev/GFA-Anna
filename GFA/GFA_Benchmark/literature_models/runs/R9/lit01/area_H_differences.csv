@@ -1,0 +1,10 @@
+﻿system,series,APE_cluster,APE_mean,B_delta_Hmix,DU22_CompVec,DU22_Magpie,DU22_Oliynyk,DU22_RP88,G20,G20_mask,H,H15,HE,LMF15_dev,LMF15_mask,M05_RQGPR,M09_RF16,M09_RF16_pruned,M12_frac,M12_random,M13_CBNN,M13_MLP,Median,PHS,RF,RF_BP,RF_BPH,RF_BPW,RF_BPfixed,RF_base,Random,W,W14_margin,W14_negHam,X20_RF,X21_C,X21_R,Z23_stack,delta,entropy,gamma1,gamma2,gamma3,gamma3_clip,major,minus1,minus2,minus3,negHR,negP,plus1,plus2,plus3
+Ag-Mg-Yb,Ag-Mg-Yb|Laws17|vacuum_cast_rods|10.1038/s41598-017-03643-7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Al-C-La,Al-C-La|Zhang14LaC|rod_map_XRD_3mm|10.1016/j.intermet.2014.03.020,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Al-Co-Ho,Al-Co-Ho|Zhang12Ho|injection_Cu_XRD|10.1016/j.jmmm.2012.07.018,0.5,0,0.25,0.87658050995459313,1,1,0.25,,,0,,0,0.5,0.88436878178200307,0.75,1,1,0.83966650633317297,1,0.75,0.75,0.80000000000000004,1,0.5,0.5,0.5,0.5,0.25,0.5,0.80000000000000004,0,1,1,1,1,1,1,1,0.75,0.75,1,0.75,0.75,1,1,1,1,0.25,1,1,1,0.75
+B-Co-W,B-Co-W|CoWB|Cu_mould_rod_XRD|10.1016/j.jnoncrysol.2020.120194,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ca-Mg-Pd,Ca-Mg-Pd|Laws17|vacuum_cast_rods|10.1038/s41598-017-03643-7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ce-Cu-Ga,Ce-Cu-Ga|Xu13|diameter_XRD|10.1016/j.intermet.2012.09.015,-0.59999999999999998,0,0,0,0,0,0,,,0,,0,-0.80000000000000004,-0.20000000000000001,0,0,0,0,0,0,0,-0.20000000000000001,0,0,0,0,0,0,0,-0.20000000000000001,0,0,0,0,0,-0.20000000000000001,0,0,0,0,0,0,0,0,0,0,-0.59999999999999998,0,0,-1,0,0
+Cu-Mg-Yb,Cu-Mg-Yb|Shamlaye17|suction_cast_rods|10.1016/j.actamat.2017.02.013,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Mg-Pd-Yb,Mg-Pd-Yb|Laws17|vacuum_cast_rods|10.1038/s41598-017-03643-7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Mg-Yb-Zn,Mg-Yb-Zn|CN101736209B|injection_Cu_XRD_representative|cn101736209b,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,18 @@
+{
+  "network_count": 81,
+  "seed_rows": 1440,
+  "oof_rows": 2829,
+  "maps": 27,
+  "pixels_per_model": 1890000,
+  "train_val_test_disjoint": true,
+  "pmi_unobserved": 0,
+  "pmi_unseen": 0,
+  "pmi_toy_Mg_Zn": 1.3862943649291992,
+  "repeat_fold": "Ag-Mg-Yb",
+  "repeat_max_error_mm": 2.548294064652623e-08,
+  "map_cpu_repeat_n": 10000,
+  "map_cpu_repeat_max_mm": {
+    "M11_NN": 3.0547380447387695e-06,
+    "M11_XGB": 1.28348668415601e-05
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "benchmark_name": "FM-Thermo-Pareto-v1",
+  "schema_version": "1.0",
+  "units": "kJ mol-atom^-1",
+  "total_records": 24,
+  "block_counts": {
+    "formation_enthalpy": 8,
+    "binary_mixing_enthalpy": 10,
+    "ternary_mixing_enthalpy": 6
+  },
+  "records": [
+    {
+      "benchmark_id": "FORM-01",
+      "property_block": "formation_enthalpy",
+      "source_record_id": "FH-258",
+      "system": "Al-Hf",
+      "composition": "AlHf",
+      "temperature_K": 298,
+      "experimental_value_kJ_per_mol_atom": -39.9,
+      "selection_role": "Обычный интерметаллид; GRACE и Materials Project близки к эксперименту",
+      "source_database": "formation_enthalpy_preliminary_for_text_v1"
+    },
+    {
+      "benchmark_id": "FORM-02",
+      "property_block": "formation_enthalpy",
+      "source_record_id": "FH-269",
+      "system": "Al-Ir",
+      "composition": "AlIr",
+      "temperature_K": 298,
+      "experimental_value_kJ_per_mol_atom": -92.8,
+      "selection_role": "Сильно экзотермическое образование интерметаллида",
+      "source_database": "formation_enthalpy_preliminary_for_text_v1"
+    },
+    {
+      "benchmark_id": "FORM-03",
+      "property_block": "formation_enthalpy",
+      "source_record_id": "FH-037",
+      "system": "B-V",
+      "composition": "VB2",
+      "temperature_K": 298,
+      "experimental_value_kJ_per_mol_atom": -70.7,
+      "selection_role": "Борид переходного металла",
+      "source_database": "formation_enthalpy_preliminary_for_text_v1"
+    },
+    {
+      "benchmark_id": "FORM-04",
+      "property_block": "formation_enthalpy",
+      "source_record_id": "FH-054",
+      "system": "C-Mo",
+      "composition": "Mo2C",
+      "temperature_K": 298,
+      "experimental_value_kJ_per_mol_atom": -11.6,
+      "selection_role": "Карбид с умеренной энтальпией образования",
+      "source_database": "formation_enthalpy_preliminary_for_text_v1"
+    },
+    {
+      "benchmark_id": "FORM-05",
+      "property_block": "formation_enthalpy",
+      "source_record_id": "FH-096",
+      "system": "B-Co",
+      "composition": "CoB",
+      "temperature_K": 298,
+      "experimental_value_kJ_per_mol_atom": -34.7,
+      "selection_role": "Случай, где Miedema конкурентоспособна",
+      "source_database": "formation_enthalpy_preliminary_for_text_v1"
+    },
+    {
+      "benchmark_id": "FORM-06",
+      "property_block": "formation_enthalpy",
+      "source_record_id": "FH-273",
+      "system": "Al-La",
+      "composition": "LaAl2",
+      "temperature_K": 298,
+      "experimental_value_kJ_per_mol_atom": -49.9,
+      "selection_role": "Редкоземельный алюминид",
+      "source_database": "formation_enthalpy_preliminary_for_text_v1"
+    },
+    {
+      "benchmark_id": "FORM-07",
+      "property_block": "formation_enthalpy",
+      "source_record_id": "FH-164",
+      "system": "Er-Pt",
+      "composition": "ErPt",
+      "temperature_K": 298,
+      "experimental_value_kJ_per_mol_atom": -81.2,
+      "selection_role": "Крупный выброс для MP и GRACE",
+      "source_database": "formation_enthalpy_preliminary_for_text_v1"
+    },
+    {
+      "benchmark_id": "FORM-08",
+      "property_block": "formation_enthalpy",
+      "source_record_id": "FH-065",
+      "system": "Bi-Ce",
+      "composition": "CeBi",
+      "temperature_K": 298,
+      "experimental_value_kJ_per_mol_atom": -114.6,
+      "selection_role": "Крупный выброс противоположного направления ошибки",
+      "source_database": "formation_enthalpy_preliminary_for_text_v1"
+    },
+    {
+      "benchmark_id": "BIN-01",
+      "property_block": "binary_mixing_enthalpy",
+      "source_record_id": "Ni-Zr::Ni0.200Zr0.800",
+      "system": "Ni-Zr",
+      "composition": "Ni0.200Zr0.800",
+      "temperature_K": 1873,
+      "experimental_value_kJ_per_mol_atom": -17.330996969545875,
+      "selection_role": "Zr-богатая область; система с хорошей точностью GRACE",
+      "source_database": "mixing_enthalpy_binary_final_v1"
+    },
+    {
+      "benchmark_id": "BIN-02",
+      "property_block": "binary_mixing_enthalpy",
+      "source_record_id": "Ni-Zr::Ni0.500Zr0.500",
+      "system": "Ni-Zr",
+      "composition": "Ni0.500Zr0.500",
+      "temperature_K": 1873,
+      "experimental_value_kJ_per_mol_atom": -39.65920416107133,
+      "selection_role": "Центральный состав сильновзаимодействующей системы",
+      "source_database": "mixing_enthalpy_binary_final_v1"
+    },
+    {
+      "benchmark_id": "BIN-03",
+      "property_block": "binary_mixing_enthalpy",
+      "source_record_id": "Ni-Zr::Ni0.800Zr0.200",
+      "system": "Ni-Zr",
+      "composition": "Ni0.800Zr0.200",
+      "temperature_K": 1873,
+      "experimental_value_kJ_per_mol_atom": -33.778672356625435,
+      "selection_role": "Ni-богатая область; проверка асимметрии кривой",
+      "source_database": "mixing_enthalpy_binary_final_v1"
+    },
+    {
+      "benchmark_id": "BIN-04",
+      "property_block": "binary_mixing_enthalpy",
+      "source_record_id": "Cu-Zr::Cu0.825Zr0.175",
+      "system": "Cu-Zr",
+      "composition": "Cu0.825Zr0.175",
+      "temperature_K": 1373,
+      "experimental_value_kJ_per_mol_atom": -11.66,
+      "selection_role": "Cu-богатая область; система, где Miedema точнее GRACE",
+      "source_database": "mixing_enthalpy_binary_final_v1"
+    },
+    {
+      "benchmark_id": "BIN-05",
+      "property_block": "binary_mixing_enthalpy",
+      "source_record_id": "Cu-Zr::Cu0.549Zr0.451",
+      "system": "Cu-Zr",
+      "composition": "Cu0.549Zr0.451",
+      "temperature_K": 1373,
+      "experimental_value_kJ_per_mol_atom": -16.1,
+      "selection_role": "Околоэквиатомный состав; выраженное расхождение GRACE с экспериментом",
+      "source_database": "mixing_enthalpy_binary_final_v1"
+    },
+    {
+      "benchmark_id": "BIN-06",
+      "property_block": "binary_mixing_enthalpy",
+      "source_record_id": "Cu-Zr::Cu0.298Zr0.702",
+      "system": "Cu-Zr",
+      "composition": "Cu0.298Zr0.702",
+      "temperature_K": 1373,
+      "experimental_value_kJ_per_mol_atom": -14.44,
+      "selection_role": "Zr-богатая область; сложный случай для GRACE",
+      "source_database": "mixing_enthalpy_binary_final_v1"
+    },
+    {
+      "benchmark_id": "BIN-07",
+      "property_block": "binary_mixing_enthalpy",
+      "source_record_id": "Al-Ti::Al0.795Ti0.205",
+      "system": "Al-Ti",
+      "composition": "Al0.795Ti0.205",
+      "temperature_K": 2000,
+      "experimental_value_kJ_per_mol_atom": -20.1494,
+      "selection_role": "Al-богатая область сильновзаимодействующего расплава",
+      "source_database": "mixing_enthalpy_binary_final_v1"
+    },
+    {
+      "benchmark_id": "BIN-08",
+      "property_block": "binary_mixing_enthalpy",
+      "source_record_id": "Al-Ti::Al0.501Ti0.499",
+      "system": "Al-Ti",
+      "composition": "Al0.501Ti0.499",
+      "temperature_K": 2000,
+      "experimental_value_kJ_per_mol_atom": -30.2047,
+      "selection_role": "Околоэквиатомный состав Al-Ti",
+      "source_database": "mixing_enthalpy_binary_final_v1"
+    },
+    {
+      "benchmark_id": "BIN-09",
+      "property_block": "binary_mixing_enthalpy",
+      "source_record_id": "Al-Ti::Al0.192Ti0.808",
+      "system": "Al-Ti",
+      "composition": "Al0.192Ti0.808",
+      "temperature_K": 2000,
+      "experimental_value_kJ_per_mol_atom": -16.4952,
+      "selection_role": "Ti-богатая область; проверка асимметрии",
+      "source_database": "mixing_enthalpy_binary_final_v1"
+    },
+    {
+      "benchmark_id": "BIN-10",
+      "property_block": "binary_mixing_enthalpy",
+      "source_record_id": "Sn-Zn::Sn0.40Zn0.60",
+      "system": "Sn-Zn",
+      "composition": "Sn0.40Zn0.60",
+      "temperature_K": 923,
+      "experimental_value_kJ_per_mol_atom": 3.35,
+      "selection_role": "Положительная энтальпия смешения и слабое взаимодействие",
+      "source_database": "mixing_enthalpy_binary_final_v1"
+    },
+    {
+      "benchmark_id": "TERN-01",
+      "property_block": "ternary_mixing_enthalpy",
+      "source_record_id": "TERNARY-03-0108",
+      "system": "Cu-Ni-Zr",
+      "composition": "Cu0.7015Ni0.1075Zr0.1910",
+      "temperature_K": 1565,
+      "experimental_value_kJ_per_mol_atom": -13.5,
+      "selection_role": "Cu-богатая область; прямые табличные калориметрические данные",
+      "source_database": "mixing_enthalpy_ternary_clean_v10"
+    },
+    {
+      "benchmark_id": "TERN-02",
+      "property_block": "ternary_mixing_enthalpy",
+      "source_record_id": "TERNARY-03-0085",
+      "system": "Cu-Ni-Zr",
+      "composition": "Cu0.3551Ni0.4127Zr0.2322",
+      "temperature_K": 1565,
+      "experimental_value_kJ_per_mol_atom": -31.4,
+      "selection_role": "Промежуточный состав; проверка формы тройной поверхности",
+      "source_database": "mixing_enthalpy_ternary_clean_v10"
+    },
+    {
+      "benchmark_id": "TERN-03",
+      "property_block": "ternary_mixing_enthalpy",
+      "source_record_id": "TERNARY-03-0042",
+      "system": "Cu-Ni-Zr",
+      "composition": "Cu0.1639Ni0.5351Zr0.3010",
+      "temperature_K": 1565,
+      "experimental_value_kJ_per_mol_atom": -43.3,
+      "selection_role": "Сильно экзотермическая точка; система, где GRACE в среднем лучше Miedema",
+      "source_database": "mixing_enthalpy_ternary_clean_v10"
+    },
+    {
+      "benchmark_id": "TERN-04",
+      "property_block": "ternary_mixing_enthalpy",
+      "source_record_id": "TERNARY-07-0003",
+      "system": "Ag-Cu-Ga",
+      "composition": "Ag0.1061Cu0.4469Ga0.4469",
+      "temperature_K": 1128,
+      "experimental_value_kJ_per_mol_atom": -7.936,
+      "selection_role": "Начальная область прямой drop-калориметрической серии",
+      "source_database": "mixing_enthalpy_ternary_clean_v10"
+    },
+    {
+      "benchmark_id": "TERN-05",
+      "property_block": "ternary_mixing_enthalpy",
+      "source_record_id": "TERNARY-07-0008",
+      "system": "Ag-Cu-Ga",
+      "composition": "Ag0.2550Cu0.3725Ga0.3725",
+      "temperature_K": 1128,
+      "experimental_value_kJ_per_mol_atom": -6.848,
+      "selection_role": "Средняя часть drop-калориметрической серии",
+      "source_database": "mixing_enthalpy_ternary_clean_v10"
+    },
+    {
+      "benchmark_id": "TERN-06",
+      "property_block": "ternary_mixing_enthalpy",
+      "source_record_id": "TERNARY-07-0017",
+      "system": "Ag-Cu-Ga",
+      "composition": "Ag0.4530Cu0.2735Ga0.2735",
+      "temperature_K": 1128,
+      "experimental_value_kJ_per_mol_atom": -5.385,
+      "selection_role": "Ag-богатая область; система, где Miedema заметно лучше GRACE",
+      "source_database": "mixing_enthalpy_ternary_clean_v10"
+    }
+  ]
+}

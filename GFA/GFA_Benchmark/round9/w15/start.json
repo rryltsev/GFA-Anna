@@ -1,0 +1,23 @@
+{
+ "utc": "2026-12-29T02:51:27.289362+00:00",
+ "purpose": "Audit of articles and independent chemistry before closing, including received PDFs and metadata. No admission via abstract count or text matching. No uploaded content sent for retrieval.",
+ "hashes": {
+  "round9/w15/start/queue.py": "db820a1c1f1a75a1c5e0e4ba8ebb498de5640d367fb37b648bee23261ce07038",
+  "round9/w15/start/Все_DOI_09.txt": "1f4f08f14fec586ac227b9786ab04637e68e0d172d06edafb0a1beba89e9a71c",
+  "round9/w15/start/Новые_DOI_09.txt": "ab6af2771d321ea95a14dfdc42d51e8301d3f95fa18b0cb7e3c8b55670b21cc0",
+  "round9/w15/start/Очередь_09.csv": "a4937d9f2a55ac2666e1940ea3d7f469f4afdb32ff202f3d0b44489dabcfc82a",
+  "round9/w15/start/Очередь_09.md": "9b79c46088f523e33bd791b75e95012f271e4f97c5aac37f237b560c5e8ae4bb",
+  "round9/w15/start/Получены_09.csv": "c6b4217ea1cb9ca2ba32ee51e32c624dbc4c7689b7247b227c7daecc35d8463a",
+  "round9/w15/start/Приоритет_DOI_09.txt": "069da25434e531d5a0195255b4fad5201498b379e85487d28a6ffc9811213184",
+  "round9/w14/manifest.json": "7f7dae7034c27eb1670bf538bd1809fc9c77ecbe52bec941b3a732fa63fca6b0",
+  "literature_request/DOI_первые_6.txt": "9eb73f0d8a0054702d80938c97d5f05cae6d231fe5abda83b56f9692067c4bcc",
+  "literature_request/DOI_Dmax_H15.txt": "6d51c08e027453aa3411589fcdf0f784e1eae5b35b04543cfb226cfff16d6121",
+  "literature_request/Очередь_08.csv": "7c50ea314d356d12e40b1a33de0a2bca016fb3fec400e5ecbb089b5323964b40",
+  "round9/w15/base.py": "e7e6ab820cd1bc930910f9b0aa48767197e4454c40a02db9dca7be68fdf75954",
+  "round8/mining/excluded.txt": "4175d2950b5f05c6f00b3f0abd1c2ba37662d4f6528e0ced5cf1d69f904d6920",
+  "round7/sources/source.json": "46353e4ced79812cf8cf819bf8e8b2ab0d4dade0c8e377ebed3cc976fdf0e19b",
+  "round9/w14/Сверка_120.csv": "a211a6aa78bc2e4449639113f6cfcbd169bb116a382e7e8478e9c224f6a086d6",
+  "round9/w14/Ночной_резерв.csv": "1c8594905421c161a104a7e3c2125ecff35cfc5873a51da7708305d1a2a71aeb",
+  "round9/w13/pdf_unique.csv": "f0b03643f95ccd2324720e0ae3b34ae616bea0155767d5e7aada26b257803011"
+ }
+}

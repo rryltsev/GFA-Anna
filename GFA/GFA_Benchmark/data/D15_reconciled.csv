@@ -1,0 +1,178 @@
+composition_orig,logRc,formula,source_row,system,copy_2,Rc
+Ag10 Cu45 Zr45,-0.0915149811213502,Ag10Cu45Zr45,all/split_69/train:2,Ag-Cu-Zr,mastml/split_22/train:2,0.81
+Ag20 Au20 Cu20 Pd20 Si20,1.6020599913279625,Ag20Au20Cu20Pd20Si20,all/split_69/train:3,Ag-Au-Cu-Pd-Si,mastml/split_22/train:3,40.000000000000014
+Ag5 Al10 Cu20 Ni8 Zr57,0.3979400086720376,Ag5Al10Cu20Ni8Zr57,all/split_69/train:4,Ag-Al-Cu-Ni-Zr,mastml/split_22/train:4,2.5
+Ag5 Cu15 Gd10 Mg65 Pd5,-0.1549019599857432,Ag5Cu15Gd10Mg65Pd5,all/split_69/train:5,Ag-Cu-Gd-Mg-Pd,mastml/split_22/train:5,0.7
+Ag5 Cu7 Gd5 Mg65 Ni8 Y5 Zn5,1.3010299956639813,Ag5Cu7Gd5Mg65Ni8Y5Zn5,all/split_69/train:6,Ag-Cu-Gd-Mg-Ni-Y-Zn,mastml/split_22/train:6,20.000000000000004
+Ag5 Cu7 Mg65 Ni8 Y10 Zn5,1.6989700043360187,Ag5Cu7Mg65Ni8Y10Zn5,all/split_69/train:7,Ag-Cu-Mg-Ni-Y-Zn,mastml/split_22/train:7,49.99999999999999
+Ag6 Au49 Cu27 Pd2 Si16,3.154728207440156,Ag6Au49Cu27Pd2Si16,all/split_69/train:8,Ag-Au-Cu-Pd-Si,mastml/split_22/train:8,1428.0000000000018
+Ag8 Al8 Cu36 Zr48,0.7323937598229685,Ag8Al8Cu36Zr48,all/split_69/train:9,Ag-Al-Cu-Zr,mastml/split_22/train:9,5.4
+Al10 Co15 Cu5 Fe10 Sm60,2.041392685158225,Al10Co15Cu5Fe10Sm60,all/split_69/train:10,Al-Co-Cu-Fe-Sm,mastml/split_22/train:10,109.99999999999997
+Al10 Cu11 Ni15 Zr64,1.3302784580398228,Al10Cu11Ni15Zr64,all/split_69/train:11,Al-Cu-Ni-Zr,mastml/split_22/train:11,21.393333333333334
+Al10 Cu12 Ni14 Zr64,0.0606978403536116,Al10Cu12Ni14Zr64,all/split_69/train:12,Al-Cu-Ni-Zr,mastml/split_22/train:12,1.1499999999999997
+Al10 Cu14 Ni14 Zr62,1.520483532740792,Al10Cu14Ni14Zr62,all/split_69/train:13,Al-Cu-Ni-Zr,mastml/split_22/train:13,33.15
+Al10 Cu15 Nb5 Ni13 Zr57,1.0,Al10Cu15Nb5Ni13Zr57,all/split_69/train:14,Al-Cu-Nb-Ni-Zr,mastml/split_22/train:14,10.0
+Al10 Cu15 Ni10 Pd5 Zr60,2.060697840353612,Al10Cu15Ni10Pd5Zr60,all/split_69/train:15,Al-Cu-Ni-Pd-Zr,mastml/split_22/train:15,115.00000000000003
+Al10 Cu15 Ni10 Zr65,1.0,Al10Cu15Ni10Zr65,all/split_69/train:16,Al-Cu-Ni-Zr,mastml/split_22/train:16,10.0
+Al10 Cu16 Nb3 Ni13 Zr58,0.2430380486862944,Al10Cu16Nb3Ni13Zr58,all/split_69/train:17,Al-Cu-Nb-Ni-Zr,mastml/split_22/train:17,1.7499999999999998
+Al10 Cu18 Ni15 Ti5 Zr52,1.3037358890399062,Al10Cu18Ni15Ti5Zr52,all/split_69/train:18,Al-Cu-Ni-Ti-Zr,mastml/split_22/train:18,20.125000000000004
+Al10 Cu20 Gd60 Ni10,2.6989700043360187,Al10Cu20Gd60Ni10,all/split_69/train:19,Al-Cu-Gd-Ni,mastml/split_22/train:19,499.99999999999994
+Al10 Cu20 Ni8 Ti5 Zr57,1.0,Al10Cu20Ni8Ti5Zr57,all/split_69/train:20,Al-Cu-Ni-Ti-Zr,mastml/split_22/train:20,10.0
+Al10 Cu29 Nb2 Zr59,1.3010299956639813,Al10Cu29Nb2Zr59,all/split_69/train:21,Al-Cu-Nb-Zr,mastml/split_22/test:2,20.000000000000004
+Al10 Cu30 Ni10 Zr50,1.0791812460476249,Al10Cu30Ni10Zr50,all/split_69/train:22,Al-Cu-Ni-Zr,mastml/split_22/train:21,12.000000000000002
+Al10 Cu30 Ni5 Zr55,1.8677620246502007,Al10Cu30Ni5Zr55,all/split_69/train:23,Al-Cu-Ni-Zr,mastml/split_22/train:22,73.75000000000001
+Al10 Cu40 Zr50,1.3010299956639813,Al10Cu40Zr50,all/split_69/train:24,Al-Cu-Zr,mastml/split_22/train:23,20.000000000000004
+Al10 Fe20 Nd70,3.0,Al10Fe20Nd70,all/split_69/train:25,Al-Fe-Nd,mastml/split_22/train:24,1000.0
+Al10 Fe30 Nd60,1.0791812460476249,Al10Fe30Nd60,all/split_69/train:26,Al-Fe-Nd,mastml/split_22/train:25,12.000000000000002
+Al11 Cu16 Ni5 Pd5 Zr63,1.8573324964312683,Al11Cu16Ni5Pd5Zr63,all/split_69/train:27,Al-Cu-Ni-Pd-Zr,mastml/split_22/train:26,71.99999999999997
+Al12 Cu28 Hf55 Ni5,2.0,Al12Cu28Hf55Ni5,all/split_69/train:28,Al-Cu-Hf-Ni,mastml/split_22/train:27,100.0
+Al12 Cu28 Ni9 Zr51,1.3010299956639813,Al12Cu28Ni9Zr51,all/split_69/train:29,Al-Cu-Ni-Zr,mastml/split_22/train:28,20.000000000000004
+Al12 Cu9 Ni16 Zr63,-0.3279021420642826,Al12Cu9Ni16Zr63,all/split_69/train:30,Al-Cu-Ni-Zr,mastml/split_22/train:29,0.4699999999999999
+Al12 Cu9 Ni17 Zr62,1.2683439139510646,Al12Cu9Ni17Zr62,all/split_69/train:31,Al-Cu-Ni-Zr,mastml/split_22/train:30,18.549999999999997
+Al14 Cu10 La66 Ni10,2.480438147177817,Al14Cu10La66Ni10,all/split_69/train:32,Al-Cu-La-Ni,mastml/split_22/train:31,302.2999999999999
+Al14 Cu20 La66,1.5740312677277188,Al14Cu20La66,all/split_69/train:33,Al-Cu-La,mastml/split_22/train:32,37.5
+Al14 Cu23 Ni10 Zr53,1.6020599913279625,Al14Cu23Ni10Zr53,all/split_69/train:34,Al-Cu-Ni-Zr,mastml/split_22/train:33,40.000000000000014
+Al16 Cu19 Ni12 Zr53,2.0453229787866576,Al16Cu19Ni12Zr53,all/split_69/train:35,Al-Cu-Ni-Zr,mastml/split_22/train:34,111.00000000000004
+Al18 Gd55 Ni25 Sn2,1.6549462265843442,Al18Gd55Ni25Sn2,all/split_69/train:36,Al-Gd-Ni-Sn,mastml/split_22/train:35,45.18
+Al18 Gd55 Ni25 Zn2,1.6532125137753435,Al18Gd55Ni25Zn2,all/split_69/train:37,Al-Gd-Ni-Zn,mastml/split_22/train:36,44.99999999999998
+Al19 Co19 Cu7 Zr55,1.2041199826559248,Al19Co19Cu7Zr55,all/split_69/train:38,Al-Co-Cu-Zr,mastml/split_22/train:37,16.0
+Al20 Co25 Gd55,0.8388490907372553,Al20Co25Gd55,all/split_69/train:39,Al-Co-Gd,mastml/split_22/train:38,6.9
+Al20 Co25 Zr55,1.2174839442139065,Al20Co25Zr55,all/split_69/train:40,Al-Co-Zr,mastml/split_22/train:39,16.500000000000007
+Al20 Fe20 Nd60,2.204119982655925,Al20Fe20Nd60,all/split_69/train:41,Al-Fe-Nd,mastml/split_22/train:40,160.00000000000009
+Al20 Gd55 Mn3 Ni22,1.3502480183341627,Al20Gd55Mn3Ni22,all/split_69/train:42,Al-Gd-Mn-Ni,mastml/split_22/train:41,22.4
+Al23 Co22 Zr55,1.2430380486862944,Al23Co22Zr55,all/split_69/train:43,Al-Co-Zr,mastml/split_22/train:42,17.5
+Al25 Co20 Sm55,1.7781512503836436,Al25Co20Sm55,all/split_69/train:44,Al-Co-Sm,mastml/split_22/train:43,60.0
+Al25 Co5 Cu10 La55 Ni5,1.2741578492636798,Al25Co5Cu10La55Ni5,all/split_69/train:45,Al-Co-Cu-La-Ni,mastml/split_22/train:44,18.799999999999997
+Al25 Co5 Cu5 La55 Ni10,1.2741578492636798,Al25Co5Cu5La55Ni10,all/split_69/train:46,Al-Co-Cu-La-Ni,mastml/split_22/train:45,18.799999999999997
+Al25 Cu10 La55 Ni10,1.3521825181113625,Al25Cu10La55Ni10,all/split_69/train:47,Al-Cu-La-Ni,mastml/split_22/train:46,22.5
+Al25 Cu15 La55 Ni5,1.5550944485783191,Al25Cu15La55Ni5,all/split_69/train:48,Al-Cu-La-Ni,mastml/split_22/train:47,35.9
+Al25 Cu20 La55,1.8591382972945307,Al25Cu20La55,all/split_69/train:49,Al-Cu-La,mastml/split_22/train:48,72.29999999999998
+Al25 Cu5 La55 Ni15,1.5378190950732742,Al25Cu5La55Ni15,all/split_69/train:50,Al-Cu-La-Ni,mastml/split_22/train:49,34.50000000000001
+Al25 La55 Ni20,1.8293037728310249,Al25La55Ni20,all/split_69/train:51,Al-La-Ni,mastml/split_22/train:50,67.49999999999999
+Al26 Co1 Cu11 La57 Ni5,1.2741578492636798,Al26Co1Cu11La57Ni5,all/split_69/train:52,Al-Co-Cu-La-Ni,mastml/split_22/train:51,18.799999999999997
+Al4 Cu48 Zr48,1.6020599913279625,Al4Cu48Zr48,all/split_69/train:53,Al-Cu-Zr,mastml/split_22/train:52,40.000000000000014
+Al75 Mg25,12.0,Al75Mg25,all/split_69/train:58,Al-Mg,mastml/split_22/train:57,1000000000000.0
+Al7 Cu18 Ni10 Zr65,0.5593080109070125,Al7Cu18Ni10Zr65,all/split_69/train:54,Al-Cu-Ni-Zr,mastml/split_22/train:53,3.6250000000000004
+Al7 Cu25 Ni10 Ti6 Zr52,1.0,Al7Cu25Ni10Ti6Zr52,all/split_69/train:55,Al-Cu-Ni-Ti-Zr,mastml/split_22/train:54,10.0
+Al7 Cu46 Gd1 Zr46,1.0,Al7Cu46Gd1Zr46,all/split_69/train:56,Al-Cu-Gd-Zr,mastml/split_22/train:55,10.0
+Al7 Cu46 Zr47,2.568201724066995,Al7Cu46Zr47,all/split_69/train:57,Al-Cu-Zr,mastml/split_22/train:56,370.0
+Al85 Co2 Fe2 Ni5 Y6,3.1760912590556813,Al85Co2Fe2Ni5Y6,all/split_69/train:64,Al-Co-Fe-Ni-Y,mastml/split_22/train:63,1500.0000000000005
+Al86 Co2 La2 Ni6 Y4,3.3021143769562014,Al86Co2La2Ni6Y4,all/split_69/train:65,Al-Co-La-Ni-Y,mastml/split_22/train:64,2005.0000000000011
+Al87 Ce4 Ni9,4.008600171761918,Al87Ce4Ni9,all/split_69/train:66,Al-Ce-Ni,mastml/split_22/train:65,10200.00000000001
+Al8 Cu12 Ni14 Zr66,0.9912260756924948,Al8Cu12Ni14Zr66,all/split_69/train:59,Al-Cu-Ni-Zr,mastml/split_22/train:58,9.799999999999997
+Al8 Cu27 Ni10 Ti5 Zr50,1.6532125137753435,Al8Cu27Ni10Ti5Zr50,all/split_69/train:60,Al-Cu-Ni-Ti-Zr,mastml/split_22/train:59,44.99999999999998
+Al8 Cu46 Zr46,1.6020599913279625,Al8Cu46Zr46,all/split_69/train:61,Al-Cu-Zr,mastml/split_22/train:60,40.000000000000014
+Al8 Cu7 Ni19 Zr66,1.3560258571931227,Al8Cu7Ni19Zr66,all/split_69/train:62,Al-Cu-Ni-Zr,mastml/split_22/train:61,22.700000000000003
+Al8 Ni26 Zr66,1.9934472530603184,Al8Ni26Zr66,all/split_69/train:63,Al-Ni-Zr,mastml/split_22/train:62,98.5025
+Al9 Cu16 Ni9 Zr66,0.6127838567197355,Al9Cu16Ni9Zr66,all/split_69/train:67,Al-Cu-Ni-Zr,mastml/split_22/train:66,4.1
+Au78 Ge14 Si8,6.477121254719663,Au78Ge14Si8,all/split_69/train:68,Au-Ge-Si,mastml/split_22/train:67,3000000.000000001
+B10 Co75 Si15,5.544068044350276,B10Co75Si15,all/split_69/train:69,B-Co-Si,mastml/split_22/train:68,350000.0
+B11 Fe79 Si10,5.2552725051033065,B11Fe79Si10,all/split_69/train:70,B-Fe-Si,mastml/split_22/train:69,180000.00000000017
+B11 Fe89,7.477121254719663,B11Fe89,all/split_69/train:71,B-Fe,mastml/split_22/train:70,30000000.00000001
+B15 C4 Cr18 Fe50 Mn2 Mo7 Si2 W2,2.605664115596788,B15C4Cr18Fe50Mn2Mo7Si2W2,all/split_69/train:72,B-C-Cr-Fe-Mn-Mo-Si-W,mastml/split_22/train:71,403.33333333333377
+B15 Co5 Cr2 Fe61 Mo7 Y2 Zr8,1.568201724066995,B15Co5Cr2Fe61Mo7Y2Zr8,all/split_69/train:73,B-Co-Cr-Fe-Mo-Y-Zr,mastml/split_22/train:72,37.0
+B17 Fe41 Ni42,5.544068044350276,B17Fe41Ni42,all/split_69/train:74,B-Fe-Ni,mastml/split_22/train:73,350000.0
+B17 Fe83,6.0,B17Fe83,all/split_69/train:75,B-Fe,mastml/split_22/train:74,1000000.0
+B17 Ni75 Si8,5.041392685158225,B17Ni75Si8,all/split_69/train:76,B-Ni-Si,mastml/split_22/train:75,110000.00000000009
+B18 Fe27 Nb4 Ni41 Si10,1.69284691927723,B18Fe27Nb4Ni41Si10,all/split_69/train:77,B-Fe-Nb-Ni-Si,mastml/split_22/train:76,49.3
+B19 Co29 Fe43 Nb4 Si5,2.397940008672037,B19Co29Fe43Nb4Si5,all/split_69/train:78,B-Co-Fe-Nb-Si,mastml/split_22/train:77,249.9999999999997
+B25 Fe75,6.149732159947064,B25Fe75,all/split_69/train:79,B-Fe,mastml/split_22/train:78,1411666.6666666684
+B35 Zr65,7.0,B35Zr65,all/split_69/train:80,B-Zr,mastml/split_22/train:79,10000000.0
+B4 C16 Co7 Cr15 Fe44 Mo13 Y1,1.9030899869919435,B4C16Co7Cr15Fe44Mo13Y1,all/split_69/train:81,B-C-Co-Cr-Fe-Mo-Y,mastml/split_22/train:80,79.99999999999999
+B5 C5 Cr4 Fe66 Ga4 Mo4 P12,1.9590413923210936,B5C5Cr4Fe66Ga4Mo4P12,all/split_69/train:82,B-C-Cr-Fe-Ga-Mo-P,mastml/split_22/train:81,91.00000000000001
+B6 C15 Co7 Cr15 Fe41 Mo14 Y2,1.9030899869919435,B6C15Co7Cr15Fe41Mo14Y2,all/split_69/train:83,B-C-Co-Cr-Fe-Mo-Y,mastml/split_22/train:82,79.99999999999999
+B6 C15 Cr15 Fe48 Mo14 Y2,1.7024305364455252,B6C15Cr15Fe48Mo14Y2,all/split_69/train:84,B-C-Cr-Fe-Mo-Y,mastml/split_22/train:83,50.39999999999999
+B6 C16 Co1 Cr16 Fe44 Mo15 Y2,0.8129133566428556,B6C16Co1Cr16Fe44Mo15Y2,all/split_69/train:85,B-C-Co-Cr-Fe-Mo-Y,mastml/split_22/train:84,6.5
+B6 Fe40 Ni40 P14,5.44251896354865,B6Fe40Ni40P14,all/split_69/train:86,B-Fe-Ni-P,mastml/split_22/train:85,277025.0
+B9 Fe91,7.414973347970818,B9Fe91,all/split_69/train:87,B-Fe,mastml/split_22/train:86,26000000.000000015
+Be18 Cu14 Nb8 Ni12 Zr48,1.0791812460476249,Be18Cu14Nb8Ni12Zr48,all/split_69/train:88,Be-Cu-Nb-Ni-Zr,mastml/split_22/train:87,12.000000000000002
+Be20 Cu12 Ni3 Ti40 Zr25,0.505149978319906,Be20Cu12Ni3Ti40Zr25,all/split_69/train:89,Be-Cu-Ni-Ti-Zr,mastml/split_22/train:88,3.2000000000000006
+Be20 Cu15 Ni11 Ti16 Zr38,0.1461280356782379,Be20Cu15Ni11Ti16Zr38,all/split_69/train:90,Be-Cu-Ni-Ti-Zr,mastml/split_22/train:89,1.3999999999999997
+Be20 Cu15 Ni9 Ti17 Zr39,0.1461280356782379,Be20Cu15Ni9Ti17Zr39,all/split_69/train:91,Be-Cu-Ni-Ti-Zr,mastml/split_22/train:90,1.3999999999999997
+Be21 Cu14 Ni10 Ti15 Zr40,0.1461280356782379,Be21Cu14Ni10Ti15Zr40,all/split_69/train:92,Be-Cu-Ni-Ti-Zr,mastml/split_22/train:91,1.3999999999999997
+Be22 Cu10 Ni12 Ti15 Zr41,0.0,Be22Cu10Ni12Ti15Zr41,all/split_69/train:93,Be-Cu-Ni-Ti-Zr,mastml/split_22/train:92,1.0
+Be22 Cu12 Ni10 Ti15 Zr41,0.1008466684808146,Be22Cu12Ni10Ti15Zr41,all/split_69/train:94,Be-Cu-Ni-Ti-Zr,mastml/split_22/train:93,1.2613821138212196
+Be23 Cu12 Ni10 Ti14 Zr41,0.0669467896306132,Be23Cu12Ni10Ti14Zr41,all/split_69/train:95,Be-Cu-Ni-Ti-Zr,mastml/split_22/train:94,1.1666666666666667
+Be24 Cu11 Ni10 Ti12 Zr43,0.6989700043360189,Be24Cu11Ni10Ti12Zr43,all/split_69/train:96,Be-Cu-Ni-Ti-Zr,mastml/split_22/train:95,5.000000000000001
+Be25 Cu10 Ni10 Ti11 Zr44,1.0969100130080565,Be25Cu10Ni10Ti11Zr44,all/split_69/train:97,Be-Cu-Ni-Ti-Zr,mastml/split_22/train:96,12.500000000000002
+Be26 Cu9 Ni10 Ti10 Zr45,1.2430380486862944,Be26Cu9Ni10Ti10Zr45,all/split_69/train:98,Be-Cu-Ni-Ti-Zr,mastml/split_22/train:97,17.5
+Be28 Cu8 Ni10 Ti8 Zr46,1.3579348470004535,Be28Cu8Ni10Ti8Zr46,all/split_69/train:99,Be-Cu-Ni-Ti-Zr,mastml/split_22/train:98,22.799999999999986
+Be35 Zr65,7.0,Be35Zr65,all/split_69/train:100,Be-Zr,mastml/split_22/train:99,10000000.0
+Be37 Ti63,6.799340549453582,Be37Ti63,all/split_69/train:101,Be-Ti,mastml/split_22/train:100,6300000.0000000065
+C7 Fe80 P13,4.447158031342219,C7Fe80P13,all/split_69/train:102,C-Fe-P,mastml/split_22/train:101,28000.000000000015
+Ca5 Mg65 Zn30,2.0453229787866576,Ca5Mg65Zn30,all/split_69/train:103,Ca-Mg-Zn,mastml/split_22/train:102,111.00000000000004
+Ca65 Mg15 Zn20,1.3010299956639813,Ca65Mg15Zn20,all/split_69/train:106,Ca-Mg-Zn,mastml/split_22/train:105,20.000000000000004
+Ca6 Mg65 Zn29,1.6020599913279625,Ca6Mg65Zn29,all/split_69/train:104,Ca-Mg-Zn,mastml/split_22/train:103,40.000000000000014
+Ca6 Mg67 Zn27,1.7958800173440752,Ca6Mg67Zn27,all/split_69/train:105,Ca-Mg-Zn,mastml/split_22/train:104,62.5
+Co2 Cu16 P22 Pt60,4.000084679168021,Co2Cu16P22Pt60,all/split_69/train:107,Co-Cu-P-Pt,mastml/split_22/train:106,10001.950000000003
+Cu14 Gd9 Mg77,4.0,Cu14Gd9Mg77,all/split_69/train:108,Cu-Gd-Mg,mastml/split_22/train:107,10000.0
+Cu15 Gd10 Mg75,2.5118833609788744,Cu15Gd10Mg75,all/split_69/train:109,Cu-Gd-Mg,mastml/split_22/train:108,325.00000000000006
+Cu15 Ni5 P23 Pt57,1.3010299956639813,Cu15Ni5P23Pt57,all/split_69/train:110,Cu-Ni-P-Pt,mastml/split_22/train:109,20.000000000000004
+Cu20 Mg65 Y10 Zn5,1.3979400086720375,Cu20Mg65Y10Zn5,all/split_69/train:111,Cu-Mg-Y-Zn,mastml/split_22/train:110,24.999999999999993
+Cu25 Gd10 Mg65,0.5118833609788744,Cu25Gd10Mg65,all/split_69/train:112,Cu-Gd-Mg,mastml/split_22/train:111,3.2500000000000004
+Cu25 Mg65 Y10,1.8356905714924256,Cu25Mg65Y10,all/split_69/train:113,Cu-Mg-Y,mastml/split_22/train:112,68.50000000000001
+Cu25 Ni10 P20 Pd45,-1.0,Cu25Ni10P20Pd45,all/split_69/train:114,Cu-Ni-P-Pd,mastml/split_22/train:113,0.1
+Cu25 Ni15 P20 Pd40,-0.8239087409443188,Cu25Ni15P20Pd40,all/split_69/train:115,Cu-Ni-P-Pd,mastml/split_22/train:114,0.15
+Cu26 Ni10 P20 Pd44,-1.0,Cu26Ni10P20Pd44,all/split_69/train:116,Cu-Ni-P-Pd,mastml/split_22/train:115,0.1
+Cu27 Ni10 P20 Pd43,-0.6409026655539621,Cu27Ni10P20Pd43,all/split_69/train:117,Cu-Ni-P-Pd,mastml/split_22/train:116,0.2286111111116666
+Cu27 Ni10 P21 Pt42,0.3979400086720376,Cu27Ni10P21Pt42,all/split_69/train:118,Cu-Ni-P-Pt,mastml/split_22/train:117,2.5
+Cu27 Ni16 P18 Pd39,-1.1739251972991736,Cu27Ni16P18Pd39,all/split_69/train:119,Cu-Ni-P-Pd,mastml/split_22/train:118,0.067
+Cu28 Ni10 P20 Pd42,-1.080921907623926,Cu28Ni10P20Pd42,all/split_69/train:120,Cu-Ni-P-Pd,mastml/split_22/train:119,0.08300000000000002
+Cu28 Ni9 P20 Pd43,-2.0879551703551336,Cu28Ni9P20Pd43,all/split_69/train:121,Cu-Ni-P-Pd,mastml/split_22/train:120,0.0081666666666666
+Cu30 Ni10 P18 Pd42,2.3765678331270186,Cu30Ni10P18Pd42,all/split_69/train:123,Cu-Ni-P-Pd,mastml/split_22/train:122,237.995
+Cu30 Ni10 P20 Pd40,-0.4107472800340233,Cu30Ni10P20Pd40,all/split_69/train:124,Cu-Ni-P-Pd,mastml/split_22/train:123,0.38837630000000006
+Cu30 Ni12 P20 Pd38,-0.8761483590329142,Cu30Ni12P20Pd38,all/split_69/train:125,Cu-Ni-P-Pd,mastml/split_22/train:124,0.133
+Cu30 Ni5 P20 Pd45,-1.080921907623926,Cu30Ni5P20Pd45,all/split_69/train:126,Cu-Ni-P-Pd,mastml/split_22/train:125,0.08300000000000002
+Cu30 Ni8 P20 Pd42,-1.1739251972991736,Cu30Ni8P20Pd42,all/split_69/train:127,Cu-Ni-P-Pd,mastml/split_22/train:126,0.067
+Cu32 Ni10 P20 Pd38,-1.8860566476931635,Cu32Ni10P20Pd38,all/split_69/train:128,Cu-Ni-P-Pd,mastml/split_22/train:127,0.012999999999999992
+Cu32 Ni8 P20 Pd40,-0.8761483590329142,Cu32Ni8P20Pd40,all/split_69/train:129,Cu-Ni-P-Pd,mastml/split_22/train:128,0.133
+Cu32 P20 Pd30 Pt18,-1.1739251972991736,Cu32P20Pd30Pt18,all/split_69/train:130,Cu-P-Pd-Pt,mastml/split_22/train:129,0.067
+Cu3 Ni13 P28 Pd56,-1.0,Cu3Ni13P28Pd56,all/split_69/train:122,Cu-Ni-P-Pd,mastml/split_22/train:121,0.1
+Cu40 P20 Pd40,2.227886704613673,Cu40P20Pd40,all/split_69/train:133,Cu-P-Pd,mastml/split_22/train:132,168.9999999999998
+Cu46 Zr54,4.441223674242613,Cu46Zr54,all/split_69/test:2,Cu-Zr,mastml/split_22/train:133,27620.00000000002
+Cu47 Ni8 Si1 Ti33 Zr11,1.5643701225153204,Cu47Ni8Si1Ti33Zr11,all/split_69/train:134,Cu-Ni-Si-Ti-Zr,mastml/split_22/train:134,36.675000000000004
+Cu47 Ni8 Ti34 Zr11,2.278753600952829,Cu47Ni8Ti34Zr11,all/split_69/train:135,Cu-Ni-Ti-Zr,mastml/split_22/train:135,189.99999999999994
+Cu4 Pd78 Si18,2.6989700043360187,Cu4Pd78Si18,all/split_69/train:131,Cu-Pd-Si,mastml/split_22/train:130,499.99999999999994
+Cu4 Pd80 Si16,2.6989700043360187,Cu4Pd80Si16,all/split_69/train:132,Cu-Pd-Si,mastml/split_22/train:131,499.99999999999994
+Cu50 La50,6.0,Cu50La50,all/split_69/train:137,Cu-La,mastml/split_22/train:137,1000000.0
+Cu50 Ti10 Zr40,2.0,Cu50Ti10Zr40,all/split_69/train:138,Cu-Ti-Zr,mastml/split_22/train:138,100.0
+Cu50 Ti35 Zr15,3.383961601689127,Cu50Ti35Zr15,all/split_69/train:139,Cu-Ti-Zr,mastml/split_22/train:139,2420.815
+Cu50 Ti45 Zr5,5.572639297042813,Cu50Ti45Zr5,all/split_69/train:140,Cu-Ti-Zr,mastml/split_22/train:140,373799.9999999999
+Cu50 Ti8 Zr42,2.029160484810584,Cu50Ti8Zr42,all/split_69/train:141,Cu-Ti-Zr,mastml/split_22/train:141,106.94500000000001
+Cu50 Zr50,2.2551829140091715,Cu50Zr50,all/split_69/test:3,Cu-Zr,mastml/split_22/train:142,179.96287142857145
+Cu54 Ni6 Ti18 Zr22,3.335227151799523,Cu54Ni6Ti18Zr22,all/split_69/train:142,Cu-Ni-Ti-Zr,mastml/split_22/train:143,2163.85
+Cu56 Zr44,4.6020599913279625,Cu56Zr44,all/split_69/test:4,Cu-Zr,mastml/split_22/train:144,40000.00000000001
+Cu5 Gd10 Mg85,4.0,Cu5Gd10Mg85,all/split_69/train:136,Cu-Gd-Mg,mastml/split_22/train:136,10000.0
+Cu60 Hf10 Ti10 Zr20,2.0,Cu60Hf10Ti10Zr20,all/split_69/train:145,Cu-Hf-Ti-Zr,mastml/split_22/train:147,100.0
+Cu60 Ti10 Zr30,1.956552591917399,Cu60Ti10Zr30,all/split_69/train:146,Cu-Ti-Zr,mastml/split_22/train:148,90.48000000000002
+Cu60 Ti8 Zr32,1.84085855404188,Cu60Ti8Zr32,all/split_69/train:147,Cu-Ti-Zr,mastml/split_22/train:149,69.3200000000001
+Cu64 Zr36,3.708080810468232,Cu64Zr36,all/split_69/test:5,Cu-Zr,mastml/split_22/train:150,5106.000000000005
+Cu6 Pd77 Si17,2.096910013008056,Cu6Pd77Si17,all/split_69/train:143,Cu-Pd-Si,mastml/split_22/train:145,124.99999999999982
+Cu6 Pd78 Si16,2.3521825181113627,Cu6Pd78Si16,all/split_69/train:144,Cu-Pd-Si,mastml/split_22/train:146,225.0000000000001
+Cu71 Zr29,2.635483746814912,Cu71Zr29,all/split_69/test:6,Cu-Zr,mastml/split_22/train:151,431.99999999999983
+Fe16 Ni8 Zr76,4.221848749703216,Fe16Ni8Zr76,all/split_69/train:148,Fe-Ni-Zr,mastml/split_22/train:152,16666.666670000046
+Ge14 Sb29 Te57,10.0,Ge14Sb29Te57,all/split_69/train:149,Ge-Sb-Te,mastml/split_22/train:153,10000000000.0
+Mg65 Nd15 Ni20,1.6020599913279625,Mg65Nd15Ni20,all/split_69/train:150,Mg-Nd-Ni,mastml/split_22/train:154,40.000000000000014
+Mg70 Nd10 Ni20,2.6020599913279625,Mg70Nd10Ni20,all/split_69/train:151,Mg-Nd-Ni,mastml/split_22/train:155,400.0000000000001
+Mg70 Nd15 Ni15,2.250663919463244,Mg70Nd15Ni15,all/split_69/train:152,Mg-Nd-Ni,mastml/split_22/train:156,178.10000000000022
+Mg75 Nd10 Ni15,1.6138418218760693,Mg75Nd10Ni15,all/split_69/train:153,Mg-Nd-Ni,mastml/split_22/train:157,41.10000000000001
+Mg77 Nd5 Ni18,4.690196080028514,Mg77Nd5Ni18,all/split_69/train:154,Mg-Nd-Ni,mastml/split_22/train:158,49000.00000000002
+Mg80 Nd10 Ni10,3.09715314984596,Mg80Nd10Ni10,all/split_69/train:155,Mg-Nd-Ni,mastml/split_22/train:159,1250.700000000001
+Mg90 Nd5 Ni5,4.724275869600789,Mg90Nd5Ni5,all/split_69/train:156,Mg-Nd-Ni,mastml/split_22/train:160,53000.000000000015
+Nb38 Ni62,3.146128035678238,Nb38Ni62,all/split_69/train:157,Nb-Ni,mastml/split_22/train:161,1400.0000000000005
+Nb40 Ni60,3.146128035678238,Nb40Ni60,all/split_69/train:158,Nb-Ni,mastml/split_22/train:162,1400.0000000000005
+Nb54 Ni46,7.232996110392154,Nb54Ni46,all/split_69/train:159,Nb-Ni,mastml/split_22/train:163,17100000.000000007
+Nb7 Ni59 Si3 Sn2 Ti13 Zr16,1.6020599913279625,Nb7Ni59Si3Sn2Ti13Zr16,all/split_69/train:160,Nb-Ni-Si-Sn-Ti-Zr,mastml/split_22/train:164,40.000000000000014
+Ni15 P25 Pt60,3.6020599913279625,Ni15P25Pt60,all/split_69/train:161,Ni-P-Pt,mastml/split_22/train:165,4000.000000000001
+Ni35 Zr65,4.0,Ni35Zr65,all/split_69/train:162,Ni-Zr,mastml/split_22/train:166,10000.0
+Ni38 Zr62,4.0,Ni38Zr62,all/split_69/train:163,Ni-Zr,mastml/split_22/train:167,10000.0
+Ni40 P20 Pd40,-0.1241498272507587,Ni40P20Pd40,all/split_69/train:164,Ni-P-Pd,mastml/split_22/train:168,0.7513636363636365
+Ni45 Pd55,2.0,Ni45Pd55,all/split_69/train:165,Ni-Pd,mastml/split_22/train:169,100.0
+Ni50 Zr50,4.0,Ni50Zr50,all/split_69/train:166,Ni-Zr,mastml/split_22/train:170,10000.0
+Ni59 Si2 Sn3 Ti16 Zr20,1.6020599913279625,Ni59Si2Sn3Ti16Zr20,all/split_69/train:167,Ni-Si-Sn-Ti-Zr,mastml/split_22/train:171,40.000000000000014
+Ni59 Si5 Ti16 Zr20,2.3010299956639813,Ni59Si5Ti16Zr20,all/split_69/train:168,Ni-Si-Ti-Zr,mastml/split_22/train:172,200.00000000000003
+Ni75 Pd25,11.778151250383644,Ni75Pd25,all/split_69/train:169,Ni-Pd,mastml/split_22/train:173,600000000000.0004
+P100,-0.1782681783186853,P100,all/split_69/train:170,P,mastml/split_22/train:174,0.66333333332
+Pd75 Si25,6.0,Pd75Si25,all/split_69/train:171,Pd-Si,mastml/split_22/train:175,1000000.0
+Pd82 Si18,3.255272505103306,Pd82Si18,all/split_69/train:172,Pd-Si,mastml/split_22/train:176,1799.9999999999998
+Pd95 Si5,7.698970004336019,Pd95Si5,all/split_69/train:173,Pd-Si,mastml/split_22/train:177,49999999.99999999

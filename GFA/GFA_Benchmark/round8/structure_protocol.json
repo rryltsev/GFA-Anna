@@ -1,0 +1,13 @@
+{
+ "utc": "2026-12-28T14:33:49.017885+00:00",
+ "design": "Retain all prior H centres and f=0.15. Experimental points as separate sensitivity only. Test jointly, singly, and without secondary CeCu7.1Ga3.9. Only in partial replace possible duplicates rather than double counting. No inference on new sections or stoichiometric phase stability.",
+ "sha256": {
+  "round8\\phase_search\\amendments.csv": "29a6c3fac681fed9a8233d858edb089a1707bc1ec99f02d2d77f58c4c4959330",
+  "round4\\phases\\partial.csv": "c8ccb5b3ade7b70731bbc4ef930b6ab9791152e962074f18433ba5c99c35f910",
+  "round6\\phases\\structural.csv": "c4738e2103965c31308709e394eee0701a005859696573cf11ae4273720c72f3",
+  "gfa_bench\\phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "round8\\predictions.csv": "da76e20413fe21499a73e6704fdd8a48bacb209a0b77a7e54f8ec8f79c442d67",
+  "round8\\phase_test.py": "9f1794a6f51b99ae1b8210d5233b5183b6bede71e59acc292f783cd70ec2aab6",
+  "round8\\protocol.json": "468f1fa945af3d539f7f815457f68e554c1411f57369bce3b94c4c3ac4c53d58"
+ }
+}

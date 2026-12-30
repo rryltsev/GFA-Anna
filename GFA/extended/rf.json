@@ -1,0 +1,38 @@
+{
+  "ribbons": {
+    "AM": 3355,
+    "excluded_conflicts": 43,
+    "features": 51,
+    "rows": 4580
+  },
+  "rods": {
+    "after_dedup": 825,
+    "before_dedup": 845,
+    "chemistry_rows": {
+      "Co/Zr": 10,
+      "Cu/Mg": 14,
+      "Cu/Zr": 11,
+      "Ni/Zr": 0
+    },
+    "excluded_by_chem": 35,
+    "excluded_by_doi_only": 118,
+    "features": 45,
+    "raw": 998,
+    "strict": false
+  },
+  "rods_strict": {
+    "after_dedup": 663,
+    "before_dedup": 683,
+    "chemistry_rows": {
+      "Co/Zr": 10,
+      "Cu/Mg": 14,
+      "Cu/Zr": 11,
+      "Ni/Zr": 0
+    },
+    "excluded_by_chem": 213,
+    "excluded_by_doi_only": 102,
+    "features": 45,
+    "raw": 998,
+    "strict": true
+  }
+}

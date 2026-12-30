@@ -1,0 +1,17 @@
+{
+  "mask": 762,
+  "prior_expanded": 796,
+  "queries": 219,
+  "successful_assets": 238,
+  "attempts": 276,
+  "seeds": 21,
+  "distinct_keys": 770,
+  "doi_keys": 727,
+  "earlier_keys": 250,
+  "forward": 426,
+  "backward": 154,
+  "author_keys": 225,
+  "sample": 7,
+  "critical": 0,
+  "eligible": 0
+}

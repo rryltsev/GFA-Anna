@@ -1,0 +1,20 @@
+﻿system,formula,M,US_Table5_mm,CN_Table5_mm,US_p0111_failure_at_0_5,conservative_bound_mm,mask762,mask772,prior_system,prior_nominal,earlier_proxy,decision
+B-Fe-Sn,Fe72Sn6B22,Sn,-,-,1,<0.5,0,0,0,0,,reserve
+B-Fe-Zr,Fe72Zr6B22,Zr,-,-,1,<0.5,1,1,1,0,,excluded
+B-Fe-Hf,Fe72Hf6B22,Hf,-,-,1,<0.5,1,1,1,0,,excluded
+B-Fe-Nb,Fe72Nb6B22,Nb,-,-,1,<0.5,1,1,1,0,,excluded
+B-Fe-Ta,Fe72Ta6B22,Ta,-,-,1,<0.5,1,1,1,0,,excluded
+B-Fe-Sc,Fe72Sc6B22,Sc,2,2,0,>=2,0,0,0,0,,reserve
+B-Fe-La,Fe72La6B22,La,-,-,1,<0.5,0,0,0,0,,reserve
+B-Ce-Fe,Fe72Ce6B22,Ce,-,-,1,<0.5,0,0,0,0,,reserve
+B-Fe-Pr,Fe72Pr6B22,Pr,-,-,1,<0.5,0,0,0,0,,reserve
+B-Fe-Nd,Fe72Nd6B22,Nd,-,-,1,<0.5,1,1,1,0,,excluded
+B-Fe-Sm,Fe72Sm6B22,Sm,-,-,1,<0.5,0,0,0,0,,reserve
+B-Eu-Fe,Fe72Eu6B22,Eu,-,-,1,<0.5,0,0,0,0,,reserve
+B-Fe-Gd,Fe72Gd6B22,Gd,-,-,1,<0.5,1,1,1,0,,excluded
+B-Fe-Tb,Fe72Tb6B22,Tb,-,-,0,,1,1,1,0,,Tb/Th conflict
+B-Dy-Fe,Fe72Dy6B22,Dy,>=1,>=1,0,>=1,1,1,1,0,,excluded
+B-Fe-Ho,Fe72Ho6B22,Ho,>=1,>=1,0,>=1,1,1,1,0,,excluded
+B-Er-Fe,Fe72Er6B22,Er,>=1,>=1,0,>=1,1,1,1,0,,excluded
+B-Fe-Yb,Fe72Yb6B22,Yb,,>=1,0,>=1,0,0,0,0,,reserve
+B-Fe-Th,Fe72Th6B22,Th,,,0,,0,0,0,0,,Tb/Th conflict

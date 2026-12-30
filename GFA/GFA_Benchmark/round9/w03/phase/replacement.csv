@@ -1,0 +1,2 @@
+mode,system,formula,replace_formula,source,url,note,level,kind,prototype
+structural,Cu-Yb,YbCu6.5,Cu5Yb,"Giovannini et al. 2008, Intermetallics 16, 399–405, Fig. 1. De Negri et al. 2008, Intermetallics 16, 1285–1291, Fig. 1",https://doi.org/10.1016/j.intermet.2007.11.010,"Проверка чувствительности наиболее богатого Cu соединения. В тройной схеме при 400 °C отмечено YbCu6.5. Рис. 1 Giovannini начинается при 500 °C. Другая оценка диаграммы по отношению к CALPHAD 2007. Обе точки вместе не добавлять.",core,experimental,

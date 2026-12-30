@@ -1,0 +1,171 @@
+{
+  "matches": {
+    "Ho": 18,
+    "FeYB": 107
+  },
+  "verified_locked": 10,
+  "rows": {
+    "primary.tsv Shamlaye21": {
+      "n": 10,
+      "bounds": {
+        "1.5": 5,
+        "2.5": 1,
+        "1.0": 2,
+        "2.0": 2
+      },
+      "comparable": 33
+    },
+    "primary.tsv Zhang12Ho": {
+      "n": 18,
+      "bounds": {
+        "2": 7,
+        "4": 3,
+        "3": 1,
+        "7": 1,
+        "5": 3,
+        ">=8": 1,
+        "1": 2
+      },
+      "comparable": 125
+    },
+    "bounds.tsv CN100477025C": {
+      "n": 90,
+      "bounds": {
+        "<0.5": 24,
+        ">=0.5": 21,
+        ">=1": 17,
+        "[0.5,1)": 6,
+        ">=2": 1,
+        "<1": 21
+      },
+      "comparable": 1566
+    },
+    "bounds_all.tsv CN100477025C": {
+      "n": 96,
+      "bounds": {
+        "<0.5": 27,
+        ">=0.5": 21,
+        ">=1": 17,
+        "[0.5,1)": 7,
+        ">=2": 1,
+        "<1": 23
+      },
+      "comparable": 1782
+    },
+    "er_intervals.tsv Hui11Er": {
+      "n": 10,
+      "bounds": {
+        "<2": 1,
+        "<3": 1,
+        ">=3": 7,
+        "5": 1
+      },
+      "comparable": 16
+    },
+    "tilt_only.tsv Zhang12Ho": {
+      "n": 1,
+      "bounds": {
+        "10": 1
+      },
+      "comparable": 0
+    }
+  },
+  "acquired": {
+    "byCN.pdf": {
+      "source": "https://files.sciengine.com/pdfs/1672-1780/Xek22BKxbbSYZQGKX.pdf",
+      "sha256": "0dfae880afaa8bb9bb6a49ce51b4712ed20d8098744f502c665cafcefded13a3"
+    },
+    "Ceproperties.pdf": {
+      "source": "https://mmp.iphy.ac.cn/UpLoadFile/2010011715092873499.pdf",
+      "sha256": "a3fbc0edcbe1869957d0d3071a06e399308ddd5aa3eb3f299e86b68c7fca2a1a"
+    },
+    "CN1900347A.pdf": {
+      "source": "https://patentimages.storage.googleapis.com/pdfs/399d3ec95cf5a8779069/CN1900347A.pdf",
+      "sha256": "ec142a03bfa3c05c22b97239decc60a7958ea355dcf1108c5d0e85c228b03289"
+    },
+    "Er-ch.pdf": {
+      "source": "https://www.sciengine.com/doi/pdf/4fe8bddb9a834b4c9b0765a28e9f3e55",
+      "sha256": "6fc863ddff9ac73c9d8d4d41225ffbc8475bf963ec3db9213da070bd8c17a620"
+    },
+    "ErCN.pdf": {
+      "source": "https://patentimages.storage.googleapis.com/78/0e/64/c9bf7c5b6dd13d/CN104087976B.pdf",
+      "sha256": "c68e7a5f4f6a1ca5d9d08116adeb88dff2dc4327a2541cf594b711e1395c5534"
+    },
+    "ercrossref.json": {
+      "source": "https://api.crossref.org/works/10.1007/s11434-011-4855-7",
+      "sha256": "d3a2fa2c5c73cf72d7c425c71dff34bbd6769b4f49cc3fbfb19c74199c27956d"
+    },
+    "eropenalex.json": {
+      "source": "https://api.openalex.org/works/https://doi.org/10.1007/s11434-011-4855-7",
+      "sha256": "e8e101425556f4403104bb1dc54f06b7a27ec6c344c4d634b8eb2e0a3ba6c4d5"
+    },
+    "erscience.html": {
+      "source": "https://www.sciengine.com/doi/10.1007/s11434-011-4855-7",
+      "sha256": "9e60c071836e6cdb47ac37f03768c03250b24265622a5e85922ae6f53967ca49"
+    },
+    "MgAgY.pdf": {
+      "source": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/28ba655e-2bd7-47a2-b877-136552e7369a/content",
+      "sha256": "b0ee8c29e504c6b3a288f2161572cc526045753c5fcd842ffd3def86488a8598"
+    },
+    "RECo.pdf": {
+      "source": "https://mmp.iphy.ac.cn/UpLoadFile/2010012011064873499.pdf",
+      "sha256": "9e1b9b4068027274790d289e2b530481767da6769cdb6217e8c9a72c9fda00cd"
+    },
+    "RECo2.pdf": {
+      "source": "https://mmp.iphy.ac.cn/UpLoadFile/2010012113111973499.pdf",
+      "sha256": "95bc2c59a5b158df4336abb801a338858ce59ba743f69226bdb4aae0e656c062"
+    },
+    "RReview.pdf": {
+      "source": "https://mmp.iphy.ac.cn/UpLoadFile/2010012010524273499.pdf",
+      "sha256": "0c9513b4f1e7c2ed2da2736d4a056a6d4617e146be1d4afd034925119df4552b"
+    },
+    "SmCo1.gif": {
+      "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0925838806006086-gr1.gif",
+      "sha256": "1b23b91a099a023753500274acf992cdf4ca28b749382f918b5202a788e36ffa"
+    },
+    "SmCo2.gif": {
+      "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0925838806006086-gr2.gif",
+      "sha256": "35f42b35750f8c2b63fb7bb63388a0ed408cd08c1f1eaaf950e544e8ca5fb79e"
+    },
+    "SmCo3.gif": {
+      "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0925838806006086-gr3.gif",
+      "sha256": "6c4f91b72760e7955a21f0ddc850c2c6d74675830c29d9bd54762b561e47861e"
+    },
+    "SmCo4.jpg": {
+      "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0925838806006086-gr4.jpg",
+      "sha256": "de08f1f48663f4a44e7d20a395065d8535211f3ed46c12403c82426802f8197a"
+    },
+    "Sr.pdf": {
+      "source": "https://mmp.iphy.ac.cn/UpLoadFile/2012101613255173499.pdf",
+      "sha256": "913ed23324698099e2a86aaf2c1f52ba61447572a7099b31a39af18117202fcd"
+    },
+    "Tm.pdf": {
+      "source": "https://mmp.iphy.ac.cn/UpLoadFile/2013041513001773499.pdf",
+      "sha256": "1d8d73b36f08953ed591ea9ae596f8051a61b7ed2838b7d800ab68bca05cf982"
+    },
+    "Tm2.pdf": {
+      "source": "https://mmp.iphy.ac.cn/UpLoadFile/2010011716305873499.pdf",
+      "sha256": "09ee7566d06f24013142949293e3895b2f62fe8145b4e704ca059ce902854fa9"
+    },
+    "US20050263216A1.pdf": {
+      "source": "https://patentimages.storage.googleapis.com/e2/f4/a3/77715bbb73b4b4/US20050263216A1.pdf",
+      "sha256": "7d715a9be7c0b327f72ee70ad8c31fa2eb1b0e71a0ff4058370def0e0753ddde"
+    },
+    "WO2006111068A1.pdf": {
+      "source": "https://patentimages.storage.googleapis.com/4d/56/14/dfcceebb62757e/WO2006111068A1.pdf",
+      "sha256": "9d52372f85e09d23bea6de8a64db07b5fb4c083004539e249ffb6bfa76019a22"
+    },
+    "Yb.pdf": {
+      "source": "https://mmp.iphy.ac.cn/UpLoadFile/2010011716323973499.pdf",
+      "sha256": "4b23994cf60c063c52b9f3ac541fd4d5e27aa4c71e38da4075a9d178fec89686"
+    },
+    "ybCN.pdf": {
+      "source": "https://patentimages.storage.googleapis.com/8e/da/81/dc2d4dab39469d/CN100477025C.pdf",
+      "sha256": "c0ec2213d026dda815433042385ca730aca4164553525a18d6b3808dd9f66676"
+    },
+    "Ho–Al–Co bulk metallic glass.pdf": {
+      "source": "local",
+      "sha256": "ecc9dc85d02d9a6cebf7fdb2c02444c8fbc417369d3d961e9998bf306f7c50ef"
+    }
+  }
+}

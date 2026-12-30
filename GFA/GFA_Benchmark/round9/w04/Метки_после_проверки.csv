@@ -1,0 +1,80 @@
+﻿source;row;system;formula;original;label_mm;possible_proxy;retained_round8;present_registry
+ACS_Dmax;5406;Al-Co-Nd;Al25 Co20 Nd55;Nd55Al25Co20;2.0;False;False;True
+ACS_Dmax;5530;Al-Co-Lu;Al25 Co20 Lu55;Lu55Al25Co20;3.0;False;False;True
+ACS_Dmax;5534;Al-Co-Tb;Al25 Co20 Tb55;Tb55Al25Co20;3.0;False;False;True
+ACS_Dmax;5535;Al-Co-Tm;Al25 Co20 Tm55;Tm55Al25Co20;3.0;False;False;True
+ACS_Dmax;5537;Al-Co-Dy;Al25 Co20 Dy55;Dy55Al25Co20;3.0;False;False;True
+ACS_Dmax;5539;Al-Co-Ho;Al25 Co20 Ho55;Ho55Al25Co20;3.0;False;True;True
+ACS_Dmax;5622;Al-Co-Sm;Al25 Co20 Sm55;Sm55Al25Co20;4.0;False;False;True
+ACS_Dmax;5699;Al-Co-Pr;Al25 Co20 Pr55;Pr55Al25Co20;5.0;False;False;True
+ACS_CTTs;189;Al-Co-Pr;Al25 Co20 Pr55;Pr55Al25Co20;5.0;False;False;True
+ACS_CTTs;257;Al-Co-Sm;Al25 Co20 Sm55;Sm55Al25Co20;4.0;False;False;True
+ACS_CTTs;345;Al-Co-Lu;Al25 Co20 Lu55;Lu55Al25Co20;3.0;False;False;True
+ACS_CTTs;349;Al-Co-Tb;Al25 Co20 Tb55;Tb55Al25Co20;3.0;False;False;True
+ACS_CTTs;350;Al-Co-Tm;Al25 Co20 Tm55;Tm55Al25Co20;3.0;False;False;True
+ACS_CTTs;352;Al-Co-Dy;Al25 Co20 Dy55;Dy55Al25Co20;3.0;False;False;True
+ACS_CTTs;354;Al-Co-Ho;Al25 Co20 Ho55;Ho55Al25Co20;3.0;False;True;True
+ACS_CTTs;465;Al-Co-Nd;Al25 Co20 Nd55;Nd55Al25Co20;2.0;False;False;True
+R03;112;Al-Co-Nd;Al25 Co20 Nd55;Nd55Al25Co20;2.0;False;False;True
+R03;164;Al-Co-Tb;Al25 Co20 Tb55;Tb55Al25Co20;3.0;False;False;True
+R03;166;Al-Co-Dy;Al25 Co20 Dy55;Dy55Al25Co20;3.0;False;False;True
+R03;167;Al-Co-Ho;Al25 Co20 Ho55;Ho55Al25Co20;3.0;False;True;True
+R03;169;Al-Co-Tm;Al25 Co20 Tm55;Tm55Al25Co20;3.0;False;False;True
+R03;174;Al-Co-Lu;Al25 Co20 Lu55;Lu55Al25Co20;3.0;False;False;True
+R03;213;Al-Co-Sm;Al25 Co20 Sm55;Sm55Al25Co20;4.0;False;False;True
+R03;265;Al-Co-Pr;Al25 Co20 Pr55;Pr55Al25Co20;5.0;False;False;True
+R18;112;Al-Co-Nd;Al25 Co20 Nd55;Nd55Al25Co20;2.0;False;False;True
+R18;164;Al-Co-Tb;Al25 Co20 Tb55;Tb55Al25Co20;3.0;False;False;True
+R18;166;Al-Co-Dy;Al25 Co20 Dy55;Dy55Al25Co20;3.0;False;False;True
+R18;167;Al-Co-Ho;Al25 Co20 Ho55;Ho55Al25Co20;3.0;False;True;True
+R18;169;Al-Co-Tm;Al25 Co20 Tm55;Tm55Al25Co20;3.0;False;False;True
+R18;174;Al-Co-Lu;Al25 Co20 Lu55;Lu55Al25Co20;3.0;False;False;True
+R18;213;Al-Co-Sm;Al25 Co20 Sm55;Sm55Al25Co20;4.0;False;False;True
+R18;265;Al-Co-Pr;Al25 Co20 Pr55;Pr55Al25Co20;5.0;False;False;True
+R08_train;33;Al-Co-Dy;Al25 Co20 Dy55;"{""Al"": 0.25, ""Co"": 0.2, ""Dy"": 0.55}";3.0;False;False;True
+R08_train;313;Al-Co-Sm;Al25 Co20 Sm55;"{""Al"": 0.25, ""Co"": 0.2, ""Sm"": 0.55}";4.0;False;False;True
+R08_train;339;Al-Co-Nd;Al25 Co20 Nd55;"{""Al"": 0.25, ""Co"": 0.2, ""Nd"": 0.55}";2.0;False;False;True
+R08_train;652;Al-Co-Tm;Al25 Co20 Tm55;"{""Al"": 0.25, ""Co"": 0.2, ""Tm"": 0.55}";3.0;False;False;True
+R08_train;741;Al-Co-Pr;Al25 Co20 Pr55;"{""Al"": 0.25, ""Co"": 0.2, ""Pr"": 0.55}";5.0;False;False;True
+R08_test;22;Al-Co-Ho;Al25 Co20 Ho55;"{""Al"": 0.25, ""Co"": 0.2, ""Ho"": 0.55}";3.0;False;True;True
+R08_test;148;Al-Co-Lu;Al25 Co20 Lu55;"{""Al"": 0.25, ""Co"": 0.2, ""Lu"": 0.55}";3.0;False;False;True
+R08_test;197;Al-Co-Tb;Al25 Co20 Tb55;"{""Al"": 0.25, ""Co"": 0.2, ""Tb"": 0.55}";3.0;False;False;True
+R11;89;Al-Co-Nd;Al25 Co20 Nd55;"{""Al"": 0.25, ""Co"": 0.2, ""Nd"": 0.55}";2.0;False;False;True
+R11;129;Al-Co-Tb;Al25 Co20 Tb55;"{""Al"": 0.25, ""Co"": 0.2, ""Tb"": 0.55}";3.0;False;False;True
+R11;131;Al-Co-Dy;Al25 Co20 Dy55;"{""Al"": 0.25, ""Co"": 0.2, ""Dy"": 0.55}";3.0;False;False;True
+R11;132;Al-Co-Ho;Al25 Co20 Ho55;"{""Al"": 0.25, ""Co"": 0.2, ""Ho"": 0.55}";3.0;False;True;True
+R11;134;Al-Co-Tm;Al25 Co20 Tm55;"{""Al"": 0.25, ""Co"": 0.2, ""Tm"": 0.55}";3.0;False;False;True
+R11;139;Al-Co-Lu;Al25 Co20 Lu55;"{""Al"": 0.25, ""Co"": 0.2, ""Lu"": 0.55}";3.0;False;False;True
+R11;170;Al-Co-Sm;Al25 Co20 Sm55;"{""Al"": 0.25, ""Co"": 0.2, ""Sm"": 0.55}";4.0;False;False;True
+R11;209;Al-Co-Pr;Al25 Co20 Pr55;"{""Al"": 0.25, ""Co"": 0.2, ""Pr"": 0.55}";5.0;False;False;True
+R11;1747;Ce-Cu-Ga;Ce70 Cu26 Ga4;"{""Ce"": 0.7, ""Cu"": 0.26, ""Ga"": 0.04}";3.0;False;True;True
+R11;1748;Ce-Cu-Ga;Ce70 Cu24 Ga6;"{""Ce"": 0.7, ""Cu"": 0.24, ""Ga"": 0.06}";10.0;False;True;True
+R11;1749;Ce-Cu-Ga;Ce70 Cu20 Ga10;"{""Ce"": 0.7, ""Cu"": 0.2, ""Ga"": 0.1}";10.0;False;True;True
+R11;1750;Ce-Cu-Ga;Ce70 Cu18 Ga12;"{""Ce"": 0.7, ""Cu"": 0.18, ""Ga"": 0.12}";8.0;False;True;True
+R11;1751;Ce-Cu-Ga;Ce70 Cu15 Ga15;"{""Ce"": 0.7, ""Cu"": 0.15, ""Ga"": 0.15}";3.0;False;True;True
+R11;1845;Cu-Mg-Sm;Cu25 Mg65 Sm10;"{""Cu"": 0.25, ""Mg"": 0.65, ""Sm"": 0.1}";5.0;False;False;False
+R11;1946;Ni-P-Ta;Ni59.2 P2 Ta38.8;"{""Ni"": 0.592, ""P"": 0.02, ""Ta"": 0.388}";2.0;False;False;False
+R17;619;Ce-Cu-Ga;Ce70 Cu26 Ga4;Ce70Ga4Cu26;3.0;False;True;True
+R17;620;Ce-Cu-Ga;Ce70 Cu24 Ga6;Ce70Ga6Cu24;10.0;False;True;True
+R17;621;Ce-Cu-Ga;Ce70 Cu20 Ga10;Ce70Ga10Cu20;10.0;False;True;True
+R17;622;Ce-Cu-Ga;Ce70 Cu18 Ga12;Ce70Ga12Cu18;8.0;False;True;True
+R17;623;Ce-Cu-Ga;Ce70 Cu15 Ga15;Ce70Ga15Cu15;3.0;False;True;True
+R21;251;Cu-Mg-Sm;Cu25 Mg65 Sm10;Mg65 Cu25 Sm10;5.0;False;False;False
+R21;253;Al-Co-Pr;Al25 Co20 Pr55;Pr55 Al25 Co20;5.0;False;False;True
+R21;348;Al-Co-Sm;Al25 Co20 Sm55;Sm55 Al25 Co20;4.0;False;False;True
+R21;462;Al-Co-Ho;Al25 Co20 Ho55;Ho55 Al25 Co20;3.0;False;True;True
+R21;476;Al-Co-Dy;Al25 Co20 Dy55;Dy55 Al25 Co20;3.0;False;False;True
+R21;496;Al-Co-Tb;Al25 Co20 Tb55;Tb55 Al25 Co20;3.0;False;False;True
+R21;499;Al-C-La;Al32.5 C10 La57.5;La57.5 Al32.5 C10;3.0;False;True;False
+R21;501;Al-C-La;Al30 C10 La60;La60 Al30 C10;3.0;False;True;False
+R21;502;Al-C-La;Al27.5 C10 La62.5;La62.5 Al27.5 C10;3.0;False;True;False
+R21;510;Mg-Sr-Zn;Mg18 Sr60 Zn22;Sr60 Mg18 Zn22;3.0;False;False;False
+R21;587;Co-Ni-Ta;Co18 Ni40 Ta42;Ta42 Ni40 Co18;2.0;False;False;False
+R21;650;Al-Co-Nd;Al25 Co20 Nd55;Nd55 Al25 Co20;2.0;False;False;True
+R21;662;Mg-Yb-Zn;Mg17.5 Yb62.5 Zn20;Yb62.5 Zn20 Mg17.5;2.0;False;True;False
+R21;674;Al-C-La;Al25 C10 La65;La65 Al25 C10;2.0;False;True;False
+R21;677;Al-C-La;Al22.5 C10 La67.5;La67.5 Al22.5 C10;2.0;False;True;False
+R21;815;Mg-Yb-Zn;Mg10 Yb70 Zn20;Yb70 Zn20 Mg10;1.0;False;True;False
+R21;6249;B-Co-Hf;B35 Co55 Hf10;Co55 Hf10 B35;1.5;False;False;False
+R21;6351;Al-Co-Pr;Al10 Co25 Pr65;Pr65 Co25 Al10;4.0;False;False;False
+R21;6352;Al-Co-Nd;Al10 Co25 Nd65;Nd65 Co25 Al10;3.0;False;False;False

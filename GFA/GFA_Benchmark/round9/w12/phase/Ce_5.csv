@@ -1,0 +1,3 @@
+﻿system,formula,xCe,xCu,xGa,kind,DOI,locator,URL,local,sha256
+Ce-Cu-Ga,CeCu4Ga,0.166666666667,0.666666666667,0.166666666667,existing_only,10.1016/0921-4526(91)90527-l,"Abstract, x=.8/.6",https://api.openaire.eu/search/publications?doi=10.1016/0921-4526(91)90527-L&format=json,ce41991_o.json,7189bbc99ffce7ca77c2ce23c18fbfc44f8ae90d1c5fb8a40197c9a54e77684b
+Ce-Cu-Ga,CeCu3Ga2,0.166666666667,0.5,0.333333333333,existing_only,10.1016/0921-4526(91)90527-l,"Abstract, x=.8/.6",https://api.openaire.eu/search/publications?doi=10.1016/0921-4526(91)90527-L&format=json,ce41991_o.json,7189bbc99ffce7ca77c2ce23c18fbfc44f8ae90d1c5fb8a40197c9a54e77684b

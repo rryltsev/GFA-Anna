@@ -1,0 +1,21 @@
+Z23 27 unique inner training sets, 10 outer groups
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:    4.8s
+[Parallel(n_jobs=4)]: Done  27 out of  27 | elapsed:    7.3s finished
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Z23 Ag-Mg-Yb
+Z23 Al-Co-Ho
+Z23 B-Co-W
+Z23 Al-C-La
+[Parallel(n_jobs=4)]: Done   4 out of   9 | elapsed:   22.3s remaining:   27.9s
+Z23 Ca-Mg-Pd
+Z23 Mg-Pd-Yb
+[Parallel(n_jobs=4)]: Done   6 out of   9 | elapsed:   42.0s remaining:   21.0s
+Z23 Cu-Mg-Yb
+Z23 Ce-Cu-Ga
+Z23 Mg-Yb-Zn
+[Parallel(n_jobs=4)]: Done   9 out of   9 | elapsed:   57.0s finished
+   variant  systems         C      hit2       mae      rmse
+0  blocked        9  0.456999  0.333333  3.111067  3.317468
+1   strict        9  0.350396  0.000000  1.977684  2.212254
+Stack replay validated 27

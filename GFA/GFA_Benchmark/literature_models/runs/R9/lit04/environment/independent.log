@@ -1,0 +1,3 @@
+2026-12-29T16:57:57.621009+05:00 ['<project>\\.venv\\Scripts\\python.exe', '-B', '<project>\\GFA_Benchmark\\literature_models\\fourth\\src\\verify_metrics.py', '--out', 'literature_models\\runs\\R9\\lit04', '--prior', 'literature_models\\runs\\R9\\lit03']
+OK: 8160 prior predictions unchanged, 2400 Ward seed rows, 960 new predictions, 120 class distributions, 72 series rows, 72 system rows, 8 summaries, 560 Ward contrasts.
+Seconds 0.4280058000003919 Exit 0

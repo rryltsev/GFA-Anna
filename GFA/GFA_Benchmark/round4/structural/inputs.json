@@ -1,0 +1,19 @@
+{
+ "sha256": "addfb27d983bd075a789a40409259e7d6f6fe85080a2599acf22d493d3287285",
+ "systems": [
+  "Ag-Ca-Mg",
+  "Ag-Mg-Y",
+  "Ag-Mg-Yb",
+  "Ag-P-Pt",
+  "Al-Co-Ho",
+  "B-Co-Er",
+  "Be-Cu-Zr",
+  "Ca-Mg-Pd",
+  "Ce-Cu-Ga",
+  "Cu-Ga-Zr",
+  "Cu-Mg-Yb",
+  "Mg-Pd-Yb"
+ ],
+ "source": "structural.csv",
+ "eligibility": "structural_allowlist.csv"
+}

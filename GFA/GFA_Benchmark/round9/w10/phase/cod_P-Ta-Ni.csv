@@ -1,0 +1,10 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-29T01:10:47+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " P[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Ta[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Ni[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 3 AND 3 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc

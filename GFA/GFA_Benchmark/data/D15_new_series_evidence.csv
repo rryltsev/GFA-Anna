@@ -1,0 +1,14 @@
+system,D15_row,D15_formula,Rc_K_s,evidence,matched_rows,source_formula,source_Rcs,reference_doi
+Al-Fe-Nd,all/split_69/train:25,Al10Fe20Nd70,1000.0,TTT_homogeneous,D14_HF:259,Al10Fe20Nd70,1000.0,10.1016/j.matlet.2003.08.010
+Al-Fe-Nd,all/split_69/train:26,Al10Fe30Nd60,12.000000000000002,secondary_table,"D14_xlsx:GPT_tables-standardized_MG!218,262",Al10Fe30Nd60,"12,12","10.1016/S0022-3093(00)00064-8,10.1016/S1359-6462(99)00417-0"
+Al-Fe-Nd,all/split_69/train:41,Al20Fe20Nd60,160.00000000000009,gamma_estimate,D14_HF:222,Al20Fe20Nd60,160.0,10.1016/j.intermet.2006.01.033
+Ca-Mg-Zn,all/split_69/train:103,Ca5Mg65Zn30,111.00000000000004,Dmax_estimate,D14_HF:219,Ca5Mg65Zn30,111.0,10.1016/j.tca.2023.179517
+Ca-Mg-Zn,all/split_69/train:106,Ca65Mg15Zn20,20.000000000000004,secondary_table,"D14_xlsx:GPT_tables-standardized_MG!45,D13:51",Ca65Mg15Zn20,"20,20","10.1016/j.jmrt.2020.09.082,10.1016/j.jallcom.2008.07.087"
+Ca-Mg-Zn,all/split_69/train:104,Ca6Mg65Zn29,40.000000000000014,Dmax_estimate,D14_HF:179,Ca6Mg65.2Zn28.8,40.0,10.1016/j.jnoncrysol.2016.11.011
+Ca-Mg-Zn,all/split_69/train:105,Ca6Mg67Zn27,62.5,Dmax_estimate,D14_HF:195,Ca6Mg67.2Zn26.8,62.5,10.1016/j.jnoncrysol.2016.11.011
+Cu-Ti-Zr,all/split_69/train:138,Cu50Ti10Zr40,100.0,secondary_citation,D14_HF:210,Cu50Ti10Zr40,100.0,10.1016/j.msea.2003.10.172
+Cu-Ti-Zr,all/split_69/train:139,Cu50Ti35Zr15,2420.815,Turnbull_TS_mean,"D14_HF:165,267",Cu50Ti35Zr15,"21.63,4820.0",10.1016/j.intermet.2007.07.008
+Cu-Ti-Zr,all/split_69/train:140,Cu50Ti45Zr5,373799.9999999999,Turnbull_TS_mean,"D14_HF:280,286",Cu50Ti45Zr5,"13600.0,734000.0",10.1016/j.intermet.2007.07.008
+Cu-Ti-Zr,all/split_69/train:141,Cu50Ti8Zr42,106.94500000000001,Turnbull_TS_mean,"D14_HF:44,226",Cu50Ti7.5Zr42.5,"0.89,213.0",10.1016/j.intermet.2007.07.008
+Cu-Ti-Zr,all/split_69/train:146,Cu60Ti10Zr30,90.48000000000002,Turnbull_TS_mean,"D14_HF:45,223",Cu60Ti10Zr30,"0.96,180.0",10.1016/j.intermet.2007.07.008
+Cu-Ti-Zr,all/split_69/train:147,Cu60Ti8Zr32,69.3200000000001,Turnbull_TS_mean,"D14_HF:37,221",Cu60Ti7.5Zr32.5,"0.64,138.0",10.1016/j.intermet.2007.07.008

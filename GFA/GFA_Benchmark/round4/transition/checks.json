@@ -1,0 +1,23 @@
+{
+  "system": "B-Co-Ta",
+  "ternary": 6,
+  "all_same": true,
+  "equal_old_secondary": 6,
+  "overlaps": {
+    "excluded": false,
+    "landolt": false,
+    "old_RF": false,
+    "studied": false
+  },
+  "comparable_pairs": 11,
+  "hashes": {
+    "WangArticle": "d67972b09b3d213deef388cbda2646ff89b96b74035aadf4b65682ec4d65bee7",
+    "Wang_tab1.jpg": "08da6d5613f5fc86dffa847088dbcbc5ec62872e37aec85f4d405422c8740717",
+    "Wang_tab2.jpg": "526341edf7080478afb9afdde2404491e3c3e513a70a5790c9dab397b9ee6d24",
+    "Wang_figAb.jpg": "a86ee093eb71ab759048b87a860791b749b2df5ac24e3f85ac62eaebc809d3e4",
+    "wang_first.csv": "169f7ad15a96735d9ebbc6f39a6b1d398c7f5e00aad2f10e65eb289219d2f877",
+    "../early/Wang_reader2.csv": "169f7ad15a96735d9ebbc6f39a6b1d398c7f5e00aad2f10e65eb289219d2f877",
+    "../../expansion/iron/support.tsv": "3a62f525fd294fc39844ba9e2b160e94b25125aff2fa57905cb5215d2544208d",
+    "primary.tsv": "4d898b29a023a3a59a5e1e5dab4744b6062d131ca4468180292083541d08170c"
+  }
+}

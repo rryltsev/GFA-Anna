@@ -1,0 +1,24 @@
+﻿edge,systems,core_formulas,MPDS_records,MPDS_nominal,exact_core,unmatched_core,unmatched_MPDS
+Ag-Mg,Ag-Mg-Yb,4,9,8,2,AgMg3 AgMg4,Mg0.975Ag0.025 Mg37Ag9 Mg54Ag17 Mg1.04Ag2.96 Mg25Ag8 Mg5Ag2
+Ag-Yb,Ag-Mg-Yb,6,9,6,5,Ag9Yb2,Ag0.99Yb0.01
+Al-C,Al-C-La,1,2,2,1,,Al0.015C0.985
+Al-Co,Al-Co-Ho,5,12,10,5,,Co4Al12.35 Co6Al19 Co0.87Al0.13 Co3Al Co12.5Al37.04
+Al-Ho,Al-Co-Ho,5,8,6,5,,Ho2Al17
+Al-La,Al-C-La,7,9,8,5,Al4La5 AlLa2,La0.88Al2.12 LaAl4 La16.1Al12.9
+B-Co,B-Co-W,3,8,8,3,,Co0.05B CoB0.02 Co23B6 Co5B16 Co1.0B105
+B-W,B-Co-W,3,10,7,3,,W0.01B WB2 W0.86B3 WB4
+C-La,Al-C-La,2,4,3,2,,La0.99C0.01
+Ca-Mg,Ca-Mg-Pd,1,2,2,1,,Ca0.029Mg0.971
+Ca-Pd,Ca-Mg-Pd,7,7,7,6,Ca9Pd,CaPd5.219
+Ce-Cu,Ce-Cu-Ga,5,6,5,4,Cu4Ce,Cu25.5Ce7
+Ce-Ga,Ce-Cu-Ga,5,7,6,5,,Ce5Ga3
+Co-Ho,Al-Co-Ho,8,12,9,7,Co5.5Ho,HoCo5 Ho0.95Co5.1
+Co-W,B-Co-W,2,4,4,2,,W0.12Co0.88 W0.15Co0.85
+Cu-Ga,Ce-Cu-Ga,3,7,7,2,Cu0.778Ga0.222,Cu0.75Ga0.25 Cu0.8Ga0.2 Cu0.769Ga0.231 Cu29Ga19.33 Cu8.06Ga4.92
+Cu-Mg,Cu-Mg-Yb,2,3,3,2,,Mg0.03Cu0.97
+Cu-Yb,Cu-Mg-Yb,5,9,7,4,Cu7Yb2,Cu0.99Yb0.01 Cu5.36Yb0.82 Cu23Yb6
+Mg-Pd,Ca-Mg-Pd|Mg-Pd-Yb,10,16,12,7,Mg6Pd Mg79Pd21 Mg9Pd11,Mg85Pd14 Mg3Pd5 MgPd0.10 Mg57Pd13 Mg56.4Pd13.5
+Mg-Yb,Ag-Mg-Yb|Cu-Mg-Yb|Mg-Pd-Yb|Mg-Yb-Zn,1,4,4,1,,Mg0.99Yb0.01 Mg0.04Yb0.96 MgYb
+Mg-Zn,Mg-Yb-Zn,5,7,7,4,Mg12Zn13,Mg0.972Zn0.028 Mg21Zn25 Mg4Zn7
+Pd-Yb,Mg-Pd-Yb,9,10,8,7,Pd2Yb Pd7Yb,Yb0.08Pd0.92
+Yb-Zn,Mg-Yb-Zn,6,11,9,6,,Zn73.42Yb12.52 Zn13Yb Zn17Yb3

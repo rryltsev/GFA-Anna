@@ -1,2 +1,15 @@
 * text=auto eol=lf
+# Archived studies contain hashed CSVs with mixed LF/CRLF and UTF-8 BOMs.
+GFA/** -text
+MD/** -text
+thermodynamics/** -text
+manuscript/** -text
 *.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.gz binary
+*.parquet binary
+*.npy binary
+*.npz binary

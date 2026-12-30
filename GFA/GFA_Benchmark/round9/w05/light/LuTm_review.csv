@@ -1,0 +1,7 @@
+﻿source,doi,formula,label,diameter_text_mm,diameter_Fig1_mm,Tg_K,Tx_K,Tl_K,locator,status
+APL,10.1063/1.2908047,Tm55Al25Co20,Tm55Al25Co20,3,3,678,733,1180,"p. 141906-1 and 141906-2, Table I and Fig. 1",sample only
+APL,10.1063/1.2908047,Tm39Al25Co20Y16,Tm39Al25Co20Y16,5,5,664,735,1090,"p. 141906-1 and 141906-2, Table I and Fig. 1",quaternary
+JNCS,10.1016/j.jnoncrysol.2008.07.012,Lu55Al25Co20,Lu55Co20Y16,5,,,,,"Open publisher abstract, Results and discussions first paragraph. Fig. 1 trace 1 from top.","ambiguous XRD label, 91 at.%; compare blue DSC in Fig. 2"
+JNCS,10.1016/j.jnoncrysol.2008.07.012,Lu39Al25Co20Y16,Lu39Al25Co20Y16,5,,,,,"Open publisher abstract, Results and discussions first paragraph. Fig. 1 trace 2 from top.",quaternary
+JNCS,10.1016/j.jnoncrysol.2008.07.012,Tm55Al25Co20,Tm55Al25Co20,5,,,,,"Open publisher abstract, Results and discussions first paragraph. Fig. 1 trace 3 from top.","ambiguous size, same group earlier APL says 3 mm"
+JNCS,10.1016/j.jnoncrysol.2008.07.012,Tm39Al25Co20Y16,Tm39Al25Co20Y16,5,,,,,"Open publisher abstract, Results and discussions first paragraph. Fig. 1 trace 4 from top.",quaternary

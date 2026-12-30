@@ -1,0 +1,27 @@
+test_features (test_features.TestFeatures.test_features) ... ok
+test_gamma1 (test_r9.TestR9.test_gamma1) ... ok
+test_gamma23 (test_r9.TestR9.test_gamma23) ... ok
+test_integrity (test_r9.TestR9.test_integrity) ... ok
+test_overlap (test_r9.TestR9.test_overlap) ... ok
+test_random (test_r9.TestR9.test_random) ... ok
+test_report_reconstruction (test_r9.TestR9.test_report_reconstruction) ... ok
+test_ties_and_units (test_r9.TestR9.test_ties_and_units) ... ok
+test_validation (test_r9.TestR9.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.011s
+
+OK
+{
+  "systems": 9,
+  "series": 9,
+  "sources": 7,
+  "n": 120,
+  "pairs": 641,
+  "C": 0.587060381038161,
+  "hit2": 0.2222222222222222,
+  "regret2_mm": 1.7222222222222223,
+  "best2_mm": 2.1666666666666665
+}
+Verified 453 method/system blocks in 13 scenarios with 330 forest fits
+OOXML verified 9 tabs, 8 filters, 428 rows, 716 formulas including 310 links with saved targets.

@@ -1,0 +1,30 @@
+[
+  {
+    "upload_id": "T5TodGQZTNSI9dWdftZUpA",
+    "mainfile": "aimd_test_batch_1/sac-cool_9-run84_NSW100_M3_aimd_equi2000-iter2_part2/OUTCAR",
+    "entry_id": "U-ZHpsymQY52qBj_WigN5N0XN8Xf",
+    "url": "https://nomad-lab.eu/prod/v1/api/v1/uploads/T5TodGQZTNSI9dWdftZUpA/raw/aimd_test_batch_1/sac-cool_9-run84_NSW100_M3_aimd_equi2000-iter2_part2/OUTCAR",
+    "sha256": "CEE33218C0F83520D73CF6282646A13FA549024D3597CCE5FD8ACB1D67398A99"
+  },
+  {
+    "upload_id": "RmlF1kk-Tx6qIwbv86HCzQ",
+    "mainfile": "aimd_train_batch_1/sac-cool_4-run102_NSW100_M3_aimd_equi2000-iter2_part2/OUTCAR",
+    "entry_id": "Kgl88LyTKsyqxH9SRFwQDgRwBaIK",
+    "url": "https://nomad-lab.eu/prod/v1/api/v1/uploads/RmlF1kk-Tx6qIwbv86HCzQ/raw/aimd_train_batch_1/sac-cool_4-run102_NSW100_M3_aimd_equi2000-iter2_part2/OUTCAR",
+    "sha256": "456812B6BC02F509746F9BAD61844CEC974526B8C07F24506ADFC7B26571C419"
+  },
+  {
+    "upload_id": "RmlF1kk-Tx6qIwbv86HCzQ",
+    "mainfile": "aimd_train_batch_1/sac-cool_4-run68_NSW100_M3_aimd_equi2000-iter2_part2/OUTCAR",
+    "entry_id": "JhTED2Xxnf7klrHtuWIK1AA9Lb19",
+    "url": "https://nomad-lab.eu/prod/v1/api/v1/uploads/RmlF1kk-Tx6qIwbv86HCzQ/raw/aimd_train_batch_1/sac-cool_4-run68_NSW100_M3_aimd_equi2000-iter2_part2/OUTCAR",
+    "sha256": "9DB52140FD744753188A9A6865D941940D6E4C2062FE965954479EC540675EC5"
+  },
+  {
+    "upload_id": "XJBPMb3ySxi285d1q37h0Q",
+    "mainfile": "aimd_train_batch_2/sac-cool_9-run137_NSW100_M3_aimd_equi2000-iter2_part2/OUTCAR",
+    "entry_id": "IOBL6vsJB-SLXnGhInJAqv5n-SlS",
+    "url": "https://nomad-lab.eu/prod/v1/api/v1/uploads/XJBPMb3ySxi285d1q37h0Q/raw/aimd_train_batch_2/sac-cool_9-run137_NSW100_M3_aimd_equi2000-iter2_part2/OUTCAR",
+    "sha256": "03E168D2681CBF058388DAAFDA841B7413D1885AA4ED0C72AE5A1D8E38503413"
+  }
+]

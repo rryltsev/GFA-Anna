@@ -1,0 +1,13 @@
+{
+  "checked": 621,
+  "equal": 621,
+  "ternary": 177,
+  "ternary_match": 177,
+  "R9_n": 120,
+  "missing": [
+    "Predictedgfa",
+    "Predictedgfa:P(BMG)",
+    "Predictedgfa:P(Ribbon)",
+    "Predictedgfa:P(None)"
+  ]
+}

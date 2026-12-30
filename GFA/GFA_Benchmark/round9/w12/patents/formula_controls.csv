@@ -1,0 +1,18 @@
+﻿publication,locator,expression,x,calculated_at_percent,elements,count,screened_out,reason
+US5725684A,Fig. 7 col. 6,Nd90-xFexAl10,10,Nd80Fe10Al10,Al-Fe-Nd,3,1,"prior mask, map already read in round5"
+US5725684A,Fig. 7 col. 6,Nd90-xFexAl10,20,Nd70Fe20Al10,Al-Fe-Nd,3,1,"prior mask, map already read in round5"
+US5725684A,Fig. 7 col. 6,Nd90-xFexAl10,25,Nd65Fe25Al10,Al-Fe-Nd,3,1,"prior mask, map already read in round5"
+US5725684A,Fig. 7 col. 6,Nd90-xFexAl10,30,Nd60Fe30Al10,Al-Fe-Nd,3,1,"prior mask, map already read in round5"
+US5725684A,Fig. 7 col. 6,Nd90-xFexAl10,35,Nd55Fe35Al10,Al-Fe-Nd,3,1,"prior mask, map already read in round5"
+US5725684A,Fig. 7 col. 6,Nd90-xFexAl10,40,Nd50Fe40Al10,Al-Fe-Nd,3,1,"prior mask, map already read in round5"
+US5725684A,Fig. 7 col. 6,Nd90-xFexAl10,45,Nd45Fe45Al10,Al-Fe-Nd,3,1,"prior mask, map already read in round5"
+US5725684A,Fig. 7 col. 6,Nd90-xFexAl10,50,Nd40Fe50Al10,Al-Fe-Nd,3,1,"prior mask, map already read in round5"
+CN112210729A,examples and §0049,Mg70-xZn30Cex,2,Mg68Zn30Ce2,Ce-Mg-Zn,3,0,"ribbons 1–2 mm wide, 20–30 micrometres thick"
+CN112210729A,examples and §0049,Mg70-xZn30Cex,4,Mg66Zn30Ce4,Ce-Mg-Zn,3,0,"ribbons 1–2 mm wide, 20–30 micrometres thick"
+CN112210729A,examples and §0049,Mg70-xZn30Cex,6,Mg64Zn30Ce6,Ce-Mg-Zn,3,0,"ribbons 1–2 mm wide, 20–30 micrometres thick"
+CN112210729A,examples and §0049,Mg70-xZn30Cex,8,Mg62Zn30Ce8,Ce-Mg-Zn,3,0,"ribbons 1–2 mm wide, 20–30 micrometres thick"
+CN121137489A,"example 1, §§0027,0053",(Tm67Cu33)80Al20,,Tm53.6Cu26.4Al20,Al-Cu-Tm,3,0,melt-spun strip
+CN101570837A,§§0043–0044,(Zr0.7Ti0.2Ta0.1)80(Cu0.55Ni0.30Pt0.15)17Be3,,Zr56Ti16Ta8Cu9.35Ni5.1Pt2.55Be3,Be-Cu-Ni-Pt-Ta-Ti-Zr,7,0,"7 elements, only the first cluster looks ternary"
+CN102915820A,§0051,(Co0.6Fe0.3Ni0.1)69(B0.811Si0.189)26Nb5,,Co41.4Fe20.7Ni6.9B21.086Si4.914Nb5,B-Co-Fe-Nb-Ni-Si,6,0,"6 elements, rod 4 mm"
+CN108531834A,p. 6 §0038,(Fe0.9Ni0.1)36Cr23Mo18(C0.9P0.1)15B6Y2,,Fe32.4Ni3.6Cr23Mo18C13.5P1.5B6Y2,B-C-Cr-Fe-Mo-Ni-P-Y,8,0,"8 elements, full charge line. §0036 shorter and incomplete"
+CN102758151B,p. 6 Table 2 final row,(Fe71.2B24Y4.8)96Nb4,,Fe68.352B23.04Y4.608Nb4,B-Fe-Nb-Y,4,0,"quaternary comparator, thermal data"

@@ -1,0 +1,11 @@
+{
+ "sha256": "094eba1699a7dce35c63a50a4626082c716f90d580c623ca7fabb3a44a05efa8",
+ "systems": [
+  "B-Co-Mo",
+  "B-Co-Nb",
+  "B-Co-W",
+  "La-Mg-Ni"
+ ],
+ "source": "round5\\phases\\phases.csv",
+ "eligibility": "round5\\phases\\allowlist.csv"
+}

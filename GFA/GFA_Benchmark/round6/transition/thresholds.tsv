@@ -1,0 +1,13 @@
+source	file	doi	page	location	method	formula	Dmm	Tg	Tx	Tl	temperature_unit
+Zhang10Sb	NiSb_1.jpg	10.1016/j.jallcom.2009.10.259	513-516	Fig1.Sb0.2	suction_Cu_rod_XRD_cross_section	Ni61.41538462Nb38.38461538Sb0.2	>=3				
+Zhang10Sb	NiSb_1.jpg	10.1016/j.jallcom.2009.10.259	513-516	Fig1.Sb0.5	suction_Cu_rod_XRD_cross_section	Ni61.23076923Nb38.26923077Sb0.5	>=3				
+Zhang10Sb	NiSb_1.jpg	10.1016/j.jallcom.2009.10.259	513-516	Fig1.Sb1	suction_Cu_rod_XRD_cross_section	Ni60.92307692Nb38.07692308Sb1	>=3				
+Zhang10Sb	NiSb_1.jpg	10.1016/j.jallcom.2009.10.259	513-516	Fig1.Sb2	suction_Cu_rod_XRD_cross_section	Ni60.30769231Nb37.69230769Sb2	<3				
+Zhang10Sb	NiSb_1.jpg	10.1016/j.jallcom.2009.10.259	513-516	Fig1.Sb3	suction_Cu_rod_XRD_cross_section	Ni59.69230769Nb37.30769231Sb3	<3				
+Zhang10Sb	NiSb_1.jpg	10.1016/j.jallcom.2009.10.259	513-516	Fig1.Sb5	suction_Cu_rod_XRD_cross_section	Ni58.46153846Nb36.53846154Sb5	<3				
+Zhang10Sb	NiSb_1.jpg	10.1016/j.jallcom.2009.10.259	513-516	Fig1.Sb7.7	suction_Cu_rod_XRD_cross_section	Ni56.80000000Nb35.50000000Sb7.7	<3				
+Fan26FePB	FePBSupp.pdf	10.1016/j.jnoncrysol.2026.124153	2	FigS1.x4	J-quenching_rod_XRD	Fe80P16B4	<1				
+Fan26FePB	FePBSupp.pdf	10.1016/j.jnoncrysol.2026.124153	2	FigS1.x8	J-quenching_rod_XRD	Fe80P12B8	<1				
+Fan26FePB	FePBSupp.pdf	10.1016/j.jnoncrysol.2026.124153	2	FigS1.x12	J-quenching_rod_XRD	Fe80P8B12	<1				
+Fan26FePB	FePB_8.jpg	10.1016/j.jnoncrysol.2026.124153	124153	Fig8a.XRD_Rod	J-quenching_rod_XRD	Fe80P7B13	>=1.10				
+Fan26FePB	FePBSupp.pdf	10.1016/j.jnoncrysol.2026.124153	2	FigS1.x16	J-quenching_rod_XRD	Fe80P4B16	<1				

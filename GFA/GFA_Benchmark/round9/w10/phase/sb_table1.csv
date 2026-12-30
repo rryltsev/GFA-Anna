@@ -1,0 +1,14 @@
+﻿phase,first,second,kind,caution,DOI,public_index,metadata_sha256
+(Nb),Nb,Nb0.96Ni0.02Sb0.02,sample,"bcc terminal, isolated observed sample",10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+mu,Nb1.12Ni0.88,Nb1.06Ni0.94,range,W6Fe7. Label NbNi and text Nb6Ni7. Use explicit entries.,10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+NbNi3,NbNi3,,nominal,TiAl3 type,10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+(Ni),Ni,Ni0.94Nb0.06,sample,"fcc terminal, reference and binary",10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+(Ni),Ni0.93Nb0.05Sb0.02,Ni0.93Nb0.02Sb0.05,samples,"fcc terminal, two ternary measurements",10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+(Ni),Ni0.9Sb0.1,,sample,"fcc terminal, binary",10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+Ni5Sb2,Ni5Sb2,Ni5.1Sb1.9,conflict,"reported range, disputed by later phase diagrams",10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+NiSb,Ni1.12Sb0.88,Ni0.94Sb1.06,range,"NiAs, confirmed in p.1166 text",10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+Nb3Sb,Nb3Sb,Nb3.1Sb0.9,range,Cr3Si,10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+Nb5Sb4,Nb5Sb4,,nominal,Ti5Te4,10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+NbSb2,NbSb2,,nominal,OsGe2. Single-crystal confirmation in Table 4.,10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+X,Nb28Ni33.5Sb12.5,,single_reference,"Pnnm. Span at constant Sb <=2 mol% per authors, no defensible ends.",10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0
+(Sb),Sb,,exclude_1070,"870 K context, not applicable at 1070 K",10.1007/s10789-005-0281-z,https://www.lookchem.com/FreePDFArticle_12035-52-8_8433730.htm,381a9b897c60993b1519fd152cbd2ca9bbaafb5e97cd670a8f02cd81550a3ca0

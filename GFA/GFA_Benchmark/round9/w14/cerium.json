@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-29T02:39:37.818924+00:00",
+  "status": "After R8 outcomes and publication comparison, before enumerating weak orders. Diagnostic only, no model selection or re-fit. For the eight Xu compositions only, assume success at size d implies critical size >=d, failure implies strictly <d, monotone. Include all possible ties and orderings for unknown continuous upper limits. Count admissible orders for bookkeeping, NOT as probabilities. Re-use fixed OOF scores. No new independent Dmax. No patent measurement substituted.",
+  "hashes": {
+    "expansion/rare/patent.tsv": "cb98ae37df38941cd069a883b3b29ff444ee49ac00f0bc21bb1d7d2a8b37f3f9",
+    "round9/w14/rare/Ce_review.csv": "13c6ca1d478ab4211ccbf20555790649cbf40133939eb5215d5191e7508d1394",
+    "round9/w14/rare/Ce_patent.csv": "6c1b425588b23a0ff9fb324f2cf4763bd6ef7119960475445aa89cc21cbdf60d",
+    "round9/w14/rare/Ce_fig3a.csv": "c42dec4c978049382f52a957f3f2134e5fff5f2fc73947949bf1cf82199af911",
+    "round9/w14/rare/CeReviewCN2.pdf": "b60ec83e6d5196546d22e907c4b6dfe4e13a27ab97d5e616f7b25b6070a3e64d",
+    "round9/w14/rare/CN102534434A.pdf": "7116ad9c75aadddb7a3909e444efaf02dd62f2f4e6439df95aa1a27f7bc6f6eb",
+    "round9/w14/rare/Ce1.jpg": "ece974014cb5a14131018a31e7543f626769a0dd170ac6e7a215fd65b2548589",
+    "round9/w14/rare/Ce3.jpg": "aaf549dcdf80da99b2657cce04cd3a1e6314b5a0978b5c494f9ffea1706baafe",
+    "round9/w12/supp/4691_mmc1.xlsx": "97695a0fca16fc8bda7b336b2d44e6883fa2e9ae554268f038ee2bf052f719d6",
+    "round9/w14/\u0421\u0432\u0435\u0440\u043a\u0430_Ce.csv": "08f32489a61cd2fa366cd2e988512687bde7cfd2ab99ad91864e7a0217711b5a",
+    "round9/w14/cerium.py": "d094c16956bd3d6095d236ca706bdc1dad9d7bdc5c8ba1933aefd15fb7cc4a5e",
+    "round9/w13/predictions.csv": "e40581d490320eff07b850a9c10be010b0958749dca5cf4a87416649426faf9c",
+    "round9/w14/draft.py": "1763e5959001579033ac0ae960da3bee5c13979e4d247f563967f76b23bcbceb"
+  }
+}

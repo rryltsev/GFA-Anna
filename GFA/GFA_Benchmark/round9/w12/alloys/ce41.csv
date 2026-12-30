@@ -1,0 +1,8 @@
+﻿doi,url,locator,x_px,y_px,Ni_pct_chart,x_nominal_pct,formula,ordinate,chart_integer,unit,reason
+10.1016/j.intermet.2019.106603,https://ars.els-cdn.com/content/image/1-s2.0-S0966979519305837-gr4_lrg.jpg,"Fig. 4, red square",222,469.5,-0.009,0,,10.022,10,not printed on graph,"Cu only endpoint identity ambiguous between Ce70Ga10Cu20 (Fig. 3 reference) and Ce70Ga8.5Cu21.5 extrapolation, both masked"
+10.1016/j.intermet.2019.106603,https://ars.els-cdn.com/content/image/1-s2.0-S0966979519305837-gr4_lrg.jpg,"Fig. 4, red square",304,380,1.501,1.5,Ce70Ga8.5Cu20Ni1.5,14.009,14,not printed on graph,4 elements
+10.1016/j.intermet.2019.106603,https://ars.els-cdn.com/content/image/1-s2.0-S0966979519305837-gr4_lrg.jpg,"Fig. 4, red square",385,469.5,2.993,3,Ce70Ga8.5Cu18.5Ni3,10.022,10,not printed on graph,4 elements
+10.1016/j.intermet.2019.106603,https://ars.els-cdn.com/content/image/1-s2.0-S0966979519305837-gr4_lrg.jpg,"Fig. 4, red square",494,559.5,5.0,5,Ce70Ga8.5Cu16.5Ni5,6.013,6,not printed on graph,4 elements
+10.1016/j.intermet.2019.106603,https://ars.els-cdn.com/content/image/1-s2.0-S0966979519305837-gr4_lrg.jpg,"Fig. 4, red square",683.5,626.5,8.491,8.5,Ce70Ga8.5Cu13Ni8.5,3.029,3,not printed on graph,4 elements
+10.1016/j.intermet.2019.106603,https://ars.els-cdn.com/content/image/1-s2.0-S0966979519305837-gr4_lrg.jpg,"Fig. 4, red square",792,649.5,10.489,10.5,Ce70Ga8.5Cu11Ni10.5,2.004,2,not printed on graph,4 elements
+10.1016/j.intermet.2019.106603,https://ars.els-cdn.com/content/image/1-s2.0-S0966979519305837-gr4_lrg.jpg,"Fig. 4, red square",1389.5,694.5,21.494,21.5,Ce70Ga8.5Ni21.5,0.0,0,not printed on graph,"graphical zero, no interpretation as a direct or censored numerical Dmax"

@@ -1,0 +1,3 @@
+﻿scenario,action,tested,xAl,xC,xLa,n_prior,closest,L1_atpct,exact_duplicate
+La23_split_Simon,add,La2C2.7,0.0,0.574468085106383,0.425531914893617,15,La2C3,5.1063829787234045,0
+La23_split_Wang,add,La2C2.67,0.0,0.5717344753747323,0.4282655246252677,15,La2C3,5.653104925053533,0

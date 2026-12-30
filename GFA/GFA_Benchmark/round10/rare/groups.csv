@@ -1,0 +1,37 @@
+﻿id;system;protocol;rows;exact;unequal_pairs;mask762;old9;eligible
+11;Al-Co-Er;Cu injection;10;1;0;1;0;0
+12;Al-C-La;compression control;1;0;0;0;1;0
+13;B-Co-Y;Cu mold;1;0;0;1;0;0
+14;Al-Ni-Pr;Cu suction;7;0;0;1;0;0
+15;Al-Co-Sm;Cu Ar pressure;1;1;0;0;0;0
+16;Al-Co-Sm;Cu suction;4;0;0;0;0;0
+17;Al-Co-Sm;Cu suction;6;0;0;0;0;0
+57;Al-Co-Nd;Cu mold;2;0;0;0;0;0
+57;Al-Fe-Nd;Cu mold suction;2;0;0;1;0;0
+59;Al-Co-Nd;suction;3;0;0;0;0;0
+60;Al-Co-Dy;Cu suction;1;1;0;0;0;0
+60;Al-Co-Gd;Cu suction;1;1;0;1;0;0
+60;Al-Co-Tb;Cu suction;1;1;0;0;0;0
+65;Al-Ce-Co;Cu mold;1;1;0;1;0;0
+65;Al-Co-La;Cu mold;1;1;0;1;0;0
+65;Al-Co-Nd;Cu mold;1;1;0;0;0;0
+65;Al-Co-Pr;Cu mold;1;1;0;0;0;0
+69;Al-Co-Lu;as cast;1;0;0;0;0;0
+69;Al-Co-Tm;as cast;1;0;0;0;0;0
+73;Al-Co-Pr;suction;1;0;0;0;0;0
+73;Al-Cu-Pr;suction;1;0;0;1;0;0
+73;Al-Fe-Pr;suction;1;0;0;1;0;0
+81;Al-Co-Gd;Cu injection 1;1;0;0;1;0;0
+81;Al-Co-Gd;Cu injection 2;1;0;0;1;0;0
+81;Al-Co-Sm;Cu injection 1;1;0;0;0;0;0
+81;Al-Co-Sm;Cu injection 2;1;0;0;0;0;0
+88;Al-Fe-Sm;Cu die casting;1;0;0;0;0;0
+88;Al-Fe-Y;Cu die casting;1;0;0;1;0;0
+89;Al-Co-Sm;Cu Ar pressure;1;0;0;0;0;0
+90;Al-Ce-Co;Cu Ar pressure;1;0;0;1;0;0
+90;Al-Co-Gd;Cu Ar pressure;1;0;0;1;0;0
+90;Al-Co-Nd;Cu Ar pressure;1;0;0;0;0;0
+90;Al-Co-Pr;Cu Ar pressure;1;0;0;0;0;0
+90;Al-Co-Sm;Cu Ar pressure;1;0;0;0;0;0
+103;Ce-Ga-Ni;NA;1;0;0;0;0;0
+106;Al-Fe-Sm;Cu low pressure;1;0;0;0;0;0

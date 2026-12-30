@@ -1,0 +1,50 @@
+{
+ "utc": "2026-12-28T11:03:28.032984+00:00",
+ "sha256": {
+  "round6/design.json": "f4c5a7cac0b9b164fea557494910ff18716df82b75063fa1fa7bc5a388e53b4f",
+  "round6/observations.csv": "a0ddcfc6aaa97194e0a71aa8a50ed84442b00ad739f859cf4368c3a9da762d19",
+  "round6/coverage.csv": "02a2fedad9c5d9e0e0c71e105050781aef0bb41c78d5cc9938a18d021340e84a",
+  "round6/cohort.py": "ce2afe295ce81cdd5fda70eca0d25b02b511e6f6739a05f17331af5d8a1058c8",
+  "round6/fit.py": "06ede99dac8e308f26cf67928b1e4b8d97ff984aa6a5427479a70a1646e68e92",
+  "round6/score.py": "20e556a790fae80f8584231dff7674ec823a336b69757df7f7d40d261c37bd49",
+  "gfa_bench/physics.py": "8a51ef66f9727f9618f63ade8d7c1a50ae844790d6a133e18cc19978092550a3",
+  "gfa_bench/predict.py": "67aae3b483240f6b2c8f3fa9514336ddc5a920ac52f080477c6c59cfa51a702c",
+  "gfa_bench/metrics.py": "52720750ca2414bd7f61e7c1754220c6cd530e22a9b068f8d7acfc1710f3571a",
+  "gfa_bench/ml.py": "25b641fa208b8d7ba22332047904a3b94fd4dcf8fc61516b26b956936e5fdfba",
+  "gfa_bench/phys_grid.py": "c303940a749191a92770fd2cc9e463b113e9886dfd39d25aca2be846c27f4f4b"
+ },
+ "systems": [
+  "Ag-Mg-Yb",
+  "Ag-P-Pt",
+  "Al-C-La",
+  "Al-Co-Ho",
+  "B-Co-Er",
+  "B-Co-Mo",
+  "B-Co-Nb",
+  "B-Co-W",
+  "Ca-Mg-Pd",
+  "Ce-Cu-Ga",
+  "Cu-Mg-Yb",
+  "Cu-P-Pt",
+  "La-Mg-Ni",
+  "Mg-Pd-Yb",
+  "Mg-Yb-Zn"
+ ],
+ "target": [
+  "Ag-Mg-Yb",
+  "Ag-P-Pt",
+  "Al-C-La",
+  "Al-Co-Ho",
+  "B-Co-Er",
+  "B-Co-Mo",
+  "B-Co-Nb",
+  "B-Co-W",
+  "Ca-Mg-Pd",
+  "Ce-Cu-Ga",
+  "Cu-Mg-Yb",
+  "Cu-P-Pt",
+  "La-Mg-Ni",
+  "Mg-Pd-Yb",
+  "Mg-Yb-Zn"
+ ]
+}

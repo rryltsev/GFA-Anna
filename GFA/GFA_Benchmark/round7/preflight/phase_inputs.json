@@ -1,0 +1,16 @@
+{
+ "utc": "2026-12-28T12:15:54.614798+00:00",
+ "sha256": {
+  "round5/phases/phases.csv": "a15dc81d974a2413384dd4c1d57786ac559317ee0bf1fa60e23c9cf7cd96549f",
+  "round5/phases/allowlist.csv": "2886ea5f7e11ea0ea2dfdacff2e56d31a8a5a574411698461d1443d04c07ff97",
+  "round6/phases/structural.csv": "c4738e2103965c31308709e394eee0701a005859696573cf11ae4273720c72f3",
+  "round6/phases/structural_allowlist.csv": "276aad4cf5ab841fbd74a928862ebbb9a4c3e9559c43eb23647a760f6910eda3",
+  "round4/phases/partial.csv": "c8ccb5b3ade7b70731bbc4ef930b6ab9791152e962074f18433ba5c99c35f910",
+  "round4/phases/partial_allowlist.csv": "21eac94388a441fa8bbb7121ebfd201d3e91ef72c8006f34d43612d3ba3cb241",
+  "round7/locked.json": "3ee94ecdcfafb3b103417eb9cfcd6d0d16c15042a33bc046b364b3e3180a97b2",
+  "branch_H/method/hphase.py": "c6bc93d7a6d999ceacf7e637a2501dbc56ef9865b76c75fff98e049cb3199683",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "round7/phasefit.py": "0c16431aeb04589983b1900fd80a5351f540d974ec6959b481744fb94d87e449"
+ },
+ "design": "Reviewed sections core only. Structural inputs and partial sections evaluated separately. All modes and La-C-Al plot sensitivity, no tuning."
+}

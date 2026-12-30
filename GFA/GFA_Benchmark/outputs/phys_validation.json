@@ -1,0 +1,14 @@
+{
+  "max_centre_abs_error": 4.977528389460417e-10,
+  "max_permutation_abs_error": 7.560618797697316e-14,
+  "n_systems": 9,
+  "n_permutations": 54,
+  "n_pilot_roots": 20,
+  "panel": {
+    "n": 120,
+    "W": 106,
+    "H": 104,
+    "Wcompat": 106,
+    "common": 92
+  }
+}

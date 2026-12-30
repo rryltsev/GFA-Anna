@@ -1,0 +1,22 @@
+{
+ "sha256": {
+  "round3\\phases\\phases.csv": "4e33d96e71f4d71a52c252676df0075fea8071fd961936a49fc3a0886cd91a35",
+  "round3\\phases\\allowlist.csv": "4bb87f1419e736df9f4e664e2244fac0acf5bc2e7b6f7df69f6339df7968225f",
+  "branch_H\\method\\hphase.py": "c6bc93d7a6d999ceacf7e637a2501dbc56ef9865b76c75fff98e049cb3199683",
+  "round3\\locked.json": "aedd03eb874fe04da137e0d959177fbc668ed11ae33d0ed6be66132137a19a6e",
+  "gfa_bench\\phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b"
+ },
+ "systems": [
+  "Ag-Cu-Zr",
+  "Al-Ce-Cu",
+  "B-Co-Mo",
+  "B-Co-Nb",
+  "B-Co-W",
+  "B-Fe-Y",
+  "Ca-Cu-Mg",
+  "Cu-Ti-Zr",
+  "La-Mg-Ni",
+  "Nb-Ni-Zr"
+ ],
+ "policy": "Subsets fixed by source review; no fitting. Each scenario is evaluated independently."
+}

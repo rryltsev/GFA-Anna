@@ -1,0 +1,14 @@
+label,formula,source,where_read,evidence,role
+tau1,YbCu9Mg2,10.1016/j.intermet.2008.08.004,abstract and Fig 1,composition outside 0-67 at.% Cu,retain
+tau1,Cu75.2Mg16.1Yb8.7,10.1016/j.jssc.2006.05.040,p3074 Table 1 Yb row,EDXS after 4 weeks at 400 C typical accuracy ±0.5 at.%,same phase only
+tau2,Yb0.55Mg0.45Cu2,10.1016/j.intermet.2008.08.004,abstract,ordered derivative Cu2Mg endpoint,retain
+tau2,Yb0.37Mg0.63Cu2,10.1016/j.intermet.2008.08.004,abstract,ordered derivative Cu2Mg other endpoint,same phase only
+tau3,Yb2Cu2Mg,10.1016/j.intermet.2008.08.004,abstract and Fig 1,structure unknown in original,original
+tau3?,Yb2Cu1.83Mg,10.1021/acs.inorgchem.6b01315,abstract P4/mbm,Mo2FeB2 type x=0.17 in Yb2Cu2-xMg,round8 conditional substitution
+tau4,Yb4CuMg,10.1016/j.intermet.2008.08.004,abstract,x=0 in Yb4Cu1-xMg1+x,retain composition
+tau4,Yb4Cu0.75Mg1.25,10.1016/j.intermet.2008.08.004,abstract,x=0.25 in Yb4Cu1-xMg1+x,same phase only
+tau4,Yb4CuMg,10.1016/j.jssc.2023.124353,abstract,trigonal hR144 by single crystal diffraction,structural reassignment at same composition
+tau5,Yb23Cu7Mg4,10.1016/j.intermet.2008.08.004,abstract and Fig 1,hexagonal hP68,retain
+tau6,Yb2Cu0.2Mg0.8,10.1016/j.intermet.2008.08.004,abstract and Fig 1,structure unknown in original,original
+tau6?,Yb9.034CuMg3.966,10.1021/acs.inorgchem.6b01315.s001,atom_site loop,experimental CIF with mixed Mg/Yb site,round8 conditional substitution
+YbCu,YbCu0.99Mg0.01,10.1021/acs.inorgchem.6b01315.s002,pS2 Table S1,FeB-type solid solution,exclude as separate phase

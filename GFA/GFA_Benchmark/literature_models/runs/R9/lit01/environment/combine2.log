@@ -1,0 +1,9 @@
+Z23 27 unique inner training sets, 10 outer groups
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:    3.5s
+[Parallel(n_jobs=4)]: Done  27 out of  27 | elapsed:    5.4s finished
+   variant  systems         C      hit2       mae      rmse
+0  blocked        9  0.456999  0.333333  3.111067  3.317468
+1   strict        9  0.350396  0.000000  1.977684  2.212254
+Metrics verified 927 series/method combinations
+Area 32103 rows

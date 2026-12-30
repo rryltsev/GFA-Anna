@@ -1,0 +1,6 @@
+﻿label,Al,La,Sb,phase1,phase2,phase3,atom_share_1,atom_share_2,atom_share_3
+A,34,26,40,Al,AlSb,LaSb,1/5,7/25,13/25
+B,60,24,16,Al11La3,Al,LaSb,28/75,23/75,8/25
+C,60,29,11,Al3La,Al11La3,LaSb,9/25,21/50,11/50
+D,24,46,30,Al2La,LaSb,La4Sb3,9/25,9/25,7/25
+E,20,52,28,Al2La,La4Sb3,La5Sb3,3/10,49/150,28/75

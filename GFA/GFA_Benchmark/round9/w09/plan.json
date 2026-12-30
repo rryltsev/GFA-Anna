@@ -1,0 +1,22 @@
+{
+ "utc": "2026-12-28T22:24:01.195502+00:00",
+ "scope": "Exploratory Co-Ni-Ta only, previously viewed XRD data, no Dmax outcome or model selection. Retain all 12 unique reserve compositions from R8, w05, w08 independent of evidence type. No strict benchmark entry or metrics. Prior knowledge of Shaipov 2017 sections, one zero heat and expected closest mu layer. Atomic fractions in Co Ni Ta order only. No change to project H or f=0.15. Evaluate separately at T=1200 K and 1375 K. Use all reported phase-field limits from the local digitisation (not sample coordinates), including three pure vertices. Test vertices-only discretisation with official code and exact weighted support. Separately test line interpolation along the drawn phase boundaries, and whole phase fields if feasible, with an independent projection/optimality check, grid resolution and +/- 1 and 2 px normal offsets. Note approximations, limitation from small original images and active phases. No interpolation between temperatures or predictive claim. This is a retrospective exploration.",
+ "sha256": {
+  "round8/Резерв.csv": "85ba4600ea8c6d5259895dad60346679056807901d219d76d4dae9c496b96d50",
+  "round9/w05/Резерв_05.csv": "c652579d43a201e96f5ea5e70c6f45dcc1ab1f1d9c944c9c6dcb05840c7bd724",
+  "round9/w08/Резерв_08.csv": "2df76285bc19c79bb7db3cebeb0417db3a7fc9474e7dab97bf5b2d23553625bf",
+  "round9/w09/plan.py": "9e720d60f6f36e586469fcb96cfe51d0a409e0fd4b4d49273f7e39de2c309a13",
+  "round9/w09/phase/Sha13.jpg": "fd4edba79372166f3e7b05ba0bdd539913ccf313b5bde7e543f30649cc7a73d6",
+  "round9/w09/phase/Sha15.jpg": "42ca8834eb5c648b033d1a74aa82434eea2c4f0f71d5a586ac93c19ceaccec52",
+  "round9/w09/phase/Sha16.jpg": "a469a611b15eb513bf055f880b945ea6d72a92966fb51f6884ee291b0cbfb3e4",
+  "branch_H/method/hphase.py": "c6bc93d7a6d999ceacf7e637a2501dbc56ef9865b76c75fff98e049cb3199683",
+  "gfa_bench/predict.py": "67aae3b483240f6b2c8f3fa9514336ddc5a920ac52f080477c6c59cfa51a702c",
+  "gfa_bench/physics.py": "8a51ef66f9727f9618f63ade8d7c1a50ae844790d6a133e18cc19978092550a3",
+  "gfa_bench/phys_phases.py": "b9f06b792a15714769ca83ec2309acfcff4083d281ee20e0605a99a2fb86c61b",
+  "round9/w03/yb.py": "752a9e1a3960fbf2ff0fd492adc6788489fe066369b2ba05377e906113c3fde8",
+  "inputs/pilot_properties.json": "72852cfcb4c6c4b5b928704fff925c07948192d05d83d909c5a81c820b1619cc",
+  "engine/data/inputs.json": "1bc4680cfc8f82febbade7d954b39555f461657aca7b7b06a6fc15b3a6c6ca89",
+  "raw/tak.tsv": "5b461ab99d7605fb8b306bda9cfe047b266ffa3e67387cb4b0ffeccaf57a5f48",
+  "round8/protocol.json": "468f1fa945af3d539f7f815457f68e554c1411f57369bce3b94c4c3ac4c53d58"
+ }
+}

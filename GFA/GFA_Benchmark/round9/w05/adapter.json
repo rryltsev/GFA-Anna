@@ -1,0 +1,6 @@
+{
+ "utc": "2026-12-28T19:33:09.363047+00:00",
+ "sha256": "34d55607723a95a65a65940df84076b4c2d892c209b9e373803e6108d3361cba",
+ "protocol": "b3517eaa26a0500271310e29e54ee5c498f47c9a5158ed419d9832233e13810a",
+ "fix": "First call failed with KeyError elements before the first prediction. Provide element names to the hull routine for canonical sorting."
+}

@@ -1,0 +1,17 @@
+subset,min_n,systems,records,max_pairs
+all,1,83,177,379
+all,2,27,121,379
+all,3,19,105,371
+all,5,6,59,311
+ternaries,1,27,54,65
+ternaries,2,9,36,65
+ternaries,3,7,32,63
+ternaries,5,2,13,36
+new_ternaries,1,21,43,57
+new_ternaries,2,6,28,57
+new_ternaries,3,6,28,57
+new_ternaries,5,2,13,36
+post_pilot_ternaries,1,19,32,30
+post_pilot_ternaries,2,4,17,30
+post_pilot_ternaries,3,4,17,30
+post_pilot_ternaries,5,1,6,15

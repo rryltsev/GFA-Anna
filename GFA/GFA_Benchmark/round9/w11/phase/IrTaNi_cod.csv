@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-12-29T02:02:26+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula REGEXP " Ir[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Ta[[:blank:]]*[0-9?[:blank:]]" AND formula REGEXP " Ni[[:blank:]]*[0-9?[:blank:]]" AND nel BETWEEN 3 AND 3 AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1523325","5.16","","5.16","","5.16","","90","","90","","90","","137.388","","","","","","","","","","","","","3","P m -3 n","-P 4n 2 3","223","","(Ir0.6 Ni0.4) Ta3","","- Ir0.6 Ni0.4 Ta3 -","- Ir0.6 Ni0.4 Ta3 -","- Ir1.2 Ni0.8 Ta6 -","2","0.0416667","","Burnashova, V.V.; Kuprina, V.V.; Yarmolyuk, Ya.P.; Bernard, V.B.","The crystal structure of the compound Ta3 (Ir0.6 Ni0.4)","Vestnik Moskovskogo Universiteta, Khimiya","1973","28","","616","617","","","","","","","","","","","","","","","","","","","","","","has coordinates","143940","2020-10-21","18:00:00",""

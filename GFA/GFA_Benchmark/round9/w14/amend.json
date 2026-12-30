@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-29T02:17:53.163221+00:00",
+  "reason": "Before all w14 RF fits. The planned two-point Ho deletion covers Ho=50. Section 2 says 55 to 65 at.% Ho and therefore also leaves out all four markers at Ho=52.5. Retain the two-point scenario, add the full six and both union cases. Keep all six in the primary benchmark based on Fig.1 and section 3.",
+  "extra": [
+    "Ho52.5Al32.5Co15",
+    "Ho52.5Al30Co17.5",
+    "Ho52.5Al27.5Co20",
+    "Ho52.5Al25Co22.5"
+  ],
+  "scheme": "One fit per case, seed and test chemistry. Include all and no-patent to verify two historical reference forecasts; 6 original main blocks, original union and union without patent; extra 6-Ho deletion, amended union and amended union without patent. Remove the full chemistry after case filtering if fewer than 5 direct or 3 unequal pairs.",
+  "sha256": {
+    "round3/light/Ho–Al–Co bulk metallic glass.pdf": "ecc9dc85d02d9a6cebf7fdb2c02444c8fbc417369d3d961e9998bf306f7c50ef",
+    "round9/w14/amend.py": "f9232e88708312f5844aa9a4b5e0894f2d8176fca3faa571f005b7ec16bacf1e",
+    "round9/w14/plan.json": "2fdc7bf59296ec8238ba21f3aca3ca46768d09e73a5e02cd2d739f12cecdafbb",
+    "round9/w14/light/S17_T3.png": "cff0cac30e560854cf1cac1b0beb3e7e66a989b162fd4a5a1b26b84198d7d745",
+    "round9/w14/light/S17_f4b.png": "fe6457520879f546be8589dd75f6bcdfa91104d635f9b8480deced5e417fbd22",
+    "round9/w14/rare/Ho_F1.png": "0fff91e69feba8bae7b83e0d5c5dba47b3915d30b543e672fd7e2b20b7c04422"
+  }
+}

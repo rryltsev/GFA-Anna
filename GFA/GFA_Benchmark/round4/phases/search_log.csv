@@ -1,0 +1,133 @@
+﻿file,line,query,n_search_results
+agmg.jsonl,1,"""Ag-Mg-Y"" phase equilibria ternary phase diagram MgAgY ternary 400 C τ4 Y-rich",16
+agmg.jsonl,2,"""Ag–Mg–Y"" system magnesium silver yttrium diffusion triple phase equilibrium CALPHAD intermetallics isothermal section ternary 500 ℃ Y-rich",10
+agmg.jsonl,3,"MgYAg Ag2YMg ""Ag-Mg-Y"" ternary system compounds phase equilibria 400 C crystal structure",13
+agmg.jsonl,4,银 镁 钇 三元 系 相图 等温截面 中间相 Ag Mg Y 相平衡 400,16
+agmg.jsonl,5,"""Ag-Ca-Mg"" alloy system phase relations silver calcium magnesium 350 °C extension Mg-Ca-Ag",13
+agmg.jsonl,6,"""Ag-Ca-Mg"" phase diagram Zhao P3 phase MgAgCa ternary intermetallic",13
+agmg.jsonl,7,镁 银 钙 三元 系 相图 等温截面 Mg Ag Ca 相平衡 350 中间相,17
+alhotest.jsonl,1,"""Phase equilibria of the Al-Co"" Ho isothermal ""Ho"" holmium Zheng Ho-Co-Al ""Al-Co-Ho"" equations",5
+alhotest.jsonl,2,铝 钴 钬 三元 系 相图 等温截面 Ho Co Al 中南大学 相平衡 Al-Co-Ho 400 600,16
+alhotest.jsonl,3,"""铝-钴-钬"" 三元 合金 等温截面 Al Co Ho Zhang 相关系 相图",5
+alhotest.jsonl,4,"硼 钴 铒 三元 ""Co-B-Er"" 合金 三元 等温截面 硼化物 相图",6
+alhotest.jsonl,5,Cu-Ga-Ce 三元合金 铈 铜 镓 相图 等温截面 Ce-Cu-Ga 相平衡 三元化合物 稀土,18
+alhotest.jsonl,6,"""Phase equilibria"" isothermal section Al-Co-Ho phase equilibria of RE-Al-Co systems aluminides Ho-Co-Al compounds dissolution ",18
+be.jsonl,1,"""Be-Cu-Zr"" ternary isothermal phase diagram ""Be15Cu8Zr6"" zirconium beryllium copper equilibrium alloys Zr-Cu-Be isotherm",0
+be.jsonl,2,"""Zr–Cu–Be"" isothermal section alloys thermodynamic description ternary glass forming ability phase diagram eutectic diagram equilibrium amorphous",18
+be.jsonl,3,"""Cu–Be–Zr"" phase equilibria ternary beryllium copper zirconium phase diagram isothermal section Zr6Be15Cu8",12
+be.jsonl,4,"""Cu8Zr6Be15"" phase diagram compounds ""beryllium"" structure phase Zr6Cu8Be15",0
+be.jsonl,5,Cu-Be phase diagram δ Be2Cu γ CuBe beta B2 composition phase equilibrium calphad BeCu,18
+be.jsonl,6,"""Be–Zr"" phase diagram ""Be13Zr"" Be17Zr2 CALPHAD Zr5Be ZrBe12 ZrBe13 compounds",9
+be.jsonl,7,система цирконий медь бериллий тройной системе фазовые равновесия диаграмма состояния Zr-Cu-Be интерметаллиды бериллиды,17
+becheck.jsonl,1,"""CuBe2"" ""Laves"" beryllium copper compounds Be2Cu CuBe2 C15 Cu beryllium intermetallic phase stoichiometry Laves phases Be-Cu",7
+becheck.jsonl,2,"""Be2Cu"" ""Laves"" Be Cu C15 Materials Project structure cubic copper potential phase diagram B2 beryllide",6
+becheck.jsonl,3,"""Cu–Be"" ""Laves"" delta Be Cu thermodynamic composition Antisite sublattice ratio delta C15 intermetallic phase 1:2 diagram",7
+becheck.jsonl,4,"""Be-Cu"" ""C15"" ""CuBe2"" phase CALPHAD Laves phase delta phases Be-Cu equilibrium Liu Sundman",3
+borides.jsonl,1,"""Er-Co-B"" isothermal phase diagram 800 system boron cobalt erbium isothermal section borides ErCoB",10
+borides.jsonl,2,"""Er–Co–B"" system ternary borides phases etude Er2Co14B system Borides terbium cobalt boron Kuzma ""ErCo4B""",0
+borides.jsonl,3,"фазовые равновесия в системе Er–Co–B Кузьма бориды эрбия и кобальта система ""Er–Co–B"" 800",10
+borides.jsonl,4,"Система Er–Co–B Кузьма бориди ербію бору кобальту ErCo4B тернарні системи потрійних боридів Кузьма Чабан ""Er""",11
+borides.jsonl,5,"""B-Co-Er"" phase diagram Springer isothermal section ""Erbium"" Phase equilibria B–Co–Er",7
+borides.jsonl,6,"""Er2Co14B"" ""ErCo4B"" phase diagram R–Co–B system rare earth borides compounds isothermal sections equilibrium heavy rare earth ternary",3
+borides.jsonl,7,"""Er-Co-B"" ""equilibria"" borides erbium cobalt boron systems phase diagram  ErCo12B6 phase formation",2
+cecu.jsonl,1,"""Ce-Cu-Ga"" ""isothermal"" cerium copper gallium diagram ""CeCu"" alloy ternary compounds rare-earth gallides isothermal section  Cu-Ce-Ga ternary phase diagram",3
+cecu.jsonl,2,"""Ce–Cu–Ga"" тернарні сполуки ізотермічний переріз Галій церій купрум галіди системи Ce-Cu-Ga діаграма стану",11
+cecu.jsonl,3,"""Ce-Cu-Ga"" система церий медь галлий тройные фазы галлиды тернарные соединения кристаллическая структура галлиды меди церия",13
+cecu.jsonl,4,"""CeCuGa3"" ""CeCu2Ga2"" rare earth gallides phase equilibria ""isothermal section"" CeGa2 Cu gallium copper",0
+cecu.jsonl,5,"""CeCuGa3"" ""ternary system"" assessment ternary compounds diagrams gallides Ce-Cu-Ga equilibrium composition gallium copper cerium isothermal sections",2
+cecu.jsonl,6,"""CeCu4Ga"" structure ""CeCuGa3"" Ce2CuGa12 lanthanide copper gallium phases ""Ce–Cu–Ga"" literature solid solution Ce(Ga,Cu)2",0
+cecu.jsonl,7,"""Ce-Cu-Ga system"" OR ""Ce-Ga-Cu system"" ""ternary"" glass forming phase diagram Ce–Cu–Ga  phase structure intermetallics melt-spun crystalline alloy phases",4
+cecu.jsonl,8,"""Ce–Cu–Ga"" site:chem.lnu.edu.ua",2
+cecu.jsonl,9,"""Ce–Cu–Ga"" site:materials.kiev.ua",0
+cecu.jsonl,10,"""CeCuGa"" ""CeCu3Ga2"" ""CeCu4Ga"" Ce Copper gallium phase diagram",1
+cugazr.jsonl,1,"""Cu–Ga–Zr"" phase diagram alloys isothermal section phase diagrams ZrCuGa CuZrGa",9
+cugazr.jsonl,2,"""Zr-Cu-Ga"" ""ternary system"" intermetallic gallides crystal structure isothermal section phase compounds Ga-Zr-Cu",9
+cugazr.jsonl,3,"""ZrCuGa"" ternary phase diagram gallides alloys ""system"" ZrGa2 Cu zirconium copper gallium isotherm",9
+cugazr.jsonl,4,"""Cu–Ga–Zr"" тернарні галіди цирконію ізотермічний переріз ZrCuGa",11
+cugazr.jsonl,5,"""ZrCuGa"" изотермическое сечение Zr–Cu–Ga Тройные галлиды меди циркония кристаллическая структура",5
+cugazr.jsonl,6,"""Zr-Cu-Ga"" phase equilibria diagram CuZrGa isotherms 1000",12
+holmium.jsonl,1,"""HoCoAl"" isothermal section ternary Ho Co Al R–Co–Al aluminides phase diagrams Ho2Co3Al9 1073",8
+holmium.jsonl,2,"""Ho–Co–Al"" system ""isothermal"" phase powder X-ray diffraction compounds  ternary diagram R-Co-Al Ho-Co-Al RCoAl Gd-Y",8
+holmium.jsonl,3,фазовые равновесия системе гольмий кобальт алюминий HoCoAl изотермическое сечение гольмия тройная система алюминиды кобальта,14
+holmium.jsonl,4,Ho-Co-Al РЗМ кобальт алюміній потрійна сполука діаграми стану Гольмій система Ho2Co3Al9 Кристалохімія HoAlCo,11
+holmium.jsonl,5,"""Ho2Co2Al"" ""HoCoAl"" structure R–Co–Al phases compounds R2Co2Al R2Co3Al9 isothermal diagram phase composition",3
+holmium.jsonl,6,Ho36Co48Al16 multiphase magnetocaloric effect diagram shown figure alloy Ho Al Co phase diagram thermodynamic data diagram intermediate phases,17
+holmium.jsonl,7,"""Ho2Co14Al3"" ""HoCoAl"" compounds systems Ho aluminum Co phase diagram Ho-Co-Al ternary holmium 500 diffraction Al-rich phase boundary",2
+holmium.jsonl,8,"""Co-Ho-Al"" alloy system phase equilibria ""magnetocaloric"" sections liquidus CALPHAD",4
+mgpdyb.jsonl,1,"""Yb4PdMg"" rare earth polars RE4PdMg europium Yb Pd magnesium MgPdYb4 ferromagnets",5
+mgpdyb.jsonl,2,"""YbPdMg"" ""Yb"" magnesium palladium rare-earth compounds ytterbium crystal structure YbMgPd",6
+mgpdyb.jsonl,3,"""YbMgPd"" ytterbium phases magnesium palladium ""Yb"" structure Mg2PdYb",1
+mgpdyb.jsonl,4,"""YbMg2Pd"" OR ""MgPdYb4"" OR ""Yb4MgPd"" ternary structures intermetallics rare earth metals",3
+mgpdyb.jsonl,5,"""YbPd"" ""magnesium"" Zintl intermetallic Yb Pd Mg phases solid solutions YbPdMg2 phases Mg phases equiatomic",1
+mgpdyb.jsonl,6,"""YbT4Mg"" YbPd4Mg YbMgPd4 crystals magnesium palladium stannides",0
+mgpdyb.jsonl,7,"""Yb4AgMg"" intermetallic silver magnesium phase equilibria compounds YbMgAg Yb2AgMg",3
+nip.jsonl,1,"""Ni-P"" phase diagram NiP3 NiP2 NiP Ni3P Ni2P rare phosphide NiP binary at 1 bar composition assessed Ni-P diagram known phases",18
+nip.jsonl,2,"""P-Pt"" phase diagram ""Pt5P2"" TOFA new phase diagram Pt3P platinum phosphides PtP2 equilibrium binary PtP3 assessment",6
+nip.jsonl,3,"""Pt-P"" ""Pt5P2"" ""PtP2"" binary CALPHAD Phase diagrams peritectic PtP phosphide 590 P content eutectic",8
+nip.jsonl,4,"""Pt5P2"" ""PtP2"" ""P-rich"" binary phase diagram ""P-Pt"" platinum alloy phases Ni-Pt-P glasses phosphide phase formation ASM",4
+p3.jsonl,1,"""s11669-021-00926-5"" ternary P3 compound ""P3"" Ag-Ca-Mg P13 Caxs figures Jan literature",1
+p3.jsonl,2,"""P3"" ""Mg-Ag-Ca"" atomic compositions Ag51Ca14 ""P4"" MgAgCa Lingyu Zhao 350 XX ",3
+p3.jsonl,3,"""P3"" ""Ag-Mg-Ca"" ternary alloy phases Zhaoyang Mg Ag Ca new phase intermetallic ppt 350  composition",3
+p3.jsonl,4,"""P3"" 350 镁-银-钙 三元 相 赵 灵玉 Mg-Ag-Ca 350相图三元 P1 P2 P3 P4 phase equilibria P3 350",8
+p3.jsonl,5,"""Mg-Ag-Ca"" ""P1"" ""P2"" P3 P4 compound Zhao MgAgCa metal alloys in intermetallic phase fields site:link.springer.com",0
+pd.jsonl,1,"""Ca-Mg-Pd"" phase diagram isotherm ""CaMgPd"" calcium magnesium palladium crystal structure ternary system equiatomic compounds",0
+pd.jsonl,2,"""Yb–Mg–Pd"" ternary YbPdMg magnesium ytterbium PdMg2 structure  compounds YbMgPd phases phase diagram",7
+pd.jsonl,3,"""Mg–Pd–Yb"" system intermetallics YbPd4Mg YbMgPd ternary phase diagram binary alloys magnesium ytterbium palladium",13
+pd.jsonl,4,"""Ca–Pd"" system palladium calcium phase diagram binary thermodynamic assessment calphad CaPd CaPd2 Ca5Pd3 Ca3Pd",17
+pd.jsonl,5,"""Mg–Pd"" phase diagram thermodynamic assessment MgPd binary magnesium palladium Mg6Pd compounds calphad",18
+pd.jsonl,6,"""Pd–Yb"" phase diagram YbPd binary compounds thermodynamic assessment ytterbium palladium CALPHAD Yb2Pd3",18
+platinum.jsonl,1,"""Pt-Cu-P"" ""ternary phase"" phase diagram crystalline T1 T2 PtCuP crystalline phase composition TEM  phase formation",3
+platinum.jsonl,2,"""Pt-Ni-P"" ""ternary"" phase diagrams phosphide glass forming PtNiP structure TEM equilibrium crystallization fully alloy equilibrium Ni Pt P",16
+platinum.jsonl,3,"""Pt–Cu–P"" ""Pt5P2"" platinum ternary compounds crystallization products Pt-P phase diagram x-ray structures CuPt phosphide",7
+platinum.jsonl,4,"""Pt-P"" ""Pt5P2"" ""PtP2"" liquidus eutectic diagram  phase formation PtP platinum binary compounds assessment platinum phosphide",8
+pt.jsonl,1,"""P–Pt"" phase diagram platinum phosphorous Pt5P2 PtP2 phosphides eutectic platinum-rich compounds phase equilibrium Pt-P summary",15
+pt.jsonl,2,"""platinum-phosphorus"" Pt5P2 system PtP2 phase phosphides phase diagram PtP3",15
+pt.jsonl,3,"""Ag-Pt"" phase diagram AgPt ordered phase PtAg composition phase equilibria intermetallics silver platinum CALPHAD",18
+pt.jsonl,4,"""Ag-P"" silver phosphorus Ag3P11 AgP2 thermodynamic assessment phase diagram silver phosphide",18
+pt.jsonl,5,"""Ni–Pt"" phase diagram NiPt3 Ni3Pt NiPt alloy ordered intermediate phases isothermal 1:1",18
+pt.jsonl,6,"""Cu–Pt"" phase diagram CuPt3 Cu3Pt CuPt ordered stoichiometry CuPt7 thermodynamic phases",18
+pt.jsonl,7,"""Ni-P-Pt"" ternary ""phase"" platinum phosphide nickel compounds phosphides structure NiPtP glass phases",12
+pt.jsonl,8,"""Cu-P-Pt"" ternary phosphide platinum phosphides structure ternary CuPtP crystal CuPt2P",6
+pt2.jsonl,1,"""Pt5P2"" ""PtP2"" phosphides phosphorus platinum PtP system phase diagrams compounds PtP2 PtP3 phosphides",9
+pt2.jsonl,2,"""platinum phosphides"" phases PtP2 Pt5P2 Pt2P5 PtP PtP3 synthesis composition equilibrium compound",13
+pt2.jsonl,3,"""AgPt5P"" AgPt2P crystal phosphides platinum silver crystal structure AgPt2P",1
+pt2.jsonl,4,"""CuPt5P"" OR ""NiPt5P"" OR ""NiPt2P"" OR ""CuPt2P"" phosphides silver AgPt5P compounds metal phosphides",0
+pt2.jsonl,5,"""Ni-Pt-P"" platinum nickel phosphorus crystallization phases ternary compound phase equilibria system, ternary phosphides PtNiP",11
+pt2.jsonl,6,"""Pt-Cu-P"" phosphides compounds crystal structure ternary phase mixed Pt5P2 Cu3P platinum cooper ternary phases glass forming alloy phases crystalline",16
+taco.jsonl,1,"""B-Co-Ta"" phase diagram isothermal section tantalum cobalt boron compounds ternary borides TaCoB Ta2CoB2",10
+taco.jsonl,2,"""Co–Ta–B"" isothermal section ternary system phase equilibrium  boride cobalt tantalum TaCoB liquidus",12
+taco.jsonl,3,"""Ta-Co-B"" ternary boride phase diagram system crystal structure Co-Ta-B isothermal data CoTaB",14
+taco.jsonl,4,система Ta-Co-B тройные бориды кобальта тантала изотермическое сечение диаграмма тернарні бориди Кузьма,16
+taco.jsonl,5,"""Al-Co-Er"" phase diagram isothermal section Al Er cobalt erbium aluminides ternary system phases RCoAl",14
+taco.jsonl,6,"""Er-Co-Al"" system ternary isotherm alloys phase diagram ErCoAl systems solidus aluminium cobalt ternary phases",10
+taco.jsonl,7,"""Er-Co-Al"" система ербію діаграма ізотермічний переріз фазові рівноваги",10
+villars.jsonl,1,"""Mg-Yb-Zn"" Villars ternary inorganic handbook Mg Zn Yb phases crystal Inorganic Substances",10
+villars.jsonl,2,"""Ni-P-Pt"" ""Inorganic substances"" Villars platinum ternary structure 2015 handbook formula NiPtP;",3
+villars.jsonl,3,"""Mg-Pd-Yb"" YbMgPd ternary structure Villars inorganic handbook Mg Pd ytterbium Pt",10
+villars.jsonl,4,"""Cu-P-Pt"" inorganic handbook Villars PtCuP ternary phosphides crystal structures",6
+ybcu.jsonl,1,"""The ternary system Yb-Cu-Mg"" isothermal section 400 range equilibrium compound Yb magnesium 67 100 at%",9
+ybcu.jsonl,2,"""Yb-Cu-Mg"" isothermal section Mg-rich remainder section updated ternary compounds Yb4CuMg",7
+ybcu.jsonl,3,"""Yb-Cu-Mg"" ""isothermal section"" ternary 400 33 to 100 phase equilibrium Mg Cu-Yb",9
+ybmg.jsonl,1,"""Ag-Mg-Yb"" phase diagram silver magnesium ytterbium system intermetallics isothermal ""Ag"" phases",14
+ybmg.jsonl,2,"""Cu-Mg-Yb"" phase diagram YbCuMg magnesium copper ytterbium system equilibria ""phase"" crystal MgCu4Yb",12
+ybmg.jsonl,3,"""Yb23Cu7Mg4"" phase diagram Mg Yb copper structure ""Yb"" ternary systems",8
+ybmg.jsonl,4,"""Yb4MgCu"" Yb4CuMg magnesium copper ytterbium compounds phases crystal ternary system",0
+ybmg.jsonl,5,"""Yb-Cu-Mg"" phase diagram isothermal systems crystal equilibria magnetic phases ytterbium series ",9
+ybmg.jsonl,6,"""Yb–Mg–Ag"" ""Yb"" ternary phase intermetallic magnesium silver",8
+ybmg.jsonl,7,Ag-Yb-Mg Mg-Ag-Yb crystal phase diagram isothermal AgMg4Yb bimetallic YbAgMg magnetic MgAg4Yb,18
+ybmgzn.jsonl,1,"""Mg-Yb-Zn"" isothermal section phase diagram ternary system magnesium zinc ytterbium phase equilibria",10
+ybmgzn.jsonl,2,"""Mg-Zn-Yb"" phase diagram isothermal equilibrium compounds magnesium zinc ytterbium ternary phases relations",17
+ybmgzn.jsonl,3,"""Yb–Mg–Zn"" phase diagram isothermal sections ytterbium zinc magnesium ternary systems compositions MgZnYb",12
+ybmgzn.jsonl,4,"""Yb–Zn–Mg"" phase diagram equilibria Mg-Zn-Yb section quasicrystals phase diagram systems YbZnMg",17
+ybmgzn.jsonl,5,镁 锌 镱 等温截面 相图 三元 Mg Zn Yb phase diagram YbMgZn phase regions crystallization Mg–Zn–Yb systems,18
+ymg.jsonl,1,"""Experimental investigation on phase equilibria in Mg-Y-Ag"" τ4 Mg-Y-Ag composition formula compounds MgAgY 400",7
+ymg.jsonl,2,"""Mg-Y-Ag"" 400 τ4 compounds MgAgY compositions Mg-Ag-Y ternary phase diagram Xiang isothermal sections alloys",15
+ymg.jsonl,3,"""Mg-Ag-Ca"" 350 P3 P4 Silver Zhao compounds MgAgCa composition phase diagram amount 350",11
+ymg.jsonl,4,"""CaMgAg"" magnesium silver calcium ""P3"" composition Mg-Ag-Ca atomic percentages Calcium Magnesium Silver ternary",1
+ymg.jsonl,5,"""Mg-Ag-Ca"" Yb composition Ag-Ca-Mg ""P3"" ternary compounds EDS phase composition alloys phase equilibria table EPMA",7
+znextras.jsonl,1,"""Yb13Zn58"" ytterbium zinc phase diagram compounds YbZn11 Yb2Zn17 thermodynamic assessment",9
+znextras.jsonl,2,"""Mg29Zn61Yb10"" approximant phases Mg–Zn–Yb equilibria phase diagrams composition new quasi-crystal",1
+znextras.jsonl,3,"""Zn–Mg–Yb"" phase diagram approximants YbCdZn MgZnYb compound crystalline approximant quasicrystal YbMgZn",17
+znextras.jsonl,4,"""Ca9Pd"" CaPd5 phase diagram Ca-Pd thermodynamics Calphad diagram Ca3Pd Ca5Pd2",8
+znextras.jsonl,5,"""Mg-Pd"" ""Mg79Pd21"" CALPHAD 2024 MgPd phase diagram magnesium palladium ",2
+znextras.jsonl,6,"""CuBe2"" ""CuBe"" δ γ phase composition Be-Cu diagram equilibrium CuBe δ-beryllium",18

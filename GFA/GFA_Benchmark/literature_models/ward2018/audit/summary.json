@@ -1,0 +1,25 @@
+{
+  "archive_files": 57,
+  "raw_rows": 8415,
+  "phases": 22869,
+  "R9_points": 120,
+  "Dmax_input_columns": 213,
+  "calculated_columns": 209,
+  "still_need_classifier": [
+    "Predictedgfa",
+    "Predictedgfa:P(BMG)",
+    "Predictedgfa:P(Ribbon)",
+    "Predictedgfa:P(None)"
+  ],
+  "reference_rows": 621,
+  "matching_keys": 7,
+  "independently_checked_columns": 202,
+  "archive_overlap": {
+    "Dmax": 1,
+    "bmg": 30,
+    "dTx": 1,
+    "gfa": 30
+  },
+  "Dmax_trained": false,
+  "R9_predictions": false
+}

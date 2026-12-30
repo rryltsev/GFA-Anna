@@ -1,0 +1,53 @@
+{
+ "utc": "2026-12-28T12:15:52.670304+00:00",
+ "sha256": {
+  "round7/design.json": "4c636ac7e596b8f206a4526b595b0c93eb50060a5a79f1a7a5e433f7a288bbc3",
+  "round7/observations.csv": "a353109da4a4afb7549bcaf1d14d8567599d81c8cc1837509ec72d12af2e737e",
+  "round7/coverage.csv": "7aa20f19e3a91e2b1ba3034f7273cccaef8095b0fb49260c94c95d86f3df768b",
+  "round7/cohort.py": "a1160195d9a0d38329b8593169658a85309889a43ce460bfe2946d28f3c8371d",
+  "round7/fit.py": "cf8010f0dbd55bd913f0229f32e2cc36b240f4e5af79c1d7ba3937306042de45",
+  "round7/score.py": "770433f404fafbc60579f31e8822730ce231fc5100527d28974a88fdfde22249",
+  "gfa_bench/physics.py": "8a51ef66f9727f9618f63ade8d7c1a50ae844790d6a133e18cc19978092550a3",
+  "gfa_bench/predict.py": "67aae3b483240f6b2c8f3fa9514336ddc5a920ac52f080477c6c59cfa51a702c",
+  "gfa_bench/metrics.py": "52720750ca2414bd7f61e7c1754220c6cd530e22a9b068f8d7acfc1710f3571a",
+  "gfa_bench/ml.py": "25b641fa208b8d7ba22332047904a3b94fd4dcf8fc61516b26b956936e5fdfba",
+  "gfa_bench/phys_grid.py": "c303940a749191a92770fd2cc9e463b113e9886dfd39d25aca2be846c27f4f4b"
+ },
+ "systems": [
+  "Ag-Mg-Yb",
+  "Ag-P-Pt",
+  "Al-C-La",
+  "Al-Co-Ho",
+  "B-Co-Er",
+  "B-Co-Mo",
+  "B-Co-Nb",
+  "B-Co-W",
+  "Ca-Mg-Pd",
+  "Ce-Cu-Ga",
+  "Cu-Mg-Yb",
+  "Cu-P-Pt",
+  "La-Mg-Ni",
+  "Mg-Pd-Yb",
+  "Mg-Yb-Zn"
+ ],
+ "target": [
+  "Ag-Mg-Yb",
+  "Ag-P-Pt",
+  "Al-C-La",
+  "Al-Co-Ho",
+  "B-Co-Er",
+  "B-Co-Mo",
+  "B-Co-Nb",
+  "B-Co-W",
+  "Ca-Mg-Pd",
+  "Ce-Cu-Ga",
+  "Cu-Mg-Yb",
+  "Cu-P-Pt",
+  "La-Mg-Ni",
+  "Mg-Pd-Yb",
+  "Mg-Yb-Zn"
+ ],
+ "preflight_sha256": "3ee94ecdcfafb3b103417eb9cfcd6d0d16c15042a33bc046b364b3e3180a97b2",
+ "preflight_utc": "2026-12-28T12:16:36.302399+00:00",
+ "correction": "Preflight check on the predefined ranges excludes 8 rows (2 Mo + 6 W), not 7. Only the integer in the count assertion changed before evaluation. No changes to definitions, intervals, folds, observations, predictions or phase lists."
+}

@@ -1,0 +1,16 @@
+﻿№;Файл;Страниц;DOI;Где заглавие;Доля совпадений;Полный запрошенный PDF;Результат;SHA-256
+1;round7/sources/zhang2014.pdf;5;1;head;1.0;1;Оригинал пользователя;7e5fd515dfa2ceabeee28fafdc4a414772d87929efa96749c542f0a12b7decac
+2;round7/sources/zhang2014 (1).pdf;5;1;head;1.0;1;Оригинал пользователя;1665197128553c27649126f0900e2bd089376bed3af67530c944b33e4504295c
+3;round7/sources/10.1016@j.intermet.2009.04.012.pdf;4;1;head;1.0;1;Оригинал пользователя;91971ca24c5258ff21721b1a3384f2dd1ac71907baefc76e4dc3674983021f50
+4;round7/sources/lai2019.pdf;7;1;head;1.0;1;Оригинал пользователя;1830618ca587a5ee1b36ecec6e60146d8ecee6bc85c5ee46a66ff4145f9fbb21
+5;round7/sources/lai2020.pdf;6;1;head;1.0;1;Оригинал пользователя;0f003dfe3f2ce45e96c8aa01a5722f7a7b80720d6339ac713480486578d49e47
+6;round7/sources/dun2012.pdf;5;1;head;1.0;1;Оригинал пользователя;cd92b476850fa34e7f24bb75c27ca0f49ee4b525e78362d2cad67a22a52e0fbb
+8;round6/transition/FePBSupp.pdf;2;0;body;1.0;0;Приложение;444e4168942370af025e5f03578666da9ca3e8606513b5d2980caaea17e63b8b
+11;round3/light/Er-ch.pdf;7;1;body;1.0;0;Китайская версия. Английский оригинал требуется для сопоставления;6fc863ddff9ac73c9d8d4d41225ffbc8475bf963ec3db9213da070bd8c17a620
+18;branch_H/H_кристаллические_фазы.pdf;3;1;;0.0;0;Проектный обзор;f0869d4e8d6d2f4d1ca7633fce7da84f386666fde303fba62779b4210dbbd5b1
+28;round9/w07/phase/z13hal.pdf;11;1;head;1.0;1;Полный текст HAL;3f92e39747894e2d9db8a087cec52b6162bc1ac6c19490d34b415d784252910b
+29;round9/w04/phase/pd4ar.pdf;2;1;head;1.0;0;Карточка HAL и реферат ChemInform;e99d8434a91dc74fbef1bd58ab59ecaab70494f0dc0bf56ab0a429396fdbb90d
+41;branch_H/H_кристаллические_фазы.pdf;3;1;;0.0;0;Проектный обзор;f0869d4e8d6d2f4d1ca7633fce7da84f386666fde303fba62779b4210dbbd5b1
+42;branch_H/H_кристаллические_фазы.pdf;3;1;;0.0;0;Проектный обзор;f0869d4e8d6d2f4d1ca7633fce7da84f386666fde303fba62779b4210dbbd5b1
+45;round3/transition/WangCambridge.pdf;32;0;head;1.0;0;Печатная копия страницы Cambridge;1fb8923568d311a02f4ffbdb58182ac27bc3decfe3b8ba0a4f3296c5805b7d84
+72;round6/transition/S25abs.pdf;1;0;body;1.0;0;Тезисы конференции;66d47e6949dc0ba8b62fa864fec81714a833f0e600ddcccf0221cc7e29ad967d

@@ -1,0 +1,20 @@
+﻿formula,chemsys,D_max,phase,row
+Mg65Cu25Sm10,Cu-Mg-Sm,5.0,bulk,42
+Pr55 Al25 Co20,Al-Co-Pr,5.0,bulk,43
+Sm55 Al25 Co20,Al-Co-Sm,4.0,bulk,66
+Ho55 Al25 Co20,Al-Co-Ho,3.0,bulk,94
+Dy55 Al25 Co20,Al-Co-Dy,3.0,bulk,96
+Tb55 Al25 Co20,Al-Co-Tb,3.0,bulk,102
+La57.5 Al32.5 C10,Al-C-La,3.0,bulk,103
+La60 Al30 C10,Al-C-La,3.0,bulk,104
+La62.5 Al27.5 C10,Al-C-La,3.0,bulk,105
+Sr60Mg18Zn22,Mg-Sr-Zn,3.0,bulk,109
+Ta42Ni40Co18,Co-Ni-Ta,2.0,bulk,128
+Nd55 Al25 Co20,Al-Co-Nd,2.0,bulk,145
+Yb62.5 Zn20 Mg17.5,Mg-Yb-Zn,2.0,bulk,151
+La65 Al25 C10,Al-C-La,2.0,bulk,157
+La67.5 Al22.5 C10,Al-C-La,2.0,bulk,160
+Yb70 Zn20 Mg10,Mg-Yb-Zn,1.0,bulk,217
+Co55Hf10B35,B-Co-Hf,1.5,bulk,5122
+Pr65Co25Al10,Al-Co-Pr,4.0,bulk,5147
+Nd65Co25Al10,Al-Co-Nd,3.0,bulk,5148

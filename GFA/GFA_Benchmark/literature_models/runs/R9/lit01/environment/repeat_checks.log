@@ -1,0 +1,7 @@
+Reference checks complete
+Stress: 110 outer folds, 76 unique training sets
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:    7.8s
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed:   48.8s
+[Parallel(n_jobs=4)]: Done  76 out of  76 | elapsed:   54.1s finished
+Stress verified 78 reference rows, 570 reported

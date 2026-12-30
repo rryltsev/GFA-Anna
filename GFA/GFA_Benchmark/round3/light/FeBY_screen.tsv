@@ -1,0 +1,97 @@
+formula	F3_0.5	F4_1	F2B_2	map_bound	reason_excluded
+Fe52Y6B42	C			<0.5	
+Fe54Y6B40	M			<0.5	
+Fe56Y4B40	C			<0.5	
+Fe56Y6B38	A			>=0.5	
+Fe58Y4B38	M			<0.5	
+Fe60Y2B38	C			<0.5	
+Fe54Y10B36	M			<0.5	
+Fe56Y8B36	A			>=0.5	
+Fe60Y4B36	A			>=0.5	
+Fe61Y3B36	M			<0.5	
+Fe52Y14B34	C			<0.5	
+Fe56Y10B34	A			>=0.5	
+Fe60Y6B34	A			>=0.5	
+Fe62Y4B34	A			>=0.5	
+Fe63Y3B34	A			>=0.5	
+Fe64Y2B34	C			<0.5	
+Fe54Y16B30	C			<0.5	
+Fe56Y14B30	A			>=0.5	
+Fe60Y10B30	A			>=0.5	
+Fe64Y6B30	A			>=0.5	
+Fe66Y4B30	A			>=0.5	
+Fe67Y3B30	A			>=0.5	
+Fe68Y2B30	C			<0.5	
+Fe58Y16B26	C			<0.5	
+Fe60Y14B26	A			>=0.5	
+Fe64Y10B26	A			>=0.5	
+Fe68Y6B26	A	A		>=1	
+Fe70Y4B26	A	C		[0.5,1)	Conflict between Fig.2B traces at 1 mm and Fig.4.
+Fe71Y3B26	A			>=0.5	
+Fe72Y2B26	C			<0.5	
+Fe62Y16B22	C			<0.5	
+Fe64Y14B22	A			>=0.5	
+Fe68Y10B22	A	M		[0.5,1)	
+Fe72Y6B22	A	A	A	>=2	
+Fe74Y4B22	A	A		>=1	
+Fe75Y3B22	A	M		[0.5,1)	
+Fe76Y2B22	M	C		<0.5	
+Fe66Y16B18	C			<0.5	
+Fe68Y14B18	A			>=0.5	
+Fe72Y10B18	A			>=0.5	
+Fe76Y6B18	A	M		[0.5,1)	
+Fe78Y4B18	A	M		[0.5,1)	
+Fe79Y3B18	A	C		[0.5,1)	
+Fe80Y2B18	C			<0.5	
+Fe80Y4B16	A	C		[0.5,1)	
+Fe84Y1B15	C			<0.5	Outside nominal CN example 1, p.20. US example 1 has a wider range.
+Fe70Y16B14	C			<0.5	
+Fe72Y14B14	A			>=0.5	
+Fe76Y10B14	A			>=0.5	
+Fe80Y6B14	A			>=0.5	
+Fe84Y2B14	M			<0.5	
+Fe72Y16B12	C			<0.5	
+Fe74Y14B12	M			<0.5	
+Fe78Y10B12	M			<0.5	
+Fe84Y4B12	M			<0.5	
+Fe86Y2B12	C			<0.5	
+Fe84Y6B10	M			<0.5	Outside nominal CN example 1, p.20. US example 1 has a wider range.
+Fe86Y4B10	C			<0.5	Outside nominal CN example 1, p.20. US example 1 has a wider range.
+Fe67Y5B28		C		<1	
+Fe66Y6B28		C		<1	
+Fe65Y7B28		C		<1	
+Fe64Y8B28		C		<1	
+Fe65Y9B26		C		<1	
+Fe66Y8B26		M		<1	Conflict between Fig.2B traces at 1 mm and Fig.4.
+Fe67Y7B26		M		<1	
+Fe69Y5B26		M		<1	
+Fe66Y10B24		C		<1	
+Fe71Y5B24		A		>=1	
+Fe70Y6B24		A		>=1	
+Fe69Y7B24		A		>=1	
+Fe68Y8B24		A		>=1	
+Fe67Y9B24		A		>=1	
+Fe72Y4B24		M		<1	Fig.4 mixed, potential conflict with DSC Fig.5.
+Fe73Y3B24		C		<1	
+Fe67Y11B22		C		<1	
+Fe73Y5B22		A		>=1	
+Fe71Y7B22		A		>=1	
+Fe70Y8B22		A		>=1	
+Fe69Y9B22		A		>=1	
+Fe70Y10B20		C		<1	
+Fe76Y4B20		A		>=1	
+Fe75Y5B20		A		>=1	
+Fe74Y6B20		A		>=1	
+Fe73Y7B20		A		>=1	
+Fe72Y8B20		A		>=1	
+Fe71Y9B20		A		>=1	
+Fe77Y3B20		M		<1	
+Fe78Y2B20		C		<1	
+Fe73Y9B18		C		<1	
+Fe77Y5B18		M		<1	
+Fe75Y7B18		M		<1	
+Fe74Y8B18		M		<1	
+Fe79Y5B16		C		<1	
+Fe78Y6B16		C		<1	
+Fe77Y7B16		C		<1	
+Fe76Y8B16		C		<1	

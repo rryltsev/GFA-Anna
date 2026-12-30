@@ -1,0 +1,62 @@
+{
+  "FeTiNb": {
+    "n": 1306,
+    "n_unique": 1306,
+    "n_above_0.57": 0,
+    "n_at_0.57": 0,
+    "n_below_0.16": 470,
+    "n_0.16_to_0.57_inclusive": 836,
+    "n_above_0.4": 503,
+    "n_at_0.4": 4,
+    "min_width_A_inv": 0.0512,
+    "max_width_A_inv": 0.481,
+    "first_maximum_at_percent": {
+      "Fe": 52.950789300000004,
+      "Ti": 32.5636061,
+      "Nb": 14.485604599999998
+    },
+    "n_at_maximum": 1,
+    "n_checked_against_matminer": 1306,
+    "max_error_at_percent": 0.0004997999999929448
+  },
+  "CoTiZr": {
+    "n": 1281,
+    "n_unique": 1281,
+    "n_above_0.57": 369,
+    "n_at_0.57": 2,
+    "n_below_0.16": 236,
+    "n_0.16_to_0.57_inclusive": 676,
+    "n_above_0.4": 812,
+    "n_at_0.4": 0,
+    "min_width_A_inv": 0.0772,
+    "max_width_A_inv": 1.0,
+    "first_maximum_at_percent": {
+      "Co": 55.666499,
+      "Ti": 11.489063400000001,
+      "Zr": 32.8444376
+    },
+    "n_at_maximum": 1,
+    "n_checked_against_matminer": 1281,
+    "max_error_at_percent": 0.0004999000000012188
+  },
+  "CoFeZr": {
+    "n": 1295,
+    "n_unique": 1295,
+    "n_above_0.57": 508,
+    "n_at_0.57": 1,
+    "n_below_0.16": 178,
+    "n_0.16_to_0.57_inclusive": 609,
+    "n_above_0.4": 1001,
+    "n_at_0.4": 0,
+    "min_width_A_inv": 0.0509,
+    "max_width_A_inv": 0.997,
+    "first_maximum_at_percent": {
+      "Co": 30.39229399,
+      "Fe": 39.61761482,
+      "Zr": 29.99009119
+    },
+    "n_at_maximum": 1,
+    "n_checked_against_matminer": 1295,
+    "max_error_at_percent": 0.0004999700000070106
+  }
+}
