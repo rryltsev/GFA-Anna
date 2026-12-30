@@ -1,0 +1,30 @@
+{
+  "appA_rows": 521,
+  "audit_complete": false,
+  "candidates": 97,
+  "decisions": {
+    "archive_check": 98,
+    "pending_Cu": 29,
+    "phase_hold": 16,
+    "provisional": 65,
+    "rounding_control": 2
+  },
+  "focus_points": 210,
+  "inputs_sha256": {
+    "CALPHAD/AlNiZr_1565K/results/AlNiZr_91.csv": "4d1be64f83d6fda3fca3b1355b77c5cf5151c7c1ae327077770b494a61aff834",
+    "FM/MD_210/tables/MD_106.csv": "a042c05d973c8ce850d0c351ae54d0dfb35c123b19d92d4a40252b78a9cd2c9e",
+    "FM/MD_210/tables/MD_210.csv": "5967adda8c8d0e86a687ef44e5e9c7302fd2f650c5919138fed0be9a3d80d3be",
+    "FM/MD_210/tables/MD_all_521.csv": "d2132ad5682e271d5ab3e27d2c87c8764c4999f8b5ead67fbe98121ad857b458",
+    "FM/MD_210/tables/pure_9.csv": "7047f1bf5e2ab2c7f5cf8803329d3f879153ce1a705bb39754135764a63578cf",
+    "FM/MD_210_phase_review.csv": "c1ca6885e1f6e4d2eaf76ec93240f2cf10d2fd0257810ffc863f26529de59e65"
+  },
+  "launch_allowed": false,
+  "list_approved": false,
+  "outputs_sha256": {
+    "appA.csv": "0af203afd09853779297b9dbd99b28c60248e5877be15f1ba6d15c4c4cb6d374",
+    "candidates.csv": "c9323a53bd85cd2f79a4e3779446098bc8e6bce3af90600942b0168b4153af96",
+    "deferred.csv": "2a28bfa77de67df8c36c6cb87cd787024ace84496340c310407137af60b530a5",
+    "references.csv": "f1e36e19e568eed66dbe31e44acfd356a4219bda51a2b46864802148a5164d18"
+  },
+  "revision": "r01"
+}

@@ -1,0 +1,29 @@
+{
+  "ase": "3.29.0",
+  "atoms": 800,
+  "backends": [
+    "cpu",
+    "cuda:0 (sm80)"
+  ],
+  "cpu_eV_atom": -5.563021520112872,
+  "gpu": "NVIDIA GeForce RTX 3060, 572.83",
+  "gpu_eV_atom": -5.56302159331739,
+  "max_abs_diff": {
+    "E_eV_atom": 7.320451800296723e-08,
+    "F_eV_A": 1.184714403690279e-06,
+    "stress_eV_A3": 8.605239229519945e-10
+  },
+  "md_steps": 0,
+  "model": "GRACE-2L-OMAT-large-ft-AM",
+  "numpy": "2.4.6",
+  "passed": true,
+  "python": "3.12.3",
+  "runtime": "0.1.4",
+  "test": "fixed_geometry_only",
+  "tolerance": {
+    "E_eV_atom": 0.0001,
+    "F_eV_A": 0.001,
+    "stress_eV_A3": 0.0001
+  },
+  "weights_sha256": "c8da113dc07e6c4543bf92d965edb637fe8e82abcd1f10491ef89aed55e41b28"
+}
