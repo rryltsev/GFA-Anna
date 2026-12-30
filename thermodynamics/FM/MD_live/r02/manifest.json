@@ -1,0 +1,51 @@
+{
+  "AlCuZr": {
+    "archive_T_mismatch": 52,
+    "audit_complete": false,
+    "missing_1485_K_refs": [
+      "Al",
+      "Cu",
+      "Zr"
+    ],
+    "rounding_sensitive": 20,
+    "rows": 87,
+    "test_cells": 86
+  },
+  "CuNiZr": {
+    "at_1565_K": {
+      "liquid": 41,
+      "liquid_solid": 48,
+      "solid": 30
+    },
+    "experimental_T": {
+      "liquid": 42,
+      "liquid_solid": 47,
+      "solid": 30
+    },
+    "phase_by_code_verified": false,
+    "possible_liquid_demixing": 37,
+    "source": "Chapter-1-Revision 2026-12-30, summary only"
+  },
+  "appA_rows": 521,
+  "audit_complete": false,
+  "candidates": 97,
+  "inputs_sha256": {
+    "CALPHAD/stage1/results/MD_temperature_flags.csv": "33b0257f212f47f48e897add16f4c42422858db2a593e475a2c49a78dd6bd114",
+    "CALPHAD/stage1/results/W1998_full.csv": "ff79a25ac99d109d868aeea624f6a488c95405e6f13a0ab8ad2b083f9cb82fe0",
+    "FM/MD_live/r01/appA.csv": "0af203afd09853779297b9dbd99b28c60248e5877be15f1ba6d15c4c4cb6d374",
+    "FM/MD_live/r01/candidates.csv": "c9323a53bd85cd2f79a4e3779446098bc8e6bce3af90600942b0168b4153af96",
+    "FM/MD_live/r01/references.csv": "f1e36e19e568eed66dbe31e44acfd356a4219bda51a2b46864802148a5164d18",
+    "appendix_A/data/pure.csv": "2ff7ae23a2f0963dab8bbe672f53b3612fdf0a3008a3c1923ce56e30adfb0db2"
+  },
+  "launch_allowed": false,
+  "list_approved": false,
+  "outputs_sha256": {
+    "AlCuZr_archive.csv": "519f11f8bcc15ff033ad80ed5dac823a67b211e786851d9ab7985b5d2cdf7b2a",
+    "AlCuZr_grid.csv": "cce60af9270282c32c0efbff2ac12aad6973309c06606dc675c5bd18b8a465d8",
+    "appA.csv": "0631f7d06553fa5958483f90c563a6f1a4f05e554ce81510f761548e86e3ca63",
+    "candidates.csv": "ecde398f296ab038b162f5fd8b53da45b8c98c81e7abf1805a1e74e75b0eb306",
+    "references.csv": "68f3720daee90290b63c95d9c8f861a9b6a82f1a8979eb8a4e5546e2a6fba0f1"
+  },
+  "parent": "r01",
+  "revision": "r02"
+}

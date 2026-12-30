@@ -1,0 +1,10 @@
+﻿element,T_K,candidate_alloys,archive_file,action,approved
+Al,1565,65,Al_1565K.traj,archive_check,no
+Ni,1565,65,Ni_1565K.traj,archive_check,no
+Zr,1565,65,Zr_1565K.traj,archive_check,no
+Cu,1566,29,,reference_1566,no
+Ni,1566,29,,reference_1566,no
+Zr,1566,29,,reference_1566,no
+Cu,1568,0,Cu_1568K.traj,archive_check,no
+Ni,1568,0,Ni_1568K.traj,archive_check,no
+Zr,1568,0,Zr_1568K.traj,archive_check,no
