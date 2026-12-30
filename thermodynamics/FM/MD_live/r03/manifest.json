@@ -1,0 +1,44 @@
+{
+  "AlCuZr": {
+    "cell800": {
+      "excluded_L_only": 62,
+      "unresolved": 25
+    },
+    "changed_status": 0,
+    "nominal": {
+      "excluded_L_only": 62,
+      "unresolved": 25
+    },
+    "unresolved_cells": 24
+  },
+  "appA_rows": 521,
+  "archive_total": 98,
+  "audit_commit": "43ee3052b72697f1d58451dd35ac7b643160207f",
+  "audit_complete": false,
+  "candidates": 97,
+  "first_archive_checks": 22,
+  "inputs_sha256": {
+    "CALPHAD/AC_T2/TPD.csv": "8ef4e020a6f4c6a9be13c7fdfd696754563fcd0f1ae329c51aa5b695b1b11f01",
+    "CALPHAD/AC_T2/temperatures.csv": "9bb58d8cd14b4237fae867c47d767a0269757c8497e69ff917d72f7be3ecfb77",
+    "CALPHAD/AlCuZr_temperature/results/AC_steps_97.csv": "a3234b9bcea5f88a380a17e4cd31159ef02a1d8d0579a8a5ab757bbbbf64a8fc",
+    "FM/MD_210_phase_v3.csv": "e811897ba08bb272a6192dc1302b9de17a56a8a7280b690bc54bf98db3495e9a",
+    "FM/MD_archive_first_22.csv": "563a28c4924e363b89e3d6fc1174206b9ea00a9569b6f8c865d41f9fdf477b87",
+    "FM/MD_live/r02/AlCuZr_grid.csv": "cce60af9270282c32c0efbff2ac12aad6973309c06606dc675c5bd18b8a465d8",
+    "FM/MD_live/r02/appA.csv": "0631f7d06553fa5958483f90c563a6f1a4f05e554ce81510f761548e86e3ca63",
+    "FM/MD_live/r02/candidates.csv": "ecde398f296ab038b162f5fd8b53da45b8c98c81e7abf1805a1e74e75b0eb306",
+    "FM/MD_queue.csv": "8247af5281a502eaa18a118b342990466c8a1903596860ec776e2d230523a333",
+    "FM/MD_refs_v3.csv": "0bba56e1338bae66d24379b84e9180409c7323664f1df5be82b181f9c26293f9"
+  },
+  "launch_allowed": false,
+  "list_approved": false,
+  "outputs_sha256": {
+    "AlCuZr_open.csv": "45c17d37c75c993677d414a55b6bcad80a028e27745485a2627a9cf331209a30",
+    "AlCuZr_phase.csv": "2770a56e1a6fff4464dc0d6f3ac0154a28fc7bc141fb5d168311fb26b338f3cb",
+    "appA.csv": "9a2b7863e1e509e907399bedd76bedeea020bd6ce749a300758fdf18d335e043",
+    "candidates.csv": "0dc71d10b59b474d1ad859c68d26373b9e001112f3512b56639fc03929c745a4"
+  },
+  "parent": "r02",
+  "phase_points": 210,
+  "revision": "r03",
+  "temperature_mismatches": 105
+}
