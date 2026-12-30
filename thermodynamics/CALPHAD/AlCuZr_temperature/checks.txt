@@ -1,0 +1,6 @@
+Archive T (K) 1443.318328 1448.2889772634614 1456.479268
+97 additions Counter({'pending_phase': 87, 'composition_review': 6, 'binary': 4}) distinct cells 86
+52 nearest 44 distinct IDs 800 approximation overlaps 7
+nearest in at.% 0.03617337999999859 0.20955180499999948 7.525829119999999
+C3 temperature sensitivity in kJ/mol 0.18064009737931047 0.41842936700000166
+Alternative integer rounding changes 20 out of 87
