@@ -1,6 +1,6 @@
 # Глава 1 · аудит термодинамики
 
-**31 декабря 2026** · [Глава 1 и расчёты UMT](chapter1/README.md) · [Au–Ga–In, CALPHAD и 242 измерения](chapter1/audit/AuGaIn/README.md) · [ТЗ и источники](chapter1/audit/References/README.md) · [CALPHAD для 44 бинарных систем](chapter1/audit/BinaryCALPHAD/README.md)
+**31 декабря 2026** · [Глава 1 и расчёты UMT](chapter1/README.md) · [Пять систем и охват CALPHAD 407/427](chapter1/audit/Remaining/README.md) · [Au–Ga–In, CALPHAD и 242 измерения](chapter1/audit/AuGaIn/README.md) · [ТЗ и источники](chapter1/audit/References/README.md) · [CALPHAD для 44 бинарных систем](chapter1/audit/BinaryCALPHAD/README.md)
 
 ## Предыдущий срез
 

@@ -1,0 +1,52 @@
+"""Extend the original 427-row inventory without counting exploratory estimates."""
+from pathlib import Path
+import csv
+from collections import Counter
+
+root = Path(__file__).resolve().parent
+
+def read(name):
+    with (root/name).open(encoding='utf-8-sig', newline='') as f:
+        return list(csv.DictReader(f))
+
+def build():
+    base = read('../AuGaIn/results/coverage427.csv')
+    assert len(base) == len({r['id'] for r in base}) == 427
+    assert sum(int(r['has_calphad']) for r in base) == 348
+    y = {r['id']:r for r in read('YSystems/results/calc.csv')}
+    fe = {r['id']:r for r in read('AlFeGe/results/diagnostic17.csv')}
+    ag = {r['id']:r for r in read('AgLiSb/results/calc.csv')}
+    assert (len(y),len(fe),len(ag)) == (59,17,3)
+    assert set(y)|set(fe)|set(ag) == {r['id'] for r in base if r['has_calphad']=='0'}
+    for r in base:
+        i = r['id']
+        r.update(Y_phase_at_exp='',Y_status='',diagnostic_method='',diagnostic_H='',diagnostic_grid='')
+        if i in y:
+            a = y[i]
+            assert (a['system'],a['T_K']) == (r['system'],r['T_K'])
+            r.update(C2_nominal=a['C2_nominal'],origin='YSystems',has_calphad='1',
+                     Y_phase_at_exp=a['phase_C2'],Y_status=a['status'])
+        elif i in fe:
+            a = fe[i]
+            assert r['system']=='Al-Fe-Ge' and float(a['T_K'])==float(r['T_K'])
+            r.update(diagnostic_method=a['model'],diagnostic_H=a['H_hybrid'],diagnostic_grid='exp')
+        elif i in ag:
+            a = ag[i]
+            assert r['system']=='Ag-Li-Sb' and float(a['T'])==float(r['T_K'])
+            r.update(diagnostic_method=a['status'],diagnostic_H=a['C2_exp'],diagnostic_grid='exp')
+        assert bool(r['C2_nominal'] or r['C3_nominal']) == (r['has_calphad']=='1')
+        assert bool(r['diagnostic_H']) == (r['has_calphad']=='0')
+    assert Counter(r['system'] for r in base if r['has_calphad']=='0')=={'Al-Fe-Ge':17,'Ag-Li-Sb':3}
+    assert [sum(bool(r[k]) for r in base) for k in ('C2_nominal','C3_nominal')] == [345,272]
+    return base
+
+if __name__ == '__main__':
+    if not __debug__:raise RuntimeError('Run without -O')
+    rows = build()
+    p = root/'results'
+    p.mkdir(exist_ok=True)
+    with (p/'coverage427.csv').open('w',encoding='utf-8',newline='') as f:
+        w = csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n')
+        w.writeheader()
+        w.writerows(rows)
+    print('CALPHAD rows:',sum(int(r['has_calphad']) for r in rows),'of 427')

@@ -1,0 +1,11 @@
+source,input_sha256,locator,url
+archive427.csv,f509281a32dbec3dfd4b80d22170789f4ad96904c68dbabce3a1470d0c215f79,code 860–862,../../../ChapterComparison/results/archive427.csv
+source_points.csv,dc41ef51c02c91587abc7b240335792902dc72fb19a1fa38de5af4d7de75153a,"C55: 860–862, LS-03",../../../../thermodynamics/appendix_A/data/source_points.csv
+catalog.csv,c4d980eb75ca67d4f6d1f57be3329bd51681257d8102007bb8f1750ceeadd5b1,"199–201, 1880–1881",https://orchid-project.org/data/catalog.csv
+nistAgLiMix.xml,154fd5032ab7e204f6e01b6f84447469bc9a8ebe55120d68424de0607ac1d7ca,PureOrMixtureData 1 / NumValues 1–37,https://trc.nist.gov/ThermoML/10.1016/j.jct.2014.10.023.xml
+nistAgLi.xml,0d74eaa26d3da7bee8d9867bb0dd7e04a10d074b4956e8969eb217c641e3f6fa,PureOrMixtureData 2 / NumValues 1–67,https://trc.nist.gov/ThermoML/10.1016/j.jct.2016.06.013.xml
+AgSb-07Zor.tdb,4a4d3ab63e7357b50567baa7c7ec9328f78a28ba684313cd9b7eaff9e633f433,LIQUID 125–127,https://orchid-project.org/data/databases/sgte-binary/AgSb-07Zor.tdb
+AgSb-94Lee.tdb,9a293f35c50f2f4c48b7ef005575b4a5880c91214299ec3b03cbea7c5d576cc5,LIQUID 126–128,https://orchid-project.org/data/databases/sgte-binary/AgSb-94Lee.tdb
+AgSb-96Oh-LB.tdb,09269ee84737261913889991784428dbfe7819f94c8f1f80a4b4ec9f4acf2c40,LIQUID 131–133,https://orchid-project.org/data/databases/sgte-binary/AgSb-96Oh-LB.tdb
+LiSb-17Li.tdb,3680314cebef8591dcfe6b87918a1301a48a7cfb5079255751a6c875ba5f6696,LIQUID 130–136,https://orchid-project.org/data/databases/sgte-binary/LiSb-17Li.tdb
+LiSb-17Zha.tdb,69f98315030807278c40e208cd5c226a711d1a40ba15ed41148c0418beea42e2,LIQUID 139–145,https://orchid-project.org/data/databases/sgte-binary/LiSb-17Zha.tdb

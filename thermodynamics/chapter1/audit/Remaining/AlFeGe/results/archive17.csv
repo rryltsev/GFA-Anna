@@ -1,0 +1,18 @@
+id,T_K,x_Al,x_Fe,x_Ge,cell,Ge_fraction_in_FeGe,table,H_exp_archive,H_C53,reported_pm,eq,H_eq,H_eq_minus_table,phase,equilibrium,C2_nominal,C2_exp,C2_cell,C3_nominal,reason
+761,1740,0.1,0.27,0.63,Al=80 Ge=504 Fe=216,0.7,10,-9.2,-9.2,0.7,18,-9.157113,0.042887,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+762,1740,0.2,0.24,0.56,Al=160 Ge=448 Fe=192,0.7,10,-10.4,-10.4,0.8,18,-10.381568,0.018432,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+763,1740,0.3,0.21,0.49,Al=240 Ge=392 Fe=168,0.7,10,-11.1,-11.1,0.9,18,-11.107033,-0.007033,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+764,1740,0.4,0.18,0.42,Al=320 Ge=336 Fe=144,0.7,10,-11.5,-11.5,0.9,18,-11.511168,-0.011168,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+765,1740,0.5,0.15,0.35,Al=400 Ge=280 Fe=120,0.7,10,-11.6,-11.6,0.9,18,-11.635625,-0.035625,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+766,1740,0.6,0.12,0.28,Al=480 Ge=224 Fe=96,0.7,10,-11.4,-11.4,0.8,18,-11.386048,0.013952,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+767,1740,0.1,0.135,0.765,Al=80 Ge=612 Fe=108,0.85,10,-5.1,-5.1,0.4,20,-5.14827,-0.04827,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+768,1740,0.2,0.12,0.68,Al=160 Ge=544 Fe=96,0.85,10,-6.4,-6.4,0.5,20,-6.40256,-0.00256,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+769,1740,0.3,0.105,0.595,Al=240 Ge=476 Fe=84,0.85,10,-6.9,-6.9,0.5,20,-6.93609,-0.03609,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+770,1740,0.4,0.09,0.51,Al=320 Ge=408 Fe=72,0.85,10,-6.9,-6.9,0.6,20,-6.86208,0.03792,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+771,1740,0.5,0.075,0.425,Al=400 Ge=340 Fe=60,0.85,10,-6.3,-6.3,0.6,20,-6.29375,0.00625,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+772,1740,0.6,0.06,0.34,Al=480 Ge=272 Fe=48,0.85,10,-5.3,-5.3,0.6,20,-5.34432,-0.04432,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+773,1740,0.1,0.45,0.45,Al=80 Ge=360 Fe=360,0.5,9,-15.1,-15.1,1.3,16,-15.13287,-0.03287,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+774,1740,0.2,0.4,0.4,Al=160 Ge=320 Fe=320,0.5,9,-15.4,-15.4,1.3,16,-15.35296,0.04704,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+775,1740,0.3,0.35,0.35,Al=240 Ge=280 Fe=280,0.5,9,-15.1,-15.1,1.3,16,-15.07639,0.02361,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+776,1740,0.4,0.3,0.3,Al=320 Ge=240 Fe=240,0.5,9,-14.4,-14.4,1.3,16,-14.43648,-0.03648,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID
+777,1740,0.5,0.25,0.25,Al=400 Ge=200 Fe=200,0.5,9,-13.5,-13.5,1.3,16,-13.48375,0.01625,LIQUID_reported,not_checked,,,,,missing_Fe-Ge_LIQUID

@@ -30,7 +30,50 @@ def check_au():
     assert all(abs(float(byid[r['id']]['H_TDB'])-float(r['C3']))<1.e-8 for r in m)
     cov=table(root+'coverage427.csv')
     assert len(cov)==427 and sum(int(r['has_calphad']) for r in cov)==348
-    print('Au-Ga-In: 242 observations, 241 unique ternary states, 348/427 archive rows with CALPHAD')
+    print('Au-Ga-In: 242 observations, 241 unique ternary states, 348/427 before the Y extension')
+
+def check_extension():
+    root='audit/Remaining/'
+    base=table('audit/AuGaIn/results/coverage427.csv')
+    ext=table(root+'results/coverage427.csv')
+    assert len(ext)==len({r['id'] for r in ext})==427
+    assert sum(int(r['has_calphad']) for r in ext)==407
+    assert [sum(bool(r[k]) for r in ext) for k in ('C2_nominal','C3_nominal')]==[345,272]
+    assert len({r['system'] for r in ext if r['has_calphad']=='1'})==8
+    yy=table(root+'YSystems/results/calc.csv')
+    y={r['id']:r for r in yy}
+    assert list(map(int,y))==list(range(702,761))
+    eq=table(root+'YSystems/results/equilibria.csv')
+    assert len(eq)==177 and {r['id']for r in eq if r['grid']=='exp' and r['assemblage']!='LIQUID'}=={'738','739'}
+    assert {(r['id'],r['grid'])for r in eq}=={(i,k) for i in y for k in ('exp','archive','cell')}
+    for r in eq:
+        k={'exp':'C2_exp','archive':'C2_nominal','cell':'C2_cell'}[r['grid']]
+        assert abs(float(r['H_pycalphad_kJ_mol'])-float(y[r['id']][k]))<1.e-7
+        if r['grid']=='exp':assert r['assemblage']==y[r['id']]['phase_C2'] and float(r['balance_error'])<1.e-6
+    for s in table(root+'YSystems/results/scores.csv'):
+        sel=s['selection']
+        group=[r for r in yy if r['system']==s['system'] and (sel=='all' or
+               sel=='phase_only' and r['phase_C2']=='LIQUID' or sel=='screened' and r['status']=='screened')]
+        assert len(group)==int(s['n'])
+        assert abs(statistics.fmean(abs(float(r[s['method']])-float(r['H_exp'])) for r in group)-float(s['MAE']))<1.e-8
+    extra=table(root+'YSystems/results/extra.csv')
+    phases=table(root+'YSystems/results/extra_equilibria.csv')
+    assert len(extra)==len(phases)==8 and not {x['id'] for x in extra}&{x['id'] for x in ext}
+    for x,q in zip(extra,phases):
+        assert x['id']==q['id'] and x['phase']==q['assemblage']=='LIQUID'
+        assert abs(float(x['C2_exp'])-float(q['H_pycalphad_kJ_mol']))<1.e-7
+    ag=table(root+'AgLiSb/results/calc.csv')
+    fe=table(root+'AlFeGe/results/diagnostic17.csv')
+    assert len(ag)==3 and len(fe)==17
+    diag={r['id']:(r['C2_exp'],r['status']) for r in ag}
+    diag.update({r['id']:(r['H_hybrid'],r['model']) for r in fe})
+    for a,b in zip(base,ext):
+        i=b['id']
+        assert all(a[k]==b[k] for k in ('id','system','form','T_K','H_archive','C3_nominal'))
+        assert b['C2_nominal']==(y[i]['C2_nominal'] if i in y else a['C2_nominal'])
+        assert bool(b['C2_nominal'] or b['C3_nominal'])==(b['has_calphad']=='1')==(i not in diag)
+        assert (b['diagnostic_H'],b['diagnostic_method'])==diag.get(i,('',''))
+    print('CALPHAD: 407/427 ternary rows, 177 Y checks, 20 separate diagnostic estimates')
 
 def check_md():
     root=ROOT/'umt/series26'
@@ -76,6 +119,7 @@ def main():
     assert len(table('audit/ChapterComparison/results/archive427.csv'))==427
     assert len(table('audit/BinaryComparison/results/revised94.csv'))==94
     check_au()
+    check_extension()
     check_md()
     with ZipFile(ROOT/'audit/References/Источники_главы_1.xlsx') as z:
         assert z.testzip() is None and 'xl/worksheets/sheet13.xml' in z.namelist()
