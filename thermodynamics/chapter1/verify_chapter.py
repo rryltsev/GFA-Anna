@@ -87,6 +87,78 @@ def check_extension():
         assert (b['diagnostic_H'],b['diagnostic_method'])==diag.get(i,('',''))
     print('CALPHAD: 407 + 3 projected = 410/427 ternary rows, 177 Y checks, 104 binary Ag-Li observations')
 
+def check_fege():
+    root='audit/Remaining/'
+    base=table(root+'results/coverage427.csv')
+    liquid=table(root+'results/coverage427_liquid.csv')
+    z=root+'AlFeGe/liquid1978/results/'
+    fe={r['id']:r for r in table(z+'calc.csv')}
+    assert set(fe)=={str(i)for i in range(761,778)}
+    assert len(liquid)==427 and len({r['system'] for r in liquid})==10
+    assert sum(bool(r['C2_nominal'])for r in liquid)==365
+    assert sum(bool(r['C3_nominal'])for r in liquid)==272
+    for r,q in zip(liquid,base):
+        idx=r['id']
+        assert r['has_liquid_model']=='1' and q['has_calphad']==r['has_calphad_baseline']
+        assert all(r[k]==q[k] for k in ['id','form','H_archive','T_K','C3_nominal'])
+        if idx not in fe:
+            assert q['C2_nominal']==r['C2_nominal']
+            continue
+        y=fe[idx]
+        a,f,g=map(float,[y['x_Al'],y['x_Fe'],y['x_Ge']])
+        h=a*f*(-89.1191-10.7525*(a-f)+3.1032*(a-f)**2)+a*g*(-14.869+3.325*(a-g))+f*g*(-37.484+15.385*(g-f))
+        assert r['C2_nominal']==y['C2_exp']==y['C2_cell']
+        assert abs(h-float(r['C2_nominal']))<1.e-8 and abs(float(y['check_derivative']))<1.e-7
+    checks=table(z+'pycalphad.csv')
+    assert len(checks)==28 and all(abs(float(r['dH']))<1.e-8 and abs(float(r['dGex']))<1.e-7 for r in checks)
+    assert {r['id']for r in checks if r['T_K']=='1740'}==set(fe)
+    assert all(abs(float(r['HM_MIX'])-float(fe[r['id']]['C2_exp']))<1.e-8 for r in checks if r['T_K']=='1740')
+    assert abs(statistics.fmean(abs(float(r['C2_exp'])-float(r['H_exp']))for r in fe.values())-.919590316)<1.e-8
+    assert len(table(z+'replay1870.csv'))==11 and len(table(z+'versus1988.csv'))==21
+    assert len(table(z+'variants.csv'))==18
+    print('Al-Fe-Ge: 17 liquid C2 estimates, 28 TDB checks, expanded inventory 427/427')
+
+def check_natl():
+    base='audit/Remaining/'
+    q=base+'NaTl/qca2024/'
+    old=table('audit/BinaryCALPHAD/comparison157.csv')
+    new=table(base+'results/coverage157_liquid.csv')
+    assert len(new)==len(old)==157 and [r['id']for r in new if r['liquid_class']!='baseline']==['419']
+    for a,b in zip(old,new):
+        assert all(a[k]==b[k]for k in ('id','pair','T','reference','xB','origin','model','revised_use','H_CALPHAD'))
+        if a['id']=='419':
+            assert not a['H_CALPHAD'] and b['liquid_class']=='QCA_RK_Panthi2024'
+            assert abs(float(b['H_liquid'])+11.2576273982)<1.e-8
+        else:assert b['H_liquid']==a['H_CALPHAD']!=''
+    src=table(q+'input.csv')
+    assert [tuple(float(r[k]) for k in ('w673','slope','w1000')) for r in src]==[
+        (-1.185,-.921,-1.099),(-7.122,3.910,-3.514),(5.221,-8.994,.573)]
+    rk=table(q+'rk.csv')
+    assert len(rk)==3 and [r['order'] for r in rk]==['0','1','2']
+    rows=table(q+'comparison.csv')
+    pc=table(q+'pycalphad.csv')
+    assert len(rows)==len(pc)==18
+    assert {(float(r['x_Na']),int(r['T_K']))for r in rows}=={(i/10,t)for t in (673,1000)for i in range(1,10)}
+    iw=table(base+'NaTl/followup/Iwase1984_table4.csv')
+    by_state={(int(v['T_K']),float(v['x_Na'])):v for v in pc}
+    assert len(by_state)==18
+    for r in rows:
+        u=float(r['x_Na'])
+        t=int(r['T_K'])
+        v=by_state[t,u]
+        c=1-u
+        weights=[u*c,c/6+c*c-5*c**3/3+c**4/2,-c/4+c*c/2-c**4/4]
+        h=8.31446261815324*673*sum(w*(float(y['w673'])-float(y['slope'])) for w,y in zip(weights,src))/1000
+        hr=u*c*sum(float(y['A_J_mol'])*(u-c)**i for i,y in enumerate(rk))/1000
+        assert max(abs(h-a)for a in (hr,float(r['H_mix_kJ_mol']),float(v['HM_MIX'])))<1.e-8
+        assert abs(float(v['dGex']))<1.e-8
+        assert (r['id']=='419')==(t==673 and u==.5)
+        if t==673:
+            obs=iw[round(10*u)-1]
+            assert float(obs['x_Na'])==u and abs(h-float(obs['H_kJ_mol'])-float(r['err_H']))<1.e-8
+    assert abs(statistics.mean(abs(float(r['err_H']))for r in rows if r['T_K']=='673')-.34657089064)<1e-8
+    print('Na-Tl: QCA and RK verified at 18 states. Independent EMF comparison at 9 compositions. CALPHAD baseline 156/157 unchanged.')
+
 def check_md():
     root=ROOT/'umt/series26'
     sn=(root/'latest_snapshot.txt').read_text().strip()
@@ -142,6 +214,8 @@ def main():
     assert len(table('audit/BinaryComparison/results/revised94.csv'))==94
     check_au()
     check_extension()
+    check_fege()
+    check_natl()
     check_md()
     with ZipFile(ROOT/'audit/References/Источники_главы_1.xlsx') as z:
         assert z.testzip() is None and 'xl/worksheets/sheet13.xml' in z.namelist()

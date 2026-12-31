@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="440" viewBox="0 0 1170 440">
+<rect width="1170" height="440" fill="#fafbf9"/>
+<g font-family="Arial, sans-serif" fill="#142f43">
+<text x="30" y="36" font-size="25" text-anchor="start" font-weight="700">Na–Tl при 673 К</text>
+<path d="M447 29 L481 29" stroke="#00777c" stroke-width="3"/>
+<text x="493" y="34" font-size="15" text-anchor="start" font-weight="400">Panthi и др. (2024), пересчёт</text>
+<circle cx="766" cy="29" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<text x="781" y="34" font-size="15" text-anchor="start" font-weight="400">Iwase и др. (1984), табл. 4, по ЭДС</text>
+<text x="54" y="81" font-size="17" text-anchor="start" font-weight="700">ΔG, кДж/моль</text>
+<text x="369" y="81" font-size="14" text-anchor="end" font-weight="400">MAE 0,099</text>
+<path d="M54 289.0 L369 289.0" stroke="#d0dbe1" stroke-width="1"/>
+<text x="45" y="294.0" font-size="13" text-anchor="end" font-weight="400">−12</text>
+<path d="M54 242.5 L369 242.5" stroke="#d0dbe1" stroke-width="1"/>
+<text x="45" y="247.5" font-size="13" text-anchor="end" font-weight="400">−9</text>
+<path d="M54 196.0 L369 196.0" stroke="#d0dbe1" stroke-width="1"/>
+<text x="45" y="201.0" font-size="13" text-anchor="end" font-weight="400">−6</text>
+<path d="M54 149.5 L369 149.5" stroke="#d0dbe1" stroke-width="1"/>
+<text x="45" y="154.5" font-size="13" text-anchor="end" font-weight="400">−3</text>
+<path d="M54 103.0 L369 103.0" stroke="#d0dbe1" stroke-width="1"/>
+<text x="45" y="108.0" font-size="13" text-anchor="end" font-weight="400">0</text>
+<path d="M54 320 L369 320" stroke="#889ca8" stroke-width="1"/>
+<text x="71.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,1</text>
+<text x="141.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,3</text>
+<text x="211.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,5</text>
+<text x="281.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,7</text>
+<text x="351.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,9</text>
+<text x="211" y="368" font-size="14" text-anchor="middle" font-weight="400">Мольная доля Na</text>
+<polyline points="71.5,178.33 106.5,231.97 141.5,268.82 176.5,288.92 211.5,292.4 246.5,280.02 281.5,253.25 316.5,214.17 351.5,164.99" fill="none" stroke="#00777c" stroke-width="2.7"/>
+<circle cx="71.5" cy="181.12" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="106.5" cy="233.36" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="141.5" cy="267.45" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="176.5" cy="289.31" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<path d="M211.5 299.85 L211.5 287.45" stroke="#b74e25" stroke-width="1.6"/>
+<path d="M206.5 299.85 L216.5 299.85" stroke="#b74e25" stroke-width="1.6"/>
+<path d="M206.5 287.45 L216.5 287.45" stroke="#b74e25" stroke-width="1.6"/>
+<circle cx="211.5" cy="293.65" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="246.5" cy="280.32" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="281.5" cy="256.61" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="316.5" cy="216.92" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="351.5" cy="164.69" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<text x="437" y="81" font-size="17" text-anchor="start" font-weight="700">ΔH, кДж/моль</text>
+<text x="752" y="81" font-size="14" text-anchor="end" font-weight="400">MAE 0,347</text>
+<path d="M437 289.0 L752 289.0" stroke="#d0dbe1" stroke-width="1"/>
+<text x="428" y="294.0" font-size="13" text-anchor="end" font-weight="400">−12</text>
+<path d="M437 242.5 L752 242.5" stroke="#d0dbe1" stroke-width="1"/>
+<text x="428" y="247.5" font-size="13" text-anchor="end" font-weight="400">−9</text>
+<path d="M437 196.0 L752 196.0" stroke="#d0dbe1" stroke-width="1"/>
+<text x="428" y="201.0" font-size="13" text-anchor="end" font-weight="400">−6</text>
+<path d="M437 149.5 L752 149.5" stroke="#d0dbe1" stroke-width="1"/>
+<text x="428" y="154.5" font-size="13" text-anchor="end" font-weight="400">−3</text>
+<path d="M437 103.0 L752 103.0" stroke="#d0dbe1" stroke-width="1"/>
+<text x="428" y="108.0" font-size="13" text-anchor="end" font-weight="400">0</text>
+<path d="M437 320 L752 320" stroke="#889ca8" stroke-width="1"/>
+<text x="454.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,1</text>
+<text x="524.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,3</text>
+<text x="594.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,5</text>
+<text x="664.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,7</text>
+<text x="734.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,9</text>
+<text x="594" y="368" font-size="14" text-anchor="middle" font-weight="400">Мольная доля Na</text>
+<polyline points="454.5,155.26 489.5,204.38 524.5,243.87 559.5,269.14 594.5,277.49 629.5,268.11 664.5,242.07 699.5,202.32 734.5,153.72" fill="none" stroke="#00777c" stroke-width="2.7"/>
+<circle cx="454.5" cy="158.18" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="489.5" cy="208.09" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="524.5" cy="245.6" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="559.5" cy="274.89" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<path d="M594.5 301.4 L594.5 270.4" stroke="#b74e25" stroke-width="1.6"/>
+<path d="M589.5 301.4 L599.5 301.4" stroke="#b74e25" stroke-width="1.6"/>
+<path d="M589.5 270.4 L599.5 270.4" stroke="#b74e25" stroke-width="1.6"/>
+<circle cx="594.5" cy="285.9" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="629.5" cy="278.15" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="664.5" cy="248.86" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="699.5" cy="206.85" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="734.5" cy="158.18" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<text x="820" y="81" font-size="17" text-anchor="start" font-weight="700">ΔS, Дж/(моль К)</text>
+<text x="1135" y="81" font-size="14" text-anchor="end" font-weight="400">MAE 0,399</text>
+<path d="M820 300.27 L1135 300.27" stroke="#d0dbe1" stroke-width="1"/>
+<text x="811" y="305.27" font-size="13" text-anchor="end" font-weight="400">0</text>
+<path d="M820 234.52 L1135 234.52" stroke="#d0dbe1" stroke-width="1"/>
+<text x="811" y="239.52" font-size="13" text-anchor="end" font-weight="400">1</text>
+<path d="M820 168.76 L1135 168.76" stroke="#d0dbe1" stroke-width="1"/>
+<text x="811" y="173.76" font-size="13" text-anchor="end" font-weight="400">2</text>
+<path d="M820 103.0 L1135 103.0" stroke="#d0dbe1" stroke-width="1"/>
+<text x="811" y="108.0" font-size="13" text-anchor="end" font-weight="400">3</text>
+<path d="M820 320 L1135 320" stroke="#889ca8" stroke-width="1"/>
+<text x="837.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,1</text>
+<text x="907.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,3</text>
+<text x="977.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,5</text>
+<text x="1047.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,7</text>
+<text x="1117.5" y="342" font-size="13" text-anchor="middle" font-weight="400">0,9</text>
+<text x="977" y="368" font-size="14" text-anchor="middle" font-weight="400">Мольная доля Na</text>
+<polyline points="837.5,154.83 872.5,126.36 907.5,142.95 942.5,175.56 977.5,206.27 1012.5,225.17 1047.5,229.77 1082.5,225.58 1117.5,229.24" fill="none" stroke="#00777c" stroke-width="2.7"/>
+<circle cx="837.5" cy="155.61" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="872.5" cy="140.48" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="907.5" cy="162.18" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="942.5" cy="209.53" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<path d="M977.5 273.97 L977.5 227.94" stroke="#b74e25" stroke-width="1.6"/>
+<path d="M972.5 273.97 L982.5 273.97" stroke="#b74e25" stroke-width="1.6"/>
+<path d="M972.5 227.94 L982.5 227.94" stroke="#b74e25" stroke-width="1.6"/>
+<circle cx="977.5" cy="250.95" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="1012.5" cy="286.46" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="1047.5" cy="250.95" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="1082.5" cy="237.15" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<circle cx="1117.5" cy="258.85" r="4.4" fill="white" stroke="#b74e25" stroke-width="2"/>
+<text x="30" y="414" font-size="15" text-anchor="start" font-weight="400">Для x(Na) = 0,5 показаны погрешности из табл. 4. Средние абсолютные отклонения рассчитаны по девяти составам.</text>
+</g></svg>

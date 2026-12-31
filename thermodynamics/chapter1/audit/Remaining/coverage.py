@@ -57,3 +57,24 @@ if __name__ == '__main__':
         w.writeheader()
         w.writerows(rows)
     print('CALPHAD rows:',sum(int(r['has_calphad']) for r in rows),'of 427')
+    # Independent liquid-only coverage keeps the previous classification for comparison.
+    fege={r['id']:r for r in read('AlFeGe/liquid1978/results/calc.csv')}
+    assert set(fege)=={r['id'] for r in rows if r['has_calphad']=='0'}
+    full=[]
+    for old in rows:
+        r=dict(old)
+        r['has_calphad_baseline']=r.pop('has_calphad')
+        v=fege.get(r['id'])
+        if v:
+            assert r['system']=='Al-Fe-Ge' and r['T_K']==v['T_K']=='1740'
+            assert float(r['H_archive'])==float(v['H_exp'])
+            r.update(C2_nominal=v['C2_nominal'],origin='C2_AlFeGe_liquid_Erdelyi1978')
+        r['has_liquid_model']=int(bool(r['C2_nominal'] or r['C3_nominal']))
+        full.append(r)
+    assert sum(r['has_liquid_model'] for r in full)==427
+    assert sum(bool(r['C2_nominal']) for r in full)==365
+    with (p/'coverage427_liquid.csv').open('w',encoding='utf-8',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=list(full[0]),lineterminator='\n')
+        w.writeheader()
+        w.writerows(full)
+    print('Published descriptions for the homogeneous liquid: 427 of 427, including 17 Fe-Ge liquid extrapolations')
