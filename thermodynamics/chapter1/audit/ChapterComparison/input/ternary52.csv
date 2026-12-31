@@ -1,0 +1,3 @@
+System,Mole fraction of first element,Mole fraction of second element,Mole fraction of third element,Observed Hmix (kJ/mol),Experimental data ?,Digitalized data ?,Hmix extrapolated from the binaries (kJ/mol),Reference
+Ag-Cu-Ga,33.2,33.4,33.4,-5.31,yes,yes,-7.9,https://doi.org/10.1016/j.jallcom.2015.06.163
+Au-Ga-In,33.7,33.7,32.6,-12.705,yes,no,-14.755,https://doi.org/10.1016/j.molliq.2019.112439

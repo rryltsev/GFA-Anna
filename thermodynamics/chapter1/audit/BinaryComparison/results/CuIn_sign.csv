@@ -1,0 +1,7 @@
+model,negative,positive,opposite_sign,xIn_low,xIn_high,interpolated_zero,mean_error
+reference,6,3,0,0.6,0.7,0.640808823529,0
+M_archive,9,0,3,,,,-3.55866666667
+V2,0,9,6,,,,3.309971621
+GRACE,0,9,6,,,,4.31355555556
+RK,9,0,3,,,,-1.57114583333
+CALPHAD,6,3,0,0.6,0.7,0.654343869021,-0.119587223258

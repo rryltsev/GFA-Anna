@@ -1,0 +1,30 @@
+{
+  "source": "74-79.pdf",
+  "url": "https://www.ariel.ac.il/sites/conf/mmt/mmt-2016/Service%20files/papers/74-79.pdf",
+  "sha256": "b462fd3617c0ba1c72907a3848af8f6f70301b12a8b28181b139849a085b8337",
+  "method": "builtin_vlm",
+  "reason": "Local processing of open conference paper only. External processing was not authorized.",
+  "n_pages": 6,
+  "requested_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "checked_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "outside_scope": [
+    5,
+    6
+  ],
+  "checks": "Local rendering with PDFium. Visual verification of title, authors, method, mixing enthalpy extrema and continuation of Figure 4 caption. No independent digitization of Figure 4.",
+  "schema": "Selected page summaries in English including id, page (physical index starting at 1), order, type and content.",
+  "artifacts": [
+    "document.md",
+    "blocks.jsonl"
+  ]
+}

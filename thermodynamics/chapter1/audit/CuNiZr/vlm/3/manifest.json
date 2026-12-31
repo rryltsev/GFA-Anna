@@ -1,0 +1,27 @@
+{
+  "filename": "3.pdf",
+  "in_archive": "CALPHAD-papers/3.pdf",
+  "sha256": "47d6d066c5710093b799224cebcc31eb6dd1d235298a496ffa05748e3e60a979",
+  "method": "builtin_vlm",
+  "reason": "Local visual inspection only. No authorization for third-party upload.",
+  "pages": 8,
+  "desired_pages": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+  ],
+  "inspected_pages": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schema": "blocks.jsonl, id/page/order/type/content. Selected blocks only. Tables are CSV after a one-line caption.",
+  "scope": "Eq. [3], Table V run 4 with 32 metal additions, interpretation of the nominal section. Calibrations, area column, figures, other runs and unrelated material excluded.",
+  "checks": "Matched SHA-256 in repository. Visually checked signs, subscripts, table sequence, units and references on PDFium renders. Short notes in English are descriptive, not literal quotes. No source PDF or figure reproduced."
+}

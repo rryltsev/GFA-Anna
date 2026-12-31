@@ -1,0 +1,89 @@
+{
+  "archive157.csv": {
+    "source": "../BinaryComparison/results/archive157.csv",
+    "original_sha256_LF": "b49c92e6d391c5b556c564e030597158dd0bf82a746ba04bfe735ee466d40de2",
+    "columns": null
+  },
+  "revised94.csv": {
+    "source": "../BinaryComparison/results/revised94.csv",
+    "original_sha256_LF": "ada80d45723e2bdde60b9a2b079bf778cf1e7b4028a5b77e96949ac21c8407c6",
+    "columns": null
+  },
+  "nominal297.csv": {
+    "source": "../Miedema/results/comparison297.csv",
+    "original_sha256_LF": "bf1358376ebcfdc3f650802d594b3b27ddbe40ca525f005ff25ca0d7a48dfad7",
+    "columns": null
+  },
+  "archive427.csv": {
+    "source": "../Miedema/results/ternary427.csv",
+    "original_sha256_LF": "2267c2b761cb05207ba00defcf239fbd3ae180deee7cc7a4375d27bc4ead3cb8",
+    "columns": [
+      "idx",
+      "system",
+      "form",
+      "M_liq",
+      "H_GRACE_archive",
+      "H_exp_archive",
+      "unverified_pairs"
+    ]
+  },
+  "pilot.csv": {
+    "source": "../../umt/final_review/chapter.csv",
+    "original_sha256_LF": "50ff52369289f9eeb49d470f0cd08dd9fa11cba5cb5476a49e98031823322686",
+    "columns": null
+  },
+  "elements.csv": {
+    "source": "../Miedema/input/elements.csv",
+    "original_sha256_LF": "d18e848e9768291ecf1d9253c69c66e0328cd0baf7d9c28ac5671b5a0cf4d75b",
+    "columns": null
+  },
+  "liquid.py": {
+    "source": "../Miedema/liquid.py",
+    "original_sha256_LF": "d0b76689727cab5faa6eda4e356d3d645e13ceb23133a5607c4a633a7379c80d",
+    "columns": null
+  },
+  "AN_parameters.csv": {
+    "source": "../AlNiZr/input/liquid.csv",
+    "original_sha256_LF": "30ee92cc3a0c7bfab2d9f818516b5228ae6675ff38550df247e0217cd3a9c98f",
+    "columns": null
+  },
+  "CN119.csv": {
+    "source": "../CuNiZr/input/CuNiZr_119.csv",
+    "original_sha256_LF": "0e21f2317dd87ffeb013875c9057c6032f433090497b1b15b327facabf159006",
+    "columns": [
+      "code",
+      "T_K",
+      "N_Cu",
+      "N_Ni",
+      "N_Zr",
+      "id_A",
+      "archive_T",
+      "archive_Cu",
+      "archive_Ni",
+      "archive_Zr"
+    ]
+  },
+  "AN91.csv": {
+    "source": "../Deffrennes/AlNiZr_91.csv",
+    "original_sha256_LF": "6266166cb5a2473b1709ac37f60474d8e46507604c183f6abd36a2e1e96fa1f1",
+    "columns": [
+      "code",
+      "T_K",
+      "N_Al",
+      "N_Ni",
+      "N_Zr",
+      "matching_row"
+    ]
+  },
+  "AC_steps.csv": {
+    "source": "../AlCuZr/input/steps.csv",
+    "original_sha256_LF": "579dbe18838ba4072732ee293da48acf491cc2c86ecfa258c9f2293bf3757c9e",
+    "columns": [
+      "code",
+      "T_K",
+      "N_Al",
+      "N_Cu",
+      "N_Zr"
+    ]
+  }
+}

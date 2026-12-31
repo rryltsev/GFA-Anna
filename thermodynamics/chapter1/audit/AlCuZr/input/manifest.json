@@ -1,0 +1,23 @@
+{
+  "scope": "selected numerical tables and formulas, no full-text export",
+  "method": "builtin_vlm",
+  "render": "pypdfium2",
+  "reason": "Local reading of user-provided PDF pages. No external OCR service.",
+  "pages_counting": "1-based, including cover",
+  "materials": [
+    {
+      "id": "W1998",
+      "filename": "01Al-Cu-Zr_ZMetallkde_v89_1998 .pdf",
+      "pages": 11,
+      "doi": "10.3139/ijmr-1998-0134",
+      "sha256": "586874ac6c32eef8eaca15b70d0d39479a8a5c8055462227c356d52012e07569"
+    },
+    {
+      "id": "Z2017",
+      "filename": "4.pdf",
+      "pages": 14,
+      "doi": "10.1016/j.jnoncrysol.2016.09.031",
+      "sha256": "7f02cc8f09f95676f56de5b2de6302aefcd28abf30a77b52e08b176848684617"
+    }
+  ]
+}

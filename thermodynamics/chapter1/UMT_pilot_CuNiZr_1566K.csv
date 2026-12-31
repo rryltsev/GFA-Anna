@@ -1,0 +1,7 @@
+﻿id,code,system,T_K,N,N_Cu,N_Ni,N_Zr,x_Cu_nom,x_Ni_nom,x_Zr_nom,x_Cu_cell,x_Ni_cell,x_Zr_cell,H_exp_kJ_mol_atom,phase_r03,requires_refs,model_proposed,n_starts_proposed,approved,submitted,source_revision,source_commit
+REF-Cu-1566,,Cu,1566,800,800,0,0,1,0,0,1.0,0.0,0.0,,pure_reference,,GRACE-2L-OMAT-large-ft-AM,3,no,no,r03,3c4876bc96ddd1db4c028b6c3668091478e50cdb
+REF-Ni-1566,,Ni,1566,800,0,800,0,0,1,0,0.0,1.0,0.0,,pure_reference,,GRACE-2L-OMAT-large-ft-AM,3,no,no,r03,3c4876bc96ddd1db4c028b6c3668091478e50cdb
+REF-Zr-1566,,Zr,1566,800,0,0,800,0,0,1,0.0,0.0,1.0,,pure_reference,,GRACE-2L-OMAT-large-ft-AM,3,no,no,r03,3c4876bc96ddd1db4c028b6c3668091478e50cdb
+657,CN-4.04,Cu-Ni-Zr,1566,800,771,10,19,0.9637,0.013068,0.023232,0.96375,0.0125,0.02375,-2.0,CN_L,REF-Cu-1566|REF-Ni-1566|REF-Zr-1566,GRACE-2L-OMAT-large-ft-AM,3,no,no,r03,3c4876bc96ddd1db4c028b6c3668091478e50cdb
+671,CN-4.18,Cu-Ni-Zr,1566,800,561,86,153,0.7015,0.10746,0.19104,0.70125,0.1075,0.19125,-13.5,CN_L,REF-Cu-1566|REF-Ni-1566|REF-Zr-1566,GRACE-2L-OMAT-large-ft-AM,3,no,no,r03,3c4876bc96ddd1db4c028b6c3668091478e50cdb
+685,CN-4.32,Cu-Ni-Zr,1566,800,416,138,246,0.52,0.1728,0.3072,0.52,0.1725,0.3075,-21.2,CN_L,REF-Cu-1566|REF-Ni-1566|REF-Zr-1566,GRACE-2L-OMAT-large-ft-AM,3,no,no,r03,3c4876bc96ddd1db4c028b6c3668091478e50cdb

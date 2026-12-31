@@ -1,0 +1,41 @@
+{
+  "original_name": "Miedema Calculator Users Manual.pdf",
+  "url": "https://github.com/zrfcms/MiedCalc/blob/main/Miedema%20Calculator%20Users%20Manual.pdf",
+  "git_blob": "e699082cf3a81c906097fdaa144b1d54ee577ced",
+  "sha256": "b150e5d6f8f7b9cc74e8505bed013b1cd5f0f11983b9ec849a24e339db208b26",
+  "method": "builtin_vlm",
+  "reason": "Local review only. No permission sought for external processing.",
+  "n_pages": 12,
+  "requested_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "checked_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "outside_scope": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "schema": "Page-specific English summary with id, page (one-based), order, type and content.",
+  "checks": "Local PDFium rendering, pages 3–10 reviewed visually for scope, model menus, default database and restrictions. Selective summaries only.",
+  "artifacts": [
+    "document.md",
+    "blocks.jsonl"
+  ]
+}

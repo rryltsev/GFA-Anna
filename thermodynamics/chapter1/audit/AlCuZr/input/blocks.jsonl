@@ -1,0 +1,9 @@
+{"id":"W1998-1","doc":"W1998","pdf_page":5,"printed_page":707,"order":1,"type":"table","scope":"3, first experiment, steps 1-21","reference":"run.py W[3]"}
+{"id":"W1998-2","doc":"W1998","pdf_page":6,"printed_page":708,"order":2,"type":"table","scope":"5, first experiment, steps 1-8","reference":"run.py W[5]"}
+{"id":"W1998-3","doc":"W1998","pdf_page":6,"printed_page":708,"order":3,"type":"table","scope":"5, third and fourth experiments, all steps","reference":"run.py OTHER"}
+{"id":"Z2017-4","doc":"Z2017","pdf_page":3,"printed_page":49,"order":4,"type":"table","scope":"2, solutions and compounds","reference":"ac_model.py solutions, intermetallics"}
+{"id":"Z2017-5","doc":"Z2017","pdf_page":4,"printed_page":50,"order":5,"type":"table","scope":"2, remaining compounds","reference":"ac_model.py intermetallics"}
+{"id":"Z2017-6","doc":"Z2017","pdf_page":4,"printed_page":50,"order":6,"type":"table","scope":"3, selected contacts of liquid","reference":"run.py INVAR"}
+{"id":"Z2017-7","doc":"Z2017","pdf_page":7,"printed_page":53,"order":7,"type":"figure","scope":"11, liquid mixing enthalpy","reference":"SOURCES.md"}
+{"id":"Z2017-8","doc":"Z2017","pdf_page":8,"printed_page":54,"order":8,"type":"equation","scope":"3-4, solutions","reference":"ac_model.py ex"}
+{"id":"Z2017-9","doc":"Z2017","pdf_page":11,"printed_page":57,"order":9,"type":"equation","scope":"5-7, sublattice terms","reference":"ac_model.py line_min"}

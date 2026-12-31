@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1250 786" width="1250" height="786" role="img" aria-labelledby="title desc">
+<title id="title">Энтальпия смешения жидкого Cu–In при 1229 К</title>
+<desc id="desc">Девять совпадающих составов. Эксперимент и CALPHAD меняют знак между 60 и 70 ат.% In. GRACE и Миедема V2 дают положительные значения, RK и Миедема главы отрицательные.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#172e47} line,path,polyline{stroke-linejoin:round;stroke-linecap:round}</style>
+<rect width="1250" height="786" fill="#fff"/>
+<text x="56" y="53" style="fill:#172E47" font-size="33" font-weight="700" text-anchor="start">Энтальпия смешения Cu–In при 1229 К</text>
+<text x="56" y="89" style="fill:#425D75" font-size="19" font-weight="400" text-anchor="start">Девять составов с совпадающими долями и номинальными температурами в архиве и таблице опыта.</text>
+<text x="103" y="132" style="fill:#172E47" font-size="17" font-weight="700" text-anchor="start">ΔH, кДж/моль атомов</text>
+<rect x="521.5" y="145" width="93" height="517" fill="#FFF5DC"/>
+<line x1="103" y1="638.5" x2="847" y2="638.5" stroke="#d8e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="86" y="644.5" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="end">−6</text>
+<line x1="103" y1="591.5" x2="847" y2="591.5" stroke="#d8e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="86" y="597.5" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="end">−5</text>
+<line x1="103" y1="544.5" x2="847" y2="544.5" stroke="#d8e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="86" y="550.5" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="end">−4</text>
+<line x1="103" y1="497.5" x2="847" y2="497.5" stroke="#d8e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="86" y="503.5" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="end">−3</text>
+<line x1="103" y1="450.5" x2="847" y2="450.5" stroke="#d8e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="86" y="456.5" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="end">−2</text>
+<line x1="103" y1="403.5" x2="847" y2="403.5" stroke="#d8e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="86" y="409.5" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="end">−1</text>
+<line x1="103" y1="356.5" x2="847" y2="356.5" stroke="#607387" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="86" y="362.5" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="end">0</text>
+<line x1="103" y1="309.5" x2="847" y2="309.5" stroke="#d8e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="86" y="315.5" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="end">1</text>
+<line x1="103" y1="262.5" x2="847" y2="262.5" stroke="#d8e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="86" y="268.5" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="end">2</text>
+<line x1="103" y1="215.5" x2="847" y2="215.5" stroke="#d8e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="86" y="221.5" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="end">3</text>
+<line x1="103" y1="168.5" x2="847" y2="168.5" stroke="#d8e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="86" y="174.5" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="end">4</text>
+<line x1="149.5" y1="662" x2="149.5" y2="669" stroke="#73879b" stroke-width="1" stroke-dasharray="none"/>
+<text x="149.5" y="691" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="middle">20</text>
+<line x1="242.5" y1="662" x2="242.5" y2="669" stroke="#73879b" stroke-width="1" stroke-dasharray="none"/>
+<text x="242.5" y="691" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="middle">30</text>
+<line x1="335.5" y1="662" x2="335.5" y2="669" stroke="#73879b" stroke-width="1" stroke-dasharray="none"/>
+<text x="335.5" y="691" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="middle">40</text>
+<line x1="428.5" y1="662" x2="428.5" y2="669" stroke="#73879b" stroke-width="1" stroke-dasharray="none"/>
+<text x="428.5" y="691" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="middle">50</text>
+<line x1="521.5" y1="662" x2="521.5" y2="669" stroke="#73879b" stroke-width="1" stroke-dasharray="none"/>
+<text x="521.5" y="691" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="middle">60</text>
+<line x1="614.5" y1="662" x2="614.5" y2="669" stroke="#73879b" stroke-width="1" stroke-dasharray="none"/>
+<text x="614.5" y="691" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="middle">70</text>
+<line x1="707.5" y1="662" x2="707.5" y2="669" stroke="#73879b" stroke-width="1" stroke-dasharray="none"/>
+<text x="707.5" y="691" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="middle">80</text>
+<line x1="800.5" y1="662" x2="800.5" y2="669" stroke="#73879b" stroke-width="1" stroke-dasharray="none"/>
+<text x="800.5" y="691" style="fill:#172E47" font-size="17" font-weight="400" text-anchor="middle">90</text>
+<text x="475" y="723" style="fill:#172E47" font-size="18" font-weight="700" text-anchor="middle">Доля In, ат.%</text>
+<circle cx="917" cy="182" r="5.4" stroke="#172E47" stroke-width="2" fill="#172E47"/>
+<text x="960" y="188" style="fill:#172E47" font-size="19" font-weight="600" text-anchor="start">Опыт</text>
+<line x1="891" y1="227" x2="943" y2="227" stroke="#118267" stroke-width="2.7" stroke-dasharray="none"/>
+<path d="M917 219l8 8 -8 8 -8 -8Z" fill="white" stroke="#118267" stroke-width="2.4"/>
+<text x="960" y="233" style="fill:#172E47" font-size="19" font-weight="600" text-anchor="start">CALPHAD</text>
+<line x1="891" y1="272" x2="943" y2="272" stroke="#1751b0" stroke-width="2.7" stroke-dasharray="none"/>
+<rect x="912.7" y="267.7" width="8.6" height="8.6" fill="#1751b0" stroke="#fff"/>
+<text x="960" y="278" style="fill:#172E47" font-size="19" font-weight="600" text-anchor="start">GRACE</text>
+<line x1="891" y1="317" x2="943" y2="317" stroke="#853eab" stroke-width="2.7" stroke-dasharray="6 5"/>
+<rect x="912.7" y="312.7" width="8.6" height="8.6" fill="#853eab" stroke="#fff"/>
+<text x="960" y="323" style="fill:#172E47" font-size="19" font-weight="600" text-anchor="start">Deffrennes RK</text>
+<line x1="891" y1="362" x2="943" y2="362" stroke="#bc481e" stroke-width="2.7" stroke-dasharray="none"/>
+<circle cx="917" cy="362" r="4.4" stroke="#bc481e" stroke-width="2" fill="white"/>
+<text x="960" y="368" style="fill:#172E47" font-size="19" font-weight="600" text-anchor="start">Миедема главы</text>
+<line x1="891" y1="407" x2="943" y2="407" stroke="#9b6700" stroke-width="2.7" stroke-dasharray="10 4"/>
+<circle cx="917" cy="407" r="4.4" stroke="#9b6700" stroke-width="2" fill="white"/>
+<text x="960" y="413" style="fill:#172E47" font-size="19" font-weight="600" text-anchor="start">Миедема V2</text>
+<polyline points="149.5,269.51 196,257.099 242.5,247.882 335.5,238.139 428.5,238.698 521.5,248.24 614.5,265.658 707.5,290.017 800.5,320.524" fill="none" stroke="#9b6700" stroke-width="2.7" stroke-dasharray="10 4"/>
+<g><title>Миедема V2 · 20 ат.% In · 1,8508 кДж/моль</title>
+<circle cx="149.5" cy="269.51010236035" r="4.4" stroke="#9b6700" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема V2 · 25 ат.% In · 2,1149 кДж/моль</title>
+<circle cx="196.0" cy="257.09922486854" r="4.4" stroke="#9b6700" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема V2 · 30 ат.% In · 2,311 кДж/моль</title>
+<circle cx="242.5" cy="247.88174723709" r="4.4" stroke="#9b6700" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема V2 · 40 ат.% In · 2,5183 кДж/моль</title>
+<circle cx="335.5" cy="238.13892597106" r="4.4" stroke="#9b6700" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема V2 · 50 ат.% In · 2,5064 кДж/моль</title>
+<circle cx="428.5" cy="238.69800827223003" r="4.4" stroke="#9b6700" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема V2 · 60 ат.% In · 2,3034 кДж/моль</title>
+<circle cx="521.5" cy="248.2397478929" r="4.4" stroke="#9b6700" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема V2 · 70 ат.% In · 1,9328 кДж/моль</title>
+<circle cx="614.5" cy="265.6575077332" r="4.4" stroke="#9b6700" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема V2 · 80 ат.% In · 1,4145 кДж/моль</title>
+<circle cx="707.5" cy="290.01686355682" r="4.4" stroke="#9b6700" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема V2 · 90 ат.% In · 0,7654 кДж/моль</title>
+<circle cx="800.5" cy="320.523876423588" r="4.4" stroke="#9b6700" stroke-width="2" fill="white"/>
+</g>
+<polyline points="149.5,572.7 196,591.5 242.5,591.5 335.5,624.4 428.5,633.8 521.5,624.4 614.5,596.2 707.5,572.7 800.5,474" fill="none" stroke="#bc481e" stroke-width="2.7" stroke-dasharray="none"/>
+<g><title>Миедема главы · 20 ат.% In · −4,6 кДж/моль</title>
+<circle cx="149.5" cy="572.7" r="4.4" stroke="#bc481e" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема главы · 25 ат.% In · −5 кДж/моль</title>
+<circle cx="196.0" cy="591.5" r="4.4" stroke="#bc481e" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема главы · 30 ат.% In · −5 кДж/моль</title>
+<circle cx="242.5" cy="591.5" r="4.4" stroke="#bc481e" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема главы · 40 ат.% In · −5,7 кДж/моль</title>
+<circle cx="335.5" cy="624.4" r="4.4" stroke="#bc481e" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема главы · 50 ат.% In · −5,9 кДж/моль</title>
+<circle cx="428.5" cy="633.8" r="4.4" stroke="#bc481e" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема главы · 60 ат.% In · −5,7 кДж/моль</title>
+<circle cx="521.5" cy="624.4" r="4.4" stroke="#bc481e" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема главы · 70 ат.% In · −5,1 кДж/моль</title>
+<circle cx="614.5" cy="596.2" r="4.4" stroke="#bc481e" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема главы · 80 ат.% In · −4,6 кДж/моль</title>
+<circle cx="707.5" cy="572.7" r="4.4" stroke="#bc481e" stroke-width="2" fill="white"/>
+</g>
+<g><title>Миедема главы · 90 ат.% In · −2,5 кДж/моль</title>
+<circle cx="800.5" cy="474.0" r="4.4" stroke="#bc481e" stroke-width="2" fill="white"/>
+</g>
+<polyline points="149.5,550.2 196,567.357 242.5,574.588 335.5,564.436 428.5,530.071 521.5,481.821 614.5,430.012 707.5,384.971 800.5,357.025" fill="none" stroke="#853eab" stroke-width="2.7" stroke-dasharray="6 5"/>
+<g><title>Deffrennes RK · 20 ат.% In · −4,1213 кДж/моль</title>
+<rect x="145.2" y="545.9001599999999" width="8.6" height="8.6" fill="#853eab" stroke="#fff"/>
+</g>
+<g><title>Deffrennes RK · 25 ат.% In · −4,4863 кДж/моль</title>
+<rect x="191.7" y="563.0566875000001" width="8.6" height="8.6" fill="#853eab" stroke="#fff"/>
+</g>
+<g><title>Deffrennes RK · 30 ат.% In · −4,6402 кДж/моль</title>
+<rect x="238.2" y="570.2875200000001" width="8.6" height="8.6" fill="#853eab" stroke="#fff"/>
+</g>
+<g><title>Deffrennes RK · 40 ат.% In · −4,4242 кДж/моль</title>
+<rect x="331.2" y="560.13552" width="8.6" height="8.6" fill="#853eab" stroke="#fff"/>
+</g>
+<g><title>Deffrennes RK · 50 ат.% In · −3,693 кДж/моль</title>
+<rect x="424.2" y="525.771" width="8.6" height="8.6" fill="#853eab" stroke="#fff"/>
+</g>
+<g><title>Deffrennes RK · 60 ат.% In · −2,6664 кДж/моль</title>
+<rect x="517.2" y="477.52079999999995" width="8.6" height="8.6" fill="#853eab" stroke="#fff"/>
+</g>
+<g><title>Deffrennes RK · 70 ат.% In · −1,5641 кДж/моль</title>
+<rect x="610.2" y="425.71175999999997" width="8.6" height="8.6" fill="#853eab" stroke="#fff"/>
+</g>
+<g><title>Deffrennes RK · 80 ат.% In · −0,6058 кДж/моль</title>
+<rect x="703.2" y="380.67072" width="8.6" height="8.6" fill="#853eab" stroke="#fff"/>
+</g>
+<g><title>Deffrennes RK · 90 ат.% In · −0,0112 кДж/моль</title>
+<rect x="796.2" y="352.72452000000004" width="8.6" height="8.6" fill="#853eab" stroke="#fff"/>
+</g>
+<polyline points="149.5,261.56 196,223.49 242.5,207.04 335.5,187.3 428.5,173.67 521.5,183.54 614.5,199.99 707.5,231.48 800.5,283.18" fill="none" stroke="#1751b0" stroke-width="2.7" stroke-dasharray="none"/>
+<g><title>GRACE · 20 ат.% In · 2,02 кДж/моль</title>
+<rect x="145.2" y="257.26" width="8.6" height="8.6" fill="#1751b0" stroke="#fff"/>
+</g>
+<g><title>GRACE · 25 ат.% In · 2,83 кДж/моль</title>
+<rect x="191.7" y="219.19" width="8.6" height="8.6" fill="#1751b0" stroke="#fff"/>
+</g>
+<g><title>GRACE · 30 ат.% In · 3,18 кДж/моль</title>
+<rect x="238.2" y="202.73999999999998" width="8.6" height="8.6" fill="#1751b0" stroke="#fff"/>
+</g>
+<g><title>GRACE · 40 ат.% In · 3,6 кДж/моль</title>
+<rect x="331.2" y="183.0" width="8.6" height="8.6" fill="#1751b0" stroke="#fff"/>
+</g>
+<g><title>GRACE · 50 ат.% In · 3,89 кДж/моль</title>
+<rect x="424.2" y="169.36999999999998" width="8.6" height="8.6" fill="#1751b0" stroke="#fff"/>
+</g>
+<g><title>GRACE · 60 ат.% In · 3,68 кДж/моль</title>
+<rect x="517.2" y="179.23999999999998" width="8.6" height="8.6" fill="#1751b0" stroke="#fff"/>
+</g>
+<g><title>GRACE · 70 ат.% In · 3,33 кДж/моль</title>
+<rect x="610.2" y="195.69" width="8.6" height="8.6" fill="#1751b0" stroke="#fff"/>
+</g>
+<g><title>GRACE · 80 ат.% In · 2,66 кДж/моль</title>
+<rect x="703.2" y="227.17999999999998" width="8.6" height="8.6" fill="#1751b0" stroke="#fff"/>
+</g>
+<g><title>GRACE · 90 ат.% In · 1,56 кДж/моль</title>
+<rect x="796.2" y="278.88" width="8.6" height="8.6" fill="#1751b0" stroke="#fff"/>
+</g>
+<polyline points="149.5,523.524 196,520.884 242.5,508.16 335.5,464.766 428.5,414.162 521.5,371.096 614.5,344.238 707.5,336.184 800.5,343.456" fill="none" stroke="#118267" stroke-width="2.7" stroke-dasharray="none"/>
+<g><title>CALPHAD · 20 ат.% In · −3,5537 кДж/моль</title>
+<path d="M149.5 515.5238305152l8 8 -8 8 -8 -8Z" fill="white" stroke="#118267" stroke-width="2.4"/>
+</g>
+<g><title>CALPHAD · 25 ат.% In · −3,4975 кДж/моль</title>
+<path d="M196.0 512.8843366721101l8 8 -8 8 -8 -8Z" fill="white" stroke="#118267" stroke-width="2.4"/>
+</g>
+<g><title>CALPHAD · 30 ат.% In · −3,2268 кДж/моль</title>
+<path d="M242.5 500.15996000120003l8 8 -8 8 -8 -8Z" fill="white" stroke="#118267" stroke-width="2.4"/>
+</g>
+<g><title>CALPHAD · 40 ат.% In · −2,3035 кДж/моль</title>
+<path d="M335.5 456.7656412352l8 8 -8 8 -8 -8Z" fill="white" stroke="#118267" stroke-width="2.4"/>
+</g>
+<g><title>CALPHAD · 50 ат.% In · −1,2269 кДж/моль</title>
+<path d="M428.5 406.16214974999997l8 8 -8 8 -8 -8Z" fill="white" stroke="#118267" stroke-width="2.4"/>
+</g>
+<g><title>CALPHAD · 60 ат.% In · −0,3105 кДж/моль</title>
+<path d="M521.5 363.0957361472l8 8 -8 8 -8 -8Z" fill="white" stroke="#118267" stroke-width="2.4"/>
+</g>
+<g><title>CALPHAD · 70 ат.% In · 0,2609 кДж/моль</title>
+<path d="M614.5 336.2376260972l8 8 -8 8 -8 -8Z" fill="white" stroke="#118267" stroke-width="2.4"/>
+</g>
+<g><title>CALPHAD · 80 ат.% In · 0,4323 кДж/моль</title>
+<path d="M707.5 328.1840203392l8 8 -8 8 -8 -8Z" fill="white" stroke="#118267" stroke-width="2.4"/>
+</g>
+<g><title>CALPHAD · 90 ат.% In · 0,2775 кДж/моль</title>
+<path d="M800.5 335.4560946812l8 8 -8 8 -8 -8Z" fill="white" stroke="#118267" stroke-width="2.4"/>
+</g>
+<g><title>Опыт · 20 ат.% In · −3,125 кДж/моль</title>
+<circle cx="149.5" cy="503.375" r="5.4" stroke="#172E47" stroke-width="2" fill="#172E47"/>
+</g>
+<g><title>Опыт · 25 ат.% In · −3,381 кДж/моль</title>
+<circle cx="196.0" cy="515.407" r="5.4" stroke="#172E47" stroke-width="2" fill="#172E47"/>
+</g>
+<g><title>Опыт · 30 ат.% In · −3,272 кДж/моль</title>
+<circle cx="242.5" cy="510.284" r="5.4" stroke="#172E47" stroke-width="2" fill="#172E47"/>
+</g>
+<g><title>Опыт · 40 ат.% In · −2,297 кДж/моль</title>
+<circle cx="335.5" cy="464.459" r="5.4" stroke="#172E47" stroke-width="2" fill="#172E47"/>
+</g>
+<g><title>Опыт · 50 ат.% In · −1,038 кДж/моль</title>
+<circle cx="428.5" cy="405.286" r="5.4" stroke="#172E47" stroke-width="2" fill="#172E47"/>
+</g>
+<g><title>Опыт · 60 ат.% In · −0,222 кДж/моль</title>
+<circle cx="521.5" cy="366.934" r="5.4" stroke="#172E47" stroke-width="2" fill="#172E47"/>
+</g>
+<g><title>Опыт · 70 ат.% In · 0,322 кДж/моль</title>
+<circle cx="614.5" cy="341.366" r="5.4" stroke="#172E47" stroke-width="2" fill="#172E47"/>
+</g>
+<g><title>Опыт · 80 ат.% In · 0,527 кДж/моль</title>
+<circle cx="707.5" cy="331.731" r="5.4" stroke="#172E47" stroke-width="2" fill="#172E47"/>
+</g>
+<g><title>Опыт · 90 ат.% In · 0,414 кДж/моль</title>
+<circle cx="800.5" cy="337.04200000000003" r="5.4" stroke="#172E47" stroke-width="2" fill="#172E47"/>
+</g>
+<line x1="890" y1="448" x2="1195" y2="448" stroke="#cbd6df" stroke-width="1" stroke-dasharray="none"/>
+<text x="890" y="493" style="fill:#172E47" font-size="21" font-weight="700" text-anchor="start">Смена знака ΔH</text>
+<text x="890" y="529" style="fill:#172E47" font-size="18" font-weight="400" text-anchor="start">При 60 ат.% In опыт даёт</text>
+<text x="890" y="558" style="fill:#172E47" font-size="18" font-weight="400" text-anchor="start">−0,222 кДж/моль атомов,</text>
+<text x="890" y="587" style="fill:#172E47" font-size="18" font-weight="400" text-anchor="start">при 70 ат.% In уже +0,322.</text>
+<text x="890" y="616" style="fill:#172E47" font-size="18" font-weight="400" text-anchor="start">Этот переход воспроизводит</text>
+<text x="890" y="645" style="fill:#172E47" font-size="18" font-weight="400" text-anchor="start">только CALPHAD.</text>
+<text x="56" y="764" style="fill:#425D75" font-size="16" font-weight="400" text-anchor="start">Kang и Castanet (1977), табл. 1. Линии соединяют расчётные точки. Для GRACE приведены архивные значения.</text>
+</svg>

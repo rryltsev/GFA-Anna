@@ -1,0 +1,8 @@
+{"id":"miedcalc-p3","page":3,"order":1,"type":"summary","content":"The overview lists binary compounds, solid solutions, amorphous alloys, volume changes and ternary models."}
+{"id":"miedcalc-p4","page":4,"order":1,"type":"summary","content":"Figure 1.1 maps two databases to five calculation modules. No separate liquid mixing module appears in the diagram."}
+{"id":"miedcalc-p5","page":5,"order":1,"type":"summary","content":"Section 1.4 limits the documented ternary geometrical models to intermetallic compounds."}
+{"id":"miedcalc-p6","page":6,"order":1,"type":"summary","content":"Section 3 allows a user to edit model parameters before self-consistent calculations."}
+{"id":"miedcalc-p7","page":7,"order":1,"type":"summary","content":"In T.1 the choices for binary compounds are Mied89 (default) and ZSL07."}
+{"id":"miedcalc-p8","page":8,"order":1,"type":"summary","content":"In T.2 the binary model for ternary compounds may be Mied89 (default) or ZRF14."}
+{"id":"miedcalc-p9","page":9,"order":1,"type":"summary","content":"T.3 distinguishes chemical, elastic and structural contributions for solid solutions."}
+{"id":"miedcalc-p10","page":10,"order":1,"type":"summary","content":"T.4 covers amorphous binary alloys."}

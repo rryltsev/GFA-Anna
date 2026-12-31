@@ -1,0 +1,62 @@
+{
+  "repository": "rryltsev/GFA-Anna",
+  "revision": "3c4876bc96ddd1db4c028b6c3668091478e50cdb",
+  "files": {
+    "SOURCES.md": {
+      "path": "thermodynamics/CALPHAD/CuNiZr_1565K/SOURCES.md",
+      "git_blob": "f2c1852f75e3a484407f07886e69f0635445133d"
+    },
+    "steps_129.csv": {
+      "path": "thermodynamics/CALPHAD/CuNiZr_1565K/input/steps_129.csv",
+      "git_blob": "d8ea09d45fb5742e7382df4587bfed0df25b5983"
+    },
+    "CuNiZr_119.csv": {
+      "path": "thermodynamics/CALPHAD/CuNiZr_1565K/results/CuNiZr_119.csv",
+      "git_blob": "03746ae4aac8a46a4e843bf0a0fa92f6c4d0673a"
+    },
+    "thermo.csv": {
+      "path": "thermodynamics/CALPHAD/CuNiZr_1565K/results/thermo.csv",
+      "git_blob": "7a8af8475d2715246ddefe911dd4c67144289d37"
+    },
+    "CuNiZr_A.tdb": {
+      "path": "thermodynamics/CALPHAD/CuNiZr_1565K/tdb/CuNiZr_A.tdb",
+      "git_blob": "658f3d0d1ebc30c1e1408223f2326419112f9cd9"
+    },
+    "CuNiZr_P.tdb": {
+      "path": "thermodynamics/CALPHAD/CuNiZr_1565K/tdb/CuNiZr_P.tdb",
+      "git_blob": "4e9a1816f00403fd24697ced75534be2858d11dd"
+    },
+    "CuNiZr_X.tdb": {
+      "path": "thermodynamics/CALPHAD/CuNiZr_1565K/tdb/CuNiZr_X.tdb",
+      "git_blob": "21d916b253f97e24d7db685f18ce4c186f9a0589"
+    },
+    "CuNi-92Mey-LB.tdb": {
+      "path": "thermodynamics/CALPHAD/CuNiZr_1565K/tdb/CuNi-92Mey-LB.tdb",
+      "git_blob": "ac736baae94e85b817419d4f1d7df7790ef2ea38"
+    },
+    "CuZr-16Hsi.tdb": {
+      "path": "thermodynamics/CALPHAD/CuNiZr_1565K/tdb/CuZr-16Hsi.tdb",
+      "git_blob": "1976168c161d7f388a354a9724e08a9b2897755e"
+    },
+    "NiZr-07Wan.tdb": {
+      "path": "thermodynamics/CALPHAD/CuNiZr_1565K/tdb/NiZr-07Wan.tdb",
+      "git_blob": "8d75946315c4ea8a8e08c9765bd85783df4fe768"
+    },
+    "models.py.txt": {
+      "path": "thermodynamics/CALPHAD/stage1/models.py",
+      "git_blob": "9142818601a96a0f9bdb887c9ca4477b19eeae9e"
+    },
+    "candidates.csv": {
+      "path": "thermodynamics/FM/MD_live/r03/candidates.csv",
+      "git_blob": "d160a3890c969778c18c04f6160cbb68e92d7ea8"
+    },
+    "validate.py.txt": {
+      "path": "thermodynamics/CALPHAD/CuNiZr_1565K/validate.py",
+      "git_blob": "fbd4d0167ff41b2bd7744dc038a782e7965a7dda"
+    },
+    "test_210.csv": {
+      "path": "thermodynamics/FM/MD_210/tables/test_210.csv",
+      "git_blob": "cdb013ad83f81806924e06f59aa618c62ce15e9c"
+    }
+  }
+}

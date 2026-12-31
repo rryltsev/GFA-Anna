@@ -1,0 +1,21 @@
+{
+  "original_name": "1-s2.0-S0364591624000877-main.pdf",
+  "title": "Data-driven study of the enthalpy of mixing in the liquid phase",
+  "doi": "10.1016/j.calphad.2024.102745",
+  "sha256": "b3581b9c431174f1d3735017b934ec83ccc0a25ecc0929e34d115479ac832746",
+  "url": "https://mdr.nims.go.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjEzMTZiMmMxLWNiOWUtNDVmYi1iZWE0LTQ0MDNiODNkYjljNCIsInB1ciI6ImJsb2JfaWQifX0%3D--a1d8cb09805124efd1f1d561d6dfb398de38a9fc/1-s2.0-S0364591624000877-main.pdf",
+  "method": "builtin_vlm",
+  "reason": "Local visual verification of published expression and coefficients. No transfer to an external parser.",
+  "pages": 16,
+  "requested_pages": [
+    8
+  ],
+  "checked_pages": [
+    8
+  ],
+  "scope": "Appendix, S1 to S5 only. Selective notes, no full-text reproduction.",
+  "schema": "page, locator, kind, note",
+  "notes": "document.md",
+  "blocks": "blocks.jsonl",
+  "checks": "PDF metadata, title, volume, DOI, S1-S5 definitions, sign preceding R in S4, P values and paragraph on Ag/Eu/Yb checked in page image."
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "path": "https://github.com/rryltsev/GFA-Anna/blob/3c4876bc96ddd1db4c028b6c3668091478e50cdb/thermodynamics/CALPHAD/stage1/results/D1_binary.csv",
+    "sha": "ef33898e2d98a3afdc40f2aa2aca982577a9c6df",
+    "output": "input/D1_binary.csv",
+    "n": 157
+  },
+  {
+    "path": "https://github.com/rryltsev/GFA-Anna/blob/3c4876bc96ddd1db4c028b6c3668091478e50cdb/thermodynamics/CALPHAD/stage1/input/coefficients.csv",
+    "sha": "771b4abc11f016a4eb6e41b181fdba52fe34c5dc",
+    "output": "input/coefficients.csv",
+    "n": 45
+  },
+  {
+    "path": "https://github.com/rryltsev/GFA-Anna/blob/3c4876bc96ddd1db4c028b6c3668091478e50cdb/thermodynamics/CALPHAD/sources.csv",
+    "sha": "333c9ab7cc31cd2315c3aef5d773248673fec41f",
+    "output": "input/sources.csv",
+    "n": 16
+  },
+  {
+    "path": "https://github.com/rryltsev/GFA-Anna/blob/3c4876bc96ddd1db4c028b6c3668091478e50cdb/thermodynamics/CALPHAD/stage1/input/md.csv",
+    "sha": "33c5a2b804014e49591fb233edd3b95a6122bced",
+    "output": "input/md_binary.csv",
+    "n": 341
+  },
+  {
+    "path": "https://github.com/rryltsev/GFA-Anna/blob/3c4876bc96ddd1db4c028b6c3668091478e50cdb/thermodynamics/CALPHAD/stage1/input/rk.csv",
+    "sha": "199b39e98008c5034e26e60fda3e2b4eeea27bb6",
+    "output": "input/rk45.csv",
+    "n": 45
+  },
+  {
+    "path": "https://github.com/rryltsev/GFA-Anna/blob/3c4876bc96ddd1db4c028b6c3668091478e50cdb/thermodynamics/appendix_A/data/appendix.csv",
+    "sha": "e73c99914768e8bcb198e30753a80a21cd98b268",
+    "output": "input/appendix157.csv",
+    "n": 157
+  },
+  {
+    "path": "https://github.com/rryltsev/GFA-Anna/blob/3c4876bc96ddd1db4c028b6c3668091478e50cdb/thermodynamics/appendix_A/data/working_table.csv",
+    "sha": "4405209d059dd5289716e0a55771f1026b5610ef",
+    "output": "input/working94.csv",
+    "n": 94
+  }
+]

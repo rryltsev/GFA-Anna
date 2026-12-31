@@ -1,0 +1,370 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 908" width="1180" height="908" font-family="Arial, sans-serif">
+<title>Cu–Ni–Zr при 1566 К. Энтальпия смешения и остатки моделей.</title>
+<rect width="1180" height="908" fill="white"/>
+<text x="55" y="47" fill="#15263c" text-anchor="start" font-size="32" font-weight="700">Cu–Ni–Zr при 1566 К</text>
+<text x="55" y="80" fill="#53657c" text-anchor="start" font-size="19" font-weight="400">x(Ni) / [x(Ni) + x(Zr)] = 0,36    ·    29 шагов калориметрии    ·    кДж/моль атомов</text>
+<circle cx="67" cy="118" r="5.5" stroke="white" stroke-width="1.4" fill="#15263c"><title>Эксперимент</title></circle>
+<text x="81" y="124" fill="#15263c" text-anchor="start" font-size="16" font-weight="400">Опыт</text>
+<line x1="163" y1="118" x2="190" y2="118" stroke="#bf4d22" stroke-width="3" stroke-dasharray="none"/>
+<text x="199" y="124" fill="#15263c" text-anchor="start" font-size="16" font-weight="400">Миедема, глава</text>
+<line x1="365" y1="118" x2="392" y2="118" stroke="#9d6983" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="401" y="124" fill="#15263c" text-anchor="start" font-size="16" font-weight="400">Миедема, V2 + Муггиану</text>
+<line x1="635" y1="118" x2="662" y2="118" stroke="#007a67" stroke-width="3" stroke-dasharray="none"/>
+<text x="671" y="124" fill="#15263c" text-anchor="start" font-size="16" font-weight="400">CALPHAD A</text>
+<line x1="802" y1="118" x2="829" y2="118" stroke="#2866c2" stroke-width="3" stroke-dasharray="none"/>
+<text x="838" y="124" fill="#15263c" text-anchor="start" font-size="16" font-weight="400">Deffrennes RK</text>
+<path d="M1007,109l9,9l-9,9l-9,-9Z" stroke="white" stroke-width="1.4" fill="#6326ac"><title>Три реплики</title></path>
+<text x="1023" y="124" fill="#15263c" text-anchor="start" font-size="16" font-weight="400">GRACE  ·  3/3</text>
+<text x="55" y="166" fill="#15263c" text-anchor="start" font-size="21" font-weight="600">Энтальпия смешения ΔH</text>
+<line x1="90" y1="195.0" x2="1120" y2="195.0" stroke="#53657c" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="78" y="200.0" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">0</text>
+<line x1="90" y1="253.65384615384616" x2="1120" y2="253.65384615384616" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="258.6538461538462" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">−5</text>
+<line x1="90" y1="312.3076923076923" x2="1120" y2="312.3076923076923" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="317.3076923076923" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">−10</text>
+<line x1="90" y1="370.96153846153845" x2="1120" y2="370.96153846153845" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="375.96153846153845" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">−15</text>
+<line x1="90" y1="429.61538461538464" x2="1120" y2="429.61538461538464" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="434.61538461538464" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">−20</text>
+<line x1="90" y1="488.2692307692308" x2="1120" y2="488.2692307692308" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="493.2692307692308" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">−25</text>
+<line x1="90" y1="195" x2="90" y2="500" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<line x1="193" y1="195" x2="193" y2="500" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<line x1="296" y1="195" x2="296" y2="500" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<line x1="399" y1="195" x2="399" y2="500" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<line x1="502" y1="195" x2="502" y2="500" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<line x1="605" y1="195" x2="605" y2="500" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<line x1="708" y1="195" x2="708" y2="500" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<line x1="811" y1="195" x2="811" y2="500" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<line x1="914" y1="195" x2="914" y2="500" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<line x1="1017" y1="195" x2="1017" y2="500" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<line x1="1120" y1="195" x2="1120" y2="500" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<line x1="131.20000000000005" y1="195" x2="131.20000000000005" y2="500" stroke="#9a85bf" stroke-width="1.1" stroke-dasharray="3 4"/>
+<text x="131.20000000000005" y="185" fill="#6326ac" text-anchor="middle" font-size="15" font-weight="600">№ 685</text>
+<line x1="504.5750000000001" y1="195" x2="504.5750000000001" y2="500" stroke="#9a85bf" stroke-width="1.1" stroke-dasharray="3 4"/>
+<text x="504.5750000000001" y="185" fill="#6326ac" text-anchor="middle" font-size="15" font-weight="600">№ 671</text>
+<line x1="1045.325" y1="195" x2="1045.325" y2="500" stroke="#9a85bf" stroke-width="1.1" stroke-dasharray="3 4"/>
+<text x="1045.325" y="185" fill="#6326ac" text-anchor="middle" font-size="15" font-weight="600">№ 657</text>
+<polyline points="131.200,482.743 136.350,481.666 164.675,475.248 193.000,468.363 223.900,461.426 252.225,454.752 280.550,447.995 290.850,445.275 311.450,440.321 352.650,430.284 391.275,420.291 424.750,411.927 437.625,407.991 460.800,402.492 504.575,390.735 540.625,380.896 579.250,369.802 597.275,365.191 625.600,357.167 677.100,341.974 718.300,329.970 764.650,315.245 782.675,310.254 813.575,300.127 877.950,279.361 939.750,259.300 968.075,249.709 991.250,241.319 1045.325,222.985" fill="none" stroke="#bf4d22" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="131.20000000000005" cy="482.74261077882693" r="4" fill="transparent"><title>CN-4.32 · Миедема, глава · −24,529</title></circle>
+<circle cx="136.3499999999999" cy="481.6663458413269" r="4" fill="transparent"><title>CN-4.31 · Миедема, глава · −24,437</title></circle>
+<circle cx="164.675" cy="475.2479249533077" r="4" fill="transparent"><title>CN-4.30 · Миедема, глава · −23,890</title></circle>
+<circle cx="193.00000000000009" cy="468.3629564878077" r="4" fill="transparent"><title>CN-4.29 · Миедема, глава · −23,303</title></circle>
+<circle cx="223.8999999999999" cy="461.4255405284808" r="4" fill="transparent"><title>CN-4.28 · Миедема, глава · −22,712</title></circle>
+<circle cx="252.22499999999997" cy="454.7522642388269" r="4" fill="transparent"><title>CN-4.27 · Миедема, глава · −22,143</title></circle>
+<circle cx="280.55000000000007" cy="447.9950074778269" r="4" fill="transparent"><title>CN-4.26 · Миедема, глава · −21,567</title></circle>
+<circle cx="290.85" cy="445.2754255995" r="4" fill="transparent"><title>CN-4.25 · Миедема, глава · −21,335</title></circle>
+<circle cx="311.45000000000005" cy="440.32092634407695" r="4" fill="transparent"><title>CN-4.24 · Миедема, глава · −20,913</title></circle>
+<circle cx="352.64999999999986" cy="430.28396247313464" r="4" fill="transparent"><title>CN-4.23 · Миедема, глава · −20,057</title></circle>
+<circle cx="391.275" cy="420.29141638096155" r="4" fill="transparent"><title>CN-4.22 · Миедема, глава · −19,205</title></circle>
+<circle cx="424.74999999999994" cy="411.92655155242306" r="4" fill="transparent"><title>CN-4.21 · Миедема, глава · −18,492</title></circle>
+<circle cx="437.6249999999999" cy="407.9909602131538" r="4" fill="transparent"><title>CN-4.20 · Миедема, глава · −18,157</title></circle>
+<circle cx="460.8000000000001" cy="402.4916754477308" r="4" fill="transparent"><title>CN-4.19 · Миедема, глава · −17,688</title></circle>
+<circle cx="504.5750000000001" cy="390.7352355200961" r="4" fill="transparent"><title>CN-4.18 · Миедема, глава · −16,686</title></circle>
+<circle cx="540.625" cy="380.89588045938467" r="4" fill="transparent"><title>CN-4.17 · Миедема, глава · −15,847</title></circle>
+<circle cx="579.2500000000001" cy="369.80174186253845" r="4" fill="transparent"><title>CN-4.16 · Миедема, глава · −14,901</title></circle>
+<circle cx="597.2749999999999" cy="365.19097856903846" r="4" fill="transparent"><title>CN-4.15 · Миедема, глава · −14,508</title></circle>
+<circle cx="625.6" cy="357.16703514013466" r="4" fill="transparent"><title>CN-4.14 · Миедема, глава · −13,824</title></circle>
+<circle cx="677.1" cy="341.97447518482693" r="4" fill="transparent"><title>CN-4.13 · Миедема, глава · −12,529</title></circle>
+<circle cx="718.3000000000001" cy="329.9695273184808" r="4" fill="transparent"><title>CN-4.12 · Миедема, глава · −11,506</title></circle>
+<circle cx="764.65" cy="315.24526433853845" r="4" fill="transparent"><title>CN-4.11 · Миедема, глава · −10,250</title></circle>
+<circle cx="782.6750000000001" cy="310.25410813152115" r="4" fill="transparent"><title>CN-4.10 · Миедема, глава · −9,825</title></circle>
+<circle cx="813.5749999999999" cy="300.1271449640442" r="4" fill="transparent"><title>CN-4.09 · Миедема, глава · −8,962</title></circle>
+<circle cx="877.9499999999999" cy="279.3607732930692" r="4" fill="transparent"><title>CN-4.08 · Миедема, глава · −7,191</title></circle>
+<circle cx="939.75" cy="259.3004109385846" r="4" fill="transparent"><title>CN-4.07 · Миедема, глава · −5,481</title></circle>
+<circle cx="968.075" cy="249.70865776270384" r="4" fill="transparent"><title>CN-4.06 · Миедема, глава · −4,664</title></circle>
+<circle cx="991.25" cy="241.3185600540077" r="4" fill="transparent"><title>CN-4.05 · Миедема, глава · −3,948</title></circle>
+<circle cx="1045.325" cy="222.98512841793845" r="4" fill="transparent"><title>CN-4.04 · Миедема, глава · −2,386</title></circle>
+<polyline points="131.200,473.266 136.350,472.220 164.675,465.900 193.000,459.086 223.900,452.329 252.225,445.813 280.550,439.233 290.850,436.563 311.450,431.759 352.650,422.050 391.275,412.377 424.750,404.339 437.625,400.506 460.800,395.269 504.575,383.987 540.625,374.565 579.250,363.932 597.275,359.557 625.600,351.895 677.100,337.375 718.300,325.922 764.650,311.814 782.675,307.064 813.575,297.340 877.950,277.380 939.750,258.019 968.075,248.714 991.250,240.541 1045.325,222.626" fill="none" stroke="#9d6983" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="7 4"/>
+<circle cx="131.20000000000005" cy="473.2658878189616" r="4" fill="transparent"><title>CN-4.32 · Миедема, V2 + Муггиану · −23,721</title></circle>
+<circle cx="136.3499999999999" cy="472.21967694213464" r="4" fill="transparent"><title>CN-4.31 · Миедема, V2 + Муггиану · −23,632</title></circle>
+<circle cx="164.675" cy="465.90048967399997" r="4" fill="transparent"><title>CN-4.30 · Миедема, V2 + Муггиану · −23,093</title></circle>
+<circle cx="193.00000000000009" cy="459.08551012040385" r="4" fill="transparent"><title>CN-4.29 · Миедема, V2 + Муггиану · −22,512</title></circle>
+<circle cx="223.8999999999999" cy="452.3289193175192" r="4" fill="transparent"><title>CN-4.28 · Миедема, V2 + Муггиану · −21,936</title></circle>
+<circle cx="252.22499999999997" cy="445.8133745298077" r="4" fill="transparent"><title>CN-4.27 · Миедема, V2 + Муггиану · −21,381</title></circle>
+<circle cx="280.55000000000007" cy="439.23284958828845" r="4" fill="transparent"><title>CN-4.26 · Миедема, V2 + Муггиану · −20,820</title></circle>
+<circle cx="290.85" cy="436.56345158176924" r="4" fill="transparent"><title>CN-4.25 · Миедема, V2 + Муггиану · −20,592</title></circle>
+<circle cx="311.45000000000005" cy="431.75862765565387" r="4" fill="transparent"><title>CN-4.24 · Миедема, V2 + Муггиану · −20,183</title></circle>
+<circle cx="352.64999999999986" cy="422.04970953896157" r="4" fill="transparent"><title>CN-4.23 · Миедема, V2 + Муггиану · −19,355</title></circle>
+<circle cx="391.275" cy="412.3771332644038" r="4" fill="transparent"><title>CN-4.22 · Миедема, V2 + Муггиану · −18,531</title></circle>
+<circle cx="424.74999999999994" cy="404.33885054321155" r="4" fill="transparent"><title>CN-4.21 · Миедема, V2 + Муггиану · −17,845</title></circle>
+<circle cx="437.6249999999999" cy="400.5062690170962" r="4" fill="transparent"><title>CN-4.20 · Миедема, V2 + Муггиану · −17,519</title></circle>
+<circle cx="460.8000000000001" cy="395.2685684330961" r="4" fill="transparent"><title>CN-4.19 · Миедема, V2 + Муггиану · −17,072</title></circle>
+<circle cx="504.5750000000001" cy="383.98662035342306" r="4" fill="transparent"><title>CN-4.18 · Миедема, V2 + Муггиану · −16,110</title></circle>
+<circle cx="540.625" cy="374.5646745770961" r="4" fill="transparent"><title>CN-4.17 · Миедема, V2 + Муггиану · −15,307</title></circle>
+<circle cx="579.2500000000001" cy="363.93244056267304" r="4" fill="transparent"><title>CN-4.16 · Миедема, V2 + Муггиану · −14,401</title></circle>
+<circle cx="597.2749999999999" cy="359.55690294705767" r="4" fill="transparent"><title>CN-4.15 · Миедема, V2 + Муггиану · −14,028</title></circle>
+<circle cx="625.6" cy="351.8954754961154" r="4" fill="transparent"><title>CN-4.14 · Миедема, V2 + Муггиану · −13,375</title></circle>
+<circle cx="677.1" cy="337.3753986936346" r="4" fill="transparent"><title>CN-4.13 · Миедема, V2 + Муггиану · −12,137</title></circle>
+<circle cx="718.3000000000001" cy="325.9223753045385" r="4" fill="transparent"><title>CN-4.12 · Миедема, V2 + Муггиану · −11,161</title></circle>
+<circle cx="764.65" cy="311.81377324718267" r="4" fill="transparent"><title>CN-4.11 · Миедема, V2 + Муггиану · −9,958</title></circle>
+<circle cx="782.6750000000001" cy="307.0638672031" r="4" fill="transparent"><title>CN-4.10 · Миедема, V2 + Муггиану · −9,553</title></circle>
+<circle cx="813.5749999999999" cy="297.3398351818654" r="4" fill="transparent"><title>CN-4.09 · Миедема, V2 + Муггиану · −8,724</title></circle>
+<circle cx="877.9499999999999" cy="277.37995539282116" r="4" fill="transparent"><title>CN-4.08 · Миедема, V2 + Муггиану · −7,023</title></circle>
+<circle cx="939.75" cy="258.0186338198173" r="4" fill="transparent"><title>CN-4.07 · Миедема, V2 + Муггиану · −5,372</title></circle>
+<circle cx="968.075" cy="248.71370099341732" r="4" fill="transparent"><title>CN-4.06 · Миедема, V2 + Муггиану · −4,579</title></circle>
+<circle cx="991.25" cy="240.54108777105384" r="4" fill="transparent"><title>CN-4.05 · Миедема, V2 + Муггиану · −3,882</title></circle>
+<circle cx="1045.325" cy="222.62630122622886" r="4" fill="transparent"><title>CN-4.04 · Миедема, V2 + Муггиану · −2,355</title></circle>
+<polyline points="131.200,448.356 136.350,447.153 164.675,440.359 193.000,433.342 223.900,425.914 252.225,418.954 280.550,411.947 290.850,409.261 311.450,404.142 352.650,393.851 391.275,383.898 424.750,375.472 437.625,371.812 460.800,366.188 504.575,354.805 540.625,345.405 579.250,335.073 597.275,330.642 625.600,323.236 677.100,309.554 718.300,298.878 764.650,286.286 782.675,281.932 813.575,273.535 877.950,256.653 939.750,240.928 968.075,233.661 991.250,227.455 1045.325,214.180" fill="none" stroke="#007a67" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="131.20000000000005" cy="448.35585141763465" r="4" fill="transparent"><title>CN-4.32 · CALPHAD A · −21,598</title></circle>
+<circle cx="136.3499999999999" cy="447.15338381709614" r="4" fill="transparent"><title>CN-4.31 · CALPHAD A · −21,495</title></circle>
+<circle cx="164.675" cy="440.3592532916154" r="4" fill="transparent"><title>CN-4.30 · CALPHAD A · −20,916</title></circle>
+<circle cx="193.00000000000009" cy="433.3418677540577" r="4" fill="transparent"><title>CN-4.29 · CALPHAD A · −20,318</title></circle>
+<circle cx="223.8999999999999" cy="425.9143057150193" r="4" fill="transparent"><title>CN-4.28 · CALPHAD A · −19,684</title></circle>
+<circle cx="252.22499999999997" cy="418.95410484565383" r="4" fill="transparent"><title>CN-4.27 · CALPHAD A · −19,091</title></circle>
+<circle cx="280.55000000000007" cy="411.94726754540386" r="4" fill="transparent"><title>CN-4.26 · CALPHAD A · −18,494</title></circle>
+<circle cx="290.85" cy="409.26057325869226" r="4" fill="transparent"><title>CN-4.25 · CALPHAD A · −18,265</title></circle>
+<circle cx="311.45000000000005" cy="404.1423301149231" r="4" fill="transparent"><title>CN-4.24 · CALPHAD A · −17,829</title></circle>
+<circle cx="352.64999999999986" cy="393.8513148763077" r="4" fill="transparent"><title>CN-4.23 · CALPHAD A · −16,951</title></circle>
+<circle cx="391.275" cy="383.8977428196731" r="4" fill="transparent"><title>CN-4.22 · CALPHAD A · −16,103</title></circle>
+<circle cx="424.74999999999994" cy="375.4719085685577" r="4" fill="transparent"><title>CN-4.21 · CALPHAD A · −15,384</title></circle>
+<circle cx="437.6249999999999" cy="371.81249984742306" r="4" fill="transparent"><title>CN-4.20 · CALPHAD A · −15,073</title></circle>
+<circle cx="460.8000000000001" cy="366.1884871666923" r="4" fill="transparent"><title>CN-4.19 · CALPHAD A · −14,593</title></circle>
+<circle cx="504.5750000000001" cy="354.8053304748269" r="4" fill="transparent"><title>CN-4.18 · CALPHAD A · −13,623</title></circle>
+<circle cx="540.625" cy="345.40522387509617" r="4" fill="transparent"><title>CN-4.17 · CALPHAD A · −12,821</title></circle>
+<circle cx="579.2500000000001" cy="335.07266443632693" r="4" fill="transparent"><title>CN-4.16 · CALPHAD A · −11,941</title></circle>
+<circle cx="597.2749999999999" cy="330.64151472665384" r="4" fill="transparent"><title>CN-4.15 · CALPHAD A · −11,563</title></circle>
+<circle cx="625.6" cy="323.23648086624996" r="4" fill="transparent"><title>CN-4.14 · CALPHAD A · −10,932</title></circle>
+<circle cx="677.1" cy="309.55433391900385" r="4" fill="transparent"><title>CN-4.13 · CALPHAD A · −9,765</title></circle>
+<circle cx="718.3000000000001" cy="298.87796562952883" r="4" fill="transparent"><title>CN-4.12 · CALPHAD A · −8,855</title></circle>
+<circle cx="764.65" cy="286.2859431787442" r="4" fill="transparent"><title>CN-4.11 · CALPHAD A · −7,782</title></circle>
+<circle cx="782.6750000000001" cy="281.9321021682962" r="4" fill="transparent"><title>CN-4.10 · CALPHAD A · −7,411</title></circle>
+<circle cx="813.5749999999999" cy="273.53483151570197" r="4" fill="transparent"><title>CN-4.09 · CALPHAD A · −6,695</title></circle>
+<circle cx="877.9499999999999" cy="256.6528180488423" r="4" fill="transparent"><title>CN-4.08 · CALPHAD A · −5,256</title></circle>
+<circle cx="939.75" cy="240.92795069790193" r="4" fill="transparent"><title>CN-4.07 · CALPHAD A · −3,915</title></circle>
+<circle cx="968.075" cy="233.6607059545596" r="4" fill="transparent"><title>CN-4.06 · CALPHAD A · −3,296</title></circle>
+<circle cx="991.25" cy="227.45490918501923" r="4" fill="transparent"><title>CN-4.05 · CALPHAD A · −2,767</title></circle>
+<circle cx="1045.325" cy="214.17964883399617" r="4" fill="transparent"><title>CN-4.04 · CALPHAD A · −1,635</title></circle>
+<polyline points="131.200,417.112 136.350,416.035 164.675,409.884 193.000,403.504 223.900,396.907 252.225,390.733 280.550,384.565 290.850,382.177 311.450,377.724 352.650,368.857 391.275,360.326 424.750,353.253 437.625,350.099 460.800,345.503 504.575,336.099 540.625,328.423 579.250,320.000 597.275,316.508 625.600,310.573 677.100,299.592 718.300,291.088 764.650,280.841 782.675,277.400 813.575,270.441 877.950,256.224 939.750,242.406 968.075,235.697 991.250,229.737 1045.325,216.456" fill="none" stroke="#2866c2" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="131.20000000000005" cy="417.11155766884616" r="4" fill="transparent"><title>CN-4.32 · Deffrennes RK · −18,934</title></circle>
+<circle cx="136.3499999999999" cy="416.03520858653843" r="4" fill="transparent"><title>CN-4.31 · Deffrennes RK · −18,842</title></circle>
+<circle cx="164.675" cy="409.8843370148077" r="4" fill="transparent"><title>CN-4.30 · Deffrennes RK · −18,318</title></circle>
+<circle cx="193.00000000000009" cy="403.5036545475" r="4" fill="transparent"><title>CN-4.29 · Deffrennes RK · −17,774</title></circle>
+<circle cx="223.8999999999999" cy="396.9068166563461" r="4" fill="transparent"><title>CN-4.28 · Deffrennes RK · −17,212</title></circle>
+<circle cx="252.22499999999997" cy="390.732585205" r="4" fill="transparent"><title>CN-4.27 · Deffrennes RK · −16,685</title></circle>
+<circle cx="280.55000000000007" cy="384.56526903038457" r="4" fill="transparent"><title>CN-4.26 · Deffrennes RK · −16,160</title></circle>
+<circle cx="290.85" cy="382.17650189807694" r="4" fill="transparent"><title>CN-4.25 · Deffrennes RK · −15,956</title></circle>
+<circle cx="311.45000000000005" cy="377.7236574832692" r="4" fill="transparent"><title>CN-4.24 · Deffrennes RK · −15,576</title></circle>
+<circle cx="352.64999999999986" cy="368.85664139846153" r="4" fill="transparent"><title>CN-4.23 · Deffrennes RK · −14,821</title></circle>
+<circle cx="391.275" cy="360.32645972384614" r="4" fill="transparent"><title>CN-4.22 · Deffrennes RK · −14,093</title></circle>
+<circle cx="424.74999999999994" cy="353.25337064384615" r="4" fill="transparent"><title>CN-4.21 · Deffrennes RK · −13,490</title></circle>
+<circle cx="437.6249999999999" cy="350.09938080000006" r="4" fill="transparent"><title>CN-4.20 · Deffrennes RK · −13,222</title></circle>
+<circle cx="460.8000000000001" cy="345.502634605" r="4" fill="transparent"><title>CN-4.19 · Deffrennes RK · −12,830</title></circle>
+<circle cx="504.5750000000001" cy="336.09933582365386" r="4" fill="transparent"><title>CN-4.18 · Deffrennes RK · −12,028</title></circle>
+<circle cx="540.625" cy="328.4225721269231" r="4" fill="transparent"><title>CN-4.17 · Deffrennes RK · −11,374</title></circle>
+<circle cx="579.2500000000001" cy="320.00042961692304" r="4" fill="transparent"><title>CN-4.16 · Deffrennes RK · −10,656</title></circle>
+<circle cx="597.2749999999999" cy="316.50757664365386" r="4" fill="transparent"><title>CN-4.15 · Deffrennes RK · −10,358</title></circle>
+<circle cx="625.6" cy="310.57286664034615" r="4" fill="transparent"><title>CN-4.14 · Deffrennes RK · −9,852</title></circle>
+<circle cx="677.1" cy="299.5919293471923" r="4" fill="transparent"><title>CN-4.13 · Deffrennes RK · −8,916</title></circle>
+<circle cx="718.3000000000001" cy="291.08842763790386" r="4" fill="transparent"><title>CN-4.12 · Deffrennes RK · −8,191</title></circle>
+<circle cx="764.65" cy="280.840802958" r="4" fill="transparent"><title>CN-4.11 · Deffrennes RK · −7,318</title></circle>
+<circle cx="782.6750000000001" cy="277.39958251973076" r="4" fill="transparent"><title>CN-4.10 · Deffrennes RK · −7,024</title></circle>
+<circle cx="813.5749999999999" cy="270.4410785166923" r="4" fill="transparent"><title>CN-4.09 · Deffrennes RK · −6,431</title></circle>
+<circle cx="877.9499999999999" cy="256.2241802248846" r="4" fill="transparent"><title>CN-4.08 · Deffrennes RK · −5,219</title></circle>
+<circle cx="939.75" cy="242.4056132211154" r="4" fill="transparent"><title>CN-4.07 · Deffrennes RK · −4,041</title></circle>
+<circle cx="968.075" cy="235.69695352484615" r="4" fill="transparent"><title>CN-4.06 · Deffrennes RK · −3,469</title></circle>
+<circle cx="991.25" cy="229.7373144615" r="4" fill="transparent"><title>CN-4.05 · Deffrennes RK · −2,961</title></circle>
+<circle cx="1045.325" cy="216.45627087432692" r="4" fill="transparent"><title>CN-4.04 · Deffrennes RK · −1,829</title></circle>
+<circle cx="131.20000000000005" cy="443.6923076923077" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.32 · −21,20</title></circle>
+<circle cx="136.3499999999999" cy="441.3461538461538" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.31 · −21,00</title></circle>
+<circle cx="164.675" cy="426.0961538461538" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.30 · −19,70</title></circle>
+<circle cx="193.00000000000009" cy="433.13461538461536" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.29 · −20,30</title></circle>
+<circle cx="223.8999999999999" cy="414.36538461538464" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.28 · −18,70</title></circle>
+<circle cx="252.22499999999997" cy="410.8461538461538" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.27 · −18,40</title></circle>
+<circle cx="280.55000000000007" cy="396.7692307692308" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.26 · −17,20</title></circle>
+<circle cx="290.85" cy="393.25" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.25 · −16,90</title></circle>
+<circle cx="311.45000000000005" cy="393.25" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.24 · −16,90</title></circle>
+<circle cx="352.64999999999986" cy="381.5192307692308" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.23 · −15,90</title></circle>
+<circle cx="391.275" cy="375.6538461538462" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.22 · −15,40</title></circle>
+<circle cx="424.74999999999994" cy="359.2307692307692" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.21 · −14,00</title></circle>
+<circle cx="437.6249999999999" cy="368.61538461538464" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.20 · −14,80</title></circle>
+<circle cx="460.8000000000001" cy="361.5769230769231" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.19 · −14,20</title></circle>
+<circle cx="504.5750000000001" cy="353.36538461538464" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.18 · −13,50</title></circle>
+<circle cx="540.625" cy="351.01923076923083" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.17 · −13,30</title></circle>
+<circle cx="579.2500000000001" cy="341.63461538461536" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.16 · −12,50</title></circle>
+<circle cx="597.2749999999999" cy="340.46153846153845" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.15 · −12,40</title></circle>
+<circle cx="625.6" cy="328.7307692307692" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.14 · −11,40</title></circle>
+<circle cx="677.1" cy="319.3461538461538" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.13 · −10,60</title></circle>
+<circle cx="718.3000000000001" cy="307.6153846153846" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.12 · −9,60</title></circle>
+<circle cx="764.65" cy="297.0576923076923" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.11 · −8,70</title></circle>
+<circle cx="782.6750000000001" cy="281.8076923076923" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.10 · −7,40</title></circle>
+<circle cx="813.5749999999999" cy="285.3269230769231" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.09 · −7,70</title></circle>
+<circle cx="877.9499999999999" cy="264.21153846153845" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.08 · −5,90</title></circle>
+<circle cx="939.75" cy="247.78846153846155" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.07 · −4,50</title></circle>
+<circle cx="968.075" cy="247.78846153846155" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.06 · −4,50</title></circle>
+<circle cx="991.25" cy="233.71153846153845" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.05 · −3,30</title></circle>
+<circle cx="1045.325" cy="218.46153846153845" r="4.4" stroke="white" stroke-width="1.4" fill="#15263c"><title>CN-4.04 · −2,00</title></circle>
+<path d="M131.20000000000005,449.3831285756154l8.5,8.5l-8.5,8.5l-8.5,-8.5Z" stroke="white" stroke-width="1.4" fill="#6326ac"><title>№ 685 · GRACE · −22,410 ± 0,090</title></path>
+<path d="M504.5750000000001,360.05598678859616l8.5,8.5l-8.5,8.5l-8.5,-8.5Z" stroke="white" stroke-width="1.4" fill="#6326ac"><title>№ 671 · GRACE · −14,795 ± 0,061</title></path>
+<path d="M1045.325,205.1297684312019l8.5,8.5l-8.5,8.5l-8.5,-8.5Z" stroke="white" stroke-width="1.4" fill="#6326ac"><title>№ 657 · GRACE · −1,588 ± 0,068</title></path>
+<text x="55" y="558" fill="#15263c" text-anchor="start" font-size="21" font-weight="600">Отклонение от опыта  ·  расчёт минус измерение</text>
+<line x1="90" y1="587.0" x2="1120" y2="587.0" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="592.0" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">3</text>
+<line x1="90" y1="611.125" x2="1120" y2="611.125" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="616.125" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">2</text>
+<line x1="90" y1="635.25" x2="1120" y2="635.25" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="640.25" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">1</text>
+<line x1="90" y1="659.375" x2="1120" y2="659.375" stroke="#53657c" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="78" y="664.375" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">0</text>
+<line x1="90" y1="683.5" x2="1120" y2="683.5" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="688.5" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">−1</text>
+<line x1="90" y1="707.625" x2="1120" y2="707.625" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="712.625" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">−2</text>
+<line x1="90" y1="731.75" x2="1120" y2="731.75" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="736.75" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">−3</text>
+<line x1="90" y1="755.875" x2="1120" y2="755.875" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="760.875" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">−4</text>
+<line x1="90" y1="780.0" x2="1120" y2="780.0" stroke="#d8e2e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="78" y="785.0" fill="#53657c" text-anchor="end" font-size="15" font-weight="400">−5</text>
+<line x1="90" y1="587" x2="90" y2="780" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<text x="90" y="804" fill="#53657c" text-anchor="middle" font-size="16" font-weight="400">50</text>
+<line x1="193" y1="587" x2="193" y2="780" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<text x="193" y="804" fill="#53657c" text-anchor="middle" font-size="16" font-weight="400">55</text>
+<line x1="296" y1="587" x2="296" y2="780" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<text x="296" y="804" fill="#53657c" text-anchor="middle" font-size="16" font-weight="400">60</text>
+<line x1="399" y1="587" x2="399" y2="780" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<text x="399" y="804" fill="#53657c" text-anchor="middle" font-size="16" font-weight="400">65</text>
+<line x1="502" y1="587" x2="502" y2="780" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<text x="502" y="804" fill="#53657c" text-anchor="middle" font-size="16" font-weight="400">70</text>
+<line x1="605" y1="587" x2="605" y2="780" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<text x="605" y="804" fill="#53657c" text-anchor="middle" font-size="16" font-weight="400">75</text>
+<line x1="708" y1="587" x2="708" y2="780" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<text x="708" y="804" fill="#53657c" text-anchor="middle" font-size="16" font-weight="400">80</text>
+<line x1="811" y1="587" x2="811" y2="780" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<text x="811" y="804" fill="#53657c" text-anchor="middle" font-size="16" font-weight="400">85</text>
+<line x1="914" y1="587" x2="914" y2="780" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<text x="914" y="804" fill="#53657c" text-anchor="middle" font-size="16" font-weight="400">90</text>
+<line x1="1017" y1="587" x2="1017" y2="780" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<text x="1017" y="804" fill="#53657c" text-anchor="middle" font-size="16" font-weight="400">95</text>
+<line x1="1120" y1="587" x2="1120" y2="780" stroke="#d8e2e9" stroke-width="0.8" stroke-dasharray="none"/>
+<text x="1120" y="804" fill="#53657c" text-anchor="middle" font-size="16" font-weight="400">100</text>
+<line x1="131.20000000000005" y1="587" x2="131.20000000000005" y2="780" stroke="#9a85bf" stroke-width="1.1" stroke-dasharray="3 4"/>
+<line x1="504.5750000000001" y1="587" x2="504.5750000000001" y2="780" stroke="#9a85bf" stroke-width="1.1" stroke-dasharray="3 4"/>
+<line x1="1045.325" y1="587" x2="1045.325" y2="780" stroke="#9a85bf" stroke-width="1.1" stroke-dasharray="3 4"/>
+<polyline points="131.200,739.684 136.350,742.296 164.675,760.458 193.000,731.824 223.900,756.157 252.225,749.670 280.550,764.724 290.850,766.368 311.450,756.179 352.650,759.662 391.275,751.175 424.750,767.747 437.625,740.353 460.800,743.519 504.575,736.228 540.625,720.818 579.250,717.302 597.275,710.233 625.600,717.856 677.100,705.911 718.300,705.348 764.650,696.779 782.675,717.877 813.575,689.813 877.950,690.530 939.750,683.050 968.075,663.324 991.250,675.019 1045.325,668.678" fill="none" stroke="#bf4d22" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="131.20000000000005" cy="739.6841888885875" r="4" fill="transparent"><title>CN-4.32 · Миедема, глава · −3,329</title></circle>
+<circle cx="136.3499999999999" cy="742.2957882917125" r="4" fill="transparent"><title>CN-4.31 · Миедема, глава · −3,437</title></circle>
+<circle cx="164.675" cy="760.4584374654501" r="4" fill="transparent"><title>CN-4.30 · Миедема, глава · −4,190</title></circle>
+<circle cx="193.00000000000009" cy="731.824104776975" r="4" fill="transparent"><title>CN-4.29 · Миедема, глава · −3,003</title></circle>
+<circle cx="223.8999999999999" cy="756.1569108081626" r="4" fill="transparent"><title>CN-4.28 · Миедема, глава · −4,012</title></circle>
+<circle cx="252.22499999999997" cy="749.6704352255875" r="4" fill="transparent"><title>CN-4.27 · Миедема, глава · −3,743</title></circle>
+<circle cx="280.55000000000007" cy="764.7237489851375" r="4" fill="transparent"><title>CN-4.26 · Миедема, глава · −4,367</title></circle>
+<circle cx="290.85" cy="766.3682728107751" r="4" fill="transparent"><title>CN-4.25 · Миедема, глава · −4,435</title></circle>
+<circle cx="311.45000000000005" cy="756.17906081745" r="4" fill="transparent"><title>CN-4.24 · Миедема, глава · −4,013</title></circle>
+<circle cx="352.64999999999986" cy="759.6624687254875" r="4" fill="transparent"><title>CN-4.23 · Миедема, глава · −4,157</title></circle>
+<circle cx="391.275" cy="751.174724344125" r="4" fill="transparent"><title>CN-4.22 · Миедема, глава · −3,805</title></circle>
+<circle cx="424.74999999999994" cy="767.7468998729751" r="4" fill="transparent"><title>CN-4.21 · Миедема, глава · −4,492</title></circle>
+<circle cx="437.6249999999999" cy="740.35313047115" r="4" fill="transparent"><title>CN-4.20 · Миедема, глава · −3,357</title></circle>
+<circle cx="460.8000000000001" cy="743.5185358183251" r="4" fill="transparent"><title>CN-4.19 · Миедема, глава · −3,488</title></circle>
+<circle cx="504.5750000000001" cy="736.2282425573126" r="4" fill="transparent"><title>CN-4.18 · Миедема, глава · −3,186</title></circle>
+<circle cx="540.625" cy="720.8180443218" r="4" fill="transparent"><title>CN-4.17 · Миедема, глава · −2,547</title></circle>
+<circle cx="579.2500000000001" cy="717.3023117484499" r="4" fill="transparent"><title>CN-4.16 · Миедема, глава · −2,401</title></circle>
+<circle cx="597.2749999999999" cy="710.232512483375" r="4" fill="transparent"><title>CN-4.15 · Миедема, глава · −2,108</title></circle>
+<circle cx="625.6" cy="717.8558124316376" r="4" fill="transparent"><title>CN-4.14 · Миедема, глава · −2,424</title></circle>
+<circle cx="677.1" cy="705.9114411792875" r="4" fill="transparent"><title>CN-4.13 · Миедема, глава · −1,929</title></circle>
+<circle cx="718.3000000000001" cy="705.3475770836625" r="4" fill="transparent"><title>CN-4.12 · Миедема, глава · −1,906</title></circle>
+<circle cx="764.65" cy="696.77878543065" r="4" fill="transparent"><title>CN-4.11 · Миедема, глава · −1,550</title></circle>
+<circle cx="782.6750000000001" cy="717.8766863131037" r="4" fill="transparent"><title>CN-4.10 · Миедема, глава · −2,425</title></circle>
+<circle cx="813.5749999999999" cy="689.8125055039237" r="4" fill="transparent"><title>CN-4.09 · Миедема, глава · −1,262</title></circle>
+<circle cx="877.9499999999999" cy="690.530270649435" r="4" fill="transparent"><title>CN-4.08 · Миедема, глава · −1,291</title></circle>
+<circle cx="939.75" cy="683.04998446304" r="4" fill="transparent"><title>CN-4.07 · Миедема, глава · −0,981</title></circle>
+<circle cx="968.075" cy="663.3239937103475" r="4" fill="transparent"><title>CN-4.06 · Миедема, глава · −0,164</title></circle>
+<circle cx="991.25" cy="675.019276373365" r="4" fill="transparent"><title>CN-4.05 · Миедема, глава · −0,648</title></circle>
+<circle cx="1045.325" cy="668.67802229558" r="4" fill="transparent"><title>CN-4.04 · Миедема, глава · −0,386</title></circle>
+<polyline points="131.200,720.195 136.350,722.868 164.675,741.235 193.000,712.745 223.900,737.449 252.225,731.287 280.550,746.704 290.850,748.452 311.450,738.570 352.650,742.728 391.275,734.899 424.750,752.142 437.625,724.960 460.800,728.664 504.575,722.349 540.625,707.798 579.250,705.232 597.275,698.646 625.600,707.015 677.100,696.453 718.300,697.024 764.650,689.722 782.675,711.316 813.575,684.080 877.950,686.457 939.750,680.414 968.075,661.278 991.250,673.420 1045.325,667.940" fill="none" stroke="#9d6983" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="7 4"/>
+<circle cx="131.20000000000005" cy="720.1947643752251" r="4" fill="transparent"><title>CN-4.32 · Миедема, V2 + Муггиану · −2,521</title></circle>
+<circle cx="136.3499999999999" cy="722.8681716785375" r="4" fill="transparent"><title>CN-4.31 · Миедема, V2 + Муггиану · −2,632</title></circle>
+<circle cx="164.675" cy="741.2349004852999" r="4" fill="transparent"><title>CN-4.30 · Миедема, V2 + Муггиану · −3,393</title></circle>
+<circle cx="193.00000000000009" cy="712.7445040099125" r="4" fill="transparent"><title>CN-4.29 · Миедема, V2 + Муггиану · −2,212</title></circle>
+<circle cx="223.8999999999999" cy="737.4491873505375" r="4" fill="transparent"><title>CN-4.28 · Миедема, V2 + Муггиану · −3,236</title></circle>
+<circle cx="252.22499999999997" cy="731.287095651875" r="4" fill="transparent"><title>CN-4.27 · Миедема, V2 + Муггиану · −2,981</title></circle>
+<circle cx="280.55000000000007" cy="746.7038685385376" r="4" fill="transparent"><title>CN-4.26 · Миедема, V2 + Муггиану · −3,620</title></circle>
+<circle cx="290.85" cy="748.4515983759501" r="4" fill="transparent"><title>CN-4.25 · Миедема, V2 + Муггиану · −3,692</title></circle>
+<circle cx="311.45000000000005" cy="738.570202285275" r="4" fill="transparent"><title>CN-4.24 · Миедема, V2 + Муггиану · −3,283</title></circle>
+<circle cx="352.64999999999986" cy="742.7282551092251" r="4" fill="transparent"><title>CN-4.23 · Миедема, V2 + Муггиану · −3,455</title></circle>
+<circle cx="391.275" cy="734.8985470167124" r="4" fill="transparent"><title>CN-4.22 · Миедема, V2 + Муггиану · −3,131</title></circle>
+<circle cx="424.74999999999994" cy="752.1423573876375" r="4" fill="transparent"><title>CN-4.21 · Миедема, V2 + Муггиану · −3,845</title></circle>
+<circle cx="437.6249999999999" cy="724.9604335769625" r="4" fill="transparent"><title>CN-4.20 · Миедема, V2 + Муггиану · −2,719</title></circle>
+<circle cx="460.8000000000001" cy="728.6638018021624" r="4" fill="transparent"><title>CN-4.19 · Миедема, V2 + Муггиану · −2,872</title></circle>
+<circle cx="504.5750000000001" cy="722.349328251425" r="4" fill="transparent"><title>CN-4.18 · Миедема, V2 + Муггиану · −2,610</title></circle>
+<circle cx="540.625" cy="707.7975561589625" r="4" fill="transparent"><title>CN-4.17 · Миедема, V2 + Муггиану · −2,007</title></circle>
+<circle cx="579.2500000000001" cy="705.2317568620875" r="4" fill="transparent"><title>CN-4.16 · Миедема, V2 + Муггиану · −1,901</title></circle>
+<circle cx="597.2749999999999" cy="698.6457127001376" r="4" fill="transparent"><title>CN-4.15 · Миедема, V2 + Муггиану · −1,628</title></circle>
+<circle cx="625.6" cy="707.014547557175" r="4" fill="transparent"><title>CN-4.14 · Миедема, V2 + Муггиану · −1,975</title></circle>
+<circle cx="677.1" cy="696.4531764937125" r="4" fill="transparent"><title>CN-4.13 · Миедема, V2 + Муггиану · −1,537</title></circle>
+<circle cx="718.3000000000001" cy="697.02437675335" r="4" fill="transparent"><title>CN-4.12 · Миедема, V2 + Муггиану · −1,561</title></circle>
+<circle cx="764.65" cy="689.7217271124438" r="4" fill="transparent"><title>CN-4.11 · Миедема, V2 + Муггиану · −1,258</title></circle>
+<circle cx="782.6750000000001" cy="711.315772797195" r="4" fill="transparent"><title>CN-4.10 · Миедема, V2 + Муггиану · −2,153</title></circle>
+<circle cx="813.5749999999999" cy="684.0802430092625" r="4" fill="transparent"><title>CN-4.09 · Миедема, V2 + Муггиану · −1,024</title></circle>
+<circle cx="877.9499999999999" cy="686.4566049840887" r="4" fill="transparent"><title>CN-4.08 · Миедема, V2 + Муггиану · −1,123</title></circle>
+<circle cx="939.75" cy="680.4139362737062" r="4" fill="transparent"><title>CN-4.07 · Миедема, V2 + Муггиану · −0,872</title></circle>
+<circle cx="968.075" cy="661.2778080266262" r="4" fill="transparent"><title>CN-4.06 · Миедема, V2 + Муггиану · −0,079</title></circle>
+<circle cx="991.25" cy="673.420360014405" r="4" fill="transparent"><title>CN-4.05 · Миедема, V2 + Муггиану · −0,582</title></circle>
+<circle cx="1045.325" cy="667.9400735873837" r="4" fill="transparent"><title>CN-4.04 · Миедема, V2 + Муггиану · −0,355</title></circle>
+<polyline points="131.200,668.966 136.350,671.318 164.675,688.708 193.000,659.801 223.900,683.126 252.225,676.049 280.550,690.590 290.850,692.302 311.450,681.776 352.650,684.737 391.275,676.329 424.750,692.776 437.625,665.950 460.800,668.859 504.575,662.336 540.625,647.829 579.250,645.880 597.275,639.180 625.600,648.076 677.100,639.238 718.300,641.406 764.650,637.222 782.675,659.631 813.575,635.124 877.950,643.830 939.750,645.266 968.075,630.320 991.250,646.508 1045.325,650.569" fill="none" stroke="#007a67" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="131.20000000000005" cy="668.9658452515125" r="4" fill="transparent"><title>CN-4.32 · CALPHAD A · −0,398</title></circle>
+<circle cx="136.3499999999999" cy="671.3179016369625" r="4" fill="transparent"><title>CN-4.31 · CALPHAD A · −0,495</title></circle>
+<circle cx="164.675" cy="688.70788238415" r="4" fill="transparent"><title>CN-4.30 · CALPHAD A · −1,216</title></circle>
+<circle cx="193.00000000000009" cy="659.8012263892875" r="4" fill="transparent"><title>CN-4.29 · CALPHAD A · −0,018</title></circle>
+<circle cx="223.8999999999999" cy="683.1260188844126" r="4" fill="transparent"><title>CN-4.28 · CALPHAD A · −0,984</title></circle>
+<circle cx="252.22499999999997" cy="676.0494664407751" r="4" fill="transparent"><title>CN-4.27 · CALPHAD A · −0,691</title></circle>
+<circle cx="280.55000000000007" cy="690.5895035011625" r="4" fill="transparent"><title>CN-4.26 · CALPHAD A · −1,294</title></circle>
+<circle cx="290.85" cy="692.3016625459501" r="4" fill="transparent"><title>CN-4.25 · CALPHAD A · −1,365</title></circle>
+<circle cx="311.45000000000005" cy="681.7757018511" r="4" fill="transparent"><title>CN-4.24 · CALPHAD A · −0,929</title></circle>
+<circle cx="352.64999999999986" cy="684.7366385447999" r="4" fill="transparent"><title>CN-4.23 · CALPHAD A · −1,051</title></circle>
+<circle cx="391.275" cy="676.3290465037376" r="4" fill="transparent"><title>CN-4.22 · CALPHAD A · −0,703</title></circle>
+<circle cx="424.74999999999994" cy="692.7758349168125" r="4" fill="transparent"><title>CN-4.21 · CALPHAD A · −1,384</title></circle>
+<circle cx="437.6249999999999" cy="665.950050915725" r="4" fill="transparent"><title>CN-4.20 · CALPHAD A · −0,273</title></circle>
+<circle cx="460.8000000000001" cy="668.85894614855" r="4" fill="transparent"><title>CN-4.19 · CALPHAD A · −0,393</title></circle>
+<circle cx="504.5750000000001" cy="662.3363312797875" r="4" fill="transparent"><title>CN-4.18 · CALPHAD A · −0,123</title></circle>
+<circle cx="540.625" cy="647.8294727070625" r="4" fill="transparent"><title>CN-4.17 · CALPHAD A · 0,479</title></circle>
+<circle cx="579.2500000000001" cy="645.8799713694625" r="4" fill="transparent"><title>CN-4.16 · CALPHAD A · 0,559</title></circle>
+<circle cx="597.2749999999999" cy="639.179557745225" r="4" fill="transparent"><title>CN-4.15 · CALPHAD A · 0,837</title></circle>
+<circle cx="625.6" cy="648.0756807323124" r="4" fill="transparent"><title>CN-4.14 · CALPHAD A · 0,468</title></circle>
+<circle cx="677.1" cy="639.2375604940825" r="4" fill="transparent"><title>CN-4.13 · CALPHAD A · 0,835</title></circle>
+<circle cx="718.3000000000001" cy="641.4059965282688" r="4" fill="transparent"><title>CN-4.12 · CALPHAD A · 0,745</title></circle>
+<circle cx="764.65" cy="637.2222798651387" r="4" fill="transparent"><title>CN-4.11 · CALPHAD A · 0,918</title></circle>
+<circle cx="782.6750000000001" cy="659.6308560166025" r="4" fill="transparent"><title>CN-4.10 · CALPHAD A · −0,011</title></circle>
+<circle cx="813.5749999999999" cy="635.1238871089313" r="4" fill="transparent"><title>CN-4.09 · CALPHAD A · 1,005</title></circle>
+<circle cx="877.9499999999999" cy="643.8300577742175" r="4" fill="transparent"><title>CN-4.08 · CALPHAD A · 0,644</title></circle>
+<circle cx="939.75" cy="645.2659658205213" r="4" fill="transparent"><title>CN-4.07 · CALPHAD A · 0,585</title></circle>
+<circle cx="968.075" cy="630.3204600327788" r="4" fill="transparent"><title>CN-4.06 · CALPHAD A · 1,204</title></circle>
+<circle cx="991.25" cy="646.5078829059125" r="4" fill="transparent"><title>CN-4.05 · CALPHAD A · 0,533</title></circle>
+<circle cx="1045.325" cy="650.5690482987675" r="4" fill="transparent"><title>CN-4.04 · CALPHAD A · 0,365</title></circle>
+<polyline points="131.200,604.710 136.350,607.322 164.675,626.034 193.000,598.437 223.900,623.470 252.225,618.010 280.550,634.277 290.850,636.602 311.450,627.444 352.650,633.334 391.275,627.853 424.750,647.082 437.625,621.296 460.800,626.317 504.575,623.866 540.625,612.904 579.250,614.883 597.275,610.112 625.600,622.032 677.100,618.749 718.300,625.386 764.650,626.024 782.675,650.309 813.575,628.761 877.950,642.949 939.750,648.305 968.075,634.508 991.250,651.202 1045.325,655.251" fill="none" stroke="#2866c2" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="131.20000000000005" cy="604.7101624517501" r="4" fill="transparent"><title>CN-4.32 · Deffrennes RK · 2,266</title></circle>
+<circle cx="136.3499999999999" cy="607.32158880625" r="4" fill="transparent"><title>CN-4.31 · Deffrennes RK · 2,158</title></circle>
+<circle cx="164.675" cy="626.0344685001251" r="4" fill="transparent"><title>CN-4.30 · Deffrennes RK · 1,382</title></circle>
+<circle cx="193.00000000000009" cy="598.437228901375" r="4" fill="transparent"><title>CN-4.29 · Deffrennes RK · 2,526</title></circle>
+<circle cx="223.8999999999999" cy="623.470453271125" r="4" fill="transparent"><title>CN-4.28 · Deffrennes RK · 1,488</title></circle>
+<circle cx="252.22499999999997" cy="618.01029203225" r="4" fill="transparent"><title>CN-4.27 · Deffrennes RK · 1,715</title></circle>
+<circle cx="280.55000000000007" cy="634.27685245675" r="4" fill="transparent"><title>CN-4.26 · Deffrennes RK · 1,040</title></circle>
+<circle cx="290.85" cy="636.60171578875" r="4" fill="transparent"><title>CN-4.25 · Deffrennes RK · 0,944</title></circle>
+<circle cx="311.45000000000005" cy="627.444185758625" r="4" fill="transparent"><title>CN-4.24 · Deffrennes RK · 1,324</title></circle>
+<circle cx="352.64999999999986" cy="633.3336584169999" r="4" fill="transparent"><title>CN-4.23 · Deffrennes RK · 1,079</title></circle>
+<circle cx="391.275" cy="627.8533503665" r="4" fill="transparent"><title>CN-4.22 · Deffrennes RK · 1,307</title></circle>
+<circle cx="424.74999999999994" cy="647.0821368405" r="4" fill="transparent"><title>CN-4.21 · Deffrennes RK · 0,510</title></circle>
+<circle cx="437.6249999999999" cy="621.29577576" r="4" fill="transparent"><title>CN-4.20 · Deffrennes RK · 1,578</title></circle>
+<circle cx="460.8000000000001" cy="626.31730346225" r="4" fill="transparent"><title>CN-4.19 · Deffrennes RK · 1,370</title></circle>
+<circle cx="504.5750000000001" cy="623.866379984875" r="4" fill="transparent"><title>CN-4.18 · Deffrennes RK · 1,472</title></circle>
+<circle cx="540.625" cy="612.9036749725" r="4" fill="transparent"><title>CN-4.17 · Deffrennes RK · 1,926</title></circle>
+<circle cx="579.2500000000001" cy="614.883055663" r="4" fill="transparent"><title>CN-4.16 · Deffrennes RK · 1,844</title></circle>
+<circle cx="597.2749999999999" cy="610.112303113875" r="4" fill="transparent"><title>CN-4.15 · Deffrennes RK · 2,042</title></circle>
+<circle cx="625.6" cy="622.032231475925" r="4" fill="transparent"><title>CN-4.14 · Deffrennes RK · 1,548</title></circle>
+<circle cx="677.1" cy="618.749303878775" r="4" fill="transparent"><title>CN-4.13 · Deffrennes RK · 1,684</title></circle>
+<circle cx="718.3000000000001" cy="625.3863647077875" r="4" fill="transparent"><title>CN-4.12 · Deffrennes RK · 1,409</title></circle>
+<circle cx="764.65" cy="626.0240365751" r="4" fill="transparent"><title>CN-4.11 · Deffrennes RK · 1,382</title></circle>
+<circle cx="782.6750000000001" cy="650.309469296725" r="4" fill="transparent"><title>CN-4.10 · Deffrennes RK · 0,376</title></circle>
+<circle cx="813.5749999999999" cy="628.76140655605" r="4" fill="transparent"><title>CN-4.09 · Deffrennes RK · 1,269</title></circle>
+<circle cx="877.9499999999999" cy="642.948539495275" r="4" fill="transparent"><title>CN-4.08 · Deffrennes RK · 0,681</title></circle>
+<circle cx="939.75" cy="648.304863583425" r="4" fill="transparent"><title>CN-4.07 · Deffrennes RK · 0,459</title></circle>
+<circle cx="968.075" cy="634.50811999495" r="4" fill="transparent"><title>CN-4.06 · Deffrennes RK · 1,031</title></circle>
+<circle cx="991.25" cy="651.201780314675" r="4" fill="transparent"><title>CN-4.05 · Deffrennes RK · 0,339</title></circle>
+<circle cx="1045.325" cy="655.2510521505625" r="4" fill="transparent"><title>CN-4.04 · Deffrennes RK · 0,171</title></circle>
+<path d="M131.20000000000005,680.05923737395l8.5,8.5l-8.5,8.5l-8.5,-8.5Z" stroke="white" stroke-width="1.4" fill="#6326ac"><title>№ 685 · GRACE · −1,210 ± 0,090</title></path>
+<path d="M504.5750000000001,682.1153449611375l8.5,8.5l-8.5,8.5l-8.5,-8.5Z" stroke="white" stroke-width="1.4" fill="#6326ac"><title>№ 671 · GRACE · −1,295 ± 0,061</title></path>
+<path d="M1045.325,640.9381876999063l8.5,8.5l-8.5,8.5l-8.5,-8.5Z" stroke="white" stroke-width="1.4" fill="#6326ac"><title>№ 657 · GRACE · 0,412 ± 0,068</title></path>
+<text x="605" y="831" fill="#15263c" text-anchor="middle" font-size="17" font-weight="600">Концентрация Cu, ат.%</text>
+<text x="55" y="863" fill="#53657c" text-anchor="start" font-size="16" font-weight="400">Все прогнозы рассчитаны для ячеек на 800 атомов. Экспериментальные значения относятся к номинальному разрезу.</text>
+<text x="55" y="888" fill="#53657c" text-anchor="start" font-size="16" font-weight="400">Ромбы показывают средние трёх реплик GRACE. Стандартная ошибка от 0,061 до 0,090 кДж/моль атомов.</text>
+</svg>

@@ -1,0 +1,37 @@
+{
+  "repository": "https://github.com/rryltsev/GFA-Anna",
+  "commit": "3c4876bc96ddd1db4c028b6c3668091478e50cdb",
+  "chapter": {
+    "path": "manuscript/Maiorova_chapter_1.docx",
+    "git_blob": "6ee0e6f98fabe6443c9216c88c040bb87c23118b",
+    "sha256": "7c5a5e4e4f6d45819ee2b2a04c8f19b37f6c335a8e61effebd26c475a47741f5",
+    "locations": [
+      "§1.1.3, equations 1.1.36–1.1.50",
+      "§1.2.3",
+      "§1.3.3",
+      "§1.3.6"
+    ],
+    "figures": [
+      {
+        "figure": "1.1.1",
+        "embedded": "word/media/image46.emf",
+        "sha256": "2ab177bff34caafcb5c8ad4e7b3b66dd7c91046949b6874dc98f217418db0b8e"
+      },
+      {
+        "figure": "1.1.2",
+        "embedded": "word/media/image47.emf",
+        "sha256": "993e4244d728aaa92163e65761089d773390c676401617054bc59c9dbe91ccef"
+      }
+    ]
+  },
+  "corrections": {
+    "path": "thermodynamics/reports/Maiorova_Miedema_MIAR_corrections.docx",
+    "git_blob": "65a6688d5d7b61aa058dc2ecdfaebb68c1d4bda3",
+    "location": "M1–M7"
+  },
+  "manual": "vlm/manifest.json",
+  "input_sha256": {
+    "chapter_params.csv": "5693f5374c2a816cb2b0f1746252be3bc2fe2eabd278ea6b982c5b3f4977f117",
+    "../input/archive584.csv": "a07e53087b58aa963641e9c7ee7449a099fc25cef8c2fffe4d33faf5bc187ee8"
+  }
+}

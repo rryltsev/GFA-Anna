@@ -1,0 +1,22 @@
+{
+  "input/D2_ternary.csv": {
+    "source": "https://github.com/rryltsev/GFA-Anna/blob/3c4876bc96ddd1db4c028b6c3668091478e50cdb/thermodynamics/CALPHAD/stage1/results/D2_ternary.csv",
+    "blob": "bf1ccc3229de175084b7cb37baa6c969d9bbf511",
+    "lines": 427
+  },
+  "input/md.csv": {
+    "source": "https://github.com/rryltsev/GFA-Anna/blob/3c4876bc96ddd1db4c028b6c3668091478e50cdb/thermodynamics/CALPHAD/stage1/input/md.csv",
+    "blob": "33c5a2b804014e49591fb233edd3b95a6122bced",
+    "lines": 521
+  },
+  "input/rk.csv": {
+    "source": "https://github.com/rryltsev/GFA-Anna/blob/3c4876bc96ddd1db4c028b6c3668091478e50cdb/thermodynamics/CALPHAD/stage1/input/rk.csv",
+    "blob": "199b39e98008c5034e26e60fda3e2b4eeea27bb6",
+    "lines": 26
+  },
+  "input/ternary52.csv": {
+    "source": "https://github.com/rryltsev/GFA-Anna/blob/3c4876bc96ddd1db4c028b6c3668091478e50cdb/thermodynamics/CALPHAD/stage1/input/ternary52.csv",
+    "blob": "b73eeb858c3191a3c2b0dcec15bfd02f6c0566c6",
+    "lines": 2
+  }
+}

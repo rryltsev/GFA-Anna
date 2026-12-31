@@ -1,0 +1,2 @@
+id,replica,step,frames,T_K,p_bar,H_kJmol_atom,H_last15_minus_first15,MSD10_A2,max_cluster,warnings,status,trajectory_sha256,thermo_sha256
+660,1,80000,3000,1565.8345535148562,-2.13976555182073,-372.6433373115901,0.05011152352710724,27.83052377682529,2,,individual_replica_only,fef0d2afc9140e7f7c651e967d4b83aa5939de4a4f0112bcc7a96ca6ca4acc88,a58e6fe6ab90c58745e4710e7ffb7132a18b47c2ec831b029c76abb3db092025
