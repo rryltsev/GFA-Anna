@@ -1,0 +1,4 @@
+pair,power,a_J_mol,b_J_mol_K,Z_AA,Z_AB_A,Z_AB_B,Z_BB
+constant,0,-9706.9,0,6,6,6,6
+AgAg,1,-2719.6,0.418,6,6,6,6
+LiLi,2,-2238.4,0.418,6,6,6,6

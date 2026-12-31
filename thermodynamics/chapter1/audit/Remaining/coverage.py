@@ -16,11 +16,13 @@ def build():
     y = {r['id']:r for r in read('YSystems/results/calc.csv')}
     fe = {r['id']:r for r in read('AlFeGe/results/diagnostic17.csv')}
     ag = {r['id']:r for r in read('AgLiSb/results/calc.csv')}
+    published = {r['id']:r for r in read('AgLiSb/followup/results/calc.csv')}
+    assert published.keys()==ag.keys()
     assert (len(y),len(fe),len(ag)) == (59,17,3)
     assert set(y)|set(fe)|set(ag) == {r['id'] for r in base if r['has_calphad']=='0'}
     for r in base:
         i = r['id']
-        r.update(Y_phase_at_exp='',Y_status='',diagnostic_method='',diagnostic_H='',diagnostic_grid='')
+        r.update(has_calphad_before_Ag=int(i not in fe and i not in ag),Y_phase_at_exp='',Y_status='',diagnostic_method='',diagnostic_H='',diagnostic_grid='')
         if i in y:
             a = y[i]
             assert (a['system'],a['T_K']) == (r['system'],r['T_K'])
@@ -33,11 +35,16 @@ def build():
         elif i in ag:
             a = ag[i]
             assert r['system']=='Ag-Li-Sb' and float(a['T'])==float(r['T_K'])
+            b = published[i]
+            assert b['status']=='published_binary_Muggianu' and b['H_exp']==a['H_exp'] and a['T']==b['T']
+            r.update(C2_nominal=b['C2_nominal'],origin='AgLiSb_projected_Wang2014',has_calphad='1')
             r.update(diagnostic_method=a['status'],diagnostic_H=a['C2_exp'],diagnostic_grid='exp')
         assert bool(r['C2_nominal'] or r['C3_nominal']) == (r['has_calphad']=='1')
-        assert bool(r['diagnostic_H']) == (r['has_calphad']=='0')
-    assert Counter(r['system'] for r in base if r['has_calphad']=='0')=={'Al-Fe-Ge':17,'Ag-Li-Sb':3}
-    assert [sum(bool(r[k]) for r in base) for k in ('C2_nominal','C3_nominal')] == [345,272]
+        assert bool(r['diagnostic_H']) == (r['has_calphad_before_Ag']==0)
+    assert Counter(r['system'] for r in base if r['has_calphad']=='0')=={'Al-Fe-Ge':17}
+    assert [sum(bool(r[k]) for r in base) for k in ('C2_nominal','C3_nominal')] == [348,272]
+    assert sum(r['has_calphad_before_Ag'] for r in base)==407
+    assert sum(int(r['has_calphad']) for r in base)==410
     return base
 
 if __name__ == '__main__':

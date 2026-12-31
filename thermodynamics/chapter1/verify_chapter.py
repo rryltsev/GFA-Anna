@@ -37,9 +37,10 @@ def check_extension():
     base=table('audit/AuGaIn/results/coverage427.csv')
     ext=table(root+'results/coverage427.csv')
     assert len(ext)==len({r['id'] for r in ext})==427
-    assert sum(int(r['has_calphad']) for r in ext)==407
-    assert [sum(bool(r[k]) for r in ext) for k in ('C2_nominal','C3_nominal')]==[345,272]
-    assert len({r['system'] for r in ext if r['has_calphad']=='1'})==8
+    assert sum(int(r['has_calphad_before_Ag']) for r in ext)==407
+    assert sum(int(r['has_calphad']) for r in ext)==410
+    assert [sum(bool(r[k]) for r in ext) for k in ('C2_nominal','C3_nominal')]==[348,272]
+    assert len({r['system'] for r in ext if r['has_calphad']=='1'})==9
     yy=table(root+'YSystems/results/calc.csv')
     y={r['id']:r for r in yy}
     assert list(map(int,y))==list(range(702,761))
@@ -67,13 +68,24 @@ def check_extension():
     assert len(ag)==3 and len(fe)==17
     diag={r['id']:(r['C2_exp'],r['status']) for r in ag}
     diag.update({r['id']:(r['H_hybrid'],r['model']) for r in fe})
+    new={r['id']:r for r in table(root+'AgLiSb/followup/results/calc.csv')}
+    assert new.keys()=={'860','861','862'}
+    assert abs(statistics.fmean(abs(float(r['C2_exp'])-float(r['H_exp'])) for r in new.values())-1.95141)<1.e-5
+    nist=table(root+'AgLiSb/followup/results/binary104.csv')
+    assert len(nist)==104 and sum(int(r['within_U95']) for r in nist)==53
+    natl=table(root+'NaTl/followup/Iwase1984_table4.csv')
+    assert len(natl)==9 and all(abs(float(r['H_kJ_mol'])-673*float(r['S_J_mol_K'])/1000-float(r['G_kJ_mol']))<.006 for r in natl)
+    assert float(natl[4]['H_kJ_mol'])==-11.8 and float(natl[4]['x_Na'])==.5
+    ras=table(root+'NaTl/associated.csv')
+    assert len(ras)==6 and all(r['status']=='RAS_diagnostic_only' and abs(float(r['check_J_mol']))<.0001 for r in ras)
     for a,b in zip(base,ext):
         i=b['id']
         assert all(a[k]==b[k] for k in ('id','system','form','T_K','H_archive','C3_nominal'))
-        assert b['C2_nominal']==(y[i]['C2_nominal'] if i in y else a['C2_nominal'])
-        assert bool(b['C2_nominal'] or b['C3_nominal'])==(b['has_calphad']=='1')==(i not in diag)
+        assert b['C2_nominal']==(y[i]['C2_nominal'] if i in y else new[i]['C2_nominal'] if i in new else a['C2_nominal'])
+        assert bool(b['C2_nominal'] or b['C3_nominal'])==(b['has_calphad']=='1')==(i not in diag or i in new)
+        assert (b['has_calphad_before_Ag']=='1')==(i not in diag)
         assert (b['diagnostic_H'],b['diagnostic_method'])==diag.get(i,('',''))
-    print('CALPHAD: 407/427 ternary rows, 177 Y checks, 20 separate diagnostic estimates')
+    print('CALPHAD: 407 + 3 projected = 410/427 ternary rows, 177 Y checks, 104 binary Ag-Li observations')
 
 def check_md():
     root=ROOT/'umt/series26'
@@ -92,6 +104,16 @@ def check_md():
         h=statistics.fmean(((float(s['Epot_eV'])+float(s['Ekin_eV']))*96.48533212331+
                         1.01325*float(s['V_A3'])*6.02214076e-5)/800 for s in seq)
         assert math.isfinite(h) and abs(h-float(r['H_kJmol_atom']))<1.e-9
+    windows=table(root/'verified/windows.csv')
+    blocks=table(root/'verified/block_checks.csv')
+    assert len(windows)==len(done) and len(blocks)==8*len(done)
+    assert {(r['id'],r['replica']) for r in windows}==done
+    for r in windows:
+        grid=[a for a in blocks if (a['id'],a['replica'])==(r['id'],r['replica'])]
+        assert len(grid)==8
+        for label in ['H','rho']:
+            assert sum(abs(float(a[label+'_ratio']))>3 for a in grid)==int(r[label+'_above3'])
+        assert (abs(float(r['rho_ratio']))>3)==('density_g_cm3:drift' in r['thermal_flags'])
     print('Verified extension trajectories:',len(saved),'of 78')
 
 def main():
