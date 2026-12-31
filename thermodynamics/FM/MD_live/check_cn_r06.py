@@ -103,16 +103,16 @@ def comparison(table, qc, runs, output):
         near(r['RMSE'], math.sqrt(fmean(e*e for e in err)), 'RMSE')
 
 
-def check_cn(read_bytes, previous, snapshot=SNAPSHOT, *, report_partial=False):
+def check_cn(read_bytes, previous, snapshot=SNAPSHOT, *, report_partial=False, check_thermal=None):
     """Pass an explicit subsequent snapshot to check a later revision against its predecessor."""
     try:
-        return _check(read_bytes, previous, snapshot, report_partial)
+        return _check(read_bytes, previous, snapshot, report_partial, check_thermal)
     except (OSError, EOFError, LookupError, TypeError, AttributeError, ArithmeticError,
             csv.Error, zlib.error) as exc:
         raise ValueError(f'Invalid Cu-Ni-Zr {snapshot}: {exc}') from exc
 
 
-def _check(read_bytes, previous, snapshot, report_partial=False):
+def _check(read_bytes, previous, snapshot, report_partial=False, check_thermal=None):
     def read(name):
         return read_bytes(BASE + name)
 
@@ -212,8 +212,15 @@ def _check(read_bytes, previous, snapshot, report_partial=False):
         diagnostic = check_density(data, r, tag)
         if r['flags']:
             flags[tag] = r['flags']
+        if 'density_g_cm3:drift' in r['flags']:
             drifts[tag] = diagnostic
         other = [f for f in r['flags'] if f != 'density_g_cm3:drift']
+        if check_thermal is not None:
+            # A completed series can carry thermodynamic warnings beyond density.
+            # Reproduce all flags before passing a copy to the structural check.
+            computed = check_thermal(data, r)
+            require(sorted(computed) == sorted(r['flags']), tag + ' thermal flags')
+            other = []
         check_window(read, lambda p: data if p.endswith('.gz') else rows(p), dict(r, flags=other), verified[key])
 
     output = []
