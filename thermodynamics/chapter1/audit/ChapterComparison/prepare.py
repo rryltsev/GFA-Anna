@@ -4,6 +4,7 @@ import hashlib,csv,shutil,json
 root=Path(__file__).resolve().parent
 inp=root/'input'
 sources={
+ 'models29.csv':'../../umt/series26/final/models29.csv',
  'archive157.csv':'../BinaryComparison/results/archive157.csv',
  'revised94.csv':'../BinaryComparison/results/revised94.csv',
  'nominal297.csv':'../Miedema/results/comparison297.csv',

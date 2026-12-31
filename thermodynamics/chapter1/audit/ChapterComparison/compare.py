@@ -88,6 +88,8 @@ def archive():
     return index(rows,'code')
 def ternary(archive):
     pilots=index(read('pilot.csv'),'code')
+    measured=index(read('models29.csv'),'code')
+    assert len(measured)==29 and set(pilots)<=set(measured)
     meta=index(read('AN91.csv')+read('CN119.csv')+read('AC_steps.csv'),'code')
     rows=[];cellrows=[]
     archive_links=defaultdict(list)
@@ -118,7 +120,8 @@ def ternary(archive):
                   screen=r['screen'],subset=int(r['subset']),counts=fmt(n),status=status,archive_id=i,
                   archive_xT_matches=' '.join(matches),
                   old_T_md=d['T_md'] if d else '',old_ref=d['reference'] if d else '',
-                  same_old_cell=int(old==n) if d else '',GRACE='',SEM='')
+                  same_old_cell=int(old==n) if d else '',GRACE='',SEM='',
+                  thermal_flags=measured[key]['thermal_flags'] if key in measured else '')
         rows.append(dict(**base,coord='nominal',M=float(r['H_M_liq']),RK=float(r['H_RK']),CALPHAD=float(r['H_CALPHAD'])))
         if status in ('pilot','new_series','archive_check'):
             c=dict(**base,coord='cell800',M=miedema(cell),RK=prediction(cell),CALPHAD=cal(cell,T))
@@ -127,6 +130,15 @@ def ternary(archive):
                 eq(u['T_K'],T);eq(u['H_exp_nominal'],c['reference'])
                 eq(u['CALPHAD_A'],c['CALPHAD']);eq(u['Deffrennes_RK'],c['RK'])
                 c.update(GRACE=float(u['GRACE']),SEM=float(u['SEM_GRACE']))
+            if status in ('pilot','new_series'):
+                v=measured[key]
+                assert v['id']==i and all(int(v['N_'+k])==n[k] for k in n)
+                for src,col in [('T_K','T'),('experiment','reference'),('M_V2_Muggianu','M'),
+                                ('RK','RK'),('CALPHAD_A','CALPHAD')]:
+                    eq(v[src],c[col])
+                if key in pilots:
+                    eq(v['GRACE'],c['GRACE']);eq(v['SEM_GRACE'],c['SEM'])
+                c.update(GRACE=float(v['GRACE']),SEM=float(v['SEM_GRACE']))
             if status=='archive_check':c['GRACE']=d['GRACE']
             cellrows.append(c)
     assert len(rows)==297 and sum(r['subset'] for r in rows)==141
@@ -162,7 +174,8 @@ def report():
                 phase_subset=sum(r['subset'] for r in part) if new else '',
                 archive_matching=sum(r['status']=='archive_check' if new else r['T_ok'] if not b else
                   (r['GRACE']!='' and abs(float(r['T_file'])-r['T'])<1e-8) for r in part),
-                accepted_GRACE=sum(r.get('status')=='pilot' for r in part)))
+                accepted_GRACE=sum(r.get('status') in ('pilot','new_series') and not r.get('thermal_flags') for r in part),
+                monitored_GRACE=sum(r.get('status') in ('pilot','new_series') and bool(r.get('thermal_flags')) for r in part)))
     save('coverage.csv',coverage)
     def score(label,rows,models,regime):
         for r in rows:
@@ -180,6 +193,10 @@ def report():
                    systems=len(group(part)),mae_rows=mae(part),mae_systems=fmean(mae(z) for z in group(part).values()),
                    bias=fmean(e),rmse=math.sqrt(fmean(x*x for x in e))))
     base=['M','GRACE','RK'];four=base+['CALPHAD'];support=['M','RK','CALPHAD']
+    cn29=[r for r in cell if r['T']==1566 and r['system']=='Cu-Ni-Zr']
+    assert len(cn29)==29 and {r['archive_id'] for r in cn29 if r['thermal_flags']}=={'673','674','681','682'}
+    score('T_CN29',cn29,four,'all_with_flags')
+    score('T_CN25',[r for r in cn29 if not r['thermal_flags']],four,'no_primary_thermal_flags')
     score('T_pilot', [r for r in cell if r['status']=='pilot'],four,'checked')
     score('T_archive22',[r for r in cell if r['status']=='archive_check'],four,'diagnostic')
     score('AN_same_cells_old_ref',[dict(r,reference=r['old_ref']) for r in cell

@@ -217,6 +217,20 @@ def main():
     check_fege()
     check_natl()
     check_md()
+    final=ROOT/'umt/series26/final'
+    subprocess.run([sys.executable,'-I','-B',str(final/'replay.py')],check=True)
+    assert (final/'models29.csv').read_bytes()==(ROOT/'audit/ChapterComparison/input/models29.csv').read_bytes()
+    scores=table('audit/ChapterComparison/results/scores.csv')
+    labels={'all29':'T_CN29','no_primary_thermal_flags':'T_CN25'}
+    names={'M_V2_Muggianu':'M','RK':'RK','CALPHAD_A':'CALPHAD','GRACE':'GRACE'}
+    for row in table(final/'metrics.csv'):
+        if row['sample'] in labels and row['method'] in names:
+            a,=[r for r in scores if r['system']=='ALL' and r['selection']==labels[row['sample']] and r['method']==names[row['method']]]
+            assert row['n']==a['n']
+            assert all(abs(float(row[i])-float(a[j]))<1e-7 for i,j in [('MAE','mae_rows'),('bias','bias'),('RMSE','rmse')])
+    assert len(table(final/'spatial/spatial.csv'))==78
+    assert len(table('audit/Calculator/checks.csv'))==140
+    assert len(table('audit/Calculator/residuals.csv'))==46 and not any(r['matches'] for r in table('audit/Calculator/residuals.csv'))
     with ZipFile(ROOT/'audit/References/Источники_главы_1.xlsx') as z:
         assert z.testzip() is None and 'xl/worksheets/sheet13.xml' in z.namelist()
     assert len({s.lower() for s in (ROOT/'audit/References/Глава_1_DOI.ris').read_text('utf8').splitlines() if s.startswith('DO  - ')})==218

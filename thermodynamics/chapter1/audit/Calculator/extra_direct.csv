@@ -1,0 +1,4 @@
+id,pair,xB,db,module,field,display,M,tol,warning
+281,Al-Ga,0.5,Mied89,Amorphous,Chem,0.944857,0.9,0.05,NM-NM_not_recommended
+359,Cd-Pb,0.5,Mied89,Compound,Orig,2.198072,2.2,0.05,NM-NM_limited
+370,Co-Zr,0.154,Mied89,Amorphous,Chem,-24.035745,-24.0,0.05,none

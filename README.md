@@ -1,12 +1,14 @@
 # Диссертация Майоровой • металлические стёкла
 
+**1 января 2027** · [Cu–Ni–Zr при 1566 К, все 29 составов и проверка № 681 и 682](thermodynamics/chapter1/umt/series26/final/README.md) · [График четырёх моделей](thermodynamics/chapter1/umt/series26/final/figure/CuNiZr_29.svg) · [Сверка с Miedema Calculator 4.3](thermodynamics/chapter1/audit/Calculator/README.md)
+
 **31 декабря 2026** · [Глава 1 и расчёты UMT](thermodynamics/chapter1/README.md) · [Параметры Ag–Li, Fe–Ge и Na–Tl · CALPHAD 410/427](thermodynamics/chapter1/audit/Remaining/README.md) · [Au–Ga–In, CALPHAD и 242 измерения](thermodynamics/chapter1/audit/AuGaIn/README.md) · [ТЗ и источники](thermodynamics/chapter1/audit/References/README.md) · [CALPHAD для 44 бинарных систем](thermodynamics/chapter1/audit/BinaryCALPHAD/README.md)
 
 [Что сделано за неделю и что делать дальше](docs/HANDOFF.md) · [Перенос на другой компьютер](docs/REPRODUCE.md) · [Архивы расчётов](https://github.com/rryltsev/GFA-Anna/releases/tag/data-2026-12-29)
 
 **Обновление 30 декабря 2026 года** · [Ревизия главы 1, CALPHAD и план МД](thermodynamics/UPDATE-2026-12-30.md) · [§ 2.3.4 по R9, PDF и сборка Word](manuscript/R9/README.md)
 
-Здесь собраны рукописи, исходные таблицы, программы и результаты за 23–31 декабря. Перед новыми расчётами проверьте [пересечение плана МД с фазовым отбором](thermodynamics/FM/MD_210_phase_review.csv). Из 106 запланированных состояний девять требуют дополнительной проверки Al–Ni–Zr.
+Здесь собраны рукописи, исходные таблицы, программы и результаты за 23 декабря 2026 года – 1 января 2027 года. Перед новыми расчётами проверьте [пересечение плана МД с фазовым отбором](thermodynamics/FM/MD_210_phase_review.csv). Из 106 запланированных состояний девять требуют дополнительной проверки Al–Ni–Zr.
 
 | Направление | Рабочие материалы | Состояние |
 |---|---|---|
