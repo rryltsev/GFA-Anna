@@ -1,0 +1,9 @@
+﻿id,T_K,composition,phase,status,action,approved
+C52-85-05,1760,Y 0.05  Ga 0.8075  Ge 0.1425,LIQUID,screened,outside_427,no
+C52-85-10,1760,Y 0.10  Ga 0.7650  Ge 0.1350,LIQUID,screened,outside_427,no
+C52-85-15,1760,Y 0.15  Ga 0.7225  Ge 0.1275,LIQUID,screened,outside_427,no
+C52-85-20,1760,Y 0.20  Ga 0.6800  Ge 0.1200,LIQUID,screened,outside_427,no
+C52-85-25,1760,Y 0.25  Ga 0.6375  Ge 0.1125,LIQUID,screened,outside_427,no
+C52-85-30,1760,Y 0.30  Ga 0.5950  Ge 0.1050,LIQUID,screened,outside_427,no
+C52-85-35,1760,Y 0.35  Ga 0.5525  Ge 0.0975,LIQUID,screened,outside_427,no
+C52-85-40,1760,Y 0.40  Ga 0.5100  Ge 0.0900,LIQUID,boundary,outside_427,no
