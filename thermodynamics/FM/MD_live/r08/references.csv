@@ -1,0 +1,44 @@
+﻿id,element,T_K,status,archive_key,linked_rows,approved
+REF-Ag-980,Ag,980,verify_undercooled_liquid,triple Ag/Ag_980K,4,no
+REF-Al-1410,Al,1410,no_record,,25,no
+REF-Al-1440,Al,1440,no_record,,20,no
+REF-Al-1485,Al,1485,no_record,,25,no
+REF-Al-1565,Al,1565,archive_unverified,triple Al/Al_1565K,91,no
+REF-Al-1640,Al,1640,no_record,,18,no
+REF-Al-1740,Al,1740,archive_unverified,triple Al/Al_1740K,17,no
+REF-Al-1750,Al,1750,archive_unverified,triple Al/Al_1750K,30,no
+REF-Al-1760,Al,1760,no_record,,6,no
+REF-Au-1223,Au,1223,verify_undercooled_liquid,triple Au/Au_1223K,19,no
+REF-Cu-1229,Cu,1229,archive_unverified,Cu/Cu_1229K,9,no
+REF-Cu-1373,Cu,1373,archive_unverified,binary Cu/Cu_1373K,7,no
+REF-Cu-1423.15,Cu,1423.15,temperature_tolerance_only,binary Cu/Cu_1423K,9,no
+REF-Cu-1485,Cu,1485,no_record,,25,no
+REF-Cu-1566,Cu,1566,external_pilot_only,,29,no
+REF-Cu-1568,Cu,1568,archive_unverified,triple Cu/Cu_1568K,90,no
+REF-Fe-1740,Fe,1740,verify_undercooled_liquid,triple Fe/Fe_1740K,17,no
+REF-Ga-1223,Ga,1223,archive_unverified,triple Ga/Ga_1223K,19,no
+REF-Ga-1423.15,Ga,1423.15,temperature_tolerance_only,binary Ga/Ga_1423K,9,no
+REF-Ga-1750,Ga,1750,archive_unverified,triple Ga/Ga_1750K,30,no
+REF-Ga-1760,Ga,1760,archive_unverified,triple Ga/Ga_1760K,29,no
+REF-Gd-1760,Gd,1760,no_record,,6,no
+REF-Ge-1740,Ge,1740,archive_unverified,triple Ge/Ge_1740K,17,no
+REF-Ge-1760,Ge,1760,archive_unverified,triple Ge/Ge_1760K,29,no
+REF-In-1223,In,1223,archive_unverified,triple In/In_1223K,19,no
+REF-In-1229,In,1229,archive_unverified,In/In_1229K,9,no
+REF-Li-980,Li,980,archive_unverified,triple Li/Li_980K,4,no
+REF-Na-673,Na,673,archive_unverified,binary Na/Na_673K,1,no
+REF-Ni-1565,Ni,1565,verify_undercooled_liquid,triple Ni/Ni_1565K,91,no
+REF-Ni-1566,Ni,1566,external_pilot_only,,29,no
+REF-Ni-1568,Ni,1568,archive_unverified,triple Ni/Ni_1568K,90,no
+REF-Sb-980,Sb,980,archive_unverified,triple Sb/Sb_980K,4,no
+REF-Sm-1410,Sm,1410,no_record,,25,no
+REF-Sm-1440,Sm,1440,no_record,,20,no
+REF-Sm-1640,Sm,1640,no_record,,18,no
+REF-Tl-673,Tl,673,archive_unverified,binary Tl/Tl_673K,1,no
+REF-Y-1750,Y,1750,verify_undercooled_liquid,triple Y/Y_1750K,30,no
+REF-Y-1760,Y,1760,verify_undercooled_liquid,triple Y/Y_1760K,29,no
+REF-Zr-1373,Zr,1373,archive_unverified,binary Zr/Zr_1373K,7,no
+REF-Zr-1485,Zr,1485,no_record,,25,no
+REF-Zr-1565,Zr,1565,verify_undercooled_liquid,triple Zr/Zr_1565K,91,no
+REF-Zr-1566,Zr,1566,external_pilot_only,,29,no
+REF-Zr-1568,Zr,1568,archive_unverified,triple Zr/Zr_1568K,90,no

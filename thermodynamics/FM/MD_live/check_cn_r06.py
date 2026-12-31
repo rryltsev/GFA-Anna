@@ -103,16 +103,16 @@ def comparison(table, qc, runs, output):
         near(r['RMSE'], math.sqrt(fmean(e*e for e in err)), 'RMSE')
 
 
-def check_cn(read_bytes, previous, snapshot=SNAPSHOT):
+def check_cn(read_bytes, previous, snapshot=SNAPSHOT, *, report_partial=False):
     """Pass an explicit subsequent snapshot to check a later revision against its predecessor."""
     try:
-        return _check(read_bytes, previous, snapshot)
+        return _check(read_bytes, previous, snapshot, report_partial)
     except (OSError, EOFError, LookupError, TypeError, AttributeError, ArithmeticError,
             csv.Error, zlib.error) as exc:
         raise ValueError(f'Invalid Cu-Ni-Zr {snapshot}: {exc}') from exc
 
 
-def _check(read_bytes, previous, snapshot):
+def _check(read_bytes, previous, snapshot, report_partial=False):
     def read(name):
         return read_bytes(BASE + name)
 
@@ -171,6 +171,7 @@ def _check(read_bytes, previous, snapshot):
             and len(verified) == qc['complete_new_replicas'], 'extension')
     activity = {s: Counter() for s in previous}
     totals, flags, drifts, short = Counter(), {}, {}, []
+    partial = {}
     steps = producing = 0
     for key, d in dispatch.items():
         sid, rep = key
@@ -194,10 +195,15 @@ def _check(read_bytes, previous, snapshot):
                 and r['seed'] == int(d['seed']) and int(prior_d['step'] or 0) <= step <= 80000
                 and 0 <= r['last_step'] - step <= 1000 and r['frames'] == max(0, r['last_step'] - 50000)//10, tag)
         if not done:
-            require('h' not in r and all(f.endswith(':short') for f in r['flags']), tag)
+            require('h' not in r and all(re.fullmatch(
+                r'(h|density_g_cm3|temperature_K|pressure_bar):(short|drift)', f) for f in r['flags']), tag)
             producing += d['stage'] == 'production'
-            if r['flags']:
+            if any(f.endswith(':short') for f in r['flags']):
                 short.append(tag)
+            if any(f.endswith(':drift') for f in r['flags']):
+                require(report_partial and 0 < r['frames'] < 3000 and r['last_stage'] == 'production'
+                        and r['last_prod_step'] == r['last_step'] and r['first_prod_step'] == 50010, tag)
+                partial[tag] = dict(flags=r['flags'], frames=r['frames'], step=r['last_step'])
             continue
         require(step == 80000 and d['stage'] == 'production', tag)
         # The r05 window checker requires a clean QC record. Validate density drift
@@ -225,7 +231,8 @@ def _check(read_bytes, previous, snapshot):
         vals = [float(v[key]) for v in verified.values()]
         return [min(vals), max(vals)]
 
-    return output, dict(snapshot_utc=snapshot, states=32, pilot_starts=18, extension_starts=78,
+    return output, dict(**({'partial_drift':partial} if report_partial else {}),
+                        snapshot_utc=snapshot, states=32, pilot_starts=18, extension_starts=78,
                         complete=18+len(verified), running=totals['RUNNING'], pending=totals['PENDING'],
                         extension_complete=len(verified), extension_steps=steps, extension_total_steps=78*80000,
                         production_running=producing, verified_thermo_rows=3000*len(verified),
