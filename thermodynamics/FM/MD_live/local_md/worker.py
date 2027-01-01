@@ -24,6 +24,7 @@ SYMBOLS = ("Al","Ni","Zr","Cu")
 FIELDS = ("step","T_K","P_bar","V_A3_atom","H_eV_atom","Epot_eV","Ekin_eV","setpoint_K")
 sys.path.insert(0, str(HERE))
 from quality import assess
+from route import selected, SCHEDULE
 sys.path.pop(0)
 
 
@@ -251,13 +252,16 @@ def main(root):
     root.mkdir(parents=True,exist_ok=True)
     lock = (Path.home()/"gfa-anna-md"/"r10.lock").open("a")
     fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-    rows,jobs,cfg = data()
+    rows,original,cfg = data()
+    states,jobs,_ = selected()
+    check(all(rows[s["id"]]==s for s in states) and all(j in original for j in jobs),"r11 subset")
     model = Path(os.environ["GRACE_CACHE"])/cfg["model"]/"kokkos.npz"
     check(digest(model)==cfg["model_sha256"],"model mismatch")
     gpu = gr.GRACERuntimeCalculator(str(model),device="cuda:0",num_threads=4)
     cpu = gr.GRACERuntimeCalculator(str(model),device="cpu",num_threads=1)
     check("cuda" in str(gpu.backend).lower(),"not using GPU")
-    dump(root/"worker.json",dict(pid=os.getpid(),started=utc(),plan=EXPECTED,version=digest(HERE/"worker.py")))
+    dump(root/"worker.json",dict(pid=os.getpid(),started=utc(),plan=EXPECTED,version=digest(HERE/"worker.py"),
+                                 schedule=SCHEDULE,scheduled=len(jobs)))
     for job in jobs:
         out = root/job["id"]/("r"+job["rep"])
         if (out/"done.json").exists():
@@ -268,7 +272,7 @@ def main(root):
         if (root/"STOP").exists():
             return
         run(root,rows[job["id"]],job,cfg,gpu,cpu)
-    dump(root/"finished.json",dict(n=len(jobs),utc=utc(),plan=EXPECTED))
+    dump(root/"finished.json",dict(n=len(jobs),utc=utc(),plan=EXPECTED,schedule=SCHEDULE))
 
 
 if __name__=="__main__":

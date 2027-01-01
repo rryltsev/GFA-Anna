@@ -1,0 +1,261 @@
+{
+  "approved_by": "Codex under delegated authority",
+  "approved_utc": "2027-01-01T15:49:07Z",
+  "audit_commit": "10a3b15949bd91f80001490de9a449add1d237b1",
+  "audit_complete": true,
+  "diagnostics_already_completed": 3,
+  "execution": "local only",
+  "external_1565": {
+    "alloys": 65,
+    "as_of": "2027-01-01T20:21:07+05:00",
+    "extension": {
+      "T_mean_range_K": [
+        1561.3012876483,
+        1568.497626071
+      ],
+      "array": 21658696,
+      "complete": 63,
+      "one_start": 49,
+      "pending": 93,
+      "preliminary_only": true,
+      "raw_thermo_checked": false,
+      "running": 12,
+      "steps": 5483000,
+      "three_starts": 0,
+      "two_starts": 7
+    },
+    "initial_Al_A3_atom": {
+      "local": 19.6,
+      "umt": 19.0
+    },
+    "model_sha256": "c8da113dc07e6c4543bf92d965edb637fe8e82abcd1f10491ef89aed55e41b28",
+    "pilot": {
+      "array": 21591458,
+      "complete": 36,
+      "sacct": 25,
+      "scontrol": 11
+    },
+    "pure": 3,
+    "slots": 204,
+    "temperature_K": 1565,
+    "unique_seeds_including_r10": 522
+  },
+  "external_1566": {
+    "H_last15_minus_first15": [
+      -0.622455785827924,
+      0.5143608227228356
+    ],
+    "MSD10_A2": [
+      14.793028865014508,
+      29.344912004335157
+    ],
+    "accepted": false,
+    "block_tests": 624,
+    "complete": 96,
+    "complete_alloy_states": 29,
+    "completed_flags": {
+      "673/r3": [
+        "density_g_cm3:drift"
+      ],
+      "674/r3": [
+        "temperature_K:off_target"
+      ],
+      "681/r1": [
+        "density_g_cm3:drift"
+      ],
+      "682/r1": [
+        "density_g_cm3:drift"
+      ],
+      "682/r2": [
+        "h:drift",
+        "temperature_K:drift"
+      ]
+    },
+    "density_drift_g_cm3": {
+      "673/r3": {
+        "difference_halves": -0.012730846761708214,
+        "difference_se": 0.0036853937965313673,
+        "mean": 7.196915436829721,
+        "ratio": -3.4544060864514075
+      },
+      "681/r1": {
+        "difference_halves": -0.00994211694883429,
+        "difference_se": 0.0030450833981437776,
+        "mean": 7.105519802728268,
+        "ratio": -3.2649736144812347
+      },
+      "682/r1": {
+        "difference_halves": -0.008562488040069205,
+        "difference_se": 0.0027845386497849702,
+        "mean": 7.0907089534669305,
+        "ratio": -3.0750113814115756
+      }
+    },
+    "extension_complete": 78,
+    "extension_starts": 78,
+    "extension_steps": 6240000,
+    "extension_structural_reviews": 78,
+    "extension_total_steps": 6240000,
+    "final_alloys": 29,
+    "flagged_ids": [
+      "673",
+      "674",
+      "681",
+      "682"
+    ],
+    "local_repeats": 0,
+    "max_cluster": 2,
+    "pair_review": [
+      "664"
+    ],
+    "pair_tests": 78,
+    "pending": 0,
+    "phase_review_required": true,
+    "pilot_starts": 18,
+    "production_running": 0,
+    "running": 0,
+    "short_running": [],
+    "snapshot_utc": "20261231T210808Z",
+    "states": 32,
+    "temperature_K": [
+      1559.1279728372333,
+      1570.0609414736787
+    ],
+    "total_thermo_rows": 288000,
+    "verified_thermo_rows": 234000,
+    "window_diagnostics": {
+      "668/r3": {
+        "H_over3": 1,
+        "rho_over3": 0,
+        "shift_all_15": -0.216845043384
+      },
+      "673/r3": {
+        "H_over3": 1,
+        "rho_over3": 4,
+        "shift_all_15": 0.171427986437
+      },
+      "674/r3": {
+        "H_over3": 0,
+        "rho_over3": 0,
+        "shift_all_15": 0.154636089159
+      },
+      "675/r2": {
+        "H_over3": 1,
+        "rho_over3": 1,
+        "shift_all_15": -0.203937533764
+      },
+      "676/r3": {
+        "H_over3": 4,
+        "rho_over3": 0,
+        "shift_all_15": -0.258355942287
+      },
+      "681/r1": {
+        "H_over3": 5,
+        "rho_over3": 3,
+        "shift_all_15": 0.243683213315
+      },
+      "682/r1": {
+        "H_over3": 0,
+        "rho_over3": 6,
+        "shift_all_15": 0.119695703123
+      },
+      "682/r2": {
+        "H_over3": 7,
+        "rho_over3": 0,
+        "shift_all_15": -0.325475752199
+      }
+    }
+  },
+  "external_pilot": {
+    "MAE": 2.7999915671,
+    "RMSE": 3.6656324449,
+    "alloys": 9,
+    "bias": 1.6682556969,
+    "block_checks": 288,
+    "covariance_entries": 81,
+    "max_sem": 0.1259040121,
+    "max_shift_last15": 0.108611358,
+    "order_rows": 9396,
+    "phase_flags": [],
+    "refs": 3,
+    "runs": 36,
+    "samples": 108000,
+    "thermal_flags": {
+      "AN-3.05/r3": [
+        "H:drift",
+        "rho:drift"
+      ],
+      "AN-3.32/r3": [
+        "H:drift",
+        "rho:drift"
+      ],
+      "AN-5.11/r1": [
+        "H:drift"
+      ]
+    }
+  },
+  "inputs_sha256": {
+    "FM/MD_live/production/r10/AN-1.10/r1/quality.json": "6ff077427f301bd2ea4ecbbbc43831af5e7668e911604f976b70eb11cf1955b0",
+    "FM/MD_live/production/r10/AN-5.10/r1/quality.json": "952d02e6f420d29bb9b10c92e7d0eb043feea39ad5ba6dbc88725fc1fd6d7c46",
+    "FM/MD_live/production/r10/AN-5.11/r1/quality.json": "e4fd7ece1da9592961180441e5344117b0dcf4de9d5352273f4c7cd1f6058d70",
+    "FM/MD_live/production/r10/REF-Al-1565/r1/quality.json": "cdeb36fd2da91beac18c7352600766557009c69e990112e791bc68cfbe908a3e",
+    "FM/MD_live/production/r10/REF-Ni-1565/r1/quality.json": "bbeee420e0c5c7ef93e5eae1397b15cd873ae5b08907e0fc363362fe9ca4b803",
+    "FM/MD_live/production/r10/REF-Zr-1565/r1/quality.json": "c8a482f6176546dfc0c2101aef09748ca78c8beb8fb99ac66fb9b4a520befb4d",
+    "FM/MD_live/r10/decisions297.csv": "aed092b0442c5e2c8b6f3e697cd81232fec46d992a436a885305762189769b3c",
+    "FM/MD_live/r10/manifest.json": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
+    "FM/MD_live/r10/protocol.json": "9a612411bb428ece71fb0649ea995407f8ecf205d9668dad34ff1056edabddb2",
+    "FM/MD_live/r10/queue.csv": "883fcef78eb957a234254c7aab251fb8ca9a26bd1872d22f2b0d2f6d09f77692",
+    "FM/MD_live/r10/states.csv": "70053ee4fa503c879371d64b65a5d68a34f00e9526964dad7f48bcb3f30bb506",
+    "chapter1/SHA256SUMS.txt": "1ddea95d411c36bb03266b1a95b010282450321c8b2a1b729ead9d065ca30a41",
+    "chapter1/umt/al1565/comparison/metrics.csv": "31afe3a6c198cfef7fed47e5a32371ad853cfc40110f9c293834857e2f5bb99c",
+    "chapter1/umt/al1565/comparison/models9.csv": "6263966ce55246aa8df1e815161ec1a35d119b3f1c498e09d2330ac40dd347e9",
+    "chapter1/umt/al1565/inputs/protocol.json": "dd1ea9d24bad8713c215ccffbc5c48c9d5b70e86716ae88a24c208509c62fbe3",
+    "chapter1/umt/al1565/inputs/slots.csv": "4a3dfffde25bebd6fae4f092151b0a3112ce743af21586f0d1bcb4fb8b4f71cf",
+    "chapter1/umt/al1565/inputs/states.csv": "1002169b1b2661b5f64d32d445c6eb8293b8c0a2ccdb78669caa0ad3f47904d8",
+    "chapter1/umt/al1565/reconciliation/verified.csv": "c0ae47448b7256d5e3a7be7bb23476351d1543e9cb2a8881713eed72b49b952a",
+    "chapter1/umt/al1565/replay/production.csv.gz": "5fcdacdddd6c09be5e65f434010f8ca429ac370d255fa3634ba55c148542ad84",
+    "chapter1/umt/al1565/review/diffraction/REF-Ni-1565-r1.csv": "f4909ba4fe5f07881b35c8eeda2f3ebd3ae609666450a60661881fb18d420a25",
+    "chapter1/umt/al1565/review/diffraction/REF-Ni-1565-r2.csv": "e24404837341db31557adf8f93793a535fde0ba1769f0478969e24051d1e5fe7",
+    "chapter1/umt/al1565/review/diffraction/REF-Ni-1565-r3.csv": "88fa915213e52824ad1b823950c36debbe993101bde05443dd8c7fb5df403776",
+    "chapter1/umt/al1565/review/diffraction/REF-Zr-1565-r1.csv": "1129c8d9791ebd94123b02ab4ca73258ecdfb627898ea94bd8f33209d11ea4d3",
+    "chapter1/umt/al1565/review/diffraction/REF-Zr-1565-r2.csv": "a44b314f6161c0d04584f55493020d072b09256b0d1be83b146254552490d11c",
+    "chapter1/umt/al1565/review/diffraction/REF-Zr-1565-r3.csv": "7c73d7f45e7c664e7c6bd6751655be2c41c843fcdf3b546613dc2e1268062997",
+    "chapter1/umt/al1565/review/diffraction/summary.csv": "a7460c5ce6ae481e99eaa79b56326e358985215972eb2aeec66291af6024f9ef",
+    "chapter1/umt/al1565/review/reference_mobility.csv": "28fea608d132633b6749494054b89cb21523e04671e5b3496c0ca3f25eb2ccac",
+    "chapter1/umt/al1565/review/structure/order.csv.gz": "48d70d5daa0adb87ffe20113cc1c151c6250a14b7fe43f685de9475fde5f2098",
+    "chapter1/umt/al1565/review/structure/summary.csv": "a4f17691764aaa9b69b2b7b1a3a5b46fac1f4b3b451fad16691fb39a17f9eea0",
+    "chapter1/umt/al1565/review/thermal/block_checks.csv": "bb7c68119542bd4c20ec375f1bc39e248637e1edb3e98d0002a8a8da22dd2f0a",
+    "chapter1/umt/al1565/review/thermal/covariance.csv": "f6e748aa602aa146b58206a36c89d4ad524c24387e7cbe780432b33dea117bdd",
+    "chapter1/umt/al1565/review/thermal/mixtures.csv": "450d6f74c9bc847a345722640451decca99bb79591a4008815366eab58eb5c70",
+    "chapter1/umt/al1565/review/thermal/pairs.csv": "cab7bd2a5f2375360916e6a3fa6f6ad1f697d5d433cf20179bd9ed1a36fec5c2",
+    "chapter1/umt/al1565/review/thermal/replicas.csv": "afc1e4221776504221c8d84325da068fc44c388702d8e4338f90edfb367824c2",
+    "chapter1/umt/al1565/review/thermal/states.csv": "1300b09d7a25c8032fd001248f0f28b73da593c4f8dd83fc01d7ad7becd15491",
+    "chapter1/umt/al1565/series56/inputs/protocol.json": "fe1dd7921565b16d866415cfb2767ecc8c5b64d0c507542dc300f7815ecf8e09",
+    "chapter1/umt/al1565/series56/inputs/refs.csv": "d08637b5363407fba8b683d3088addc9baef999aedec653302eeff75d7936379",
+    "chapter1/umt/al1565/series56/inputs/slots.csv": "30588761c391c55bb328d66b5caf4efb8786d75d81aa194987667a5738c5d00a",
+    "chapter1/umt/al1565/series56/inputs/states.csv": "c15f88282cde05c321c609529721cae415cd1a5728520bc6c30207f8ce839436",
+    "chapter1/umt/al1565/series56/progress/dispatch.csv": "1fd5d68683211f11d957383cf2d5fdb7d4dba7ae7c1267e33350f33ceffe8032",
+    "chapter1/umt/al1565/series56/progress/preliminary.csv": "5d665d67ebf016059b963f8087485910cacb18f6cdcbf95bf183206e79c6ecda",
+    "chapter1/umt/plan_AlNiZr_1565_r09/AlNiZr_1565_plan.csv": "a00b454d2cbf8715ec7b953fb9ad7c0e4426974dd515759b2902d9a715fae315"
+  },
+  "launch_allowed": true,
+  "list_approved": true,
+  "local_series_starts": 123,
+  "local_states": 41,
+  "local_total": 126,
+  "omitted_starts": 192,
+  "outputs_sha256": {
+    "AN_pilot_9.csv": "b35d6a2a31c721103d586d2e768d18c5733afda9c938c830b3cff5a5a9528846",
+    "completed_controls.csv": "9efb2c15e7bb03fe5950c47eecb5e8c06dd37b13f84f76e3f486dd7b8c291e6b",
+    "crosscheck.csv": "6bf6a55f693052ea6a55e23b09283204cdf8cb509b10edc3a6cab6f9bd2996bb",
+    "decisions106.csv": "c1e5a8f33f8284411c3cd59b0d1debad36bfd5c905dd8d7b7d9bcaf01c4830f8",
+    "external_an_1565.csv": "66b8a6a7dc69e4834c72ebe7f4a3721a8cb0efa6d14e9a37d41b1ce81c8005eb",
+    "protocol.json": "9a612411bb428ece71fb0649ea995407f8ecf205d9668dad34ff1056edabddb2",
+    "queue.csv": "42bd34518b11111e66bf33340c972b6b3fa269eb588a16338b3bdd785e0b370c",
+    "states.csv": "80cc3c882ce8d3c8e4700b89c341e121585449eed390d741c9a1f9e003bf1616"
+  },
+  "parent": "r10",
+  "parent_input_hash": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
+  "revision": "r11",
+  "scope": "Keep all upstream r10 protocols, paths, seeds and MTK. Run only queue.csv. Never launch completed_controls.csv."
+}

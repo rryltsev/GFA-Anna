@@ -7,6 +7,11 @@ import os
 from pathlib import Path
 from statistics import fmean, stdev
 import tempfile
+import sys
+
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from route import selected, SCHEDULE
+sys.path.pop(0)
 
 
 PLAN = Path(__file__).resolve().parents[1] / "r10"
@@ -126,7 +131,17 @@ def _propagate(stats, counts, temperature):
 def summarize(root):
     """Atomically replace summary.json and return the same JSON-compatible dictionary."""
     root = Path(root)
-    states, queue = _csv("states.csv"), _csv("queue.csv")
+    states, queue, earlier = selected()
+    controls = {}
+    for job in earlier:
+        name = job["id"]
+        v = next(x for x in _csv("states.csv") if x["id"]==name)
+        n = {e: int(v[e]) for e in ELEMENTS if int(v[e])}
+        result = _replica(root/name/("r"+job["rep"])/"quality.json",n,int(v["T_K"]))
+        if not result or result["flags"]:
+            raise ValueError("missing or invalid archived crosscheck "+name)
+        controls[name] = dict(rep=job["rep"],slot=job["slot"],use="diagnostic_only",
+                              H_single=result["mean_h"]*KJ,SEM_block=result["sem_h"]*KJ)
     counts = {v["id"]: {e: int(v[e]) for e in ELEMENTS if int(v[e])} for v in states}
     temperatures = {v["id"]: int(v["T_K"]) for v in states}
     planned = {(name, str(rep)) for name in counts for rep in (1, 2, 3)}
@@ -149,13 +164,16 @@ def summarize(root):
     rows = list(stats.values())
     done = sum(v["completed"] for v in rows)
     passed = sum(v["approved_reps"] for v in rows)
-    progress = dict(planned_reps=len(queue), completed_reps=done, passed_reps=passed,
+    progress = dict(planned_reps=len(queue)+len(controls), completed_reps=done+len(controls),
+                    passed_reps=passed+len(controls), diagnostics=len(controls),
+                    series_reps=len(queue), series_done=done, series_passed=passed,
                     flagged_reps=done-passed, missing_reps=len(queue)-done,
                     planned_states=len(rows), complete_states=sum(v["completed"] == 3 for v in rows),
                     accepted_states=sum(v["accepted"] for v in rows),
                     accepted_mixtures=sum(v["accepted"] and v["role"] != "pure" for v in rows),
                     linked_observations=sum(len(v["codes"]) for v in rows if v["accepted"]))
-    report = dict(revision="r10", units="kJ/mol of atoms", covariance_units="(kJ/mol of atoms)^2",
+    report = dict(revision="r11", schedule=SCHEDULE, protocol_revision="r10", single_controls=controls,
+                  units="kJ/mol of atoms", covariance_units="(kJ/mol of atoms)^2",
                   covariance_order="dH by state ID, addition/ denotes the run 5 balance",
                   sem_limit=TARGET, progress=progress, states=stats, covariance=covariance, run5=balances)
     root.mkdir(parents=True, exist_ok=True)

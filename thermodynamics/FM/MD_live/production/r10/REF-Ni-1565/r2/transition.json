@@ -1,0 +1,17 @@
+{
+  "id": "REF-Ni-1565",
+  "rep": 2,
+  "slot": 10,
+  "seed": 271010010,
+  "reason": "Apply the r11 queue using the original r10 protocol and the saved MTK state.",
+  "worker_before_sha256": "e8b87671f396357398b5e2cf4a75037d228addb125fd6e9060cdddd0ac012a63",
+  "worker_after_sha256": "282dd315cc940ea6ac9707c628881718b04234796b7eaa047c047c296a276281",
+  "protocol_manifest_sha256": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
+  "schedule_manifest_sha256": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
+  "resumed_step": 30000,
+  "checkpoint_sha256": "63c52313e8a89f5b3dc71014684ec5cbb00cee884381b4ac97e29a1fbf6e4549",
+  "first_new_sample_step": 30010,
+  "next_step": 31000,
+  "next_checkpoint_sha256": "dc2127820de64d1373f72d7f13e13b96adc052ecf21684ce3fe4b89da2a291b9",
+  "verified_previous_sha256": true
+}

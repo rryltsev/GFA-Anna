@@ -12,6 +12,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
 from summarize import summarize
+from route import selected, SCHEDULE
 sys.path.pop(0)
 PLAN = HERE.parent/"r10"
 EXPECTED = "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75"
@@ -112,12 +113,14 @@ def main(root,output,freeze):
     runs = []
     with (PLAN/"queue.csv").open(encoding="utf-8-sig",newline="") as f:
         jobs = list(csv.DictReader(f))
+    _,approved,controls = selected()
     for job in jobs:
         p = job["id"]+"/r"+job["rep"]
         slot = int(job["slot"])
         folder = root/p
         if not (folder/"s00000.npz").exists():
             continue
+        check(job in approved or job in controls,"unexpected job "+p)
         public = output/p
         public.mkdir(exist_ok=True,parents=True)
         meta = json.loads((folder/"meta.json").read_bytes())
@@ -152,7 +155,8 @@ def main(root,output,freeze):
         check(set(assets)=={x.name for x in chunks},"unverified release assets")
     write(output/"assets.json",assets)
     summary = summarize(output)
-    write(output/"progress.json",dict(plan=EXPECTED,starts=runs,progress=summary["progress"],
+    check(sum(r["complete"] for r in runs)==summary["progress"]["completed_reps"],"inconsistent completions")
+    write(output/"progress.json",dict(plan=EXPECTED,schedule=SCHEDULE,starts=runs,progress=summary["progress"],
           steps=sum(x["step"] for x in runs),verified_assets=len(assets)))
     print(summary["progress"],"last",runs[-1] if runs else None,"assets",len(assets))
 
