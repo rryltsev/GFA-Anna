@@ -1,0 +1,14 @@
+{
+  "accepted_for_pooling": true,
+  "chain": "a97de5cf4bde84f1655c4f7f1b5690a4cb36a0bd467fd0e0ecba0a9b280d4552",
+  "finished": "2027-01-01T19:45:14Z",
+  "flags": [],
+  "job": {
+    "group": "pilot",
+    "id": "REF-Zr-1565",
+    "rep": "3",
+    "seed": "271010019",
+    "slot": "19"
+  },
+  "quality_sha256": "37662487cf53b1f435fe75a8cf92802db3bbb8dc0c5dc24cceee7b30e683916d"
+}

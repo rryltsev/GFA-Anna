@@ -1,11 +1,11 @@
 {
-  "chain": "0786c51a3a2f9d8de7b32a345b57dd35db24b2e027daec261cf59bdc14ec0cc2",
-  "complete": false,
+  "chain": "a97de5cf4bde84f1655c4f7f1b5690a4cb36a0bd467fd0e0ecba0a9b280d4552",
+  "complete": true,
   "id": "REF-Zr-1565",
-  "production_samples": 0,
+  "production_samples": 3000,
   "rep": 3,
-  "samples": 901,
+  "samples": 8001,
   "slot": 19,
-  "step": 9000,
-  "thermo_sha256": "31b0a962483d385aeb1379e2d68fca855ba84dae7ae1db4635f789a6b81166be"
+  "step": 80000,
+  "thermo_sha256": "15cc8814d8e6d4039ba9ede408331485187f59805914ac2f129e2c0b3da97c7f"
 }

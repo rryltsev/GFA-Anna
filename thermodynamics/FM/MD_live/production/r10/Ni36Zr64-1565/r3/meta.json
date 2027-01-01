@@ -1,0 +1,44 @@
+{
+  "ase": "3.29.0",
+  "backend": "cuda:0 (sm80)",
+  "fields": [
+    "step",
+    "T_K",
+    "P_bar",
+    "V_A3_atom",
+    "H_eV_atom",
+    "Epot_eV",
+    "Ekin_eV",
+    "setpoint_K"
+  ],
+  "grace": "0.1.4",
+  "initial_cpu_cuda_max_error_Eatom_F_stress": [
+    1.0018661811272978e-07,
+    1.282445728278958e-06,
+    4.148273859833074e-09
+  ],
+  "job": {
+    "group": "pilot",
+    "id": "Ni36Zr64-1565",
+    "rep": "3",
+    "seed": "271010020",
+    "slot": "20"
+  },
+  "model_sha256": "c8da113dc07e6c4543bf92d965edb637fe8e82abcd1f10491ef89aed55e41b28",
+  "numpy": "2.4.6",
+  "plan": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
+  "quality": "ec3414076a79062e267012bde7b2eb94dce837dcb12a05d139d1de87b09c36a2",
+  "started": "2027-01-01T19:45:15Z",
+  "state": {
+    "Al": "0",
+    "Cu": "0",
+    "Ni": "288",
+    "T_K": "1565",
+    "Zr": "512",
+    "codes": "",
+    "id": "Ni36Zr64-1565",
+    "reason": "Опыт 5. Контроль бинарного вклада Ni–Zr при x(Ni) = 0,36.",
+    "role": "binary"
+  },
+  "worker": "282dd315cc940ea6ac9707c628881718b04234796b7eaa047c047c296a276281"
+}
