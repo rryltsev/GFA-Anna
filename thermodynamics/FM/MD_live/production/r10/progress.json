@@ -4,16 +4,16 @@
     "accepted_mixtures": 2,
     "accepted_states": 5,
     "complete_states": 5,
-    "completed_reps": 18,
+    "completed_reps": 19,
     "diagnostics": 3,
     "flagged_reps": 0,
     "linked_observations": 1,
-    "missing_reps": 108,
-    "passed_reps": 18,
+    "missing_reps": 107,
+    "passed_reps": 19,
     "planned_reps": 126,
     "planned_states": 41,
-    "series_done": 15,
-    "series_passed": 15,
+    "series_done": 16,
+    "series_passed": 16,
     "series_reps": 123
   },
   "schedule": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
@@ -217,17 +217,28 @@
       "thermo_sha256": "1a9fda949ae9e32dee1d23423e4fcf527fd74f458bac0f097e3f541940344356"
     },
     {
-      "chain": "5ffade5096e5bb312de9f32abd6c237ce6a8a7abb61a7626fea44f5e2edd118e",
-      "complete": false,
+      "chain": "4052d9be1f0b5620b329b107d9e318e01a9aa4b183dd15dfafd588742068f68f",
+      "complete": true,
       "id": "AN-1.15",
-      "production_samples": 700,
+      "production_samples": 3000,
       "rep": 1,
-      "samples": 5701,
+      "samples": 8001,
       "slot": 35,
-      "step": 57000,
-      "thermo_sha256": "e58655d5192536ed632457fcea16e4f6821c93dc73f926ad8d590a7589e7b7c9"
+      "step": 80000,
+      "thermo_sha256": "2afa706ed55b21fe5bfd57beadcaf0f025901e1993525146538f8cb0861f0334"
+    },
+    {
+      "chain": "fca5a9208bf8ed36becbe02085bbaa4f82410a5c8fe3e224d02f4e4a027a929b",
+      "complete": false,
+      "id": "AN-1.16",
+      "production_samples": 0,
+      "rep": 1,
+      "samples": 4201,
+      "slot": 36,
+      "step": 42000,
+      "thermo_sha256": "7685be6c6dafe351107e7c6503b2e932d82da474eb377354bf4c64be9fc086c8"
     }
   ],
-  "steps": 1497000,
-  "verified_assets": 46
+  "steps": 1562000,
+  "verified_assets": 48
 }
