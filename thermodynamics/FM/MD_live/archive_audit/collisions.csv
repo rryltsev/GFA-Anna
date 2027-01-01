@@ -1,0 +1,38 @@
+﻿block,formula,keys,temperatures,n
+binary,Cu0.75In0.25,binary/Cu-In/Cu0.75In0.25_T1229K | binary/Cu-In/Cu0.75In0.25 | binary/Cu-In/Cu0.75In0.25_T1125K,1229.0 988.0 1125.0,3
+binary,Cu,binary/Cu/Cu_1229K | binary/Cu/Cu_1373K | binary/Cu/Cu_1050K | binary/Cu/Cu_1108K | binary/Cu/Cu_1125K | binary/Cu/Cu_1250K | binary/Cu/Cu_1281K | binary/Cu/Cu_1423K | binary/Cu/Cu_1500K | binary/Cu/Cu_1850K | binary/Cu/Cu_870K | binary/Cu/Cu_988K,1229.0 1373.0 1050.0 1108.0 1125.0 1250.0 1281.0 1423.0 1500.0 1850.0 870.0 988.0,12
+binary,In,binary/In/In_1229K | binary/In/In_1000K | binary/In/In_1125K | binary/In/In_1158K | binary/In/In_423K | binary/In/In_700K | binary/In/In_750K | binary/In/In_850K | binary/In/In_900K | binary/In/In_923K | binary/In/In_971K | binary/In/In_988K,1229.0 1000.0 1125.0 1158.0 423.0 700.0 750.0 850.0 900.0 923.0 971.0 988.0,12
+binary,Ni,binary/Ni/Ni_1873K | binary/Ni/Ni_1261K | binary/Ni/Ni_1575K | binary/Ni/Ni_1923K,1873.0 1261.0 1575.0 1923.0,4
+binary,Zr,binary/Zr/Zr_1373K | binary/Zr/Zr_1873K | binary/Zr/Zr_1261K | binary/Zr/Zr_1500K | binary/Zr/Zr_1963K,1373.0 1873.0 1261.0 1500.0 1963.0,5
+binary,Ag,binary/Ag/Ag_1000K | binary/Ag/Ag_1100K | binary/Ag/Ag_900K,1000.0 1100.0 900.0,3
+binary,Al,binary/Al/Al_1000K | binary/Al/Al_1500K | binary/Al/Al_1600K | binary/Al/Al_1770K | binary/Al/Al_1923K | binary/Al/Al_2000K | binary/Al/Al_879K | binary/Al/Al_952K,1000.0 1500.0 1600.0 1770.0 1923.0 2000.0 879.0 952.0,8
+binary,Au,binary/Au/Au_1000K | binary/Au/Au_1070K | binary/Au/Au_630K | binary/Au/Au_698K | binary/Au/Au_750K | binary/Au/Au_800K | binary/Au/Au_823K | binary/Au/Au_850K | binary/Au/Au_875K | binary/Au/Au_990K,1000.0 1070.0 630.0 698.0 750.0 800.0 823.0 850.0 875.0 990.0,10
+binary,Bi0.50Ga0.50,binary/Bi-Ga/Bi0.50Ga0.50 | binary/Bi-Ga/Bi0.50Ga0.50_T700K,650.0 700.0,2
+binary,Bi,binary/Bi/Bi_1000K | binary/Bi/Bi_550K | binary/Bi/Bi_650K | binary/Bi/Bi_680K | binary/Bi/Bi_700K | binary/Bi/Bi_900K,1000.0 550.0 650.0 680.0 700.0 900.0,6
+binary,Cd0.50Sb0.50,binary/Cd-Sb/Cd0.50Sb0.50 | binary/Cd-Sb/Cd0.50Sb0.50_T783K,640.0 783.0,2
+binary,Cd,binary/Cd/Cd_610K | binary/Cd/Cd_623K | binary/Cd/Cd_640K | binary/Cd/Cd_675K | binary/Cd/Cd_783K,610.0 623.0 640.0 675.0 783.0,5
+binary,Ce,binary/Ce/Ce_1050K | binary/Ce/Ce_1850K,1050.0 1850.0,2
+binary,Ga,binary/Ga/Ga_1050K | binary/Ga/Ga_1423K | binary/Ga/Ga_423K | binary/Ga/Ga_550K | binary/Ga/Ga_610K | binary/Ga/Ga_650K | binary/Ga/Ga_700K | binary/Ga/Ga_750K | binary/Ga/Ga_900K | binary/Ga/Ga_952K | binary/Ga/Ga_972K,1050.0 1423.0 423.0 550.0 610.0 650.0 700.0 750.0 900.0 952.0 972.0,11
+binary,Ge,binary/Ge/Ge_630K | binary/Ge/Ge_990K,630.0 990.0,2
+binary,In0.50Sb0.50,binary/In-Sb/In0.50Sb0.50 | binary/In-Sb/In0.50Sb0.50_T923K,1158.0 923.0,2
+binary,Li0.75Sn0.25,binary/Li-Sn/Li0.75Sn0.25 | binary/Li-Sn/Li0.75Sn0.25_T1200K,900.0 1200.0,2
+binary,Li,binary/Li/Li_1200K | binary/Li/Li_800K | binary/Li/Li_879K | binary/Li/Li_900K,1200.0 800.0 879.0 900.0,4
+binary,Mg0.65Sn0.35,binary/Mg-Sn/Mg0.65Sn0.35 | binary/Mg-Sn/Mg0.65Sn0.35_T1150K,1073.0 1150.0,2
+binary,Mg,binary/Mg/Mg_1000K | binary/Mg/Mg_1033K | binary/Mg/Mg_1050K | binary/Mg/Mg_1073K | binary/Mg/Mg_1080K | binary/Mg/Mg_1100K | binary/Mg/Mg_1133K | binary/Mg/Mg_1150K | binary/Mg/Mg_1213K | binary/Mg/Mg_800K | binary/Mg/Mg_943K | binary/Mg/Mg_972K,1000.0 1033.0 1050.0 1073.0 1080.0 1100.0 1133.0 1150.0 1213.0 800.0 943.0 972.0,12
+binary,Na,binary/Na/Na_305K | binary/Na/Na_633K | binary/Na/Na_673K | binary/Na/Na_750K | binary/Na/Na_810K | binary/Na/Na_873K,305.0 633.0 673.0 750.0 810.0 873.0,6
+binary,Pb,binary/Pb/Pb_1033K | binary/Pb/Pb_1100K | binary/Pb/Pb_623K | binary/Pb/Pb_680K | binary/Pb/Pb_875K | binary/Pb/Pb_943K,1033.0 1100.0 623.0 680.0 875.0 943.0,6
+binary,Sb,binary/Sb/Sb_1100K | binary/Sb/Sb_1108K | binary/Sb/Sb_1158K | binary/Sb/Sb_640K | binary/Sb/Sb_783K | binary/Sb/Sb_800K | binary/Sb/Sb_923K | binary/Sb/Sb_950K | binary/Sb/Sb_971K,1100.0 1108.0 1158.0 640.0 783.0 800.0 923.0 950.0 971.0,9
+binary,Si,binary/Si/Si_1000K | binary/Si/Si_1281K | binary/Si/Si_1575K | binary/Si/Si_1600K,1000.0 1281.0 1575.0 1600.0,4
+binary,Sn,binary/Sn/Sn_1070K | binary/Sn/Sn_1073K | binary/Sn/Sn_1133K | binary/Sn/Sn_1150K | binary/Sn/Sn_1200K | binary/Sn/Sn_1213K | binary/Sn/Sn_1250K | binary/Sn/Sn_623K | binary/Sn/Sn_675K | binary/Sn/Sn_698K | binary/Sn/Sn_700K | binary/Sn/Sn_750K | binary/Sn/Sn_810K | binary/Sn/Sn_873K | binary/Sn/Sn_900K | binary/Sn/Sn_923K | binary/Sn/Sn_950K,1070.0 1073.0 1133.0 1150.0 1200.0 1213.0 1250.0 623.0 675.0 698.0 700.0 750.0 810.0 873.0 900.0 923.0 950.0,17
+binary,Te,binary/Te/Te_800K | binary/Te/Te_870K | binary/Te/Te_990K,800.0 870.0 990.0,3
+binary,Ti,binary/Ti/Ti_1500K | binary/Ti/Ti_2000K,1500.0 2000.0,2
+binary,Tl,binary/Tl/Tl_673K | binary/Tl/Tl_700K | binary/Tl/Tl_823K,673.0 700.0 823.0,3
+binary,Zn,binary/Zn/Zn_750K | binary/Zn/Zn_923K,750.0 923.0,2
+triple,Cu,triple/Cu/Cu_1568K | triple/Cu/Cu_1128K | triple/Cu/Cu_1450K | triple/Cu/Cu_2045K,1568.0 1128.0 1450.0 2045.0,4
+triple,Ni,triple/Ni/Ni_1568K | triple/Ni/Ni_1565K | triple/Ni/Ni_1073K,1568.0 1565.0 1073.0,3
+triple,Zr,triple/Zr/Zr_1568K | triple/Zr/Zr_1565K | triple/Zr/Zr_1450K | triple/Zr/Zr_2045K,1568.0 1565.0 1450.0 2045.0,4
+triple,Al,triple/Al/Al_1565K | triple/Al/Al_1450K | triple/Al/Al_1740K | triple/Al/Al_1750K | triple/Al/Al_2045K,1565.0 1450.0 1740.0 1750.0 2045.0,5
+triple,Ag,triple/Ag/Ag_1128K | triple/Ag/Ag_980K,1128.0 980.0,2
+triple,Ga,triple/Ga/Ga_1128K | triple/Ga/Ga_1223K | triple/Ga/Ga_1750K | triple/Ga/Ga_1760K,1128.0 1223.0 1750.0 1760.0,4
+triple,Ge,triple/Ge/Ge_1740K | triple/Ge/Ge_1760K,1740.0 1760.0,2
+triple,Y,triple/Y/Y_1750K | triple/Y/Y_1760K,1750.0 1760.0,2

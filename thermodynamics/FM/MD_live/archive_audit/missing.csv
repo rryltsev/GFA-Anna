@@ -1,0 +1,824 @@
+﻿series,id,reason,path
+A_generator,Ni-Zr-Al/Al0.9269Ni0.0263Zr0.0468,"empty cache in md_20117125.out:365,375 and inputs missing in md_20224075.out:106,109",
+A_generator,Ni-Zr-Al/Al0.9591Ni0.0147Zr0.0262,"empty cache in md_20117125.out:365,375 and inputs missing in md_20224075.out:106,109",
+A,binary/Cu-In/Cu0.10In0.90,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-In/Cu0.10In0.90_1229K.traj
+A,binary/Cu-In/Cu0.20In0.80,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-In/Cu0.20In0.80_1229K.traj
+A,binary/Cu-In/Cu0.30In0.70,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-In/Cu0.30In0.70_1229K.traj
+A,binary/Cu-In/Cu0.40In0.60,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-In/Cu0.40In0.60_1229K.traj
+A,binary/Cu-In/Cu0.50In0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-In/Cu0.50In0.50_1229K.traj
+A,binary/Cu-In/Cu0.60In0.40,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-In/Cu0.60In0.40_1229K.traj
+A,binary/Cu-In/Cu0.70In0.30,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-In/Cu0.70In0.30_1229K.traj
+A,binary/Cu-In/Cu0.75In0.25_T1229K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-In/Cu0.75In0.25_1229K.traj
+A,binary/Cu-In/Cu0.80In0.20,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-In/Cu0.80In0.20_1229K.traj
+A,binary/Cu-In/Cu0.80In0.20,"no rounded H,T match in Slurm output",
+A,binary/Cu-Zr/Cu0.825Zr0.175,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Zr/Cu0.825Zr0.175_1373K.traj
+A,binary/Cu-Zr/Cu0.825Zr0.175,"no rounded H,T match in Slurm output",
+A,binary/Cu/Cu_1229K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_1229K.traj
+A,binary/Cu/Cu_1373K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_1373K.traj
+A,binary/In/In_1229K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_1229K.traj
+A,binary/Ni-Zr/Ni0.800Zr0.200,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.800Zr0.200_1873K.traj
+A,binary/Ni/Ni_1873K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ni_1873K.traj
+A,binary/Zr/Zr_1373K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Zr_1373K.traj
+A,binary/Zr/Zr_1873K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Zr_1873K.traj
+A,binary/Ag-Ga/Ag0.55Ga0.45,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ag-Ga/Ag0.55Ga0.45_900K.traj
+A,binary/Ag-In/Ag0.70In0.30,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ag-In/Ag0.70In0.30_1000K.traj
+A,binary/Ag-Sb/Ag0.80Sb0.20,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ag-Sb/Ag0.80Sb0.20_1100K.traj
+A,binary/Ag/Ag_1000K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ag_1000K.traj
+A,binary/Ag/Ag_1100K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ag_1100K.traj
+A,binary/Ag/Ag_900K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ag_900K.traj
+A,binary/Al-Bi/Al0.50Bi0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Bi/Al0.50Bi0.50_1000K.traj
+A,binary/Al-Ga/Al0.50Ga0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Ga/Al0.50Ga0.50_952K.traj
+A,binary/Al-Gd/Al0.100Gd0.900,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Gd/Al0.100Gd0.900_1770K.traj
+A,binary/Al-Gd/Al0.200Gd0.800,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Gd/Al0.200Gd0.800_1770K.traj
+A,binary/Al-Gd/Al0.300Gd0.700,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Gd/Al0.300Gd0.700_1770K.traj
+A,binary/Al-Gd/Al0.400Gd0.600,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Gd/Al0.400Gd0.600_1770K.traj
+A,binary/Al-Gd/Al0.500Gd0.500,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Gd/Al0.500Gd0.500_1770K.traj
+A,binary/Al-Gd/Al0.600Gd0.400,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Gd/Al0.600Gd0.400_1770K.traj
+A,binary/Al-Gd/Al0.700Gd0.300,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Gd/Al0.700Gd0.300_1770K.traj
+A,binary/Al-Gd/Al0.800Gd0.200,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Gd/Al0.800Gd0.200_1770K.traj
+A,binary/Al-Gd/Al0.900Gd0.100,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Gd/Al0.900Gd0.100_1770K.traj
+A,binary/Al-Li/Al0.50Li0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Li/Al0.50Li0.50_879K.traj
+A,binary/Al-Nd/Al0.772Nd0.228,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Nd/Al0.772Nd0.228_1500K.traj
+A,binary/Al-Nd/Al0.786Nd0.214,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Nd/Al0.786Nd0.214_1500K.traj
+A,binary/Al-Nd/Al0.829Nd0.171,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Nd/Al0.829Nd0.171_1500K.traj
+A,binary/Al-Nd/Al0.866Nd0.134,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Nd/Al0.866Nd0.134_1500K.traj
+A,binary/Al-Nd/Al0.905Nd0.095,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Nd/Al0.905Nd0.095_1500K.traj
+A,binary/Al-Nd/Al0.955Nd0.045,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Nd/Al0.955Nd0.045_1500K.traj
+A,binary/Al-Ni/Al0.50Ni0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Ni/Al0.50Ni0.50_1923K.traj
+A,binary/Al-Sc/Al0.623Sc0.377,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sc/Al0.623Sc0.377_1600K.traj
+A,binary/Al-Sc/Al0.651Sc0.349,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sc/Al0.651Sc0.349_1600K.traj
+A,binary/Al-Sc/Al0.694Sc0.306,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sc/Al0.694Sc0.306_1600K.traj
+A,binary/Al-Sc/Al0.745Sc0.255,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sc/Al0.745Sc0.255_1600K.traj
+A,binary/Al-Sc/Al0.806Sc0.194,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sc/Al0.806Sc0.194_1600K.traj
+A,binary/Al-Sc/Al0.852Sc0.148,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sc/Al0.852Sc0.148_1600K.traj
+A,binary/Al-Sc/Al0.906Sc0.094,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sc/Al0.906Sc0.094_1600K.traj
+A,binary/Al-Sc/Al0.953Sc0.047,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sc/Al0.953Sc0.047_1600K.traj
+A,binary/Al-Sm/Al0.020Sm0.980,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.020Sm0.980_1500K.traj
+A,binary/Al-Sm/Al0.052Sm0.948,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.052Sm0.948_1500K.traj
+A,binary/Al-Sm/Al0.082Sm0.918,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.082Sm0.918_1500K.traj
+A,binary/Al-Sm/Al0.103Sm0.897,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.103Sm0.897_1500K.traj
+A,binary/Al-Sm/Al0.156Sm0.844,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.156Sm0.844_1500K.traj
+A,binary/Al-Sm/Al0.211Sm0.789,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.211Sm0.789_1500K.traj
+A,binary/Al-Sm/Al0.268Sm0.732,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.268Sm0.732_1500K.traj
+A,binary/Al-Sm/Al0.338Sm0.662,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.338Sm0.662_1500K.traj
+A,binary/Al-Sm/Al0.369Sm0.631,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.369Sm0.631_1500K.traj
+A,binary/Al-Sm/Al0.410Sm0.590,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.410Sm0.590_1500K.traj
+A,binary/Al-Sm/Al0.444Sm0.556,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.444Sm0.556_1500K.traj
+A,binary/Al-Sm/Al0.499Sm0.501,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.499Sm0.501_1500K.traj
+A,binary/Al-Sm/Al0.606Sm0.394,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.606Sm0.394_1500K.traj
+A,binary/Al-Sm/Al0.655Sm0.345,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.655Sm0.345_1500K.traj
+A,binary/Al-Sm/Al0.655Sm0.345,"no rounded H,T match in Slurm output",
+A,binary/Al-Sm/Al0.694Sm0.306,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.694Sm0.306_1500K.traj
+A,binary/Al-Sm/Al0.694Sm0.306,"no rounded H,T match in Slurm output",
+A,binary/Al-Sm/Al0.750Sm0.250,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.750Sm0.250_1500K.traj
+A,binary/Al-Sm/Al0.750Sm0.250,"no rounded H,T match in Slurm output",
+A,binary/Al-Sm/Al0.775Sm0.225,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.775Sm0.225_1500K.traj
+A,binary/Al-Sm/Al0.775Sm0.225,"no rounded H,T match in Slurm output",
+A,binary/Al-Sm/Al0.802Sm0.198,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.802Sm0.198_1500K.traj
+A,binary/Al-Sm/Al0.802Sm0.198,"no rounded H,T match in Slurm output",
+A,binary/Al-Sm/Al0.836Sm0.164,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.836Sm0.164_1500K.traj
+A,binary/Al-Sm/Al0.836Sm0.164,"no rounded H,T match in Slurm output",
+A,binary/Al-Sm/Al0.866Sm0.134,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.866Sm0.134_1500K.traj
+A,binary/Al-Sm/Al0.912Sm0.088,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.912Sm0.088_1500K.traj
+A,binary/Al-Sm/Al0.942Sm0.058,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.942Sm0.058_1500K.traj
+A,binary/Al-Sm/Al0.965Sm0.035,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.965Sm0.035_1500K.traj
+A,binary/Al-Sm/Al0.988Sm0.012,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Sm/Al0.988Sm0.012_1500K.traj
+A,binary/Al-Ti/Al0.103Ti0.897,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Ti/Al0.103Ti0.897_2000K.traj
+A,binary/Al-Ti/Al0.192Ti0.808,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Ti/Al0.192Ti0.808_2000K.traj
+A,binary/Al-Ti/Al0.302Ti0.698,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Ti/Al0.302Ti0.698_2000K.traj
+A,binary/Al-Ti/Al0.400Ti0.600,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Ti/Al0.400Ti0.600_2000K.traj
+A,binary/Al-Ti/Al0.501Ti0.499,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Ti/Al0.501Ti0.499_2000K.traj
+A,binary/Al-Ti/Al0.602Ti0.398,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Ti/Al0.602Ti0.398_2000K.traj
+A,binary/Al-Ti/Al0.700Ti0.300,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Ti/Al0.700Ti0.300_2000K.traj
+A,binary/Al-Ti/Al0.795Ti0.205,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Ti/Al0.795Ti0.205_2000K.traj
+A,binary/Al-Ti/Al0.902Ti0.098,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Al-Ti/Al0.902Ti0.098_2000K.traj
+A,binary/Al/Al_1000K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Al_1000K.traj
+A,binary/Al/Al_1500K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Al_1500K.traj
+A,binary/Al/Al_1600K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Al_1600K.traj
+A,binary/Al/Al_1770K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Al_1770K.traj
+A,binary/Al/Al_1923K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Al_1923K.traj
+A,binary/Al/Al_2000K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Al_2000K.traj
+A,binary/Al/Al_879K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Al_879K.traj
+A,binary/Al/Al_952K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Al_952K.traj
+A,binary/Au-Ga/Au0.33Ga0.67,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Au-Ga/Au0.33Ga0.67_750K.traj
+A,binary/Au-Ge/Au0.72Ge0.28,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Au-Ge/Au0.72Ge0.28_630K.traj
+A,binary/Au-Ge/Au0.75Ge0.25,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Au-Ge/Au0.75Ge0.25_990K.traj
+A,binary/Au-In/Au0.33In0.67,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Au-In/Au0.33In0.67_850K.traj
+A,binary/Au-Pb/Au0.55Pb0.45,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Au-Pb/Au0.55Pb0.45_875K.traj
+A,binary/Au-Sb/Au0.33Sb0.67,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Au-Sb/Au0.33Sb0.67_800K.traj
+A,binary/Au-Si/Au0.50Si0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Au-Si/Au0.50Si0.50_1000K.traj
+A,binary/Au-Sn/Au0.35Sn0.65,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Au-Sn/Au0.35Sn0.65_1070K.traj
+A,binary/Au-Sn/Au0.50Sn0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Au-Sn/Au0.50Sn0.50_698K.traj
+A,binary/Au-Te/Au0.33Te0.67,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Au-Te/Au0.33Te0.67_800K.traj
+A,binary/Au-Tl/Au0.55Tl0.45,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Au-Tl/Au0.55Tl0.45_823K.traj
+A,binary/Au/Au_1000K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Au_1000K.traj
+A,binary/Au/Au_1070K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Au_1070K.traj
+A,binary/Au/Au_630K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Au_630K.traj
+A,binary/Au/Au_698K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Au_698K.traj
+A,binary/Au/Au_750K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Au_750K.traj
+A,binary/Au/Au_800K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Au_800K.traj
+A,binary/Au/Au_823K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Au_823K.traj
+A,binary/Au/Au_850K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Au_850K.traj
+A,binary/Au/Au_875K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Au_875K.traj
+A,binary/Au/Au_990K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Au_990K.traj
+A,binary/Ba-Mg/Ba0.30Mg0.70,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ba-Mg/Ba0.30Mg0.70_1000K.traj
+A,binary/Ba/Ba_1000K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ba_1000K.traj
+A,binary/Bi-Ga/Bi0.30Ga0.70,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-Ga/Bi0.30Ga0.70_550K.traj
+A,binary/Bi-Ga/Bi0.50Ga0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-Ga/Bi0.50Ga0.50_650K.traj
+A,binary/Bi-Ga/Bi0.50Ga0.50_T700K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-Ga/Bi0.50Ga0.50_700K.traj
+A,binary/Bi-In/Bi0.105In0.895,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-In/Bi0.105In0.895_900K.traj
+A,binary/Bi-In/Bi0.199In0.801,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-In/Bi0.199In0.801_900K.traj
+A,binary/Bi-In/Bi0.299In0.701,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-In/Bi0.299In0.701_900K.traj
+A,binary/Bi-In/Bi0.396In0.604,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-In/Bi0.396In0.604_900K.traj
+A,binary/Bi-In/Bi0.500In0.500,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-In/Bi0.500In0.500_900K.traj
+A,binary/Bi-In/Bi0.603In0.397,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-In/Bi0.603In0.397_900K.traj
+A,binary/Bi-In/Bi0.700In0.300,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-In/Bi0.700In0.300_900K.traj
+A,binary/Bi-In/Bi0.803In0.197,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-In/Bi0.803In0.197_900K.traj
+A,binary/Bi-In/Bi0.899In0.101,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-In/Bi0.899In0.101_900K.traj
+A,binary/Bi-Pb/Bi0.50Pb0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Bi-Pb/Bi0.50Pb0.50_680K.traj
+A,binary/Bi/Bi_1000K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Bi_1000K.traj
+A,binary/Bi/Bi_550K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Bi_550K.traj
+A,binary/Bi/Bi_650K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Bi_650K.traj
+A,binary/Bi/Bi_680K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Bi_680K.traj
+A,binary/Bi/Bi_700K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Bi_700K.traj
+A,binary/Bi/Bi_900K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Bi_900K.traj
+A,binary/Ca-Mg/Ca0.35Mg0.65,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ca-Mg/Ca0.35Mg0.65_1080K.traj
+A,binary/Ca-Mg/Ca0.35Mg0.65,"no rounded H,T match in Slurm output",
+A,binary/Ca/Ca_1080K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ca_1080K.traj
+A,binary/Cd-Ga/Cd0.60Ga0.40,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cd-Ga/Cd0.60Ga0.40_610K.traj
+A,binary/Cd-Ga/Cd0.60Ga0.40,"no rounded H,T match in Slurm output",
+A,binary/Cd-Pb/Cd0.50Pb0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cd-Pb/Cd0.50Pb0.50_623K.traj
+A,binary/Cd-Pb/Cd0.50Pb0.50,"no rounded H,T match in Slurm output",
+A,binary/Cd-Sb/Cd0.50Sb0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cd-Sb/Cd0.50Sb0.50_640K.traj
+A,binary/Cd-Sb/Cd0.50Sb0.50,"no rounded H,T match in Slurm output",
+A,binary/Cd-Sb/Cd0.50Sb0.50_T783K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cd-Sb/Cd0.50Sb0.50_783K.traj
+A,binary/Cd-Sb/Cd0.50Sb0.50_T783K,"no rounded H,T match in Slurm output",
+A,binary/Cd-Sn/Cd0.50Sn0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cd-Sn/Cd0.50Sn0.50_675K.traj
+A,binary/Cd-Sn/Cd0.50Sn0.50,"no rounded H,T match in Slurm output",
+A,binary/Cd/Cd_610K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cd_610K.traj
+A,binary/Cd/Cd_623K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cd_623K.traj
+A,binary/Cd/Cd_640K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cd_640K.traj
+A,binary/Cd/Cd_675K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cd_675K.traj
+A,binary/Cd/Cd_675K,"no rounded H,T match in Slurm output",
+A,binary/Cd/Cd_783K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cd_783K.traj
+A,binary/Cd/Cd_783K,"no rounded H,T match in Slurm output",
+A,binary/Ce-Cu/Ce0.33Cu0.67,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ce-Cu/Ce0.33Cu0.67_1850K.traj
+A,binary/Ce-Cu/Ce0.33Cu0.67,"no rounded H,T match in Slurm output",
+A,binary/Ce-Mg/Ce0.20Mg0.80,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ce-Mg/Ce0.20Mg0.80_1050K.traj
+A,binary/Ce-Mg/Ce0.20Mg0.80,"no rounded H,T match in Slurm output",
+A,binary/Ce/Ce_1050K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ce_1050K.traj
+A,binary/Ce/Ce_1050K,"no rounded H,T match in Slurm output",
+A,binary/Ce/Ce_1850K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ce_1850K.traj
+A,binary/Ce/Ce_1850K,"no rounded H,T match in Slurm output",
+A,binary/Co-Zr/Co0.405Zr0.595,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Co-Zr/Co0.405Zr0.595_1963K.traj
+A,binary/Co-Zr/Co0.498Zr0.502,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Co-Zr/Co0.498Zr0.502_1963K.traj
+A,binary/Co-Zr/Co0.552Zr0.448,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Co-Zr/Co0.552Zr0.448_1963K.traj
+A,binary/Co-Zr/Co0.596Zr0.404,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Co-Zr/Co0.596Zr0.404_1963K.traj
+A,binary/Co-Zr/Co0.645Zr0.355,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Co-Zr/Co0.645Zr0.355_1963K.traj
+A,binary/Co-Zr/Co0.702Zr0.298,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Co-Zr/Co0.702Zr0.298_1963K.traj
+A,binary/Co-Zr/Co0.753Zr0.247,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Co-Zr/Co0.753Zr0.247_1963K.traj
+A,binary/Co-Zr/Co0.797Zr0.203,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Co-Zr/Co0.797Zr0.203_1963K.traj
+A,binary/Co-Zr/Co0.846Zr0.154,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Co-Zr/Co0.846Zr0.154_1963K.traj
+A,binary/Co-Zr/Co0.897Zr0.103,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Co-Zr/Co0.897Zr0.103_1963K.traj
+A,binary/Co-Zr/Co0.945Zr0.055,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Co-Zr/Co0.945Zr0.055_1963K.traj
+A,binary/Co/Co_1963K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Co_1963K.traj
+A,binary/Cu-Ga/Cu0.244Ga0.756,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Ga/Cu0.244Ga0.756_1423K.traj
+A,binary/Cu-Ga/Cu0.338Ga0.662,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Ga/Cu0.338Ga0.662_1423K.traj
+A,binary/Cu-Ga/Cu0.417Ga0.583,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Ga/Cu0.417Ga0.583_1423K.traj
+A,binary/Cu-Ga/Cu0.506Ga0.494,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Ga/Cu0.506Ga0.494_1423K.traj
+A,binary/Cu-Ga/Cu0.55Ga0.45,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Ga/Cu0.55Ga0.45_1050K.traj
+A,binary/Cu-Ga/Cu0.641Ga0.359,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Ga/Cu0.641Ga0.359_1423K.traj
+A,binary/Cu-Ga/Cu0.693Ga0.307,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Ga/Cu0.693Ga0.307_1423K.traj
+A,binary/Cu-Ga/Cu0.755Ga0.245,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Ga/Cu0.755Ga0.245_1423K.traj
+A,binary/Cu-Ga/Cu0.814Ga0.186,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Ga/Cu0.814Ga0.186_1423K.traj
+A,binary/Cu-Ga/Cu0.898Ga0.102,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Ga/Cu0.898Ga0.102_1423K.traj
+A,binary/Cu-In/Cu0.75In0.25,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-In/Cu0.75In0.25_988K.traj
+A,binary/Cu-In/Cu0.75In0.25_T1125K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-In/Cu0.75In0.25_1125K.traj
+A,binary/Cu-Sb/Cu0.75Sb0.25,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Sb/Cu0.75Sb0.25_1108K.traj
+A,binary/Cu-Sb/Cu0.75Sb0.25,"no rounded H,T match in Slurm output",
+A,binary/Cu-Si/Cu0.75Si0.25,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Si/Cu0.75Si0.25_1281K.traj
+A,binary/Cu-Si/Cu0.75Si0.25,"no rounded H,T match in Slurm output",
+A,binary/Cu-Sn/Cu0.80Sn0.20,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Sn/Cu0.80Sn0.20_1250K.traj
+A,binary/Cu-Te/Cu0.44Te0.56,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Te/Cu0.44Te0.56_870K.traj
+A,binary/Cu-Ti/Cu0.60Ti0.40,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Ti/Cu0.60Ti0.40_1500K.traj
+A,binary/Cu-Zr/Cu0.298Zr0.702,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Zr/Cu0.298Zr0.702_1373K.traj
+A,binary/Cu-Zr/Cu0.496Zr0.504,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Zr/Cu0.496Zr0.504_1373K.traj
+A,binary/Cu-Zr/Cu0.496Zr0.504,"no rounded H,T match in Slurm output",
+A,binary/Cu-Zr/Cu0.50Zr0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Zr/Cu0.50Zr0.50_1500K.traj
+A,binary/Cu-Zr/Cu0.549Zr0.451,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Zr/Cu0.549Zr0.451_1373K.traj
+A,binary/Cu-Zr/Cu0.549Zr0.451,"no rounded H,T match in Slurm output",
+A,binary/Cu-Zr/Cu0.660Zr0.340,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Zr/Cu0.660Zr0.340_1373K.traj
+A,binary/Cu-Zr/Cu0.685Zr0.315,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Zr/Cu0.685Zr0.315_1373K.traj
+A,binary/Cu-Zr/Cu0.685Zr0.315,"no rounded H,T match in Slurm output",
+A,binary/Cu-Zr/Cu0.897Zr0.103,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Cu-Zr/Cu0.897Zr0.103_1373K.traj
+A,binary/Cu-Zr/Cu0.897Zr0.103,"no rounded H,T match in Slurm output",
+A,binary/Cu/Cu_1050K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_1050K.traj
+A,binary/Cu/Cu_1050K,"no rounded H,T match in Slurm output",
+A,binary/Cu/Cu_1108K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_1108K.traj
+A,binary/Cu/Cu_1108K,"no rounded H,T match in Slurm output",
+A,binary/Cu/Cu_1125K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_1125K.traj
+A,binary/Cu/Cu_1125K,"no rounded H,T match in Slurm output",
+A,binary/Cu/Cu_1250K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_1250K.traj
+A,binary/Cu/Cu_1250K,"no rounded H,T match in Slurm output",
+A,binary/Cu/Cu_1281K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_1281K.traj
+A,binary/Cu/Cu_1281K,"no rounded H,T match in Slurm output",
+A,binary/Cu/Cu_1423K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_1423K.traj
+A,binary/Cu/Cu_1500K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_1500K.traj
+A,binary/Cu/Cu_1500K,"no rounded H,T match in Slurm output",
+A,binary/Cu/Cu_1850K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_1850K.traj
+A,binary/Cu/Cu_870K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_870K.traj
+A,binary/Cu/Cu_870K,"no rounded H,T match in Slurm output",
+A,binary/Cu/Cu_988K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Cu_988K.traj
+A,binary/Cu/Cu_988K,"no rounded H,T match in Slurm output",
+A,binary/Ga-In/Ga0.50In0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ga-In/Ga0.50In0.50_423K.traj
+A,binary/Ga-Mg/Ga0.30Mg0.70,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ga-Mg/Ga0.30Mg0.70_972K.traj
+A,binary/Ga/Ga_1050K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ga_1050K.traj
+A,binary/Ga/Ga_1423K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ga_1423K.traj
+A,binary/Ga/Ga_423K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ga_423K.traj
+A,binary/Ga/Ga_550K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ga_550K.traj
+A,binary/Ga/Ga_610K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ga_610K.traj
+A,binary/Ga/Ga_650K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ga_650K.traj
+A,binary/Ga/Ga_700K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ga_700K.traj
+A,binary/Ga/Ga_750K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ga_750K.traj
+A,binary/Ga/Ga_900K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ga_900K.traj
+A,binary/Ga/Ga_952K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ga_952K.traj
+A,binary/Ga/Ga_972K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ga_972K.traj
+A,binary/Gd/Gd_1770K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Gd_1770K.traj
+A,binary/Ge-Te/Ge0.50Te0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ge-Te/Ge0.50Te0.50_990K.traj
+A,binary/Ge/Ge_630K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ge_630K.traj
+A,binary/Ge/Ge_990K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ge_990K.traj
+A,binary/Hg-Na/Hg0.70Na0.30,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Hg-Na/Hg0.70Na0.30_633K.traj
+A,binary/Hg-Na/Hg0.70Na0.30,missing pure binary/Hg/Hg_633K,
+A,binary/In-Na/In0.55Na0.45,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/In-Na/In0.55Na0.45_750K.traj
+A,binary/In-Sb/In0.50Sb0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/In-Sb/In0.50Sb0.50_1158K.traj
+A,binary/In-Sb/In0.50Sb0.50_T923K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/In-Sb/In0.50Sb0.50_923K.traj
+A,binary/In-Sb/In0.67Sb0.33,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/In-Sb/In0.67Sb0.33_971K.traj
+A,binary/In-Sn/In0.50Sn0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/In-Sn/In0.50Sn0.50_700K.traj
+A,binary/In/In_1000K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_1000K.traj
+A,binary/In/In_1125K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_1125K.traj
+A,binary/In/In_1158K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_1158K.traj
+A,binary/In/In_423K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_423K.traj
+A,binary/In/In_700K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_700K.traj
+A,binary/In/In_750K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_750K.traj
+A,binary/In/In_850K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_850K.traj
+A,binary/In/In_900K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_900K.traj
+A,binary/In/In_923K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_923K.traj
+A,binary/In/In_971K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_971K.traj
+A,binary/In/In_988K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/In_988K.traj
+A,binary/K-Na/K0.33Na0.67,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/K-Na/K0.33Na0.67_305K.traj
+A,binary/K/K_305K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/K_305K.traj
+A,binary/Li-Mg/Li0.50Mg0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Li-Mg/Li0.50Mg0.50_800K.traj
+A,binary/Li-Sn/Li0.75Sn0.25,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Li-Sn/Li0.75Sn0.25_900K.traj
+A,binary/Li-Sn/Li0.75Sn0.25_T1200K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Li-Sn/Li0.75Sn0.25_1200K.traj
+A,binary/Li/Li_1200K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Li_1200K.traj
+A,binary/Li/Li_800K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Li_800K.traj
+A,binary/Li/Li_879K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Li_879K.traj
+A,binary/Li/Li_900K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Li_900K.traj
+A,binary/Mg-Pb/Mg0.55Pb0.45,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Mg-Pb/Mg0.55Pb0.45_1100K.traj
+A,binary/Mg-Pb/Mg0.64Pb0.36,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Mg-Pb/Mg0.64Pb0.36_1033K.traj
+A,binary/Mg-Pb/Mg0.65Pb0.35,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Mg-Pb/Mg0.65Pb0.35_943K.traj
+A,binary/Mg-Sn/Mg0.62Sn0.38,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Mg-Sn/Mg0.62Sn0.38_1213K.traj
+A,binary/Mg-Sn/Mg0.63Sn0.37,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Mg-Sn/Mg0.63Sn0.37_1133K.traj
+A,binary/Mg-Sn/Mg0.65Sn0.35,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Mg-Sn/Mg0.65Sn0.35_1073K.traj
+A,binary/Mg-Sn/Mg0.65Sn0.35_T1150K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Mg-Sn/Mg0.65Sn0.35_1150K.traj
+A,binary/Mg/Mg_1000K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_1000K.traj
+A,binary/Mg/Mg_1033K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_1033K.traj
+A,binary/Mg/Mg_1050K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_1050K.traj
+A,binary/Mg/Mg_1073K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_1073K.traj
+A,binary/Mg/Mg_1080K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_1080K.traj
+A,binary/Mg/Mg_1100K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_1100K.traj
+A,binary/Mg/Mg_1133K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_1133K.traj
+A,binary/Mg/Mg_1150K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_1150K.traj
+A,binary/Mg/Mg_1213K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_1213K.traj
+A,binary/Mg/Mg_800K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_800K.traj
+A,binary/Mg/Mg_943K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_943K.traj
+A,binary/Mg/Mg_972K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Mg_972K.traj
+A,binary/Na-Sn/Na0.25Sn0.75,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Na-Sn/Na0.25Sn0.75_810K.traj
+A,binary/Na-Sn/Na0.50Sn0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Na-Sn/Na0.50Sn0.50_873K.traj
+A,binary/Na-Tl/Na0.50Tl0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Na-Tl/Na0.50Tl0.50_673K.traj
+A,binary/Na/Na_305K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Na_305K.traj
+A,binary/Na/Na_633K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Na_633K.traj
+A,binary/Na/Na_673K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Na_673K.traj
+A,binary/Na/Na_750K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Na_750K.traj
+A,binary/Na/Na_810K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Na_810K.traj
+A,binary/Na/Na_873K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Na_873K.traj
+A,binary/Nd/Nd_1500K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Nd_1500K.traj
+A,binary/Ni-Si/Ni0.62Si0.38,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Si/Ni0.62Si0.38_1575K.traj
+A,binary/Ni-Zr/Ni0.050Zr0.950,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.050Zr0.950_1873K.traj
+A,binary/Ni-Zr/Ni0.100Zr0.900,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.100Zr0.900_1873K.traj
+A,binary/Ni-Zr/Ni0.200Zr0.800,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.200Zr0.800_1873K.traj
+A,binary/Ni-Zr/Ni0.26Zr0.74,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.26Zr0.74_1261K.traj
+A,binary/Ni-Zr/Ni0.300Zr0.700,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.300Zr0.700_1873K.traj
+A,binary/Ni-Zr/Ni0.400Zr0.600,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.400Zr0.600_1873K.traj
+A,binary/Ni-Zr/Ni0.500Zr0.500,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.500Zr0.500_1873K.traj
+A,binary/Ni-Zr/Ni0.600Zr0.400,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.600Zr0.400_1873K.traj
+A,binary/Ni-Zr/Ni0.700Zr0.300,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.700Zr0.300_1873K.traj
+A,binary/Ni-Zr/Ni0.900Zr0.100,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.900Zr0.100_1873K.traj
+A,binary/Ni-Zr/Ni0.950Zr0.050,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Ni-Zr/Ni0.950Zr0.050_1873K.traj
+A,binary/Ni/Ni_1261K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ni_1261K.traj
+A,binary/Ni/Ni_1575K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ni_1575K.traj
+A,binary/Ni/Ni_1923K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ni_1923K.traj
+A,binary/Pb-Sn/Pb0.50Sn0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Pb-Sn/Pb0.50Sn0.50_623K.traj
+A,binary/Pb/Pb_1033K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Pb_1033K.traj
+A,binary/Pb/Pb_1100K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Pb_1100K.traj
+A,binary/Pb/Pb_623K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Pb_623K.traj
+A,binary/Pb/Pb_623K,"no rounded H,T match in Slurm output",
+A,binary/Pb/Pb_680K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Pb_680K.traj
+A,binary/Pb/Pb_875K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Pb_875K.traj
+A,binary/Pb/Pb_943K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Pb_943K.traj
+A,binary/Pd-Si/Pd0.70Si0.30,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Pd-Si/Pd0.70Si0.30_1600K.traj
+A,binary/Pd/Pd_1600K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Pd_1600K.traj
+A,binary/Sb-Sn/Sb0.50Sn0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Sb-Sn/Sb0.50Sn0.50_950K.traj
+A,binary/Sb/Sb_1100K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sb_1100K.traj
+A,binary/Sb/Sb_1108K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sb_1108K.traj
+A,binary/Sb/Sb_1158K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sb_1158K.traj
+A,binary/Sb/Sb_640K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sb_640K.traj
+A,binary/Sb/Sb_783K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sb_783K.traj
+A,binary/Sb/Sb_800K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sb_800K.traj
+A,binary/Sb/Sb_923K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sb_923K.traj
+A,binary/Sb/Sb_950K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sb_950K.traj
+A,binary/Sb/Sb_971K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sb_971K.traj
+A,binary/Sc/Sc_1600K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sc_1600K.traj
+A,binary/Se-Tl/Se0.40Tl0.60,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Se-Tl/Se0.40Tl0.60_700K.traj
+A,binary/Se/Se_700K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Se_700K.traj
+A,binary/Si/Si_1000K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Si_1000K.traj
+A,binary/Si/Si_1281K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Si_1281K.traj
+A,binary/Si/Si_1575K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Si_1575K.traj
+A,binary/Si/Si_1600K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Si_1600K.traj
+A,binary/Sm/Sm_1500K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sm_1500K.traj
+A,binary/Sn-Zn/Sn0.40Zn0.60,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Sn-Zn/Sn0.40Zn0.60_923K.traj
+A,binary/Sn-Zn/Sn0.50Zn0.50,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/Sn-Zn/Sn0.50Zn0.50_750K.traj
+A,binary/Sn/Sn_1070K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_1070K.traj
+A,binary/Sn/Sn_1073K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_1073K.traj
+A,binary/Sn/Sn_1133K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_1133K.traj
+A,binary/Sn/Sn_1150K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_1150K.traj
+A,binary/Sn/Sn_1200K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_1200K.traj
+A,binary/Sn/Sn_1213K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_1213K.traj
+A,binary/Sn/Sn_1250K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_1250K.traj
+A,binary/Sn/Sn_623K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_623K.traj
+A,binary/Sn/Sn_675K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_675K.traj
+A,binary/Sn/Sn_698K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_698K.traj
+A,binary/Sn/Sn_700K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_700K.traj
+A,binary/Sn/Sn_750K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_750K.traj
+A,binary/Sn/Sn_810K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_810K.traj
+A,binary/Sn/Sn_873K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_873K.traj
+A,binary/Sn/Sn_900K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_900K.traj
+A,binary/Sn/Sn_923K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_923K.traj
+A,binary/Sn/Sn_950K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Sn_950K.traj
+A,binary/Te/Te_800K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Te_800K.traj
+A,binary/Te/Te_870K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Te_870K.traj
+A,binary/Te/Te_990K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Te_990K.traj
+A,binary/Ti/Ti_1500K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ti_1500K.traj
+A,binary/Ti/Ti_2000K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Ti_2000K.traj
+A,binary/Tl/Tl_673K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Tl_673K.traj
+A,binary/Tl/Tl_700K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Tl_700K.traj
+A,binary/Tl/Tl_823K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Tl_823K.traj
+A,binary/Zn/Zn_750K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Zn_750K.traj
+A,binary/Zn/Zn_923K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Zn_923K.traj
+A,binary/Zr/Zr_1261K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Zr_1261K.traj
+A,binary/Zr/Zr_1500K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Zr_1500K.traj
+A,binary/Zr/Zr_1963K,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md/pure/Zr_1963K.traj
+A,triple/Cu-Ni-Zr/Cu0.6071Ni0.1414Zr0.2515,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6071Ni0.1414Zr0.2515_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6071Ni0.1414Zr0.2515,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.6457Ni0.1275Zr0.2268,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6457Ni0.1275Zr0.2268_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6684Ni0.1194Zr0.2122,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6684Ni0.1194Zr0.2122_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7015Ni0.1075Zr0.1910,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7015Ni0.1075Zr0.1910_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5200Ni0.1728Zr0.3072,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5200Ni0.1728Zr0.3072_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5229Ni0.1718Zr0.3053,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5229Ni0.1718Zr0.3053_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5366Ni0.1668Zr0.2966,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5366Ni0.1668Zr0.2966_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5366Ni0.1668Zr0.2966,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.5500Ni0.1620Zr0.2880,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5500Ni0.1620Zr0.2880_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5500Ni0.1620Zr0.2880,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.5645Ni0.1568Zr0.2787,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5645Ni0.1568Zr0.2787_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5645Ni0.1568Zr0.2787,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.5790Ni0.1516Zr0.2694,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5790Ni0.1516Zr0.2694_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5790Ni0.1516Zr0.2694,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.5929Ni0.1466Zr0.2605,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5929Ni0.1466Zr0.2605_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5929Ni0.1466Zr0.2605,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.5973Ni0.1450Zr0.2577,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5973Ni0.1450Zr0.2577_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5973Ni0.1450Zr0.2577,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.6281Ni0.1339Zr0.2380,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6281Ni0.1339Zr0.2380_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6281Ni0.1339Zr0.2380,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.6628Ni0.1214Zr0.2158,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6628Ni0.1214Zr0.2158_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6798Ni0.1153Zr0.2049,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6798Ni0.1153Zr0.2049_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7182Ni0.1014Zr0.1804,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7182Ni0.1014Zr0.1804_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7373Ni0.0946Zr0.1681,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7373Ni0.0946Zr0.1681_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7458Ni0.0915Zr0.1627,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7458Ni0.0915Zr0.1627_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7599Ni0.0864Zr0.1537,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7599Ni0.0864Zr0.1537_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7850Ni0.0774Zr0.1376,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7850Ni0.0774Zr0.1376_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7850Ni0.0774Zr0.1376,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.8050Ni0.0702Zr0.1248,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8050Ni0.0702Zr0.1248_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8050Ni0.0702Zr0.1248,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.8269Ni0.0623Zr0.1108,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8269Ni0.0623Zr0.1108_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8269Ni0.0623Zr0.1108,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.8368Ni0.0588Zr0.1044,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8368Ni0.0588Zr0.1044_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8368Ni0.0588Zr0.1044,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.8514Ni0.0535Zr0.0951,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8514Ni0.0535Zr0.0951_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8514Ni0.0535Zr0.0951,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.8828Ni0.0422Zr0.0750,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8828Ni0.0422Zr0.0750_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8828Ni0.0422Zr0.0750,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.9127Ni0.0314Zr0.0559,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.9127Ni0.0314Zr0.0559_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.9127Ni0.0314Zr0.0559,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.9264Ni0.0265Zr0.0471,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.9264Ni0.0265Zr0.0471_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.9264Ni0.0265Zr0.0471,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.9378Ni0.0224Zr0.0398,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.9378Ni0.0224Zr0.0398_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.9378Ni0.0224Zr0.0398,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.9637Ni0.0131Zr0.0232,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.9637Ni0.0131Zr0.0232_1568K.traj
+A,triple/Ni-Zr-Al/Al0.1105Ni0.3203Zr0.5692,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.1105Ni0.3203Zr0.5692_1565K.traj
+A,triple/Ni-Zr-Al/Al0.1267Ni0.3144Zr0.5589,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.1267Ni0.3144Zr0.5589_1565K.traj
+A,triple/Ni-Zr-Al/Al0.2092Ni0.2847Zr0.5061,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.2092Ni0.2847Zr0.5061_1565K.traj
+A,triple/Ni-Zr-Al/Al0.2778Ni0.2600Zr0.4622,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.2778Ni0.2600Zr0.4622_1565K.traj
+A,triple/Ni-Zr-Al/Al0.3687Ni0.4040Zr0.2273,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.3687Ni0.4040Zr0.2273_1565K.traj
+A,triple/Ni-Zr-Al/Al0.3998Ni0.3842Zr0.2160,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.3998Ni0.3842Zr0.2160_1565K.traj
+A,triple/Ni-Zr-Al/Al0.3998Ni0.3842Zr0.2160,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.4218Ni0.3700Zr0.2082,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4218Ni0.3700Zr0.2082_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4418Ni0.3574Zr0.2008,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4418Ni0.3574Zr0.2008_1565K.traj
+A,triple/Ni-Zr-Al/Al0.7049Ni0.1890Zr0.1061,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.7049Ni0.1890Zr0.1061_1565K.traj
+A,triple/Ni-Zr-Al/Al0.7336Ni0.1706Zr0.0958,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.7336Ni0.1706Zr0.0958_1565K.traj
+A,triple/Cu-Ni-Zr/Cu0.0102Ni0.6335Zr0.3563,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.0102Ni0.6335Zr0.3563_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.0294Ni0.6212Zr0.3494,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.0294Ni0.6212Zr0.3494_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8176Ni0.1167Zr0.0657,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8176Ni0.1167Zr0.0657_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8176Ni0.1167Zr0.0657,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.8298Ni0.1089Zr0.0613,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8298Ni0.1089Zr0.0613_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8298Ni0.1089Zr0.0613,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.8337Ni0.1064Zr0.0599,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8337Ni0.1064Zr0.0599_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8337Ni0.1064Zr0.0599,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.8506Ni0.0956Zr0.0538,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8506Ni0.0956Zr0.0538_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8722Ni0.0818Zr0.0460,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8722Ni0.0818Zr0.0460_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8889Ni0.0711Zr0.0400,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8889Ni0.0711Zr0.0400_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.8937Ni0.0680Zr0.0383,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.8937Ni0.0680Zr0.0383_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.9079Ni0.0589Zr0.0332,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.9079Ni0.0589Zr0.0332_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.9324Ni0.0433Zr0.0243,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.9324Ni0.0433Zr0.0243_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.9523Ni0.0305Zr0.0172,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.9523Ni0.0305Zr0.0172_1568K.traj
+A,triple/Ag-Cu-Ga/Ag0.2820Cu0.3590Ga0.3590,"no rounded H,T match in Slurm output",
+A,triple/Ag-Cu-Ga/Ag0.3070Cu0.3465Ga0.3465,"no rounded H,T match in Slurm output",
+A,triple/Ag-Cu-Ga/Ag0.3300Cu0.3350Ga0.3350,"no rounded H,T match in Slurm output",
+A,triple/Ag-Cu-Ga/Ag0.3520Cu0.3240Ga0.3240,"no rounded H,T match in Slurm output",
+A,triple/Ag-Cu-Ga/Ag0.3740Cu0.3130Ga0.3130,"no rounded H,T match in Slurm output",
+A,triple/Ag-Cu-Ga/Ag0.3950Cu0.3025Ga0.3025,"no rounded H,T match in Slurm output",
+A,triple/Al-Ge-Fe/Al0.100Ge0.450Fe0.450,"no rounded H,T match in Slurm output",
+A,triple/Al-Ge-Fe/Al0.200Ge0.400Fe0.400,"no rounded H,T match in Slurm output",
+A,triple/Al-Ge-Fe/Al0.300Ge0.595Fe0.105,"no rounded H,T match in Slurm output",
+A,triple/Al-Ge-Fe/Al0.400Ge0.510Fe0.090,"no rounded H,T match in Slurm output",
+A,triple/Al-Ge-Fe/Al0.500Ge0.425Fe0.075,"no rounded H,T match in Slurm output",
+A,triple/Al-Ge-Fe/Al0.600Ge0.340Fe0.060,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Al0.0045Cu0.4579Zr0.5376,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.0045Cu0.4579Zr0.5376_1450K.traj
+A,triple/Cu-Al-Zr/Al0.0226Cu0.4496Zr0.5278,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.0226Cu0.4496Zr0.5278_1450K.traj
+A,triple/Cu-Al-Zr/Al0.0548Cu0.4348Zr0.5104,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.0548Cu0.4348Zr0.5104_1450K.traj
+A,triple/Cu-Al-Zr/Al0.0750Cu0.4255Zr0.4995,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.0750Cu0.4255Zr0.4995_1450K.traj
+A,triple/Cu-Al-Zr/Al0.1102Cu0.4093Zr0.4805,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.1102Cu0.4093Zr0.4805_1450K.traj
+A,triple/Cu-Al-Zr/Al0.1381Cu0.3965Zr0.4654,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.1381Cu0.3965Zr0.4654_1450K.traj
+A,triple/Cu-Al-Zr/Al0.1498Cu0.3911Zr0.4591,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.1498Cu0.3911Zr0.4591_1450K.traj
+A,triple/Cu-Al-Zr/Al0.1583Cu0.3872Zr0.4545,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.1583Cu0.3872Zr0.4545_1450K.traj
+A,triple/Cu-Al-Zr/Al0.1658Cu0.3837Zr0.4505,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.1658Cu0.3837Zr0.4505_1450K.traj
+A,triple/Cu-Al-Zr/Al0.1840Cu0.3754Zr0.4407,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.1840Cu0.3754Zr0.4407_1450K.traj
+A,triple/Cu-Al-Zr/Al0.1988Cu0.3685Zr0.4326,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.1988Cu0.3685Zr0.4326_1450K.traj
+A,triple/Cu-Al-Zr/Al0.1988Cu0.3685Zr0.4326,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Al0.2117Cu0.3626Zr0.4257,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.2117Cu0.3626Zr0.4257_1450K.traj
+A,triple/Cu-Al-Zr/Al0.2117Cu0.3626Zr0.4257,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Al0.2288Cu0.3548Zr0.4165,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.2288Cu0.3548Zr0.4165_1450K.traj
+A,triple/Cu-Al-Zr/Al0.2288Cu0.3548Zr0.4165,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Al0.2491Cu0.3454Zr0.4055,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.2491Cu0.3454Zr0.4055_1450K.traj
+A,triple/Cu-Al-Zr/Al0.2491Cu0.3454Zr0.4055,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Al0.2502Cu0.3449Zr0.4049,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.2502Cu0.3449Zr0.4049_1450K.traj
+A,triple/Cu-Al-Zr/Al0.2726Cu0.3346Zr0.3928,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.2726Cu0.3346Zr0.3928_1450K.traj
+A,triple/Cu-Al-Zr/Al0.3014Cu0.3213Zr0.3772,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.3014Cu0.3213Zr0.3772_1450K.traj
+A,triple/Cu-Al-Zr/Al0.3110Cu0.3170Zr0.3721,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.3110Cu0.3170Zr0.3721_1450K.traj
+A,triple/Cu-Al-Zr/Al0.3387Cu0.3042Zr0.3571,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.3387Cu0.3042Zr0.3571_1450K.traj
+A,triple/Cu-Al-Zr/Al0.3515Cu0.2983Zr0.3502,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.3515Cu0.2983Zr0.3502_1450K.traj
+A,triple/Cu-Al-Zr/Al0.3591Cu0.2948Zr0.3461,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.3591Cu0.2948Zr0.3461_1450K.traj
+A,triple/Cu-Al-Zr/Al0.3719Cu0.2889Zr0.3392,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.3719Cu0.2889Zr0.3392_1450K.traj
+A,triple/Cu-Al-Zr/Al0.3719Cu0.2889Zr0.3392,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Al0.3943Cu0.2786Zr0.3271,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.3943Cu0.2786Zr0.3271_1450K.traj
+A,triple/Cu-Al-Zr/Al0.3943Cu0.2786Zr0.3271,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Al0.4690Cu0.2443Zr0.2867,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Al0.4690Cu0.2443Zr0.2867_1450K.traj
+A,triple/Cu-Al-Zr/Al0.4690Cu0.2443Zr0.2867,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.0100Al0.8118Zr0.3762,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.0100Al0.8118Zr0.3762_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.0100Al0.8118Zr0.3762,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.0245Al0.7999Zr0.3707,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.0245Al0.7999Zr0.3707_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.0245Al0.7999Zr0.3707,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.0564Al0.7737Zr0.3586,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.0564Al0.7737Zr0.3586_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.0564Al0.7737Zr0.3586,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.0952Al0.7419Zr0.3438,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.0952Al0.7419Zr0.3438_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.0952Al0.7419Zr0.3438,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.1207Al0.7210Zr0.3341,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.1207Al0.7210Zr0.3341_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.1285Al0.7146Zr0.3312,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.1285Al0.7146Zr0.3312_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.1384Al0.7065Zr0.3274,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.1384Al0.7065Zr0.3274_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.1671Al0.6829Zr0.3165,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.1671Al0.6829Zr0.3165_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.1915Al0.6630Zr0.3072,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.1915Al0.6630Zr0.3072_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.2225Al0.6376Zr0.2955,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.2225Al0.6376Zr0.2955_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.2358Al0.6266Zr0.2904,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.2358Al0.6266Zr0.2904_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.2369Al0.6257Zr0.2900,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.2369Al0.6257Zr0.2900_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.2381Al0.6248Zr0.2895,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.2381Al0.6248Zr0.2895_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.2645Al0.6031Zr0.2795,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.2645Al0.6031Zr0.2795_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.2834Al0.5876Zr0.2723,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.2834Al0.5876Zr0.2723_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.3022Al0.5722Zr0.2652,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.3022Al0.5722Zr0.2652_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.3022Al0.5722Zr0.2652,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.3033Al0.5713Zr0.2647,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.3033Al0.5713Zr0.2647_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.3077Al0.5677Zr0.2631,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.3077Al0.5677Zr0.2631_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.3199Al0.5577Zr0.2584,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.3199Al0.5577Zr0.2584_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.3199Al0.5577Zr0.2584,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.3376Al0.5432Zr0.2517,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.3376Al0.5432Zr0.2517_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.3465Al0.5359Zr0.2483,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.3465Al0.5359Zr0.2483_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.3564Al0.5277Zr0.2446,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.3564Al0.5277Zr0.2446_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.3764Al0.5114Zr0.2370,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.3764Al0.5114Zr0.2370_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.3886Al0.5014Zr0.2323,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.3886Al0.5014Zr0.2323_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.3941Al0.4969Zr0.2302,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.3941Al0.4969Zr0.2302_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4051Al0.4878Zr0.2261,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4051Al0.4878Zr0.2261_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4063Al0.4869Zr0.2256,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4063Al0.4869Zr0.2256_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4207Al0.4750Zr0.2201,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4207Al0.4750Zr0.2201_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4207Al0.4750Zr0.2201,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.4251Al0.4714Zr0.2185,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4251Al0.4714Zr0.2185_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4251Al0.4714Zr0.2185,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.4285Al0.4686Zr0.2172,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4285Al0.4686Zr0.2172_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4416Al0.4579Zr0.2122,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4416Al0.4579Zr0.2122_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4416Al0.4579Zr0.2122,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.4506Al0.4505Zr0.2088,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4506Al0.4505Zr0.2088_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4506Al0.4505Zr0.2088,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.4517Al0.4496Zr0.2083,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4517Al0.4496Zr0.2083_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4517Al0.4496Zr0.2083,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Cu0.4605Al0.4424Zr0.2050,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4605Al0.4424Zr0.2050_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4694Al0.4351Zr0.2016,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4694Al0.4351Zr0.2016_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4715Al0.4334Zr0.2008,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4715Al0.4334Zr0.2008_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4761Al0.4296Zr0.1991,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4761Al0.4296Zr0.1991_2045K.traj
+A,triple/Cu-Al-Zr/Cu0.4827Al0.4242Zr0.1966,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Cu0.4827Al0.4242Zr0.1966_2045K.traj
+A,triple/Cu-Al-Zr/Zr0.0013Cu0.4494Al0.5493,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.0013Cu0.4494Al0.5493_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.0169Cu0.4424Al0.5407,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.0169Cu0.4424Al0.5407_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.0459Cu0.4293Al0.5247,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.0459Cu0.4293Al0.5247_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.0631Cu0.4216Al0.5153,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.0631Cu0.4216Al0.5153_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.0802Cu0.4139Al0.5059,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.0802Cu0.4139Al0.5059_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.0972Cu0.4063Al0.4966,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.0972Cu0.4063Al0.4966_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.1133Cu0.3990Al0.4877,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.1133Cu0.3990Al0.4877_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.1370Cu0.3884Al0.4747,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.1370Cu0.3884Al0.4747_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.1465Cu0.3841Al0.4694,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.1465Cu0.3841Al0.4694_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.1465Cu0.3841Al0.4694,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Zr0.1541Cu0.3806Al0.4652,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.1541Cu0.3806Al0.4652_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.1541Cu0.3806Al0.4652,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Zr0.1605Cu0.3778Al0.4617,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.1605Cu0.3778Al0.4617_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.1605Cu0.3778Al0.4617,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Zr0.1668Cu0.3749Al0.4582,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.1668Cu0.3749Al0.4582_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.1755Cu0.3710Al0.4535,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.1755Cu0.3710Al0.4535_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.1808Cu0.3686Al0.4506,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.1808Cu0.3686Al0.4506_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.1808Cu0.3686Al0.4506,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Zr0.1861Cu0.3663Al0.4477,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.1861Cu0.3663Al0.4477_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.1861Cu0.3663Al0.4477,"no rounded H,T match in Slurm output",
+A,triple/Cu-Al-Zr/Zr0.1903Cu0.3644Al0.4453,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.1903Cu0.3644Al0.4453_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.1990Cu0.3604Al0.4405,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.1990Cu0.3604Al0.4405_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.2140Cu0.3537Al0.4323,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.2140Cu0.3537Al0.4323_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.2344Cu0.3445Al0.4211,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.2344Cu0.3445Al0.4211_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.2536Cu0.3359Al0.4105,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.2536Cu0.3359Al0.4105_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.2729Cu0.3272Al0.3999,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.2729Cu0.3272Al0.3999_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.2890Cu0.3199Al0.3911,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.2890Cu0.3199Al0.3911_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.2985Cu0.3157Al0.3858,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.2985Cu0.3157Al0.3858_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.3083Cu0.3113Al0.3805,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.3083Cu0.3113Al0.3805_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.3157Cu0.3079Al0.3764,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.3157Cu0.3079Al0.3764_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.3286Cu0.3021Al0.3693,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.3286Cu0.3021Al0.3693_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.3587Cu0.2886Al0.3527,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.3587Cu0.2886Al0.3527_1450K.traj
+A,triple/Cu-Al-Zr/Zr0.3661Cu0.2853Al0.3487,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Al-Zr/Zr0.3661Cu0.2853Al0.3487_1450K.traj
+A,triple/Cu-Ni-Zr/Cu0.0122Ni0.3556Zr0.6322,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.0122Ni0.3556Zr0.6322_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.0363Ni0.6168Zr0.3469,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.0363Ni0.6168Zr0.3469_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.0374Ni0.6161Zr0.3465,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.0374Ni0.6161Zr0.3465_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.0482Ni0.6092Zr0.3426,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.0482Ni0.6092Zr0.3426_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.0483Ni0.3426Zr0.6091,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.0483Ni0.3426Zr0.6091_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.0719Ni0.5940Zr0.3341,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.0719Ni0.5940Zr0.3341_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.0927Ni0.3266Zr0.5807,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.0927Ni0.3266Zr0.5807_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.0957Ni0.5788Zr0.3255,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.0957Ni0.5788Zr0.3255_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1029Ni0.5741Zr0.3230,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1029Ni0.5741Zr0.3230_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1061Ni0.5721Zr0.3218,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1061Ni0.5721Zr0.3218_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1139Ni0.5671Zr0.3190,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1139Ni0.5671Zr0.3190_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1325Ni0.3123Zr0.5552,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1325Ni0.3123Zr0.5552_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1385Ni0.5514Zr0.3101,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1385Ni0.5514Zr0.3101_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1405Ni0.3094Zr0.5501,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1405Ni0.3094Zr0.5501_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1445Ni0.3080Zr0.5475,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1445Ni0.3080Zr0.5475_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1492Ni0.3063Zr0.5445,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1492Ni0.3063Zr0.5445_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1639Ni0.5351Zr0.3010,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1639Ni0.5351Zr0.3010_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1688Ni0.5320Zr0.2992,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1688Ni0.5320Zr0.2992_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1688Ni0.5320Zr0.2992,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.1736Ni0.5289Zr0.2975,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1736Ni0.5289Zr0.2975_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1759Ni0.5274Zr0.2967,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1759Ni0.5274Zr0.2967_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1759Ni0.5274Zr0.2967,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.1958Ni0.5147Zr0.2895,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.1958Ni0.5147Zr0.2895_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.1958Ni0.5147Zr0.2895,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.2193Ni0.4996Zr0.2811,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.2193Ni0.4996Zr0.2811_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.2227Ni0.4975Zr0.2798,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.2227Ni0.4975Zr0.2798_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.2281Ni0.4940Zr0.2779,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.2281Ni0.4940Zr0.2779_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.2321Ni0.4915Zr0.2764,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.2321Ni0.4915Zr0.2764_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.2534Ni0.4778Zr0.2688,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.2534Ni0.4778Zr0.2688_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.2746Ni0.4643Zr0.2611,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.2746Ni0.4643Zr0.2611_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.2770Ni0.4627Zr0.2603,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.2770Ni0.4627Zr0.2603_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.2770Ni0.4627Zr0.2603,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.2824Ni0.4593Zr0.2583,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.2824Ni0.4593Zr0.2583_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.2824Ni0.4593Zr0.2583,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.2854Ni0.4573Zr0.2573,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.2854Ni0.4573Zr0.2573_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.2854Ni0.4573Zr0.2573,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.2954Ni0.4509Zr0.2537,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.2954Ni0.4509Zr0.2537_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.2997Ni0.4482Zr0.2521,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.2997Ni0.4482Zr0.2521_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.2997Ni0.4482Zr0.2521,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3062Ni0.4440Zr0.2498,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3062Ni0.4440Zr0.2498_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3062Ni0.4440Zr0.2498,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3071Ni0.4435Zr0.2494,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3071Ni0.4435Zr0.2494_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3071Ni0.4435Zr0.2494,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3086Ni0.4425Zr0.2489,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3086Ni0.4425Zr0.2489_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3086Ni0.4425Zr0.2489,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3143Ni0.4388Zr0.2469,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3143Ni0.4388Zr0.2469_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3143Ni0.4388Zr0.2469,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3253Ni0.4318Zr0.2429,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3253Ni0.4318Zr0.2429_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3253Ni0.4318Zr0.2429,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3264Ni0.4311Zr0.2425,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3264Ni0.4311Zr0.2425_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3264Ni0.4311Zr0.2425,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3267Ni0.4309Zr0.2424,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3267Ni0.4309Zr0.2424_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3324Ni0.4273Zr0.2403,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3324Ni0.4273Zr0.2403_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3324Ni0.4273Zr0.2403,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3336Ni0.4265Zr0.2399,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3336Ni0.4265Zr0.2399_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3349Ni0.4257Zr0.2394,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3349Ni0.4257Zr0.2394_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3355Ni0.4253Zr0.2392,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3355Ni0.4253Zr0.2392_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3355Ni0.4253Zr0.2392,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3369Ni0.4244Zr0.2387,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3369Ni0.4244Zr0.2387_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3474Ni0.4177Zr0.2349,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3474Ni0.4177Zr0.2349_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3508Ni0.4155Zr0.2337,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3508Ni0.4155Zr0.2337_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3551Ni0.4127Zr0.2322,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3551Ni0.4127Zr0.2322_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3652Ni0.4063Zr0.2285,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3652Ni0.4063Zr0.2285_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3652Ni0.4063Zr0.2285,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3655Ni0.4061Zr0.2284,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3655Ni0.4061Zr0.2284_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3668Ni0.4052Zr0.2280,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3668Ni0.4052Zr0.2280_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3686Ni0.2273Zr0.4041,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3686Ni0.2273Zr0.4041_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3713Ni0.2263Zr0.4024,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3713Ni0.2263Zr0.4024_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3749Ni0.2250Zr0.4001,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3749Ni0.2250Zr0.4001_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3752Ni0.2249Zr0.3999,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3752Ni0.2249Zr0.3999_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3760Ni0.3994Zr0.2246,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3760Ni0.3994Zr0.2246_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3760Ni0.3994Zr0.2246,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3811Ni0.2228Zr0.3961,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3811Ni0.2228Zr0.3961_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3899Ni0.3905Zr0.2196,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3899Ni0.3905Zr0.2196_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.3899Ni0.3905Zr0.2196,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.3955Ni0.2176Zr0.3869,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.3955Ni0.2176Zr0.3869_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4014Ni0.3831Zr0.2155,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4014Ni0.3831Zr0.2155_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4015Ni0.3830Zr0.2155,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4015Ni0.3830Zr0.2155_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4060Ni0.3802Zr0.2138,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4060Ni0.3802Zr0.2138_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4132Ni0.2112Zr0.3756,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4132Ni0.2112Zr0.3756_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4144Ni0.2108Zr0.3748,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4144Ni0.2108Zr0.3748_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4199Ni0.2088Zr0.3713,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4199Ni0.2088Zr0.3713_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4206Ni0.3708Zr0.2086,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4206Ni0.3708Zr0.2086_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4318Ni0.3636Zr0.2046,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4318Ni0.3636Zr0.2046_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4474Ni0.3537Zr0.1989,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4474Ni0.3537Zr0.1989_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4505Ni0.3517Zr0.1978,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4505Ni0.3517Zr0.1978_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4515Ni0.3510Zr0.1975,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4515Ni0.3510Zr0.1975_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4647Ni0.3426Zr0.1927,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4647Ni0.3426Zr0.1927_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.4842Ni0.3301Zr0.1857,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.4842Ni0.3301Zr0.1857_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5009Ni0.3194Zr0.1797,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5009Ni0.3194Zr0.1797_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5017Ni0.3189Zr0.1794,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5017Ni0.3189Zr0.1794_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5083Ni0.3147Zr0.1770,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5083Ni0.3147Zr0.1770_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5284Ni0.3018Zr0.1698,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5284Ni0.3018Zr0.1698_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5431Ni0.2924Zr0.1645,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5431Ni0.2924Zr0.1645_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5491Ni0.2886Zr0.1623,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5491Ni0.2886Zr0.1623_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5494Ni0.2884Zr0.1622,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5494Ni0.2884Zr0.1622_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5552Ni0.2847Zr0.1601,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5552Ni0.2847Zr0.1601_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5625Ni0.2800Zr0.1575,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5625Ni0.2800Zr0.1575_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5639Ni0.2791Zr0.1570,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5639Ni0.2791Zr0.1570_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5675Ni0.2768Zr0.1557,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5675Ni0.2768Zr0.1557_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.5843Ni0.2660Zr0.1497,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.5843Ni0.2660Zr0.1497_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6021Ni0.2547Zr0.1432,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6021Ni0.2547Zr0.1432_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6062Ni0.2520Zr0.1418,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6062Ni0.2520Zr0.1418_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6163Ni0.2456Zr0.1381,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6163Ni0.2456Zr0.1381_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6370Ni0.2323Zr0.1307,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6370Ni0.2323Zr0.1307_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6519Ni0.2228Zr0.1253,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6519Ni0.2228Zr0.1253_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6519Ni0.2228Zr0.1253,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.6700Ni0.2112Zr0.1188,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6700Ni0.2112Zr0.1188_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6700Ni0.2112Zr0.1188,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.6781Ni0.2060Zr0.1159,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6781Ni0.2060Zr0.1159_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6781Ni0.2060Zr0.1159,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.6819Ni0.2036Zr0.1145,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.6819Ni0.2036Zr0.1145_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.6819Ni0.2036Zr0.1145,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.7010Ni0.1914Zr0.1076,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7010Ni0.1914Zr0.1076_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7010Ni0.1914Zr0.1076,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.7244Ni0.1764Zr0.0992,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7244Ni0.1764Zr0.0992_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7244Ni0.1764Zr0.0992,"no rounded H,T match in Slurm output",
+A,triple/Cu-Ni-Zr/Cu0.7427Ni0.1647Zr0.0926,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7427Ni0.1647Zr0.0926_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7471Ni0.1619Zr0.0910,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7471Ni0.1619Zr0.0910_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7581Ni0.1548Zr0.0871,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7581Ni0.1548Zr0.0871_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7802Ni0.1407Zr0.0791,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7802Ni0.1407Zr0.0791_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.7959Ni0.1306Zr0.0735,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.7959Ni0.1306Zr0.0735_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.9815Ni0.0118Zr0.0067,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.9815Ni0.0118Zr0.0067_1568K.traj
+A,triple/Cu-Ni-Zr/Cu0.9887Ni0.0041Zr0.0072,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Cu-Ni-Zr/Cu0.9887Ni0.0041Zr0.0072_1568K.traj
+A,triple/In-Au-Ga/In0.6469Au0.1766Ga0.1766,"no rounded H,T match in Slurm output",
+A,triple/In-Au-Ga/In0.6692Au0.1654Ga0.1654,"no rounded H,T match in Slurm output",
+A,triple/In-Au-Ga/In0.7117Au0.1442Ga0.1442,"no rounded H,T match in Slurm output",
+A,triple/In-Au-Ga/In0.7289Au0.1356Ga0.1356,"no rounded H,T match in Slurm output",
+A,triple/In-Au-Ga/In0.7482Au0.1259Ga0.1259,"no rounded H,T match in Slurm output",
+A,triple/In-Au-Ga/In0.7594Au0.1203Ga0.1203,"no rounded H,T match in Slurm output",
+A,triple/Li-Ag-Sb/Li0.3388Ag0.3306Sb0.3306,"no rounded H,T match in Slurm output",
+A,triple/Li-Ag-Sb/Li0.3665Ag0.3167Sb0.3167,"no rounded H,T match in Slurm output",
+A,triple/Li-Ag-Sb/Li0.3869Ag0.3066Sb0.3066,"no rounded H,T match in Slurm output",
+A,triple/Li-Ag-Sb/Li0.4071Ag0.2965Sb0.2965,"no rounded H,T match in Slurm output",
+A,triple/Li-Ag-Sb/Li0.4498Ag0.2751Sb0.2751,"no rounded H,T match in Slurm output",
+A,triple/Li-Ag-Sb/Li0.4648Ag0.2676Sb0.2676,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.0025Ni0.3590Zr0.6385,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0025Ni0.3590Zr0.6385_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0038Ni0.6378Zr0.3584,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0038Ni0.6378Zr0.3584_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0077Ni0.3572Zr0.6351,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0077Ni0.3572Zr0.6351_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0215Ni0.6262Zr0.3523,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0215Ni0.6262Zr0.3523_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0217Ni0.3522Zr0.6261,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0217Ni0.3522Zr0.6261_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0282Ni0.6220Zr0.3498,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0282Ni0.6220Zr0.3498_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0524Ni0.6065Zr0.3411,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0524Ni0.6065Zr0.3411_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0524Ni0.6065Zr0.3411,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.0613Ni0.6007Zr0.3380,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0613Ni0.6007Zr0.3380_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0613Ni0.6007Zr0.3380,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.0679Ni0.5965Zr0.3356,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0679Ni0.5965Zr0.3356_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0679Ni0.5965Zr0.3356,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.0681Ni0.3355Zr0.5964,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0681Ni0.3355Zr0.5964_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0681Ni0.3355Zr0.5964,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.0746Ni0.5923Zr0.3331,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0746Ni0.5923Zr0.3331_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0746Ni0.5923Zr0.3331,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.0790Ni0.5894Zr0.3316,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.0790Ni0.5894Zr0.3316_1565K.traj
+A,triple/Ni-Zr-Al/Al0.0790Ni0.5894Zr0.3316,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.1121Ni0.5683Zr0.3196,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.1121Ni0.5683Zr0.3196_1565K.traj
+A,triple/Ni-Zr-Al/Al0.1121Ni0.5683Zr0.3196,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.1232Ni0.5612Zr0.3156,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.1232Ni0.5612Zr0.3156_1565K.traj
+A,triple/Ni-Zr-Al/Al0.1232Ni0.5612Zr0.3156,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.1287Ni0.3137Zr0.5576,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.1287Ni0.3137Zr0.5576_1565K.traj
+A,triple/Ni-Zr-Al/Al0.1427Ni0.3084Zr0.5489,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.1427Ni0.3084Zr0.5489_1565K.traj
+A,triple/Ni-Zr-Al/Al0.1730Ni0.2977Zr0.5293,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.1730Ni0.2977Zr0.5293_1565K.traj
+A,triple/Ni-Zr-Al/Al0.2214Ni0.2803Zr0.4983,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.2214Ni0.2803Zr0.4983_1565K.traj
+A,triple/Ni-Zr-Al/Al0.2314Ni0.2767Zr0.4919,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.2314Ni0.2767Zr0.4919_1565K.traj
+A,triple/Ni-Zr-Al/Al0.2596Ni0.2666Zr0.4738,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.2596Ni0.2666Zr0.4738_1565K.traj
+A,triple/Ni-Zr-Al/Al0.2802Ni0.4608Zr0.2590,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.2802Ni0.4608Zr0.2590_1565K.traj
+A,triple/Ni-Zr-Al/Al0.2848Ni0.4577Zr0.2575,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.2848Ni0.4577Zr0.2575_1565K.traj
+A,triple/Ni-Zr-Al/Al0.2878Ni0.2564Zr0.4558,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.2878Ni0.2564Zr0.4558_1565K.traj
+A,triple/Ni-Zr-Al/Al0.2878Ni0.2564Zr0.4558,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.2940Ni0.2542Zr0.4518,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.2940Ni0.2542Zr0.4518_1565K.traj
+A,triple/Ni-Zr-Al/Al0.3135Ni0.4394Zr0.2471,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.3135Ni0.4394Zr0.2471_1565K.traj
+A,triple/Ni-Zr-Al/Al0.3244Ni0.4324Zr0.2432,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.3244Ni0.4324Zr0.2432_1565K.traj
+A,triple/Ni-Zr-Al/Al0.3312Ni0.4280Zr0.2408,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.3312Ni0.4280Zr0.2408_1565K.traj
+A,triple/Ni-Zr-Al/Al0.3445Ni0.4195Zr0.2360,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.3445Ni0.4195Zr0.2360_1565K.traj
+A,triple/Ni-Zr-Al/Al0.3466Ni0.4182Zr0.2352,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.3466Ni0.4182Zr0.2352_1565K.traj
+A,triple/Ni-Zr-Al/Al0.3843Ni0.3940Zr0.2217,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.3843Ni0.3940Zr0.2217_1565K.traj
+A,triple/Ni-Zr-Al/Al0.3952Ni0.3871Zr0.2177,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.3952Ni0.3871Zr0.2177_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4085Ni0.3786Zr0.2129,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4085Ni0.3786Zr0.2129_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4240Ni0.3686Zr0.2074,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4240Ni0.3686Zr0.2074_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4285Ni0.3660Zr0.2055,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4285Ni0.3660Zr0.2055_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4394Ni0.3588Zr0.2018,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4394Ni0.3588Zr0.2018_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4462Ni0.3544Zr0.1994,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4462Ni0.3544Zr0.1994_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4483Ni0.3531Zr0.1986,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4483Ni0.3531Zr0.1986_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4549Ni0.3490Zr0.1961,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4549Ni0.3490Zr0.1961_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4594Ni0.3462Zr0.1944,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4594Ni0.3462Zr0.1944_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4594Ni0.3462Zr0.1944,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.4682Ni0.3409Zr0.1909,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4682Ni0.3409Zr0.1909_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4682Ni0.3409Zr0.1909,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.4705Ni0.3394Zr0.1901,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.4705Ni0.3394Zr0.1901_1565K.traj
+A,triple/Ni-Zr-Al/Al0.4705Ni0.3394Zr0.1901,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.5080Ni0.3150Zr0.1770,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.5080Ni0.3150Zr0.1770_1565K.traj
+A,triple/Ni-Zr-Al/Al0.5080Ni0.3150Zr0.1770,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.5257Ni0.3037Zr0.1706,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.5257Ni0.3037Zr0.1706_1565K.traj
+A,triple/Ni-Zr-Al/Al0.5257Ni0.3037Zr0.1706,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.5346Ni0.2982Zr0.1672,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.5346Ni0.2982Zr0.1672_1565K.traj
+A,triple/Ni-Zr-Al/Al0.6694Ni0.2118Zr0.1188,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.6694Ni0.2118Zr0.1188_1565K.traj
+A,triple/Ni-Zr-Al/Al0.6916Ni0.1975Zr0.1109,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.6916Ni0.1975Zr0.1109_1565K.traj
+A,triple/Ni-Zr-Al/Al0.7071Ni0.1875Zr0.1054,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.7071Ni0.1875Zr0.1054_1565K.traj
+A,triple/Ni-Zr-Al/Al0.7576Ni0.0873Zr0.1551,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.7576Ni0.0873Zr0.1551_1565K.traj
+A,triple/Ni-Zr-Al/Al0.7576Ni0.0873Zr0.1551,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.7668Ni0.1493Zr0.0839,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.7668Ni0.1493Zr0.0839_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8000Ni0.1280Zr0.0720,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8000Ni0.1280Zr0.0720_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8060Ni0.0698Zr0.1242,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8060Ni0.0698Zr0.1242_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8060Ni0.0698Zr0.1242,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.8110Ni0.1210Zr0.0680,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8110Ni0.1210Zr0.0680_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8180Ni0.0655Zr0.1165,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8180Ni0.0655Zr0.1165_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8180Ni0.0655Zr0.1165,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.8221Ni0.1139Zr0.0640,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8221Ni0.1139Zr0.0640_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8282Ni0.0618Zr0.1100,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8282Ni0.0618Zr0.1100_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8282Ni0.0618Zr0.1100,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.8332Ni0.1068Zr0.0600,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8332Ni0.1068Zr0.0600_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8402Ni0.0575Zr0.1023,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8402Ni0.0575Zr0.1023_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8402Ni0.0575Zr0.1023,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.8523Ni0.0532Zr0.0945,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8523Ni0.0532Zr0.0945_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8523Ni0.0532Zr0.0945,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.8530Ni0.0941Zr0.0529,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8530Ni0.0941Zr0.0529_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8624Ni0.0495Zr0.0881,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8624Ni0.0495Zr0.0881_1565K.traj
+A,triple/Ni-Zr-Al/Al0.8624Ni0.0495Zr0.0881,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.8708Ni0.0827Zr0.0465,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.8708Ni0.0827Zr0.0465_1565K.traj
+A,triple/Ni-Zr-Al/Al0.9018Ni0.0628Zr0.0354,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.9018Ni0.0628Zr0.0354_1565K.traj
+A,triple/Ni-Zr-Al/Al0.9167Ni0.0300Zr0.0533,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.9167Ni0.0300Zr0.0533_1565K.traj
+A,triple/Ni-Zr-Al/Al0.9167Ni0.0300Zr0.0533,"no rounded H,T match in Slurm output",
+A,triple/Ni-Zr-Al/Al0.9309Ni0.0249Zr0.0442,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.9309Ni0.0249Zr0.0442_1565K.traj
+A,triple/Ni-Zr-Al/Al0.9571Ni0.0275Zr0.0154,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.9571Ni0.0275Zr0.0154_1565K.traj
+A,triple/Ni-Zr-Al/Al0.9833Ni0.0060Zr0.0107,"need production coordinates, momenta, energies, cell, stress for H0, pressure and phase",PROJECT_A/miedema_pipline/stucture/md_triple/Ni-Zr-Al/Al0.9833Ni0.0060Zr0.0107_1565K.traj
+A,triple/Y-Al-Ga/Y0.100Al0.450Ga0.450,"no rounded H,T match in Slurm output",
+A,triple/Y-Al-Ga/Y0.200Al0.400Ga0.400,"no rounded H,T match in Slurm output",
+A,triple/Y-Al-Ga/Y0.300Al0.210Ga0.490,"no rounded H,T match in Slurm output",
+A,triple/Y-Al-Ga/Y0.300Al0.350Ga0.350,"no rounded H,T match in Slurm output",
+A,triple/Y-Al-Ga/Y0.400Al0.180Ga0.420,"no rounded H,T match in Slurm output",
+A,triple/Y-Al-Ga/Y0.500Al0.150Ga0.350,"no rounded H,T match in Slurm output",
+A,triple/Y-Al-Ga/Y0.600Al0.120Ga0.280,"no rounded H,T match in Slurm output",
+A,triple/Y-Ga-Ge/Y0.050Ga0.380Ge0.570,"no rounded H,T match in Slurm output",
+A,triple/Y-Ga-Ge/Y0.050Ga0.903Ge0.143,"no rounded H,T match in Slurm output",
+A,triple/Y-Ga-Ge/Y0.100Ga0.360Ge0.540,"no rounded H,T match in Slurm output",
+A,triple/Y-Ga-Ge/Y0.150Ga0.340Ge0.510,"no rounded H,T match in Slurm output",
+A,triple/Y-Ga-Ge/Y0.200Ga0.320Ge0.480,"no rounded H,T match in Slurm output",
+A,triple/Y-Ga-Ge/Y0.250Ga0.300Ge0.450,"no rounded H,T match in Slurm output",
+A,triple/Y-Ga-Ge/Y0.300Ga0.280Ge0.420,"no rounded H,T match in Slurm output",
+A,triple/Y-Ga-Ge/Y0.350Ga0.260Ge0.390,"no rounded H,T match in Slurm output",
+A,triple/Zn-Ni-Sn/Zn0.0763Ni0.1293Sn0.7944,"no rounded H,T match in Slurm output",
+A,triple/Zn-Ni-Sn/Zn0.0942Ni0.1268Sn0.7790,"no rounded H,T match in Slurm output",
+A,triple/Zn-Ni-Sn/Zn0.0971Ni0.1264Sn0.7765,"no rounded H,T match in Slurm output",
+A,triple/Zn-Ni-Sn/Zn0.1065Ni0.1251Sn0.7684,"no rounded H,T match in Slurm output",
+A,triple/Zn-Ni-Sn/Zn0.1162Ni0.1237Sn0.7601,"no rounded H,T match in Slurm output",
+A,triple/Zn-Ni-Sn/Zn0.1245Ni0.1226Sn0.7530,"no rounded H,T match in Slurm output",
+A,triple/Zn-Ni-Sn/Zn0.2662Ni0.1027Sn0.6311,"no rounded H,T match in Slurm output",
+A,triple/Zn-Ni-Sn/Zn0.2839Ni0.1003Sn0.6158,"no rounded H,T match in Slurm output",

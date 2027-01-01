@@ -1,0 +1,9 @@
+﻿id,formula,counts,formation,formation_cell,experiment,archive_A,A_structure,A_mp_id
+FORM-01,AlHf,Hf=2 Al=2,-38.18128622591495,-38.181417654584294,-39.9,-38.37063160496143,grace_work/miedema_pipline/relax_structure/Al0.5 Hf0.5/Al0.5 Hf0.5/Al0.5 Hf0.5_relaxed.vasp,mp-249-GGA
+FORM-02,AlIr,Al=1 Ir=1,-91.22513132572173,-91.22544534336771,-92.8,-91.48909567530018,grace_work/miedema_pipline/relax_structure/Al0.5 Ir0.5/Al0.5 Ir0.5/Al0.5 Ir0.5_relaxed.vasp,mp-1885-GGA
+FORM-03,VB2,V=1 B=2,-73.1531873102983,-73.15343912020354,-70.7,-71.4042415274481,grace_work/miedema_pipline/relax_structure/B0.5 V0.5/B0.66666667 V0.33333333/B0.66666667 V0.33333333_relaxed.vasp,mp-1491-GGA
+FORM-04,Mo2C,Mo=8 C=4,-10.40848322351785,-10.408519051883921,-11.6,-10.79392449268805,grace_work/miedema_pipline/relax_structure/C0.5 Mo0.5/C0.33333333 Mo0.66666667/C0.33333333 Mo0.66666667_relaxed.vasp,mp-1552-GGA
+FORM-05,CoB,Co=4 B=4,-35.3885749654968,-35.38869678101894,-34.7,-36.341863123112056,grace_work/miedema_pipline/relax_structure/B0.5 Co0.5/B0.5 Co0.5/B0.5 Co0.5_relaxed.vasp,mp-20857-GGA
+FORM-06,LaAl2,La=2 Al=4,-47.92888513425983,-47.92905011638115,-49.9,-49.38383596967063,grace_work/miedema_pipline/relax_structure/Al0.5 La0.5/Al0.66666667 La0.33333333/Al0.66666667 La0.33333333_relaxed.vasp,mp-2694-GGA
+FORM-07,ErPt,Er=4 Pt=4,-127.20028636177375,-127.20072421408385,-81.2,-127.73983036000854,grace_work/miedema_pipline/relax_structure/Er0.5 Pt0.5/Er0.5 Pt0.5/Er0.5 Pt0.5_relaxed.vasp,mp-1025444-GGA
+FORM-08,CeBi,Ce=1 Bi=1,-77.05281347095966,-77.05307870426489,-114.6,-77.50022928326439,grace_work/miedema_pipline/relax_structure/Bi0.5 Ce0.5/Bi0.5 Ce0.5/Bi0.5 Ce0.5_relaxed.vasp,mp-23285-GGA
