@@ -6,10 +6,10 @@
   "sem_limit": 0.5,
   "progress": {
     "planned_reps": 318,
-    "completed_reps": 7,
-    "passed_reps": 7,
+    "completed_reps": 8,
+    "passed_reps": 8,
     "flagged_reps": 0,
-    "missing_reps": 311,
+    "missing_reps": 310,
     "planned_states": 106,
     "complete_states": 0,
     "accepted_states": 0,
@@ -160,8 +160,8 @@
       "codes": [
         "AN-1.10"
       ],
-      "completed": 0,
-      "approved_reps": 0,
+      "completed": 1,
+      "approved_reps": 1,
       "flags": {},
       "accepted": false,
       "mean_h": null,
