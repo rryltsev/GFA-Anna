@@ -268,5 +268,25 @@
     "slot": 11,
     "tag": "md-local-r10-01",
     "url": "https://github.com/rryltsev/GFA-Anna/releases/download/md-local-r10-01/r10-011-REF-Zr-1565-r2-13000-76000-34cbcf86991e.zip"
+  },
+  "r10-011-REF-Zr-1565-r2-77000-80000-54fbcb8ef7a7.zip": {
+    "asset_id": 984790640,
+    "first": 77000,
+    "last": 80000,
+    "sha256": "54fbcb8ef7a7e39695e043bf9ee2bc12197e0bda9374da9762f7b893baece2e5",
+    "size": 914178,
+    "slot": 11,
+    "tag": "md-local-r10-01",
+    "url": "https://github.com/rryltsev/GFA-Anna/releases/download/md-local-r10-01/r10-011-REF-Zr-1565-r2-77000-80000-54fbcb8ef7a7.zip"
+  },
+  "r10-012-Ni36Zr64-1565-r2-00000-01000-f702e443399a.zip": {
+    "asset_id": 984790978,
+    "first": 0,
+    "last": 1000,
+    "sha256": "f702e443399aca69813ccd2fed88ff05c8ce0eba8a917b17ebca4883e7544b91",
+    "size": 327596,
+    "slot": 12,
+    "tag": "md-local-r10-01",
+    "url": "https://github.com/rryltsev/GFA-Anna/releases/download/md-local-r10-01/r10-012-Ni36Zr64-1565-r2-00000-01000-f702e443399a.zip"
   }
 }
