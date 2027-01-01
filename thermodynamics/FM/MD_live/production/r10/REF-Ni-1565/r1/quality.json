@@ -1,0 +1,103 @@
+{
+  "composition_power": {},
+  "counts": {
+    "Ni": 800
+  },
+  "flags": [],
+  "frames": 300,
+  "max_cluster": 2,
+  "max_fractional_jump": 0.09490799064329147,
+  "max_ordered_atoms": 2,
+  "mean_h": -5.161487925368469,
+  "mean_q6": 0.3798334420485917,
+  "msd": {
+    "10ps": {
+      "Ni_A2": 16.904368889013025,
+      "all_A2": 16.904368889013025,
+      "origins": 200
+    },
+    "1ps": {
+      "Ni_A2": 1.889009305376162,
+      "all_A2": 1.889009305376162,
+      "origins": 290
+    },
+    "5ps": {
+      "Ni_A2": 8.668325864397687,
+      "all_A2": 8.668325864397687,
+      "origins": 250
+    }
+  },
+  "ok": true,
+  "order_frames": 31,
+  "production_ps": 30.0,
+  "samples": 3000,
+  "sem_h": 0.0009871137393822366,
+  "sem_h_valid": true,
+  "target_K": 1565.0,
+  "thermo": {
+    "density_g_cm3": {
+      "block_frames": 83,
+      "blocks": 36,
+      "difference_halves": 0.0008331118776903068,
+      "difference_se": 0.003469796883418646,
+      "drift_over_se": 0.24010393278971315,
+      "g_frames": 16.113958690518498,
+      "mean": 7.914562511997639,
+      "n_eff": 186.17399098616337,
+      "sem": 0.0017113836286444745,
+      "sem_2block": 0.0019326673683040425
+    },
+    "h": {
+      "block_frames": 136,
+      "blocks": 22,
+      "difference_halves": -0.0005221568354754069,
+      "difference_se": 0.0017800472336661115,
+      "drift_over_se": -0.2933387528149994,
+      "g_frames": 27.035316758945715,
+      "mean": -5.161487925368469,
+      "n_eff": 110.96596451037809,
+      "sem": 0.0008704405756534015,
+      "sem_2block": 0.0009871137393822366
+    },
+    "pressure_bar": {
+      "block_frames": 57,
+      "blocks": 52,
+      "difference_halves": 37.11150332829109,
+      "difference_se": 292.58642738198495,
+      "drift_over_se": 0.12683945615782213,
+      "g_frames": 11.099851196242726,
+      "mean": -28.29053238475343,
+      "n_eff": 270.2738934928689,
+      "offset_over_se": -0.20226918608572658,
+      "sem": 144.875168342912,
+      "sem_2block": 50.62565159127234,
+      "target": 1.01325
+    },
+    "temperature_K": {
+      "block_frames": 42,
+      "blocks": 70,
+      "difference_halves": -4.629917395155189,
+      "difference_se": 3.825493224098509,
+      "drift_over_se": -1.2102798577682086,
+      "g_frames": 8.388094399288393,
+      "mean": 1566.783501355123,
+      "n_eff": 357.6497661083197,
+      "offset_over_se": 0.9293048926703785,
+      "sem": 1.9191778383928189,
+      "sem_2block": 1.858185702512999,
+      "target": 1565.0
+    },
+    "volume_A3_atom": {
+      "block_frames": 83,
+      "blocks": 36,
+      "difference_halves": -0.0012234288299808327,
+      "difference_se": 0.0053976083553931905,
+      "drift_over_se": -0.2266612820766081,
+      "g_frames": 16.112381565223437,
+      "mean": 12.314579671355151,
+      "n_eff": 186.19221422084027,
+      "sem": 0.0026619793396766896,
+      "sem_2block": 0.0030036580786872743
+    }
+  }
+}
