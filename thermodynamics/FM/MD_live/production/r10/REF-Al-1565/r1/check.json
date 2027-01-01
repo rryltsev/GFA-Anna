@@ -1,11 +1,11 @@
 {
-  "chain": "8bd8ac03f7eca2300582a18864d1c3e4358c26f0dae2efecfedf32c95fc3446d",
+  "chain": "0cac1113764cd958fb4e686d08b1524befd82f74da0ea4ea7fbb26cc25865b9d",
   "complete": false,
   "id": "REF-Al-1565",
-  "production_samples": 0,
+  "production_samples": 500,
   "rep": 1,
-  "samples": 1101,
+  "samples": 5501,
   "slot": 1,
-  "step": 11000,
-  "thermo_sha256": "e68f792fca642951cb4662aba544f86b8d7a7dd3296f48b61001f79851ad9595"
+  "step": 55000,
+  "thermo_sha256": "85f92d1218ccdf7628f8e666c32c3a8b92b383f668cba5f66fac13946ebe22f4"
 }
