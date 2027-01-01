@@ -129,17 +129,17 @@
       "thermo_sha256": "d60ff1e7635fbf685a8add93d65644513505e9e713f7f3c85adf1261261d40ef"
     },
     {
-      "chain": "b1d1d7c136f2c7e17d41ac9005168f0a42e6ab8645afdf4137d8cbe495a31e37",
+      "chain": "f776a7d4ed797e4355f76b910f99b130177ecf7302380270c7343c0353fa02cd",
       "complete": false,
       "id": "REF-Zr-1565",
-      "production_samples": 0,
+      "production_samples": 2600,
       "rep": 2,
-      "samples": 1201,
+      "samples": 7601,
       "slot": 11,
-      "step": 12000,
-      "thermo_sha256": "55f031cf00027dfc34a9a36d3f55697b43aedb8218fa411547c11f7798da66ec"
+      "step": 76000,
+      "thermo_sha256": "ab40e3c10a80ebc698d8f509aec2a14e56f542924e5ff6641b696fa352f12bae"
     }
   ],
-  "steps": 812000,
-  "verified_assets": 26
+  "steps": 876000,
+  "verified_assets": 27
 }
