@@ -228,5 +228,35 @@
     "slot": 10,
     "tag": "md-local-r10-01",
     "url": "https://github.com/rryltsev/GFA-Anna/releases/download/md-local-r10-01/r10-010-REF-Ni-1565-r2-00000-35000-7d97bb078a1a.zip"
+  },
+  "r10-010-REF-Ni-1565-r2-36000-80000-609134044a85.zip": {
+    "asset_id": 984645948,
+    "first": 36000,
+    "last": 80000,
+    "sha256": "609134044a859ff7d0770cb1758421dc9f81a85bd6e202f850f89a031d4d0ef2",
+    "size": 10304395,
+    "slot": 10,
+    "tag": "md-local-r10-01",
+    "url": "https://github.com/rryltsev/GFA-Anna/releases/download/md-local-r10-01/r10-010-REF-Ni-1565-r2-36000-80000-609134044a85.zip"
+  },
+  "r10-011-REF-Zr-1565-r2-00000-02000-9434b4aadd4f.zip": {
+    "asset_id": 984646519,
+    "first": 0,
+    "last": 2000,
+    "sha256": "9434b4aadd4f0db257445b04052f5a56a71171e0faac4e04180c0480bf5ccc4f",
+    "size": 554309,
+    "slot": 11,
+    "tag": "md-local-r10-01",
+    "url": "https://github.com/rryltsev/GFA-Anna/releases/download/md-local-r10-01/r10-011-REF-Zr-1565-r2-00000-02000-9434b4aadd4f.zip"
+  },
+  "r10-011-REF-Zr-1565-r2-03000-12000-5cd09ff9ee4a.zip": {
+    "asset_id": 984667501,
+    "first": 3000,
+    "last": 12000,
+    "sha256": "5cd09ff9ee4ad4f9fa865e9f9f7cfa2c8648c82d0ad87083f79a947d833ac294",
+    "size": 2279705,
+    "slot": 11,
+    "tag": "md-local-r10-01",
+    "url": "https://github.com/rryltsev/GFA-Anna/releases/download/md-local-r10-01/r10-011-REF-Zr-1565-r2-03000-12000-5cd09ff9ee4a.zip"
   }
 }
