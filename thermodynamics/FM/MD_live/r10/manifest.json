@@ -1,0 +1,178 @@
+{
+  "approved_by": "Codex under delegated authority",
+  "approved_utc": "2027-01-01T10:19:19Z",
+  "archive_check": {
+    "max_abs": 4.1353874,
+    "mean_abs": 0.7873616,
+    "n": 29,
+    "r": 0.897204,
+    "without_673": 0.8304785
+  },
+  "audit_commit": "3424986e26ae28514d862397602fcea4d0df6919",
+  "audit_complete": true,
+  "binary_controls": 1,
+  "execution": "local only",
+  "external_1566": {
+    "H_last15_minus_first15": [
+      -0.622455785827924,
+      0.5143608227228356
+    ],
+    "MSD10_A2": [
+      14.793028865014508,
+      29.344912004335157
+    ],
+    "accepted": false,
+    "block_tests": 624,
+    "complete": 96,
+    "complete_alloy_states": 29,
+    "completed_flags": {
+      "673/r3": [
+        "density_g_cm3:drift"
+      ],
+      "674/r3": [
+        "temperature_K:off_target"
+      ],
+      "681/r1": [
+        "density_g_cm3:drift"
+      ],
+      "682/r1": [
+        "density_g_cm3:drift"
+      ],
+      "682/r2": [
+        "h:drift",
+        "temperature_K:drift"
+      ]
+    },
+    "density_drift_g_cm3": {
+      "673/r3": {
+        "difference_halves": -0.012730846761708214,
+        "difference_se": 0.0036853937965313673,
+        "mean": 7.196915436829721,
+        "ratio": -3.4544060864514075
+      },
+      "681/r1": {
+        "difference_halves": -0.00994211694883429,
+        "difference_se": 0.0030450833981437776,
+        "mean": 7.105519802728268,
+        "ratio": -3.2649736144812347
+      },
+      "682/r1": {
+        "difference_halves": -0.008562488040069205,
+        "difference_se": 0.0027845386497849702,
+        "mean": 7.0907089534669305,
+        "ratio": -3.0750113814115756
+      }
+    },
+    "extension_complete": 78,
+    "extension_starts": 78,
+    "extension_steps": 6240000,
+    "extension_structural_reviews": 78,
+    "extension_total_steps": 6240000,
+    "final_alloys": 29,
+    "flagged_ids": [
+      "673",
+      "674",
+      "681",
+      "682"
+    ],
+    "local_repeats": 0,
+    "max_cluster": 2,
+    "pair_review": [
+      "664"
+    ],
+    "pair_tests": 78,
+    "pending": 0,
+    "phase_review_required": true,
+    "pilot_starts": 18,
+    "production_running": 0,
+    "running": 0,
+    "short_running": [],
+    "snapshot_utc": "20261231T210808Z",
+    "states": 32,
+    "temperature_K": [
+      1559.1279728372333,
+      1570.0609414736787
+    ],
+    "total_thermo_rows": 288000,
+    "verified_thermo_rows": 234000,
+    "window_diagnostics": {
+      "668/r3": {
+        "H_over3": 1,
+        "rho_over3": 0,
+        "shift_all_15": -0.216845043384
+      },
+      "673/r3": {
+        "H_over3": 1,
+        "rho_over3": 4,
+        "shift_all_15": 0.171427986437
+      },
+      "674/r3": {
+        "H_over3": 0,
+        "rho_over3": 0,
+        "shift_all_15": 0.154636089159
+      },
+      "675/r2": {
+        "H_over3": 1,
+        "rho_over3": 1,
+        "shift_all_15": -0.203937533764
+      },
+      "676/r3": {
+        "H_over3": 4,
+        "rho_over3": 0,
+        "shift_all_15": -0.258355942287
+      },
+      "681/r1": {
+        "H_over3": 5,
+        "rho_over3": 3,
+        "shift_all_15": 0.243683213315
+      },
+      "682/r1": {
+        "H_over3": 0,
+        "rho_over3": 6,
+        "shift_all_15": 0.119695703123
+      },
+      "682/r2": {
+        "H_over3": 7,
+        "rho_over3": 0,
+        "shift_all_15": -0.325475752199
+      }
+    }
+  },
+  "inputs_sha256": {
+    "CALPHAD/stage1/results/D2_ternary.csv": "1e5eda63e10174c8b050fb0feb236a29e04fd7e05bfa5d77ff93cfcd36ec1ec8",
+    "FM/MD_live/r09/appA.csv": "3706f651ed7703ad7a815fd9c602c2a91de0ffdaf20cbbf4491c0d5676f82722",
+    "FM/MD_live/r09/candidates.csv": "1dbeed452e1750b26f69d905ab41a352fe7ad2d6b3afc15f2291d509c7ee603a",
+    "FM/MD_live/r09/comparison29.csv": "82e2614a8929795ff7d512df844e6586bc026ad89a19612f0d5b09984670b6cb",
+    "FM/MD_live/r09/external_1566.csv": "5e7a9aede2348e12ab1a4bc78f30405e317423d3cc1cd55e1e62c17a0b4a8ae7",
+    "FM/MD_live/r09/manifest.json": "0285fafa4e662cce71d364a415cf0bb655ef9f2198b217bca5b5ef13c3ea8b2a",
+    "FM/MD_live/r09/references.csv": "a3beee928c82dd9524d57537f2ad5413f7e4a697299acaf9f51084e7ccdcf0cc",
+    "chapter1/SHA256SUMS.txt": "696418c37f456d48a5586dd4ac014f4773770c80514e2324a1dbff05811fe17e",
+    "chapter1/audit/AlCuZr/results/equilibrium.csv": "a00f042254c60954d9044961828040e5f651e5ddf44444c361f009eb6ed1cce7",
+    "chapter1/audit/AlNiZr/input/NiZr1565.csv": "cfd64a3b78610fff993d5417a91126354f6b11b1365773d7e7d8e6a93216fddc",
+    "chapter1/audit/ChapterComparison/results/archive427.csv": "f509281a32dbec3dfd4b80d22170789f4ad96904c68dbabce3a1470d0c215f79",
+    "chapter1/audit/ChapterComparison/results/binary94.csv": "1816832d4531c97f1b89c41a583427bca7a89a12bccbdfbdcb5652aac931f988",
+    "chapter1/audit/ChapterComparison/results/nominal297.csv": "2f9796a6763338e7e1796d5b280f359fea0fb39b11abf4354b71f984edba35b8",
+    "chapter1/audit/Deffrennes/AlNiZr_91.csv": "6266166cb5a2473b1709ac37f60474d8e46507604c183f6abd36a2e1e96fa1f1",
+    "chapter1/umt/protocol.json": "5745c58666d0df9587dbd856322a5d0d2d9f41fc422c716bcea1bb8b2ca21a68"
+  },
+  "launch_allowed": true,
+  "list_approved": true,
+  "outputs_sha256": {
+    "archive_diagnostic.csv": "e647143e28b53fa801ec384a431dfcd7b866fad8f581656c49662ff84ac2822d",
+    "binary94.csv": "1c51b689160c3af0bbe304e385834d585186714b385c77b7afeac7ba64314e44",
+    "decisions297.csv": "aed092b0442c5e2c8b6f3e697cd81232fec46d992a436a885305762189769b3c",
+    "external_1566.csv": "5e7a9aede2348e12ab1a4bc78f30405e317423d3cc1cd55e1e62c17a0b4a8ae7",
+    "protocol.json": "9a612411bb428ece71fb0649ea995407f8ecf205d9668dad34ff1056edabddb2",
+    "queue.csv": "883fcef78eb957a234254c7aab251fb8ca9a26bd1872d22f2b0d2f6d09f77692",
+    "states.csv": "70053ee4fa503c879371d64b65a5d68a34f00e9526964dad7f48bcb3f30bb506"
+  },
+  "parent": "r09",
+  "pilot_starts": 24,
+  "pure_references": 6,
+  "revision": "r10",
+  "scope": "Chapter 1 CALPHAD audit and comparison for MD selection. Unresolved source and archive issues deferred.",
+  "starts": 318,
+  "states": 106,
+  "ternary_cells": 99,
+  "ternary_observations": 100
+}

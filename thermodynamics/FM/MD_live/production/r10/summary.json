@@ -1,0 +1,2299 @@
+{
+  "revision": "r10",
+  "units": "kJ/mol of atoms",
+  "covariance_units": "(kJ/mol of atoms)^2",
+  "covariance_order": "dH by state ID, addition/ denotes the run 5 balance",
+  "sem_limit": 0.5,
+  "progress": {
+    "planned_reps": 318,
+    "completed_reps": 0,
+    "passed_reps": 0,
+    "flagged_reps": 0,
+    "missing_reps": 318,
+    "planned_states": 106,
+    "complete_states": 0,
+    "accepted_states": 0,
+    "accepted_mixtures": 0,
+    "linked_observations": 0
+  },
+  "states": {
+    "REF-Al-1565": {
+      "role": "pure",
+      "T_K": 1565,
+      "counts": {
+        "Al": 800
+      },
+      "codes": [],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "REF-Ni-1565": {
+      "role": "pure",
+      "T_K": 1565,
+      "counts": {
+        "Ni": 800
+      },
+      "codes": [],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "REF-Zr-1565": {
+      "role": "pure",
+      "T_K": 1565,
+      "counts": {
+        "Zr": 800
+      },
+      "codes": [],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "Ni36Zr64-1565": {
+      "role": "binary",
+      "T_K": 1565,
+      "counts": {
+        "Ni": 288,
+        "Zr": 512
+      },
+      "codes": [],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.08": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 101,
+        "Ni": 252,
+        "Zr": 447
+      },
+      "codes": [
+        "AN-5.08"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.10": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 112,
+        "Ni": 248,
+        "Zr": 440
+      },
+      "codes": [
+        "AN-5.10"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.11": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 140,
+        "Ni": 238,
+        "Zr": 422
+      },
+      "codes": [
+        "AN-5.11"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.10": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 669,
+        "Ni": 84,
+        "Zr": 47
+      },
+      "codes": [
+        "AN-1.10"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.04": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 776,
+        "Ni": 15,
+        "Zr": 9
+      },
+      "codes": [
+        "AN-1.04"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.05": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 748,
+        "Ni": 33,
+        "Zr": 19
+      },
+      "codes": [
+        "AN-1.05"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.06": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 722,
+        "Ni": 50,
+        "Zr": 28
+      },
+      "codes": [
+        "AN-1.06"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.07": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 714,
+        "Ni": 55,
+        "Zr": 31
+      },
+      "codes": [
+        "AN-1.07"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.08": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 703,
+        "Ni": 62,
+        "Zr": 35
+      },
+      "codes": [
+        "AN-1.08"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.09": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 683,
+        "Ni": 75,
+        "Zr": 42
+      },
+      "codes": [
+        "AN-1.09"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.11": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 652,
+        "Ni": 94,
+        "Zr": 54
+      },
+      "codes": [
+        "AN-1.11"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.12": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 644,
+        "Ni": 100,
+        "Zr": 56
+      },
+      "codes": [
+        "AN-1.12"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.13": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 639,
+        "Ni": 103,
+        "Zr": 58
+      },
+      "codes": [
+        "AN-1.13"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.14": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 616,
+        "Ni": 118,
+        "Zr": 66
+      },
+      "codes": [
+        "AN-1.14"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.15": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 587,
+        "Ni": 136,
+        "Zr": 77
+      },
+      "codes": [
+        "AN-1.15"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.16": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 564,
+        "Ni": 151,
+        "Zr": 85
+      },
+      "codes": [
+        "AN-1.16"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.17": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 560,
+        "Ni": 154,
+        "Zr": 86
+      },
+      "codes": [
+        "AN-1.17"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.18": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 551,
+        "Ni": 159,
+        "Zr": 90
+      },
+      "codes": [
+        "AN-1.18"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.19": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 533,
+        "Ni": 171,
+        "Zr": 96
+      },
+      "codes": [
+        "AN-1.19"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.29": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 426,
+        "Ni": 239,
+        "Zr": 135
+      },
+      "codes": [
+        "AN-1.29"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.30": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 415,
+        "Ni": 246,
+        "Zr": 139
+      },
+      "codes": [
+        "AN-1.30"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-1.31": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 414,
+        "Ni": 247,
+        "Zr": 139
+      },
+      "codes": [
+        "AN-1.31"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.03": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 20,
+        "Ni": 499,
+        "Zr": 281
+      },
+      "codes": [
+        "AN-2.03"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.04": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 57,
+        "Ni": 476,
+        "Zr": 267
+      },
+      "codes": [
+        "AN-2.04"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.18": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 244,
+        "Ni": 356,
+        "Zr": 200
+      },
+      "codes": [
+        "AN-2.18"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.19": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 261,
+        "Ni": 345,
+        "Zr": 194
+      },
+      "codes": [
+        "AN-2.19"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.20": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 267,
+        "Ni": 341,
+        "Zr": 192
+      },
+      "codes": [
+        "AN-2.20"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.21": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 263,
+        "Ni": 343,
+        "Zr": 194
+      },
+      "codes": [
+        "AN-2.21"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.22": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 272,
+        "Ni": 338,
+        "Zr": 190
+      },
+      "codes": [
+        "AN-2.22"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.23": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 289,
+        "Ni": 327,
+        "Zr": 184
+      },
+      "codes": [
+        "AN-2.23"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.24": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 306,
+        "Ni": 316,
+        "Zr": 178
+      },
+      "codes": [
+        "AN-2.24"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.25": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 312,
+        "Ni": 313,
+        "Zr": 175
+      },
+      "codes": [
+        "AN-2.25"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.26": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 308,
+        "Ni": 315,
+        "Zr": 177
+      },
+      "codes": [
+        "AN-2.26"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.27": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 315,
+        "Ni": 310,
+        "Zr": 175
+      },
+      "codes": [
+        "AN-2.27"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.28": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 332,
+        "Ni": 300,
+        "Zr": 168
+      },
+      "codes": [
+        "AN-2.28"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.29": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 347,
+        "Ni": 290,
+        "Zr": 163
+      },
+      "codes": [
+        "AN-2.29"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.30": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 353,
+        "Ni": 286,
+        "Zr": 161
+      },
+      "codes": [
+        "AN-2.30"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.31": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 350,
+        "Ni": 288,
+        "Zr": 162
+      },
+      "codes": [
+        "AN-2.31"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.32": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 356,
+        "Ni": 284,
+        "Zr": 160
+      },
+      "codes": [
+        "AN-2.32"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.33": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 369,
+        "Ni": 276,
+        "Zr": 155
+      },
+      "codes": [
+        "AN-2.33"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.34": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 372,
+        "Ni": 274,
+        "Zr": 154
+      },
+      "codes": [
+        "AN-2.34"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-2.35": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 367,
+        "Ni": 277,
+        "Zr": 156
+      },
+      "codes": [
+        "AN-2.35"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.03": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 13,
+        "Ni": 503,
+        "Zr": 284
+      },
+      "codes": [
+        "AN-3.03"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.04": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 40,
+        "Ni": 486,
+        "Zr": 274
+      },
+      "codes": [
+        "AN-3.04"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.05": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 53,
+        "Ni": 478,
+        "Zr": 269
+      },
+      "codes": [
+        "AN-3.05"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.06": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 52,
+        "Ni": 479,
+        "Zr": 269
+      },
+      "codes": [
+        "AN-3.06"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.07": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 61,
+        "Ni": 473,
+        "Zr": 266
+      },
+      "codes": [
+        "AN-3.07"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.22": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 250,
+        "Ni": 352,
+        "Zr": 198
+      },
+      "codes": [
+        "AN-3.22"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.23": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 274,
+        "Ni": 337,
+        "Zr": 189
+      },
+      "codes": [
+        "AN-3.23"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.24": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 293,
+        "Ni": 324,
+        "Zr": 183
+      },
+      "codes": [
+        "AN-3.24"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.25": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 299,
+        "Ni": 320,
+        "Zr": 181
+      },
+      "codes": [
+        "AN-3.25"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.26": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 295,
+        "Ni": 323,
+        "Zr": 182
+      },
+      "codes": [
+        "AN-3.26"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.27": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 302,
+        "Ni": 318,
+        "Zr": 180
+      },
+      "codes": [
+        "AN-3.27"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.28": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 320,
+        "Ni": 307,
+        "Zr": 173
+      },
+      "codes": [
+        "AN-3.28"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.29": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 337,
+        "Ni": 296,
+        "Zr": 167
+      },
+      "codes": [
+        "AN-3.29"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.30": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 354,
+        "Ni": 285,
+        "Zr": 161
+      },
+      "codes": [
+        "AN-3.30"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.31": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 360,
+        "Ni": 282,
+        "Zr": 158
+      },
+      "codes": [
+        "AN-3.31"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-3.32": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 355,
+        "Ni": 285,
+        "Zr": 160
+      },
+      "codes": [
+        "AN-3.32"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-4.04": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 767,
+        "Ni": 12,
+        "Zr": 21
+      },
+      "codes": [
+        "AN-4.04"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-4.05": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 750,
+        "Ni": 18,
+        "Zr": 32
+      },
+      "codes": [
+        "AN-4.05"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.04": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 18,
+        "Ni": 281,
+        "Zr": 501
+      },
+      "codes": [
+        "AN-5.04"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.05": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 53,
+        "Ni": 269,
+        "Zr": 478
+      },
+      "codes": [
+        "AN-5.05"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.06": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 88,
+        "Ni": 256,
+        "Zr": 456
+      },
+      "codes": [
+        "AN-5.06"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.07": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 104,
+        "Ni": 251,
+        "Zr": 445
+      },
+      "codes": [
+        "AN-5.07"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.09": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 98,
+        "Ni": 253,
+        "Zr": 449
+      },
+      "codes": [
+        "AN-5.09"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.12": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 167,
+        "Ni": 228,
+        "Zr": 405
+      },
+      "codes": [
+        "AN-5.12"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.13": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 178,
+        "Ni": 224,
+        "Zr": 398
+      },
+      "codes": [
+        "AN-5.13"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.14": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 173,
+        "Ni": 226,
+        "Zr": 401
+      },
+      "codes": [
+        "AN-5.14"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.15": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 169,
+        "Ni": 227,
+        "Zr": 404
+      },
+      "codes": [
+        "AN-5.15"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.16": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 180,
+        "Ni": 223,
+        "Zr": 397
+      },
+      "codes": [
+        "AN-5.16"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.17": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 206,
+        "Ni": 214,
+        "Zr": 380
+      },
+      "codes": [
+        "AN-5.17"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.18": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 227,
+        "Ni": 206,
+        "Zr": 367
+      },
+      "codes": [
+        "AN-5.18"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.20": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 228,
+        "Ni": 206,
+        "Zr": 366
+      },
+      "codes": [
+        "AN-5.20"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.21": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 222,
+        "Ni": 208,
+        "Zr": 370
+      },
+      "codes": [
+        "AN-5.21"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AN-5.22": {
+      "role": "alloy",
+      "T_K": 1565,
+      "counts": {
+        "Al": 231,
+        "Ni": 205,
+        "Zr": 364
+      },
+      "codes": [
+        "AN-5.22"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "REF-Al-1485": {
+      "role": "pure",
+      "T_K": 1485,
+      "counts": {
+        "Al": 800
+      },
+      "codes": [],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "REF-Cu-1485": {
+      "role": "pure",
+      "T_K": 1485,
+      "counts": {
+        "Cu": 800
+      },
+      "codes": [],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "REF-Zr-1485": {
+      "role": "pure",
+      "T_K": 1485,
+      "counts": {
+        "Zr": 800
+      },
+      "codes": [],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_436_356_8": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 436,
+        "Zr": 8,
+        "Cu": 356
+      },
+      "codes": [
+        "AC-3.1.03"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_429_351_20": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 429,
+        "Zr": 20,
+        "Cu": 351
+      },
+      "codes": [
+        "AC-3.1.04",
+        "AC-3.1.06"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_422_358_20": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 422,
+        "Zr": 20,
+        "Cu": 358
+      },
+      "codes": [
+        "AC-3.1.05"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_420_344_36": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 420,
+        "Zr": 36,
+        "Cu": 344
+      },
+      "codes": [
+        "AC-3.1.07"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_413_337_50": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 413,
+        "Zr": 50,
+        "Cu": 337
+      },
+      "codes": [
+        "AC-3.1.08"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_406_344_50": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 406,
+        "Zr": 50,
+        "Cu": 344
+      },
+      "codes": [
+        "AC-3.1.09"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_413_338_49": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 413,
+        "Zr": 49,
+        "Cu": 338
+      },
+      "codes": [
+        "AC-3.1.10"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_406_332_62": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 406,
+        "Zr": 62,
+        "Cu": 332
+      },
+      "codes": [
+        "AC-3.1.11"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_396_324_80": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 396,
+        "Zr": 80,
+        "Cu": 324
+      },
+      "codes": [
+        "AC-3.1.12"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_390_330_80": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 390,
+        "Zr": 80,
+        "Cu": 330
+      },
+      "codes": [
+        "AC-3.1.13"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_397_325_78": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 397,
+        "Zr": 78,
+        "Cu": 325
+      },
+      "codes": [
+        "AC-3.1.14"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_387_317_96": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 387,
+        "Zr": 96,
+        "Cu": 317
+      },
+      "codes": [
+        "AC-3.1.15"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_378_309_113": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 378,
+        "Zr": 113,
+        "Cu": 309
+      },
+      "codes": [
+        "AC-3.1.16"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_373_316_111": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 373,
+        "Zr": 111,
+        "Cu": 316
+      },
+      "codes": [
+        "AC-3.1.17"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_380_311_109": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 380,
+        "Zr": 109,
+        "Cu": 311
+      },
+      "codes": [
+        "AC-3.1.18"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_372_304_124": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 372,
+        "Zr": 124,
+        "Cu": 304
+      },
+      "codes": [
+        "AC-3.1.19"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_368_310_122": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 368,
+        "Zr": 122,
+        "Cu": 310
+      },
+      "codes": [
+        "AC-3.1.20"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_374_306_120": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 374,
+        "Zr": 120,
+        "Cu": 306
+      },
+      "codes": [
+        "AC-3.1.21"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_17_359_424": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 17,
+        "Zr": 424,
+        "Cu": 359
+      },
+      "codes": [
+        "AC-5.1.03"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_40_349_411": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 40,
+        "Zr": 411,
+        "Cu": 349
+      },
+      "codes": [
+        "AC-5.1.04"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_65_338_397": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 65,
+        "Zr": 397,
+        "Cu": 338
+      },
+      "codes": [
+        "AC-5.1.05"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_63_347_390": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 63,
+        "Zr": 390,
+        "Cu": 347
+      },
+      "codes": [
+        "AC-5.1.06"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_62_339_399": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 62,
+        "Zr": 399,
+        "Cu": 339
+      },
+      "codes": [
+        "AC-5.1.07"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    },
+    "AC_1485_89_326_385": {
+      "role": "alloy",
+      "T_K": 1485,
+      "counts": {
+        "Al": 89,
+        "Zr": 385,
+        "Cu": 326
+      },
+      "codes": [
+        "AC-5.1.08"
+      ],
+      "completed": 0,
+      "approved_reps": 0,
+      "flags": {},
+      "accepted": false,
+      "mean_h": null,
+      "sem_h": null,
+      "dH": null,
+      "sem_dH": null,
+      "status": "incomplete"
+    }
+  },
+  "covariance": {
+    "ids": [],
+    "lower_triangle": []
+  },
+  "run5": {
+    "AN-5.08": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.10": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.11": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.04": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.05": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.06": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.07": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.09": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.12": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.13": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.14": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.15": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.16": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.17": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.18": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.20": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.21": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    },
+    "AN-5.22": {
+      "accepted": false,
+      "status": "waiting_inputs"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "plan": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
+  "progress": {
+    "accepted_mixtures": 0,
+    "accepted_states": 0,
+    "complete_states": 0,
+    "completed_reps": 0,
+    "flagged_reps": 0,
+    "linked_observations": 0,
+    "missing_reps": 318,
+    "passed_reps": 0,
+    "planned_reps": 318,
+    "planned_states": 106
+  },
+  "starts": [
+    {
+      "chain": "430a4c4df4c728b880059b1c70c54d210667007a0221ab19684388890badc8a3",
+      "complete": false,
+      "id": "REF-Al-1565",
+      "production_samples": 0,
+      "rep": 1,
+      "samples": 701,
+      "slot": 1,
+      "step": 7000,
+      "thermo_sha256": "bc930b87fd65969e6f3dd5752b7175d843fe7fd7fa130cf182dd622feb3d98f1"
+    }
+  ],
+  "steps": 7000,
+  "verified_assets": 0
+}
