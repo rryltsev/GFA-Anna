@@ -2,18 +2,18 @@
   "plan": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
   "progress": {
     "accepted_mixtures": 0,
-    "accepted_states": 0,
-    "complete_states": 0,
-    "completed_reps": 13,
+    "accepted_states": 1,
+    "complete_states": 1,
+    "completed_reps": 14,
     "diagnostics": 3,
     "flagged_reps": 0,
     "linked_observations": 0,
-    "missing_reps": 113,
-    "passed_reps": 13,
+    "missing_reps": 112,
+    "passed_reps": 14,
     "planned_reps": 126,
     "planned_states": 41,
-    "series_done": 10,
-    "series_passed": 10,
+    "series_done": 11,
+    "series_passed": 11,
     "series_reps": 123
   },
   "schedule": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
@@ -162,17 +162,28 @@
       "thermo_sha256": "9a618abc75dd9dd6fd5f8c4c191ee3abc48f897a42cb74da757a9e04e748dab5"
     },
     {
-      "chain": "febebe71c5fb1b6ff015907d126cd73578a633b10df1ba8137c01a334313c7ff",
-      "complete": false,
+      "chain": "1ef07cfb24c8c7295382d5ceff07b3ccb2a46ce88678f3e338ba0f35f04c4499",
+      "complete": true,
       "id": "REF-Al-1565",
+      "production_samples": 3000,
+      "rep": 3,
+      "samples": 8001,
+      "slot": 17,
+      "step": 80000,
+      "thermo_sha256": "31cd04566d34018f9e252b68fb652e40bbcaac24b7b0eb409c0cce20f00dc7ff"
+    },
+    {
+      "chain": "47dbd8882403daaac8cc970afb7080d7163ca0070fe11b5f6ecb302446585db7",
+      "complete": false,
+      "id": "REF-Ni-1565",
       "production_samples": 0,
       "rep": 3,
-      "samples": 4201,
-      "slot": 17,
-      "step": 42000,
-      "thermo_sha256": "924b627aca64001e68b8a3c3ca67fa950a7f63c22053b089bc696fe53b16fea4"
+      "samples": 2501,
+      "slot": 18,
+      "step": 25000,
+      "thermo_sha256": "46452adc7d1c827d811e4fd89e3a40e6b2696f4419ba215540985f4e1e4f0836"
     }
   ],
-  "steps": 1082000,
-  "verified_assets": 34
+  "steps": 1145000,
+  "verified_assets": 36
 }

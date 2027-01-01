@@ -1,0 +1,14 @@
+{
+  "accepted_for_pooling": true,
+  "chain": "1ef07cfb24c8c7295382d5ceff07b3ccb2a46ce88678f3e338ba0f35f04c4499",
+  "finished": "2027-01-01T18:35:16Z",
+  "flags": [],
+  "job": {
+    "group": "pilot",
+    "id": "REF-Al-1565",
+    "rep": "3",
+    "seed": "271010017",
+    "slot": "17"
+  },
+  "quality_sha256": "db75c14cf32d536537157c2313459954952a01e180a67f50a956ec41d68df62b"
+}
