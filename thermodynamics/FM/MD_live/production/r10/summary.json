@@ -31,18 +31,18 @@
   "sem_limit": 0.5,
   "progress": {
     "planned_reps": 126,
-    "completed_reps": 16,
-    "passed_reps": 16,
+    "completed_reps": 17,
+    "passed_reps": 17,
     "diagnostics": 3,
     "series_reps": 123,
-    "series_done": 13,
-    "series_passed": 13,
+    "series_done": 14,
+    "series_passed": 14,
     "flagged_reps": 0,
-    "missing_reps": 110,
+    "missing_reps": 109,
     "planned_states": 41,
-    "complete_states": 3,
-    "accepted_states": 3,
-    "accepted_mixtures": 0,
+    "complete_states": 4,
+    "accepted_states": 4,
+    "accepted_mixtures": 1,
     "linked_observations": 0
   },
   "states": {
@@ -111,15 +111,21 @@
         "Zr": 512
       },
       "codes": [],
-      "completed": 2,
-      "approved_reps": 2,
+      "completed": 3,
+      "approved_reps": 3,
       "flags": {},
-      "accepted": false,
-      "mean_h": null,
-      "sem_h": null,
-      "dH": null,
-      "sem_dH": null,
-      "status": "incomplete"
+      "accepted": true,
+      "mean_h": -704.5464321047533,
+      "sem_h": 0.06248930652120907,
+      "dH": -32.53233650860537,
+      "sem_dH": 0.0731487844785554,
+      "sem_h_between": 0.06248930652120907,
+      "sem_h_blocks": 0.04860519460727437,
+      "status": "accepted",
+      "reference_fractions": {
+        "REF-Ni-1565": 0.36,
+        "REF-Zr-1565": 0.64
+      }
     },
     "AN-5.08": {
       "role": "alloy",
@@ -889,8 +895,14 @@
     }
   },
   "covariance": {
-    "ids": [],
-    "lower_triangle": []
+    "ids": [
+      "Ni36Zr64-1565"
+    ],
+    "lower_triangle": [
+      [
+        0.005350744670690148
+      ]
+    ]
   },
   "run5": {
     "AN-5.08": {
