@@ -1,0 +1,44 @@
+{
+  "ase": "3.29.0",
+  "backend": "cuda:0 (sm80)",
+  "fields": [
+    "step",
+    "T_K",
+    "P_bar",
+    "V_A3_atom",
+    "H_eV_atom",
+    "Epot_eV",
+    "Ekin_eV",
+    "setpoint_K"
+  ],
+  "grace": "0.1.4",
+  "initial_cpu_cuda_max_error_Eatom_F_stress": [
+    5.934614577540742e-09,
+    4.86776460029148e-07,
+    7.095164081261096e-09
+  ],
+  "job": {
+    "group": "pilot",
+    "id": "REF-Al-1565",
+    "rep": "3",
+    "seed": "271010017",
+    "slot": "17"
+  },
+  "model_sha256": "c8da113dc07e6c4543bf92d965edb637fe8e82abcd1f10491ef89aed55e41b28",
+  "numpy": "2.4.6",
+  "plan": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
+  "quality": "ec3414076a79062e267012bde7b2eb94dce837dcb12a05d139d1de87b09c36a2",
+  "started": "2027-01-01T17:57:52Z",
+  "state": {
+    "Al": "800",
+    "Cu": "0",
+    "Ni": "0",
+    "T_K": "1565",
+    "Zr": "0",
+    "codes": "",
+    "id": "REF-Al-1565",
+    "reason": "Новая жидкая опора. Архивный протокол не подтверждён.",
+    "role": "pure"
+  },
+  "worker": "282dd315cc940ea6ac9707c628881718b04234796b7eaa047c047c296a276281"
+}
