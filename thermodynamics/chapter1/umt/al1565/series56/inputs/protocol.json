@@ -1,0 +1,39 @@
+{
+  "title": "GFA-Anna / chapter 1 / Al-Ni-Zr liquid mixing enthalpy extension",
+  "revision": "an1565-r09-v1",
+  "source_commit": "3424986e26ae28514d862397602fcea4d0df6919",
+  "scope": "B_run5 + C_other. 56 states, three independent starts each.",
+  "T_K": 1565,
+  "p0_bar": 1.01325,
+  "dt_fs": 1,
+  "seed_base": 31294037,
+  "ensemble": "ASE IsotropicMTKNPT, chains 3/3, tdamp 100 fs, pdamp 1000 fs; reset MTK variables at temperature steps only",
+  "production_steps": 30000,
+  "hold_before_production": 30000,
+  "sample_every": 10,
+  "trajectory_every": 100,
+  "initial": "freshly scrambled fcc 5x5x8 supercell with random displacement and COM-corrected Gaussian momenta; melt before sampling; no common reservoir",
+  "melt_K": 3200,
+  "melt_steps": 10000,
+  "cool_steps": 10000,
+  "cool_stages": 10,
+  "nrep": 3,
+  "total_steps": 80000,
+  "phase": "Provisional only until liquid-state, stationarity and error checks for every melt and reference. A final frame is not an MTK restart.",
+  "model": "GRACE-2L-OMAT-large-ft-AM",
+  "model_sha256": "c8da113dc07e6c4543bf92d965edb637fe8e82abcd1f10491ef89aed55e41b28",
+  "thermo": "cell energies eV; V A^3; p_bar is instantaneous total pressure. H per atom = (Epot+Ekin+external_p*V)/N in consistent units.",
+  "plan_source_sha256": "a00b454d2cbf8715ec7b953fb9ad7c0e4426974dd515759b2902d9a715fae315",
+  "symbols": [
+    "Al",
+    "Ni",
+    "Zr"
+  ],
+  "atoms": 800,
+  "initial_volume_A3_per_atom": [
+    19.0,
+    12.6,
+    23.8
+  ],
+  "slots_sha256": "30588761c391c55bb328d66b5caf4efb8786d75d81aa194987667a5738c5d00a"
+}

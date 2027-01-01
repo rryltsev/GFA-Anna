@@ -1,0 +1,13 @@
+stage,id,T_K,N_Al,N_Ni,N_Zr,Al_at_pct,Ni_at_pct,Zr_at_pct,n_starts_proposed,q_Ni_nominal,Al_nominal,Ni_nominal,Zr_nominal,H_exp_nominal,CALPHAD_A_cell,Deffrennes_RK_cell,phase_screen,r09_action,min_substitutions,archive_exact_id,reference_ids,approved
+A_ref,REF-Al-1565,1565,800,0,0,100.0,0.0,0.0,3,,,,,,,,verify_liquid,archive_unverified,,,,yes
+A_ref,REF-Ni-1565,1565,0,800,0,0.0,100.0,0.0,3,,,,,,,,verify_liquid,verify_undercooled_liquid,,,,yes
+A_ref,REF-Zr-1565,1565,0,0,800,0.0,0.0,100.0,3,,,,,,,,verify_liquid,verify_undercooled_liquid,,,,yes
+A_pilot,AN-5.04,1565,18,281,501,2.25,35.125,62.625,3,0.36,0.023,0.35172,0.62528,-30.9,-42.124528,-38.275499,P,no_cell_link,1,,REF-Al-1565|REF-Ni-1565|REF-Zr-1565,yes
+A_pilot,AN-5.11,1565,140,238,422,17.5,29.75,52.75,3,0.36,0.1751,0.296964,0.527936,-38.7,-54.517992,-52.240116,P,no_cell_link,2,,REF-Al-1565|REF-Ni-1565|REF-Zr-1565,yes
+A_pilot,AN-5.22,1565,231,205,364,28.875,25.625,45.5,3,0.36,0.2882,0.256248,0.455552,-46.8,-60.127523,-58.499979,P,no_cell_link,1,,REF-Al-1565|REF-Ni-1565|REF-Zr-1565,yes
+A_pilot,AN-2.04,1565,57,476,267,7.125,59.5,33.375,3,0.64,0.0708,0.594688,0.334512,-56.7,-55.114029,-52.050755,P,no_cell_link,3,,REF-Al-1565|REF-Ni-1565|REF-Zr-1565,yes
+A_pilot,AN-3.05,1565,53,478,269,6.625,59.75,33.625,3,0.64,0.0659,0.597824,0.336276,-48.5,-54.814587,-51.701715,P,no_cell_link,1,,REF-Al-1565|REF-Ni-1565|REF-Zr-1565,yes
+A_pilot,AN-2.32,1565,356,284,160,44.5,35.5,20.0,3,0.64,0.4448,0.355328,0.199872,-58.8,-64.28758,-62.793045,P,no_cell_link,1,,REF-Al-1565|REF-Ni-1565|REF-Zr-1565,yes
+A_pilot,AN-3.32,1565,355,285,160,44.375,35.625,20.0,3,0.64,0.4438,0.355968,0.200232,-54.4,-64.325022,-62.827952,P,no_cell_link,2,,REF-Al-1565|REF-Ni-1565|REF-Zr-1565,yes
+A_pilot,AN-1.05,1565,748,33,19,93.5,4.125,2.375,3,0.64,0.9351,0.041536,0.023364,-11.2,-10.07508,-9.823959,P,no_cell_link,16,,REF-Al-1565|REF-Ni-1565|REF-Zr-1565,yes
+A_pilot,AN-4.05,1565,750,18,32,93.75,2.25,4.0,3,0.36,0.9375,0.0225,0.04,-10.8,-9.709621,-9.932869,P,no_cell_link,5,,REF-Al-1565|REF-Ni-1565|REF-Zr-1565,yes

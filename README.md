@@ -1,5 +1,7 @@
 # Диссертация Майоровой • металлические стёкла
 
+**1 января 2027** · [Al–Ni–Zr при 1565 К, четыре модели на девяти составах](thermodynamics/chapter1/umt/al1565/comparison/README.md) · [График](thermodynamics/chapter1/umt/al1565/comparison/figure/AlNiZr_9.svg) · [Проверка чистых Ni и Zr](thermodynamics/chapter1/umt/al1565/review/README.md) · [Продолжение серии на UMT](thermodynamics/chapter1/umt/al1565/series56/README.md)
+
 **1 января 2027** · [Cu–Ni–Zr при 1566 К, все 29 составов и проверка № 681 и 682](thermodynamics/chapter1/umt/series26/final/README.md) · [График четырёх моделей](thermodynamics/chapter1/umt/series26/final/figure/CuNiZr_29.svg) · [Сверка с Miedema Calculator 4.3](thermodynamics/chapter1/audit/Calculator/README.md)
 
 **31 декабря 2026** · [Глава 1 и расчёты UMT](thermodynamics/chapter1/README.md) · [Параметры Ag–Li, Fe–Ge и Na–Tl · CALPHAD 410/427](thermodynamics/chapter1/audit/Remaining/README.md) · [Au–Ga–In, CALPHAD и 242 измерения](thermodynamics/chapter1/audit/AuGaIn/README.md) · [ТЗ и источники](thermodynamics/chapter1/audit/References/README.md) · [CALPHAD для 44 бинарных систем](thermodynamics/chapter1/audit/BinaryCALPHAD/README.md)

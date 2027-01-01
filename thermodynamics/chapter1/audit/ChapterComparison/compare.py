@@ -159,9 +159,33 @@ def group(rows):
     g=defaultdict(list)
     for r in rows:g[r['system']].append(r)
     return dict(sorted(g.items()))
+def al_pilot(nominal):
+    # The nine UMT cells have no exact link in the archived simulations.
+    from_umt = root.parents[1]/'umt/al1565/comparison/models9.csv'
+    records = index(nominal, 'code')
+    selected = []
+    with from_umt.open(encoding='utf-8-sig',newline='') as f:
+        for v in csv.DictReader(f):
+            key = v['id']
+            a = records[key]
+            assert a['system']=='Al-Ni-Zr' and a['status']=='no_cell_link' and a['subset']==1
+            assert a['T']==int(v['T_K'])==1565 and a['cal_model']=='AN-A'
+            n = {e:int(v['N_'+e]) for e in ('Al','Ni','Zr')}
+            assert fmt(n)==a['counts']
+            x = fractions(n)
+            eq(v['experiment'], a['reference'])
+            eq(miedema(x), v['Miedema_V2'])
+            eq(prediction(x), v['Deffrennes_V2_RK'])
+            eq(cal(x,1565), v['CALPHAD_A'])
+            selected.append(dict(a, coord='cell800', M=miedema(x),RK=prediction(x),CALPHAD=cal(x,1565),
+                                 GRACE=float(v['GRACE']),SEM=float(v['SEM']),thermal_flags=v['flags']))
+    assert len(index(selected,'code'))==9 and sum(bool(t['thermal_flags']) for t in selected)==3
+    return selected
+
 def report():
     a=archive();tr,cell=ternary(a);bi=binary('revised94.csv');old=binary('archive157.csv')
     save('binary94.csv',bi)
+    an9=al_pilot(tr)
     common=[];scores=[];coverage=[]
     for stage,rows in [('B157',old),('T427',list(a.values())),('B94',bi),('T297',tr)]:
         for sys,part in group(rows).items():
@@ -176,6 +200,9 @@ def report():
                   (r['GRACE']!='' and abs(float(r['T_file'])-r['T'])<1e-8) for r in part),
                 accepted_GRACE=sum(r.get('status') in ('pilot','new_series') and not r.get('thermal_flags') for r in part),
                 monitored_GRACE=sum(r.get('status') in ('pilot','new_series') and bool(r.get('thermal_flags')) for r in part)))
+    an_cover,=[r for r in coverage if r['stage']=='T297' and r['system']=='Al-Ni-Zr']
+    an_cover['accepted_GRACE']=sum(not r['thermal_flags'] for r in an9)
+    an_cover['monitored_GRACE']=sum(bool(r['thermal_flags']) for r in an9)
     save('coverage.csv',coverage)
     def score(label,rows,models,regime):
         for r in rows:
@@ -197,6 +224,8 @@ def report():
     assert len(cn29)==29 and {r['archive_id'] for r in cn29 if r['thermal_flags']}=={'673','674','681','682'}
     score('T_CN29',cn29,four,'all_with_flags')
     score('T_CN25',[r for r in cn29 if not r['thermal_flags']],four,'no_primary_thermal_flags')
+    score('T_AN9',an9,four,'pilot_with_flags')
+    score('T_AN6',[r for r in an9 if not r['thermal_flags']],four,'no_primary_thermal_flags')
     score('T_pilot', [r for r in cell if r['status']=='pilot'],four,'checked')
     score('T_archive22',[r for r in cell if r['status']=='archive_check'],four,'diagnostic')
     score('AN_same_cells_old_ref',[dict(r,reference=r['old_ref']) for r in cell

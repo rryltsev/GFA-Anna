@@ -1,0 +1,22 @@
+{
+  "script_sha256": "9b258eb6ab9eaf7eb40e71faaacb333d9bfadbb5d46b6b6a5e5165d07498d60c",
+  "check_bcc": {
+    "N": 800,
+    "repeat": [
+      5,
+      8,
+      10
+    ],
+    "peak_S_110": 800.0,
+    "peak_S_200": 800.0,
+    "sigma_per_axis_reduced": 0.06,
+    "distorted_peak_S": 680.3370275822062,
+    "distorted_peak_hkl": [
+      5,
+      8,
+      0
+    ]
+  },
+  "trajectories": 6,
+  "missing": []
+}

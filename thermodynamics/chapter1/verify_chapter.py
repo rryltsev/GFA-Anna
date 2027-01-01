@@ -188,6 +188,45 @@ def check_md():
         assert (abs(float(r['rho_ratio']))>3)==('density_g_cm3:drift' in r['thermal_flags'])
     print('Verified extension trajectories:',len(saved),'of 78')
 
+def check_an9():
+    a=ROOT/'umt/al1565'
+    for script in (a/'replay/replay.py',a/'comparison/compare9.py'):
+        subprocess.run([sys.executable,'-I','-B',str(script)],check=True)
+    scores=table('audit/ChapterComparison/results/scores.csv')
+    labels={'all9':'T_AN9','without_flags':'T_AN6'}
+    names={'Miedema_V2':'M','Deffrennes_V2_RK':'RK','CALPHAD_A':'CALPHAD','GRACE':'GRACE'}
+    for r in table(a/'comparison/metrics.csv'):
+        if r['sample'] not in labels:continue
+        match,=[x for x in scores if x['selection']==labels[r['sample']] and x['system']=='ALL' and x['method']==names[r['method']]]
+        assert match['n']==r['n']
+        for i,j in [('MAE','mae_rows'),('RMSE','rmse'),('bias','bias')]:
+            assert abs(float(r[i])-float(match[j]))<1e-8
+    pilot=table(a/'reconciliation/verified.csv')
+    assert len(pilot)==36 and all(r['status']=='COMPLETED' and r['exit_code']=='0:0' for r in pilot)
+    st=table(a/'review/structure/summary.csv')
+    assert len(st)==36 and {r['seed'] for r in st}=={r['seed'] for r in pilot}
+    assert all(int(r['max_cluster'])<=7 and float(r['msd10'])>float(r['msd5'])>float(r['msd1']) for r in st)
+    pure=table(a/'review/diffraction/summary.csv')
+    assert len(pure)==6 and all(abs(float(r['Fs_10000fs']))<.002 for r in pure)
+    b=a/'series56'
+    slots=table(b/'inputs/slots.csv')
+    assert len(slots)==len({(v['id'],v['replica'])for v in slots})==168
+    assert len({r['seed']for r in pilot+slots})==204
+    assert len({r['id'] for r in slots})==56 and not {r['id'] for r in pilot}&{r['id'] for r in slots}
+    assert all(r['T_K']=='1565' and sum(int(r[k]) for k in ['N_Al','N_Ni','N_Zr'])==800 for r in slots)
+    live=table(b/'progress/dispatch.csv')
+    done={r['slot']:r for r in live if r['status']=='COMPLETED'}
+    assert len(live)==168 and all(all(r[k]==v for k,v in s.items()) for r,s in zip(live,slots))
+    means=table(b/'progress/preliminary.csv')
+    assert len(means)==len(done) and {r['slot'] for r in means}==done.keys()
+    for r in means:
+        job=done[r['slot']]
+        assert job['exit_code']=='0:0' and job['reported_done']=='1' and job['step']=='80000'
+        assert all(r[k]==job[k] for k in ['id','replica','N_Al','N_Ni','N_Zr'])
+        assert r['samples']=='3000' and len(r['thermo_sha256'])==64
+        assert all(math.isfinite(float(r[k])) for k in ['H_kJ_mol_atom','T_K','rho_g_cm3','p_bar'])
+    print('Al-Ni-Zr: 9 cells, 36 starts, 168 additional slots and',len(means),'preliminary means')
+
 def main():
     if not __debug__:raise RuntimeError('Assertions required')
     checks=ROOT/'SHA256SUMS.txt'
@@ -217,6 +256,7 @@ def main():
     check_fege()
     check_natl()
     check_md()
+    check_an9()
     final=ROOT/'umt/series26/final'
     subprocess.run([sys.executable,'-I','-B',str(final/'replay.py')],check=True)
     assert (final/'models29.csv').read_bytes()==(ROOT/'audit/ChapterComparison/input/models29.csv').read_bytes()
