@@ -1,0 +1,87 @@
+{
+  "system": "REF-Al-1565/r1",
+  "stage": "melt only",
+  "target_K": 3200,
+  "interval_ps": [
+    4,
+    10
+  ],
+  "averages": {
+    "T_K": 3205.3272506840603,
+    "P_bar": -39.07204244998374,
+    "V_A3_atom": 24.66609769059092
+  },
+  "msd_A2_by_lag_ps": {
+    "1": 31.05035808286268,
+    "2": 65.64109027720187,
+    "5": 173.5777187828108
+  },
+  "order": [
+    {
+      "ps": 0,
+      "mean_q6": 0.562055463276667,
+      "ordered": 800,
+      "largest_cluster": 800
+    },
+    {
+      "ps": 1,
+      "mean_q6": 0.2868340226262355,
+      "ordered": 0,
+      "largest_cluster": 0
+    },
+    {
+      "ps": 2,
+      "mean_q6": 0.2917156164450691,
+      "ordered": 0,
+      "largest_cluster": 0
+    },
+    {
+      "ps": 3,
+      "mean_q6": 0.29656504908791875,
+      "ordered": 0,
+      "largest_cluster": 0
+    },
+    {
+      "ps": 4,
+      "mean_q6": 0.292264550425472,
+      "ordered": 0,
+      "largest_cluster": 0
+    },
+    {
+      "ps": 5,
+      "mean_q6": 0.2958092450416251,
+      "ordered": 0,
+      "largest_cluster": 0
+    },
+    {
+      "ps": 6,
+      "mean_q6": 0.2922755955882802,
+      "ordered": 0,
+      "largest_cluster": 0
+    },
+    {
+      "ps": 7,
+      "mean_q6": 0.296088743811775,
+      "ordered": 0,
+      "largest_cluster": 0
+    },
+    {
+      "ps": 8,
+      "mean_q6": 0.29904010836147216,
+      "ordered": 0,
+      "largest_cluster": 0
+    },
+    {
+      "ps": 9,
+      "mean_q6": 0.29226316969717303,
+      "ordered": 0,
+      "largest_cluster": 0
+    },
+    {
+      "ps": 10,
+      "mean_q6": 0.28848210795665935,
+      "ordered": 0,
+      "largest_cluster": 0
+    }
+  ]
+}
