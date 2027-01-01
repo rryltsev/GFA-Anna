@@ -1,19 +1,19 @@
 {
   "plan": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
   "progress": {
-    "accepted_mixtures": 1,
-    "accepted_states": 4,
-    "complete_states": 4,
-    "completed_reps": 17,
+    "accepted_mixtures": 2,
+    "accepted_states": 5,
+    "complete_states": 5,
+    "completed_reps": 18,
     "diagnostics": 3,
     "flagged_reps": 0,
-    "linked_observations": 0,
-    "missing_reps": 109,
-    "passed_reps": 17,
+    "linked_observations": 1,
+    "missing_reps": 108,
+    "passed_reps": 18,
     "planned_reps": 126,
     "planned_states": 41,
-    "series_done": 14,
-    "series_passed": 14,
+    "series_done": 15,
+    "series_passed": 15,
     "series_reps": 123
   },
   "schedule": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
@@ -206,17 +206,28 @@
       "thermo_sha256": "111368fcfce616ffba9b06ae079c8998de4f89c1368e99c3fff8d49738a48583"
     },
     {
-      "chain": "e53bd46e9d738dc934baa8f8716edc8342a1b102a9b1532c7c0764cecc9a9779",
-      "complete": false,
+      "chain": "d5644681fd3c67252adbf32aab48dd7f8c1d71b0dcc130d2762b84bf23f86294",
+      "complete": true,
       "id": "AN-5.08",
-      "production_samples": 0,
+      "production_samples": 3000,
       "rep": 3,
-      "samples": 11,
+      "samples": 8001,
       "slot": 21,
+      "step": 80000,
+      "thermo_sha256": "1a9fda949ae9e32dee1d23423e4fcf527fd74f458bac0f097e3f541940344356"
+    },
+    {
+      "chain": "7eea27434444c589b08d8ba108a642320a90ffc6bf0558daa0f15956320109bc",
+      "complete": false,
+      "id": "AN-1.15",
+      "production_samples": 0,
+      "rep": 1,
+      "samples": 11,
+      "slot": 35,
       "step": 100,
-      "thermo_sha256": "772ec1481cd809375b5507fb60699c12cd20d05f9c0f9e5eb9656ce83694d726"
+      "thermo_sha256": "719cbb96c1876fd05bd09e2b71734498f6189a51a9af5be7e661d59447f26727"
     }
   ],
-  "steps": 1360100,
-  "verified_assets": 42
+  "steps": 1440100,
+  "verified_assets": 44
 }
