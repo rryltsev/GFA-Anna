@@ -1,0 +1,31 @@
+{
+  "active_queue": "r11/queue.csv",
+  "additional_starts": 0,
+  "inputs_sha256": {
+    "FM/MD_live/r10/external_1566.csv": "5e7a9aede2348e12ab1a4bc78f30405e317423d3cc1cd55e1e62c17a0b4a8ae7",
+    "FM/MD_live/r11/AN_pilot_9.csv": "b35d6a2a31c721103d586d2e768d18c5733afda9c938c830b3cff5a5a9528846",
+    "FM/MD_live/r11/decisions106.csv": "c1e5a8f33f8284411c3cd59b0d1debad36bfd5c905dd8d7b7d9bcaf01c4830f8",
+    "FM/MD_live/r11/external_an_1565.csv": "66b8a6a7dc69e4834c72ebe7f4a3721a8cb0efa6d14e9a37d41b1ce81c8005eb",
+    "FM/MD_live/r11/manifest.json": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
+    "chapter1/SHA256SUMS.txt": "1ddea95d411c36bb03266b1a95b010282450321c8b2a1b729ead9d065ca30a41",
+    "chapter1/audit/ChapterComparison/input/nominal297.csv": "bf1358376ebcfdc3f650802d594b3b27ddbe40ca525f005ff25ca0d7a48dfad7",
+    "chapter1/audit/ChapterComparison/results/nominal297.csv": "2f9796a6763338e7e1796d5b280f359fea0fb39b11abf4354b71f984edba35b8"
+  },
+  "outputs_sha256": {
+    "observations129.csv": "a5083bf84e7ecfc38821523dc101127e693d638f3d8a5cc6efce2fdbe177e06a"
+  },
+  "revision": "r11b",
+  "schedule_sha256": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
+  "source_commit": "c4db1b385512844f5a85bf4977fccf953254bb9b",
+  "summary": {
+    "by_source": {
+      "external_AN56": 56,
+      "external_AN9": 9,
+      "external_CN29": 29,
+      "local_r11": 35
+    },
+    "cells": 128,
+    "observations": 129
+  },
+  "type": "mapping_only"
+}

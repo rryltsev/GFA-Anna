@@ -2,18 +2,18 @@
   "plan": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
   "progress": {
     "accepted_mixtures": 0,
-    "accepted_states": 1,
-    "complete_states": 1,
-    "completed_reps": 14,
+    "accepted_states": 2,
+    "complete_states": 2,
+    "completed_reps": 15,
     "diagnostics": 3,
     "flagged_reps": 0,
     "linked_observations": 0,
-    "missing_reps": 112,
-    "passed_reps": 14,
+    "missing_reps": 111,
+    "passed_reps": 15,
     "planned_reps": 126,
     "planned_states": 41,
-    "series_done": 11,
-    "series_passed": 11,
+    "series_done": 12,
+    "series_passed": 12,
     "series_reps": 123
   },
   "schedule": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
@@ -173,17 +173,28 @@
       "thermo_sha256": "31cd04566d34018f9e252b68fb652e40bbcaac24b7b0eb409c0cce20f00dc7ff"
     },
     {
-      "chain": "47dbd8882403daaac8cc970afb7080d7163ca0070fe11b5f6ecb302446585db7",
-      "complete": false,
+      "chain": "ea51bf58b1179991bdf5391c8bbca0b5ddd4e4813b3062e385212adce612d8c5",
+      "complete": true,
       "id": "REF-Ni-1565",
+      "production_samples": 3000,
+      "rep": 3,
+      "samples": 8001,
+      "slot": 18,
+      "step": 80000,
+      "thermo_sha256": "a8f15570f0b8bacce21a935d0e2c37d42f1ea819c34146df27c86ee6645e6f8b"
+    },
+    {
+      "chain": "0786c51a3a2f9d8de7b32a345b57dd35db24b2e027daec261cf59bdc14ec0cc2",
+      "complete": false,
+      "id": "REF-Zr-1565",
       "production_samples": 0,
       "rep": 3,
-      "samples": 2501,
-      "slot": 18,
-      "step": 25000,
-      "thermo_sha256": "46452adc7d1c827d811e4fd89e3a40e6b2696f4419ba215540985f4e1e4f0836"
+      "samples": 901,
+      "slot": 19,
+      "step": 9000,
+      "thermo_sha256": "31b0a962483d385aeb1379e2d68fca855ba84dae7ae1db4635f789a6b81166be"
     }
   ],
-  "steps": 1145000,
-  "verified_assets": 36
+  "steps": 1209000,
+  "verified_assets": 38
 }

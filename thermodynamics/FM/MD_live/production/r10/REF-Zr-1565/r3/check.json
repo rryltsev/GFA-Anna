@@ -1,0 +1,11 @@
+{
+  "chain": "0786c51a3a2f9d8de7b32a345b57dd35db24b2e027daec261cf59bdc14ec0cc2",
+  "complete": false,
+  "id": "REF-Zr-1565",
+  "production_samples": 0,
+  "rep": 3,
+  "samples": 901,
+  "slot": 19,
+  "step": 9000,
+  "thermo_sha256": "31b0a962483d385aeb1379e2d68fca855ba84dae7ae1db4635f789a6b81166be"
+}

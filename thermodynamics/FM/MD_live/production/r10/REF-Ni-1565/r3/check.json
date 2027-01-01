@@ -1,11 +1,11 @@
 {
-  "chain": "47dbd8882403daaac8cc970afb7080d7163ca0070fe11b5f6ecb302446585db7",
-  "complete": false,
+  "chain": "ea51bf58b1179991bdf5391c8bbca0b5ddd4e4813b3062e385212adce612d8c5",
+  "complete": true,
   "id": "REF-Ni-1565",
-  "production_samples": 0,
+  "production_samples": 3000,
   "rep": 3,
-  "samples": 2501,
+  "samples": 8001,
   "slot": 18,
-  "step": 25000,
-  "thermo_sha256": "46452adc7d1c827d811e4fd89e3a40e6b2696f4419ba215540985f4e1e4f0836"
+  "step": 80000,
+  "thermo_sha256": "a8f15570f0b8bacce21a935d0e2c37d42f1ea819c34146df27c86ee6645e6f8b"
 }
