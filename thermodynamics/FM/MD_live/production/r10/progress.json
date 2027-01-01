@@ -4,11 +4,11 @@
     "accepted_mixtures": 0,
     "accepted_states": 0,
     "complete_states": 0,
-    "completed_reps": 2,
+    "completed_reps": 3,
     "flagged_reps": 0,
     "linked_observations": 0,
-    "missing_reps": 316,
-    "passed_reps": 2,
+    "missing_reps": 315,
+    "passed_reps": 3,
     "planned_reps": 318,
     "planned_states": 106
   },
@@ -36,17 +36,28 @@
       "thermo_sha256": "27eb6100566db762d48184f4f568a745affab9e37b4fa3074f18c031e0f88787"
     },
     {
-      "chain": "25c55342740b56eac6fed235cb09360aa26488f39ab18b640ffe0a4753a1a6c6",
-      "complete": false,
+      "chain": "16a648cd33f6e4f92ad796c17b9d9e6d56fd44bcc7e30039d49cdd6395e09499",
+      "complete": true,
       "id": "REF-Zr-1565",
+      "production_samples": 3000,
+      "rep": 1,
+      "samples": 8001,
+      "slot": 3,
+      "step": 80000,
+      "thermo_sha256": "b55cb1f8a98df2cd600206f982aafe41e36fe3b8d781418d8dababeaee097dbe"
+    },
+    {
+      "chain": "4adbb2d81a6c13ed53a815a80228dd76f8070a76af24054641d90598534d4178",
+      "complete": false,
+      "id": "Ni36Zr64-1565",
       "production_samples": 0,
       "rep": 1,
-      "samples": 2201,
-      "slot": 3,
-      "step": 22000,
-      "thermo_sha256": "3f86eccce608846284d5e761b37e73da3693e73624f96d8b4e38f6d01bd6d150"
+      "samples": 1801,
+      "slot": 4,
+      "step": 18000,
+      "thermo_sha256": "6509bc3e56c502434fff543be61bdae65c9e171118a03e03cae9664f8d41e17c"
     }
   ],
-  "steps": 182000,
-  "verified_assets": 8
+  "steps": 258000,
+  "verified_assets": 10
 }
