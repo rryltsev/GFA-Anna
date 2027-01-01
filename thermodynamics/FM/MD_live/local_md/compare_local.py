@@ -1,4 +1,4 @@
-"""Link accepted local states to r11b observations and r11a archive checks."""
+"""Link accepted local states to r11b observations and r11a/r11d archive diagnostics."""
 import csv
 from hashlib import sha256
 import io
@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BINARY = "Ni36Zr64-1565"
 SCHEDULE = "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4"
 INPUTS = {"r11a/AN10.csv": "7de29fc0b959e837cb94ff9e73a2a23a1916ef161988fb526a25f5d1bda26a3f",
+          "r11d/AN10.csv": "44bb2bcc72b9434c606ab2deca46a93779fcfa87770ae464d3a7ba58d84c612e",
           "r11b/observations129.csv": "a5083bf84e7ecfc38821523dc101127e693d638f3d8a5cc6efce2fdbe177e06a"}
 
 # chapter1/audit/AlNiZr/results/run5_balance.csv, obs_NiZr at 2587c7c
@@ -73,6 +74,8 @@ def sensitivity(root,states):
 def compare(summary,root):
     check(summary["schedule"]==SCHEDULE and summary["revision"]=="r11","schedule mismatch")
     old = {x["code"]:x for x in read("r11a/AN10.csv")}
+    estimates = {x["code"]:x for x in read("r11d/AN10.csv")}
+    check(len(estimates)==10 and estimates.keys()==old.keys(),"archive coverage")
     states = summary["states"]
     binary = states[BINARY]
     cov = summary["covariance"]
@@ -113,8 +116,16 @@ def compare(summary,root):
                 weight*states[k]["mean_h"] for k,weight in s["reference_fractions"].items())
             gap = s["dH"]-float(a["old_mix"])
             check(abs(gap-alloy-refs)<1e-8,code)
-            out["archive_differences"][code] = dict(archive_id=a["archive_id"],old_mix=float(a["old_mix"]),
-                                                    md_minus_archive=gap,alloy_term=alloy,reference_term=refs)
+            e = estimates[code]
+            check(e["archive_id"]==a["archive_id"] and e["counts"]==a["counts"] and
+                  e["T_old"]==a["T_file"] and abs(float(e["old_mix"])-float(a["old_mix"]))<1e-8,code)
+            u = float(e["U_conditional"])
+            out["archive_differences"][code] = dict(
+                archive_id=a["archive_id"],old_mix=float(a["old_mix"]),
+                md_minus_archive=gap,alloy_term=alloy,reference_term=refs,
+                archive_U_conditional=u,md_dH_minus_archive_U=s["dH"]-u,
+                archive_phase=e["phase_old"],archive_protocol="diagnostic_only_summary_3N",
+                archive_reference_alerts=e["reference_alerts_old"])
         balance = summary["run5"].get(key)
         if not balance or not balance["accepted"]:
             continue

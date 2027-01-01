@@ -1,11 +1,11 @@
 {
-  "chain": "7eea27434444c589b08d8ba108a642320a90ffc6bf0558daa0f15956320109bc",
+  "chain": "0cd0fc5735ed14ae535a6ce631c80c547042f24dfec0d1ac2233e8412b9c6de3",
   "complete": false,
   "id": "AN-1.15",
   "production_samples": 0,
   "rep": 1,
-  "samples": 11,
+  "samples": 1801,
   "slot": 35,
-  "step": 100,
-  "thermo_sha256": "719cbb96c1876fd05bd09e2b71734498f6189a51a9af5be7e661d59447f26727"
+  "step": 18000,
+  "thermo_sha256": "408c0f741282c5a4c84febd173423949aa7e220a4452776bb9956cf939b1c928"
 }

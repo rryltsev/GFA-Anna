@@ -2,7 +2,12 @@
   "archive_differences": {
     "AN-5.08": {
       "alloy_term": -0.10986503125411673,
+      "archive_U_conditional": -38.6570030608068,
       "archive_id": "441",
+      "archive_phase": "unknown",
+      "archive_protocol": "diagnostic_only_summary_3N",
+      "archive_reference_alerts": "triple/Al/Al_1565K H_split|rho_split",
+      "md_dH_minus_archive_U": -0.0849344093980875,
       "md_minus_archive": -0.21638536250488727,
       "old_mix": -38.5255521077,
       "reference_term": -0.10652033125074922
@@ -21,7 +26,8 @@
   "independent_cells": 1,
   "inputs_sha256": {
     "r11a/AN10.csv": "7de29fc0b959e837cb94ff9e73a2a23a1916ef161988fb526a25f5d1bda26a3f",
-    "r11b/observations129.csv": "a5083bf84e7ecfc38821523dc101127e693d638f3d8a5cc6efce2fdbe177e06a"
+    "r11b/observations129.csv": "a5083bf84e7ecfc38821523dc101127e693d638f3d8a5cc6efce2fdbe177e06a",
+    "r11d/AN10.csv": "44bb2bcc72b9434c606ab2deca46a93779fcfa87770ae464d3a7ba58d84c612e"
   },
   "observations": {
     "AN-5.08": {

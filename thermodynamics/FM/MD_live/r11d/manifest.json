@@ -1,0 +1,38 @@
+{
+  "active_queue": "r11/queue.csv",
+  "additional_starts": 0,
+  "archive_decisions": {
+    "diagnostic_only": 400,
+    "reprocess": 161,
+    "rerun_needed": 23
+  },
+  "archive_direct_admissions": 0,
+  "extension_accepted_triplets": 0,
+  "extension_checked": 93,
+  "inputs_sha256": {
+    "FM/MD_live/archive_audit/benchmark_C.csv": "9822557c15266669426263c0f17290afd222b0c447b59b96b93d4f637f3ff9a9",
+    "FM/MD_live/archive_audit/coverage.csv": "d38eceb3762857e58cf18d9f39a3710e27fb78c85897d70443a168a6bcc8a340",
+    "FM/MD_live/archive_audit/energy_terms.csv": "980b2113ddab35dcaadf9e874bf742a209d478ac33725f1685663c23906c141c",
+    "FM/MD_live/archive_audit/extension93.csv": "14d0b621eff342b3418ae50e89ef6e0ea1ef6135e0102e21c378e337010dd750",
+    "FM/MD_live/archive_audit/hashes.csv": "60d43f4f0e45d5856f40451b7f507b71a8eb270641694d9c507ba4022d964b86",
+    "FM/MD_live/archive_audit/manifest.json": "547cf2bff4b0341f388035d56f99f540cf33965336a8d3683b2e9c645ada4b66",
+    "FM/MD_live/archive_audit/temperature_checks.csv": "22c4b954741ade010704a926e84f069d13631d4c17bd64c530cc0dd08eff810b",
+    "FM/MD_live/r10/binary94.csv": "1c51b689160c3af0bbe304e385834d585186714b385c77b7afeac7ba64314e44",
+    "FM/MD_live/r11/AN_pilot_9.csv": "b35d6a2a31c721103d586d2e768d18c5733afda9c938c830b3cff5a5a9528846",
+    "FM/MD_live/r11/external_an_1565.csv": "66b8a6a7dc69e4834c72ebe7f4a3721a8cb0efa6d14e9a37d41b1ce81c8005eb",
+    "FM/MD_live/r11/manifest.json": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
+    "FM/MD_live/r11a/AN10.csv": "7de29fc0b959e837cb94ff9e73a2a23a1916ef161988fb526a25f5d1bda26a3f",
+    "FM/MD_live/r11a/CN29.csv": "3891d62a3840db170bc016ab2041fb8bdb2daa5b128d4a24fa7726b4e8374dd5",
+    "chapter1/SHA256SUMS.txt": "1ddea95d411c36bb03266b1a95b010282450321c8b2a1b729ead9d065ca30a41"
+  },
+  "outputs_sha256": {
+    "AN10.csv": "44bb2bcc72b9434c606ab2deca46a93779fcfa87770ae464d3a7ba58d84c612e",
+    "AN56.csv": "63d139b5526732a6759f73088b770bed4207e521a5dbd66c8f78a2cbeb171ba0",
+    "CN29.csv": "798bd9080bc3634f97537298d03d9fadaaaeb60fb3cda92f242f865d7cea055d"
+  },
+  "revision": "r11d",
+  "schedule_sha256": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
+  "source_commit": "90b17301296c4a838e7dfd4cf0add230666cce7c",
+  "type": "diagnostic_only",
+  "units": "kJ/mol of atoms"
+}

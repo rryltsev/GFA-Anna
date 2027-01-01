@@ -1,0 +1,57 @@
+﻿code,T_K,checked,replicas,flags,phase_checked,decision
+AN-1.04,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.06,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.07,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.08,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.09,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.10,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.11,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.12,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.13,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.14,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.17,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.18,1565,2,1 2,r2 H:drift|rho:drift,no_signal_in_window,await_external_triplet_and_qc
+AN-1.19,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.29,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.30,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-1.31,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.03,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.18,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.19,1565,2,1 2,r2 H:short,no_signal_in_window,await_external_triplet_and_qc
+AN-2.20,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.21,1565,2,1 2,r1 H:short,no_signal_in_window,await_external_triplet_and_qc
+AN-2.22,1565,2,1 2,r2 H:drift|rho:drift,no_signal_in_window,await_external_triplet_and_qc
+AN-2.23,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.24,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.25,1565,2,1 2,r1 H:drift,no_signal_in_window,await_external_triplet_and_qc
+AN-2.26,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.27,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.28,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.29,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.31,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.33,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.34,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-2.35,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-3.03,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-3.04,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-3.06,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-3.07,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-3.22,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-3.23,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-3.24,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-3.25,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-3.27,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-3.30,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-3.31,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-4.04,1565,1,1,,no_signal_in_window,await_external_triplet_and_qc
+AN-5.05,1565,2,1 2,r1 H:drift,no_signal_in_window,await_external_triplet_and_qc
+AN-5.07,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-5.09,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-5.10,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-5.13,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-5.14,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-5.15,1565,2,1 2,r2 H:drift,no_signal_in_window,await_external_triplet_and_qc
+AN-5.16,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-5.17,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
+AN-5.18,1565,2,1 2,r1 H:short,no_signal_in_window,await_external_triplet_and_qc
+AN-5.20,1565,2,1 2,,no_signal_in_window,await_external_triplet_and_qc
