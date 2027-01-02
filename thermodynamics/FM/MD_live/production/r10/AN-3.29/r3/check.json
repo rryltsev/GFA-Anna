@@ -1,0 +1,11 @@
+{
+  "chain": "cd675a761061303ffcf5a3dbf2e34980c95dcfa120a67f8b398571f155e85665",
+  "complete": false,
+  "id": "AN-3.29",
+  "production_samples": 0,
+  "rep": 3,
+  "samples": 901,
+  "slot": 217,
+  "step": 9000,
+  "thermo_sha256": "d7cab99ac46e09ef8dd7421128fd11cf14e54620905dec7ccac1c3d107350d74"
+}

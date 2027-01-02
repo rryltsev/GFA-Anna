@@ -51,22 +51,22 @@
   "sem_limit": 0.5,
   "progress": {
     "planned_reps": 128,
-    "completed_reps": 40,
-    "passed_reps": 38,
+    "completed_reps": 41,
+    "passed_reps": 39,
     "diagnostics": 3,
     "series_reps": 123,
-    "series_done": 37,
-    "series_passed": 35,
+    "series_done": 38,
+    "series_passed": 36,
     "supplement_reps": 2,
     "supplement_done": 0,
     "supplement_passed": 0,
     "flagged_reps": 2,
-    "missing_reps": 88,
+    "missing_reps": 87,
     "planned_states": 41,
-    "complete_states": 9,
-    "accepted_states": 7,
-    "accepted_mixtures": 4,
-    "linked_observations": 3
+    "complete_states": 10,
+    "accepted_states": 8,
+    "accepted_mixtures": 5,
+    "linked_observations": 4
   },
   "states": {
     "REF-Al-1565": {
@@ -297,15 +297,22 @@
       "codes": [
         "AN-3.28"
       ],
-      "completed": 2,
-      "approved_reps": 2,
+      "completed": 3,
+      "approved_reps": 3,
       "flags": {},
-      "accepted": false,
-      "mean_h": null,
-      "sem_h": null,
-      "dH": null,
-      "sem_dH": null,
-      "status": "incomplete"
+      "accepted": true,
+      "mean_h": -535.1277389099063,
+      "sem_h": 0.14742580180159276,
+      "dH": -54.62215504434674,
+      "sem_dH": 0.15037988744412942,
+      "sem_h_between": 0.14742580180159276,
+      "sem_h_blocks": 0.07073182547945421,
+      "status": "accepted",
+      "reference_fractions": {
+        "REF-Al-1565": 0.4,
+        "REF-Ni-1565": 0.38375,
+        "REF-Zr-1565": 0.21625
+      }
     },
     "AN-3.29": {
       "role": "alloy",
@@ -954,6 +961,7 @@
       "AN-5.08",
       "AN-1.15",
       "AN-2.30",
+      "AN-3.28",
       "addition/AN-5.08"
     ],
     "lower_triangle": [
@@ -976,10 +984,18 @@
         0.025779419940773044
       ],
       [
+        0.0008435451155205153,
+        0.0008057343243121962,
+        0.0006908854002426601,
+        0.0008565595696606779,
+        0.022614110547709034
+      ],
+      [
         -0.0034119823661545342,
         0.008192018257492537,
         0.00012540959953987794,
         7.5697928008554e-05,
+        6.868677962614604e-05,
         0.01117323784992006
       ]
     ]
