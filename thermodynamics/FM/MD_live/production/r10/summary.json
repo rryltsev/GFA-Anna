@@ -31,14 +31,14 @@
   "sem_limit": 0.5,
   "progress": {
     "planned_reps": 126,
-    "completed_reps": 28,
+    "completed_reps": 29,
     "passed_reps": 28,
     "diagnostics": 3,
     "series_reps": 123,
-    "series_done": 25,
+    "series_done": 26,
     "series_passed": 25,
-    "flagged_reps": 0,
-    "missing_reps": 98,
+    "flagged_reps": 1,
+    "missing_reps": 97,
     "planned_states": 41,
     "complete_states": 5,
     "accepted_states": 5,
@@ -187,15 +187,20 @@
       "codes": [
         "AN-1.16"
       ],
-      "completed": 1,
+      "completed": 2,
       "approved_reps": 1,
-      "flags": {},
+      "flags": {
+        "r2": [
+          "h:drift",
+          "density_g_cm3:drift"
+        ]
+      },
       "accepted": false,
       "mean_h": null,
       "sem_h": null,
       "dH": null,
       "sem_dH": null,
-      "status": "incomplete"
+      "status": "review"
     },
     "AN-2.30": {
       "role": "alloy",
