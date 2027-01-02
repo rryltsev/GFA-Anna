@@ -12,6 +12,18 @@
       "old_mix": -35.5548575696,
       "reference_term": 0.02680740609895338
     },
+    "AN-2.30": {
+      "alloy_term": -0.24462057515188462,
+      "archive_U_conditional": -53.954966955956365,
+      "archive_id": "490",
+      "archive_phase": "unknown",
+      "archive_protocol": "diagnostic_only_summary_3N",
+      "archive_reference_alerts": "triple/Al/Al_1565K H_split|rho_split",
+      "md_dH_minus_archive_U": -0.28877578412866,
+      "md_minus_archive": -0.29220902698502726,
+      "old_mix": -53.9515337131,
+      "reference_term": -0.04758845173313375
+    },
     "AN-5.08": {
       "alloy_term": -0.10986503125411673,
       "archive_U_conditional": -38.6570030608068,
@@ -35,7 +47,7 @@
     "id": "Ni36Zr64-1565",
     "sem_dH": 0.0731487844785554
   },
-  "independent_cells": 2,
+  "independent_cells": 3,
   "inputs_sha256": {
     "r11a/AN10.csv": "7de29fc0b959e837cb94ff9e73a2a23a1916ef161988fb526a25f5d1bda26a3f",
     "r11b/observations129.csv": "a5083bf84e7ecfc38821523dc101127e693d638f3d8a5cc6efce2fdbe177e06a",
@@ -49,6 +61,14 @@
       "md_id": "AN-1.15",
       "md_minus_experiment": 4.0804485571086175,
       "sem_dH": 0.06690924553031681
+    },
+    "AN-2.30": {
+      "T_K": 1565,
+      "dH": -54.243742740085025,
+      "experiment": -59.1,
+      "md_id": "AN-2.30",
+      "md_minus_experiment": 4.856257259914976,
+      "sem_dH": 0.16055970833547575
     },
     "AN-5.08": {
       "T_K": 1565,
@@ -102,6 +122,19 @@
           0.008419566158877956
         ]
       },
+      "AN-2.30": {
+        "last15_minus_full": 0.08030058406569651,
+        "omit_one_alloy": [
+          -0.0011386948652898354,
+          -0.13619503578678405,
+          0.13733373066457943
+        ],
+        "omit_same_index_all_states": [
+          -0.0015139261872434417,
+          -0.15835981696977797,
+          0.15987374315693614
+        ]
+      },
       "AN-5.08": {
         "last15_minus_full": -0.006590516388932599,
         "omit_one_alloy": [
@@ -150,6 +183,29 @@
           "H_block_drift_over_se": 0.44969582035173017,
           "H_first15": -419.55033091209276,
           "H_last15": -419.4668148630258,
+          "rep": 3
+        }
+      ],
+      "AN-2.30": [
+        {
+          "H": -522.8015969154213,
+          "H_block_drift_over_se": 1.0325133340019108,
+          "H_first15": -522.9526255585555,
+          "H_last15": -522.6505682722872,
+          "rep": 1
+        },
+        {
+          "H": -522.5314842335783,
+          "H_block_drift_over_se": -0.9857869241835455,
+          "H_first15": -522.4514136494955,
+          "H_last15": -522.611554817661,
+          "rep": 2
+        },
+        {
+          "H": -523.0785417664811,
+          "H_block_drift_over_se": 2.250070150721328,
+          "H_first15": -523.3288313745456,
+          "H_last15": -522.8282521584166,
           "rep": 3
         }
       ],
