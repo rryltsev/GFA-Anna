@@ -44,22 +44,22 @@
   "sem_limit": 0.5,
   "progress": {
     "planned_reps": 127,
-    "completed_reps": 36,
-    "passed_reps": 35,
+    "completed_reps": 37,
+    "passed_reps": 36,
     "diagnostics": 3,
     "series_reps": 123,
-    "series_done": 33,
-    "series_passed": 32,
+    "series_done": 34,
+    "series_passed": 33,
     "supplement_reps": 1,
     "supplement_done": 0,
     "supplement_passed": 0,
     "flagged_reps": 1,
-    "missing_reps": 91,
+    "missing_reps": 90,
     "planned_states": 41,
-    "complete_states": 5,
-    "accepted_states": 5,
-    "accepted_mixtures": 2,
-    "linked_observations": 1
+    "complete_states": 6,
+    "accepted_states": 6,
+    "accepted_mixtures": 3,
+    "linked_observations": 2
   },
   "states": {
     "REF-Al-1565": {
@@ -182,15 +182,22 @@
       "codes": [
         "AN-1.15"
       ],
-      "completed": 2,
-      "approved_reps": 2,
+      "completed": 3,
+      "approved_reps": 3,
       "flags": {},
-      "accepted": false,
-      "mean_h": null,
-      "sem_h": null,
-      "dH": null,
-      "sem_dH": null,
-      "status": "incomplete"
+      "accepted": true,
+      "mean_h": -419.54636533689035,
+      "sem_h": 0.06015530704869959,
+      "dH": -35.31955144289138,
+      "sem_dH": 0.06690924553031681,
+      "sem_h_between": 0.02845731825535102,
+      "sem_h_blocks": 0.06015530704869959,
+      "status": "accepted",
+      "reference_fractions": {
+        "REF-Al-1565": 0.73375,
+        "REF-Ni-1565": 0.17,
+        "REF-Zr-1565": 0.09625
+      }
     },
     "AN-1.16": {
       "role": "alloy",
@@ -926,6 +933,7 @@
     "ids": [
       "Ni36Zr64-1565",
       "AN-5.08",
+      "AN-1.15",
       "addition/AN-5.08"
     ],
     "lower_triangle": [
@@ -937,8 +945,14 @@
         0.00929576616013357
       ],
       [
+        0.0003743644212920408,
+        0.00045251051264379866,
+        0.00447684713743622
+      ],
+      [
         -0.0034119823661545342,
         0.008192018257492537,
+        0.00012540959953987794,
         0.01117323784992006
       ]
     ]

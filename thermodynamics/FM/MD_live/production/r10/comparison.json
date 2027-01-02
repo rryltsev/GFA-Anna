@@ -1,5 +1,17 @@
 {
   "archive_differences": {
+    "AN-1.15": {
+      "alloy_term": 0.20849872060966845,
+      "archive_U_conditional": -35.28522991108389,
+      "archive_id": "502",
+      "archive_phase": "unknown",
+      "archive_protocol": "diagnostic_only_summary_3N",
+      "archive_reference_alerts": "triple/Al/Al_1565K H_split|rho_split",
+      "md_dH_minus_archive_U": -0.034321531807492534,
+      "md_minus_archive": 0.23530612670862183,
+      "old_mix": -35.5548575696,
+      "reference_term": 0.02680740609895338
+    },
     "AN-5.08": {
       "alloy_term": -0.10986503125411673,
       "archive_U_conditional": -38.6570030608068,
@@ -23,13 +35,21 @@
     "id": "Ni36Zr64-1565",
     "sem_dH": 0.0731487844785554
   },
-  "independent_cells": 1,
+  "independent_cells": 2,
   "inputs_sha256": {
     "r11a/AN10.csv": "7de29fc0b959e837cb94ff9e73a2a23a1916ef161988fb526a25f5d1bda26a3f",
     "r11b/observations129.csv": "a5083bf84e7ecfc38821523dc101127e693d638f3d8a5cc6efce2fdbe177e06a",
     "r11d/AN10.csv": "44bb2bcc72b9434c606ab2deca46a93779fcfa87770ae464d3a7ba58d84c612e"
   },
   "observations": {
+    "AN-1.15": {
+      "T_K": 1565,
+      "dH": -35.31955144289138,
+      "experiment": -39.4,
+      "md_id": "AN-1.15",
+      "md_minus_experiment": 4.0804485571086175,
+      "sem_dH": 0.06690924553031681
+    },
     "AN-5.08": {
       "T_K": 1565,
       "dH": -38.74193747020489,
@@ -69,6 +89,19 @@
   "schedule": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
   "sensitivity": {
     "delta_mixing": {
+      "AN-1.15": {
+        "last15_minus_full": -0.016165411340040237,
+        "omit_one_alloy": [
+          -0.00897914306190728,
+          0.027875367740904267,
+          -0.018896224665553518
+        ],
+        "omit_same_index_all_states": [
+          -0.010847015425724749,
+          0.0024274492665767866,
+          0.008419566158877956
+        ]
+      },
       "AN-5.08": {
         "last15_minus_full": -0.006590516388932599,
         "omit_one_alloy": [
@@ -97,6 +130,29 @@
       }
     },
     "replica_H": {
+      "AN-1.15": [
+        {
+          "H": -419.52840705076653,
+          "H_block_drift_over_se": -1.2902940755295174,
+          "H_first15": -419.41633799645683,
+          "H_last15": -419.6404761050761,
+          "rep": 1
+        },
+        {
+          "H": -419.60211607237216,
+          "H_block_drift_over_se": 0.6891238668304562,
+          "H_first15": -419.671324474736,
+          "H_last15": -419.5329076700082,
+          "rep": 2
+        },
+        {
+          "H": -419.50857288755924,
+          "H_block_drift_over_se": 0.44969582035173017,
+          "H_first15": -419.55033091209276,
+          "H_last15": -419.4668148630258,
+          "rep": 3
+        }
+      ],
       "AN-5.08": [
         {
           "H": -664.6985834594681,
