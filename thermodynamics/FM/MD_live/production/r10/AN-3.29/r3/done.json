@@ -1,0 +1,17 @@
+{
+  "accepted_for_pooling": false,
+  "chain": "8e09f889c7d2ba22cefc0b5f9bc801b9f857eed8d31a4824072f8e19974ed48c",
+  "finished": "2027-01-02T10:47:34Z",
+  "flags": [
+    "h:drift",
+    "density_g_cm3:drift"
+  ],
+  "job": {
+    "group": "AN",
+    "id": "AN-3.29",
+    "rep": "3",
+    "seed": "271010217",
+    "slot": "217"
+  },
+  "quality_sha256": "8e241aa17f8f031e7a087652dccdc858201dd092fb07c63f0e242d48c50bf2a6"
+}
