@@ -36,6 +36,18 @@
       "old_mix": -54.6312519444,
       "reference_term": -0.058063505940481264
     },
+    "AN-5.06": {
+      "alloy_term": 0.7319573942194211,
+      "archive_U_conditional": -38.31116171946098,
+      "archive_id": "440",
+      "archive_phase": "unknown",
+      "archive_protocol": "diagnostic_only_summary_3N",
+      "archive_reference_alerts": "triple/Al/Al_1565K H_split|rho_split",
+      "md_dH_minus_archive_U": 0.2934063507897591,
+      "md_minus_archive": 0.6217734796287786,
+      "old_mix": -38.6395288483,
+      "reference_term": -0.11018391459072063
+    },
     "AN-5.08": {
       "alloy_term": -0.10986503125411673,
       "archive_U_conditional": -38.6570030608068,
@@ -59,7 +71,7 @@
     "id": "Ni36Zr64-1565",
     "sem_dH": 0.0731487844785554
   },
-  "independent_cells": 4,
+  "independent_cells": 5,
   "inputs_sha256": {
     "r11a/AN10.csv": "7de29fc0b959e837cb94ff9e73a2a23a1916ef161988fb526a25f5d1bda26a3f",
     "r11b/observations129.csv": "a5083bf84e7ecfc38821523dc101127e693d638f3d8a5cc6efce2fdbe177e06a",
@@ -90,6 +102,14 @@
       "md_minus_experiment": 1.3778449556532593,
       "sem_dH": 0.15037988744412942
     },
+    "AN-5.06": {
+      "T_K": 1565,
+      "dH": -38.017755368671224,
+      "experiment": -37.8,
+      "md_id": "AN-5.06",
+      "md_minus_experiment": -0.21775536867122725,
+      "sem_dH": 0.11798299204223242
+    },
     "AN-5.08": {
       "T_K": 1565,
       "dH": -38.74193747020489,
@@ -100,6 +120,31 @@
     }
   },
   "run5": {
+    "AN-5.06": {
+      "Ni_fraction_offset": -0.00040000000000001146,
+      "addition_dH": -9.063975876012442,
+      "cell_binary_fraction": 0.89,
+      "cov_dH_binary": 0.001286846922104446,
+      "nominal_binary_fraction": 0.8904,
+      "sem_addition": 0.12596715343114342,
+      "tests": {
+        "AN_5.03": {
+          "addition_difference": 1.2226641239875562,
+          "anchor": -30.9,
+          "weighted_binary_difference": -1.4404194926587799
+        },
+        "WS_2000": {
+          "addition_difference": -0.008176463251647448,
+          "anchor": -32.282345673,
+          "weighted_binary_difference": -0.20957890541957624
+        },
+        "linear_2000": {
+          "addition_difference": 0.9341493532699552,
+          "anchor": -31.224028269,
+          "weighted_binary_difference": -1.1519047219411789
+        }
+      }
+    },
     "AN-5.08": {
       "Ni_fraction_offset": 0.00045000000000000595,
       "addition_dH": -10.316808445810977,
@@ -166,6 +211,19 @@
           -0.14285329462144603,
           0.017561054248076857,
           0.12529224037336917
+        ]
+      },
+      "AN-5.06": {
+        "last15_minus_full": -0.06728311087630345,
+        "omit_one_alloy": [
+          0.08369733799514734,
+          -0.10753565374193386,
+          0.023838315761452122
+        ],
+        "omit_same_index_all_states": [
+          0.09393791772316007,
+          -0.1291195688662512,
+          0.03518165114299876
         ]
       },
       "AN-5.08": {
@@ -262,6 +320,29 @@
           "H_block_drift_over_se": 0.9184147387118821,
           "H_first15": -535.416946773072,
           "H_last15": -535.2522518083687,
+          "rep": 3
+        }
+      ],
+      "AN-5.06": [
+        {
+          "H": -670.1871360594708,
+          "H_block_drift_over_se": -1.0700870026322808,
+          "H_first15": -670.0777726438876,
+          "H_last15": -670.2964994750541,
+          "rep": 1
+        },
+        {
+          "H": -669.8046700759967,
+          "H_block_drift_over_se": 0.14925936520456518,
+          "H_first15": -669.8172744454912,
+          "H_last15": -669.7920657065023,
+          "rep": 2
+        },
+        {
+          "H": -670.0674180150035,
+          "H_block_drift_over_se": 0.6711625300556034,
+          "H_first15": -670.1110517071431,
+          "H_last15": -670.0237843228638,
           "rep": 3
         }
       ],

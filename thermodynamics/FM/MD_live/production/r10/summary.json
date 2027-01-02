@@ -58,22 +58,22 @@
   "sem_limit": 0.5,
   "progress": {
     "planned_reps": 129,
-    "completed_reps": 42,
-    "passed_reps": 39,
+    "completed_reps": 43,
+    "passed_reps": 40,
     "diagnostics": 3,
     "series_reps": 123,
-    "series_done": 39,
-    "series_passed": 36,
+    "series_done": 40,
+    "series_passed": 37,
     "supplement_reps": 3,
     "supplement_done": 0,
     "supplement_passed": 0,
     "flagged_reps": 3,
-    "missing_reps": 87,
+    "missing_reps": 86,
     "planned_states": 41,
-    "complete_states": 11,
-    "accepted_states": 8,
-    "accepted_mixtures": 5,
-    "linked_observations": 4
+    "complete_states": 12,
+    "accepted_states": 9,
+    "accepted_mixtures": 6,
+    "linked_observations": 5
   },
   "states": {
     "REF-Al-1565": {
@@ -358,15 +358,22 @@
       "codes": [
         "AN-5.06"
       ],
-      "completed": 2,
-      "approved_reps": 2,
+      "completed": 3,
+      "approved_reps": 3,
       "flags": {},
-      "accepted": false,
-      "mean_h": null,
-      "sem_h": null,
-      "dH": null,
-      "sem_dH": null,
-      "status": "incomplete"
+      "accepted": true,
+      "mean_h": -670.0197413834806,
+      "sem_h": 0.11295257562806828,
+      "dH": -38.017755368671224,
+      "sem_dH": 0.11798299204223242,
+      "sem_h_between": 0.11295257562806828,
+      "sem_h_blocks": 0.06359891698842857,
+      "status": "accepted",
+      "reference_fractions": {
+        "REF-Al-1565": 0.11,
+        "REF-Ni-1565": 0.32,
+        "REF-Zr-1565": 0.57
+      }
     },
     "AN-5.12": {
       "role": "alloy",
@@ -974,7 +981,9 @@
       "AN-1.15",
       "AN-2.30",
       "AN-3.28",
-      "addition/AN-5.08"
+      "AN-5.06",
+      "addition/AN-5.08",
+      "addition/AN-5.06"
     ],
     "lower_triangle": [
       [
@@ -1003,12 +1012,31 @@
         0.022614110547709034
       ],
       [
+        0.001286846922104446,
+        0.0011430970107142052,
+        0.0004421238451724857,
+        0.0007643860310095567,
+        0.0008098581713895798,
+        0.01391998641123748
+      ],
+      [
         -0.0034119823661545342,
         0.008192018257492537,
         0.00012540959953987794,
         7.5697928008554e-05,
         6.868677962614604e-05,
+        1.8714512525445093e-05,
         0.01117323784992006
+      ],
+      [
+        -0.003475315834809785,
+        1.882160773793064e-05,
+        0.0001089395102225694,
+        6.52621736039274e-05,
+        5.910301857632129e-05,
+        0.012774692650564523,
+        0.0030553788184029805,
+        0.015867723743545233
       ]
     ]
   },
@@ -1023,8 +1051,13 @@
       "status": "accepted"
     },
     "AN-5.06": {
-      "accepted": false,
-      "status": "waiting_inputs"
+      "binary_fraction": 0.89,
+      "x_Ni_minus_0_36w": -0.00040000000000001146,
+      "cov_dH_binary": 0.001286846922104446,
+      "addition_dH": -9.063975876012442,
+      "sem_addition": 0.12596715343114345,
+      "accepted": true,
+      "status": "accepted"
     },
     "AN-5.12": {
       "accepted": false,
