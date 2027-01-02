@@ -4,16 +4,16 @@
     "accepted_mixtures": 2,
     "accepted_states": 5,
     "complete_states": 5,
-    "completed_reps": 29,
+    "completed_reps": 30,
     "diagnostics": 3,
     "flagged_reps": 1,
     "linked_observations": 1,
-    "missing_reps": 98,
-    "passed_reps": 28,
+    "missing_reps": 97,
+    "passed_reps": 29,
     "planned_reps": 127,
     "planned_states": 41,
-    "series_done": 26,
-    "series_passed": 25,
+    "series_done": 27,
+    "series_passed": 26,
     "series_reps": 123,
     "supplement_done": 0,
     "supplement_passed": 0,
@@ -341,18 +341,29 @@
       "thermo_sha256": "921017587e9363b1d1ab44d63b9bbcbfcd0421b08943f72e3b3bc87256d50d30"
     },
     {
-      "chain": "d3cc838c99f71e780948889051d2f8faed952deea68249f7bd57106cf56da829",
-      "complete": false,
+      "chain": "6c8f98a1c5fad4a41b2074881ae23050df845e6fddff936e842d3d4e56864e3c",
+      "complete": true,
       "id": "AN-2.30",
-      "production_samples": 2000,
+      "production_samples": 3000,
       "rep": 2,
-      "samples": 7001,
+      "samples": 8001,
       "slot": 128,
-      "step": 70000,
-      "thermo_sha256": "54149ab976a1222cca505b6ac3564f8567fd44f04c62487328bb62ca6d4cd370"
+      "step": 80000,
+      "thermo_sha256": "5baba6c0bb12cc7aaf797894787e31d21fcfdaca788d72edfd68726c0dde024f"
+    },
+    {
+      "chain": "2dbf1edeb547e3801b9b3ae0fa85ac727e904e150b191888bb8f1e0aaa2c7551",
+      "complete": false,
+      "id": "AN-3.26",
+      "production_samples": 800,
+      "rep": 2,
+      "samples": 5801,
+      "slot": 143,
+      "step": 58000,
+      "thermo_sha256": "ebcf586796f655dad294ad09660c5be4631c166be104423ff6ae4fb5bf50cafb"
     }
   ],
-  "steps": 2390000,
+  "steps": 2458000,
   "supplement": "b79b3f2340661f7cd3b594d8ef794588d4b5c582dd6827cd741975f50779266a",
-  "verified_assets": 71
+  "verified_assets": 73
 }
