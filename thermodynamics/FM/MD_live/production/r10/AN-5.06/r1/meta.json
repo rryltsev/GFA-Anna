@@ -1,0 +1,44 @@
+{
+  "ase": "3.29.0",
+  "backend": "cuda:0 (sm80)",
+  "fields": [
+    "step",
+    "T_K",
+    "P_bar",
+    "V_A3_atom",
+    "H_eV_atom",
+    "Epot_eV",
+    "Ekin_eV",
+    "setpoint_K"
+  ],
+  "grace": "0.1.4",
+  "initial_cpu_cuda_max_error_Eatom_F_stress": [
+    1.3358277151098719e-08,
+    1.2467057710630058e-06,
+    2.232650342381959e-09
+  ],
+  "job": {
+    "group": "AN",
+    "id": "AN-5.06",
+    "rep": "1",
+    "seed": "271010083",
+    "slot": "83"
+  },
+  "model_sha256": "c8da113dc07e6c4543bf92d965edb637fe8e82abcd1f10491ef89aed55e41b28",
+  "numpy": "2.4.6",
+  "plan": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
+  "quality": "ec3414076a79062e267012bde7b2eb94dce837dcb12a05d139d1de87b09c36a2",
+  "started": "2027-01-02T00:23:11Z",
+  "state": {
+    "Al": "88",
+    "Cu": "0",
+    "Ni": "256",
+    "T_K": "1565",
+    "Zr": "456",
+    "codes": "AN-5.06",
+    "id": "AN-5.06",
+    "reason": "Опыт 5. Повтор архива № 440. Совместимость не подтверждена, возможно, сохранён только итог последнего кадра.",
+    "role": "alloy"
+  },
+  "worker": "282dd315cc940ea6ac9707c628881718b04234796b7eaa047c047c296a276281"
+}
