@@ -11,7 +11,7 @@ import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from route import selected, SCHEDULE
-from supplement_plan import approved as extra_jobs, SUPPLEMENT_SHA, POOLS, REVIEW
+from supplement_plan import approved as extra_jobs, SUPPLEMENT_SHA, POOLS, REVIEW, REVISION
 sys.path.pop(0)
 
 
@@ -172,7 +172,7 @@ def summarize(root):
         if (json.loads((folder/"done.json").read_bytes())["job"]!=job
                 or stats[name]["completed"]!=3 or
                 stats[name]["flags"]!=REVIEW[name]):
-            raise ValueError("inconsistent r11f job or changed original review")
+            raise ValueError("inconsistent supplement or changed original review")
         trial = _replica(folder/"quality.json",counts[name],temperatures[name])
         if not trial:
             raise ValueError("missing supplemental quality")
@@ -201,7 +201,7 @@ def summarize(root):
                     accepted_mixtures=sum(v["accepted"] and v["role"] != "pure" for v in rows),
                     linked_observations=sum(len(v["codes"]) for v in rows if v["accepted"]))
     report = dict(revision="r11", schedule=SCHEDULE, protocol_revision="r10", single_controls=controls,
-                  supplement=dict(revision="r11f", schedule=SUPPLEMENT_SHA, jobs=extra),
+                  supplement=dict(revision=REVISION, schedule=SUPPLEMENT_SHA, jobs=extra),
                   units="kJ/mol of atoms", covariance_units="(kJ/mol of atoms)^2",
                   covariance_order="dH by state ID, addition/ denotes the run 5 balance",
                   sem_limit=TARGET, progress=progress, states=stats, covariance=covariance, run5=balances)

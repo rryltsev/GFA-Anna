@@ -1,4 +1,4 @@
-"""Run the two r11f replicas sequentially after all r11 and diagnostic runs finish."""
+"""Run approved supplementary replicas sequentially after all r11 and diagnostic runs finish."""
 import argparse
 from hashlib import sha256
 import json
@@ -58,7 +58,7 @@ def launch(root):
         if not (root / "finished.json").is_file() or (root / "STOP").exists():
             return
         jobs = approved()
-        require(len(jobs) == 2, "expected two approved r11f jobs")
+        require(bool(jobs), "empty supplement")
         sys.path.insert(0, str(HERE))
         try:
             from worker import EXPECTED, data, digest, dump, gr, run, utc
@@ -97,7 +97,7 @@ def launch(root):
         receipt = dict(**identity, n=len(jobs), results=results)
         if sealed:
             saved = load(finish)
-            require(all(saved.get(k) == v for k, v in receipt.items()), "r11f receipt mismatch")
+            require(all(saved.get(k) == v for k, v in receipt.items()), "supplement receipt mismatch")
         else:
             dump(finish, dict(**receipt, utc=utc()))
 

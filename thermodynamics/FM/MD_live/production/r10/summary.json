@@ -26,8 +26,8 @@
     }
   },
   "supplement": {
-    "revision": "r11f",
-    "schedule": "f7097edce7e967ee47b656de7ca6b19ae07370b8557cf4fe58ba41ccc259c926",
+    "revision": "r11g",
+    "schedule": "bbb52f289b5bba7aef0b147d85b9d81e0ec09244b495dcc4ed0e6a1fefb74ceb",
     "jobs": [
       {
         "slot": "319",
@@ -42,6 +42,13 @@
         "id": "AN-3.26",
         "rep": "4",
         "seed": "271010320"
+      },
+      {
+        "slot": "321",
+        "group": "AN",
+        "id": "AN-3.29",
+        "rep": "4",
+        "seed": "271010321"
       }
     ]
   },
@@ -50,18 +57,18 @@
   "covariance_order": "dH by state ID, addition/ denotes the run 5 balance",
   "sem_limit": 0.5,
   "progress": {
-    "planned_reps": 128,
+    "planned_reps": 129,
     "completed_reps": 42,
     "passed_reps": 39,
     "diagnostics": 3,
     "series_reps": 123,
     "series_done": 39,
     "series_passed": 36,
-    "supplement_reps": 2,
+    "supplement_reps": 3,
     "supplement_done": 0,
     "supplement_passed": 0,
     "flagged_reps": 3,
-    "missing_reps": 86,
+    "missing_reps": 87,
     "planned_states": 41,
     "complete_states": 11,
     "accepted_states": 8,

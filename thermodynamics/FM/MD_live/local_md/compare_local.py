@@ -6,6 +6,13 @@ import json
 import math
 from pathlib import Path
 from statistics import fmean
+import sys
+
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+try:
+    from supplement_plan import POOLS, REVIEW
+finally:
+    sys.path.pop(0)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,9 +46,9 @@ def sensitivity(root,states):
             continue
         runs = []
         pool = a.get("candidate_reps",[1,2,3])
-        if key in ("AN-1.16","AN-3.26"):
-            candidates,excluded = ([1,3,4],[2]) if key=="AN-1.16" else ([1,2,4],[3])
-            check(pool==candidates and a.get("excluded_reps")==excluded,key)
+        if key in POOLS:
+            excluded = [int(k[1:]) for k in REVIEW[key]]
+            check(pool==POOLS[key] and a.get("excluded_reps")==excluded and a["flags"]==REVIEW[key],key)
         else:
             check(pool==[1,2,3],key)
         for m in pool:

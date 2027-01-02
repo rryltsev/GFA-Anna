@@ -1,4 +1,4 @@
-"""Validate the cumulative r11f schedule for the Windows export and WSL runner."""
+"""Validate the cumulative approved schedule for the Windows export and WSL runner."""
 import csv
 from hashlib import sha256
 import io
@@ -13,46 +13,56 @@ try:
 finally:
     sys.path.pop(0)
 
-SUPPLEMENT_SHA = "f7097edce7e967ee47b656de7ca6b19ae07370b8557cf4fe58ba41ccc259c926"
-PREVIOUS_SHA = "b79b3f2340661f7cd3b594d8ef794588d4b5c582dd6827cd741975f50779266a"
-SUPPLEMENT = HERE.parent / "r11f"
+REVISION = "r11g"
+SUPPLEMENT_SHA = "bbb52f289b5bba7aef0b147d85b9d81e0ec09244b495dcc4ed0e6a1fefb74ceb"
+SUPPLEMENT = HERE.parent / REVISION
 EXTRA = [dict(slot="319", group="AN", id="AN-1.16", rep="4", seed="271010319"),
-         dict(slot="320", group="AN", id="AN-3.26", rep="4", seed="271010320")]
-POOLS = {"AN-1.16": [1,3,4], "AN-3.26": [1,2,4]}
-EXCLUDED = {"AN-1.16": {"r2": ["h:drift","density_g_cm3:drift"]}, "AN-3.26": {"r3": ["h:short"]}}
-# summarize._replica also reports sem_h_valid=False explicitly in the review register.
-REVIEW = {"AN-1.16": EXCLUDED["AN-1.16"], "AN-3.26": {"r3": ["h:short","sem_h_invalid"]}}
+         dict(slot="320", group="AN", id="AN-3.26", rep="4", seed="271010320"),
+         dict(slot="321", group="AN", id="AN-3.29", rep="4", seed="271010321")]
+POOLS = {"AN-1.16": [1,3,4], "AN-3.26": [1,2,4], "AN-3.29": [1,2,4]}
+EXCLUDED = {"AN-1.16": {"r2": ["h:drift","density_g_cm3:drift"]},
+            "AN-3.26": {"r3": ["h:short"]},
+            "AN-3.29": {"r3": ["h:drift","density_g_cm3:drift"]}}
+# summarize._replica adds an explicit flag when the SEM cannot be estimated.
+REVIEW = {name: {k: flags+(["sem_h_invalid"] if "h:short" in flags else [])
+                 for k,flags in group.items()} for name,group in EXCLUDED.items()}
 
 
 def approved():
-    """Check both assignments, including the job inherited from r11e, exactly once."""
-    raw = (SUPPLEMENT / "manifest.json").read_bytes()
-    require(sha256(raw).hexdigest() == SUPPLEMENT_SHA, "r11f manifest hash")
-    manifest = json.loads(raw)
-    previous = HERE.parent / "r11e"
-    old = (previous / "manifest.json").read_bytes()
-    require(sha256(old).hexdigest() == PREVIOUS_SHA == manifest["prior_supplement_sha256"]
-            and sha256((previous / "queue.csv").read_bytes()).hexdigest() ==
-                json.loads(old)["outputs_sha256"]["queue.csv"]
-            and read(previous / "queue.csv") == EXTRA[:1], "r11e assignment changed")
-    require(manifest["revision"] == "r11f" and manifest["parent_schedule_sha256"] == SCHEDULE
-            and manifest["physical_input_sha256"] == PARENT and manifest["additional_starts"] == 2
-            and manifest["new_starts"] == 1 and manifest["retain_all"] is True
-            and manifest["accepted_candidates"] == POOLS and manifest["excluded"] == EXCLUDED
-            and manifest["execution"] == "local only" and manifest["list_approved"] is True
-            and manifest["launch_allowed"] is True, "r11f authorization")
-    hashes = manifest["outputs_sha256"]
-    require("queue.csv" in hashes, "unsigned r11f queue")
-    for name, expected in hashes.items():
-        path = (SUPPLEMENT / name).resolve()
-        require(path.is_relative_to(SUPPLEMENT.resolve()), name)
-        payload = path.read_bytes()
-        require(sha256(payload).hexdigest() == expected, "r11f checksum: " + name)
-        if name == "queue.csv":
-            reader = csv.DictReader(io.StringIO(payload.decode("utf-8-sig"), newline=""))
-            require(reader.fieldnames == list(EXTRA[0]), "r11f columns")
-            jobs = list(reader)
-    require(jobs == EXTRA, "r11f must contain exactly AN-1.16/r4 and AN-3.26/r4 in order")
+    """Verify that each signed-off addition preserves all earlier job identities."""
+    expected = SUPPLEMENT_SHA
+    for rev,size in ((REVISION,3), ("r11f",2), ("r11e",1)):
+        folder = HERE.parent / rev
+        raw = (folder / "manifest.json").read_bytes()
+        require(sha256(raw).hexdigest() == expected, rev+" manifest hash")
+        info = json.loads(raw)
+        require(info["revision"] == rev and info["parent_schedule_sha256"] == SCHEDULE
+                and info["physical_input_sha256"] == PARENT and info["additional_starts"] == size
+                and info["retain_all"] is True and info["execution"] == "local only"
+                and info["list_approved"] is True and info["launch_allowed"] is True,
+                rev+" authorization")
+        hashes = info["outputs_sha256"]
+        require("queue.csv" in hashes, rev+" missing queue")
+        for name,digest in hashes.items():
+            path = (folder / name).resolve()
+            require(path.is_relative_to(folder.resolve()), name)
+            payload = path.read_bytes()
+            require(sha256(payload).hexdigest() == digest, rev+" checksum: "+name)
+            if name == "queue.csv":
+                reader = csv.DictReader(io.StringIO(payload.decode("utf-8-sig"), newline=""))
+                require(reader.fieldnames == list(EXTRA[0]) and list(reader) == EXTRA[:size],
+                        rev+" assignment changed")
+        if size > 1:
+            expected = info["prior_supplement_sha256"]
+            ids = [j["id"] for j in EXTRA[:size]]
+            require(info["new_starts"] == 1 and info["accepted_candidates"] == {k:POOLS[k] for k in ids}
+                    and info["excluded"] == {k:EXCLUDED[k] for k in ids}, rev+" review mismatch")
+    jobs = [j.copy() for j in EXTRA]
+    require(len(jobs)==len(POOLS)==len(EXCLUDED) and {j["id"] for j in jobs}==POOLS.keys()==EXCLUDED.keys(),
+            "supplement coverage")
+    for name,pool in POOLS.items():
+        require(len(pool)==3 and 4 in pool and len(EXCLUDED[name])==1 and
+                sorted(pool+[int(k[1:]) for k in EXCLUDED[name]])==[1,2,3,4], name)
 
     states, scheduled, controls = selected()
     base = HERE.parent / "r10"
@@ -78,7 +88,7 @@ def approved():
     all_jobs = original + jobs
     for keys in (("seed",), ("slot",), ("id", "rep")):
         require(len({tuple(j[k] for k in keys) for j in all_jobs}) == len(all_jobs),
-                "r11f duplicate " + "/".join(keys))
+                "supplement duplicate " + "/".join(keys))
     return jobs
 
 
