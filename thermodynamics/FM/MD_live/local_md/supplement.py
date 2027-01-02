@@ -1,0 +1,113 @@
+"""Run the single r11e replica only after all r11 and diagnostic runs finish."""
+import argparse
+from hashlib import sha256
+import json
+import os
+from pathlib import Path
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[4] / ".md-live" / "r10-production"
+sys.path.insert(0, str(HERE))
+try:
+    from route import PARENT, SCHEDULE, require, selected
+    from supplement_plan import SUPPLEMENT_SHA, approved
+finally:
+    sys.path.pop(0)
+
+
+def load(path):
+    return json.loads(path.read_bytes())
+
+
+def completed(root, job, state, model_sha):
+    """Check completion independently of the thermodynamic pooling decision."""
+    out = root / job["id"] / ("r" + job["rep"])
+    meta, done = load(out / "meta.json"), load(out / "done.json")
+    require(done["job"] == meta["job"] == job and meta["state"] == state
+            and meta["plan"] == PARENT and meta["model_sha256"] == model_sha,
+            f"identity mismatch: {out}")
+    quality = (out / "quality.json").read_bytes()
+    require(done["quality_sha256"] == sha256(quality).hexdigest()
+            and done["chain"] == sha256((out / "s80000.npz").read_bytes()).hexdigest(),
+            f"completion digest mismatch: {out}")
+    qc = json.loads(quality)
+    require(qc["samples"] == 3000 and qc["frames"] == 300
+            and done["flags"] == qc["flags"] and done["accepted_for_pooling"] == qc["ok"],
+            f"incomplete production record: {out}")
+    return done
+
+
+def check_parent(root, rows, original, cfg):
+    finish = load(root / "finished.json")
+    states, jobs, controls = selected()
+    require(finish["plan"] == PARENT and finish["schedule"] == SCHEDULE
+            and finish["n"] == len(jobs) == 123 and len(controls) == 3, "r11 not finished")
+    require(all(rows[r["id"]] == r for r in states), "r11 subset mismatch")
+    for job in jobs + controls:
+        require(job in original, "unexpected prior job")
+        completed(root, job, rows[job["id"]], cfg["model_sha256"])
+
+
+def launch(root):
+    import fcntl
+
+    # Do not queue behind, stop, or replace the existing worker.
+    with (Path.home() / "gfa-anna-md" / "r10.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if not (root / "finished.json").is_file() or (root / "STOP").exists():
+            return
+        job, = approved()
+        sys.path.insert(0, str(HERE))
+        try:
+            from worker import EXPECTED, data, digest, dump, gr, run, utc
+        finally:
+            sys.path.pop(0)
+        require(EXPECTED == PARENT, "wrong worker protocol")
+        rows, original, cfg = data()
+        check_parent(root, rows, original, cfg)
+        state = rows[job["id"]]
+        out = root / job["id"] / ("r" + job["rep"])
+        finish = root / "supplement_finished.json"
+        if finish.exists():
+            done = completed(root, job, state, cfg["model_sha256"])
+            saved = load(finish)
+            require(saved["schedule"] == SUPPLEMENT_SHA and saved["plan"] == PARENT
+                    and saved["job"] == job and saved["chain"] == done["chain"], "r11e receipt mismatch")
+            return
+        if not (out / "done.json").exists():
+            if (root / "STOP").exists():
+                return
+            model = Path(os.environ["GRACE_CACHE"]) / cfg["model"] / "kokkos.npz"
+            require(digest(model) == cfg["model_sha256"], "model mismatch")
+            gpu = gr.GRACERuntimeCalculator(str(model), device="cuda:0", num_threads=4)
+            cpu = gr.GRACERuntimeCalculator(str(model), device="cpu", num_threads=1)
+            require("cuda" in str(gpu.backend).lower(), "not using GPU")
+            dump(root / "supplement_worker.json",
+                 dict(pid=os.getpid(), started=utc(), plan=PARENT, parent_schedule=SCHEDULE,
+                      schedule=SUPPLEMENT_SHA, scheduled=1, job=job, version=digest(HERE / "supplement.py"),
+                      worker=digest(HERE / "worker.py")))
+            run(root, state, job, cfg, gpu, cpu)
+        # A restart between done.json and the final receipt must not repeat the calculation.
+        done = completed(root, job, state, cfg["model_sha256"])
+        dump(finish, dict(n=1, utc=utc(), plan=PARENT, parent_schedule=SCHEDULE,
+                          schedule=SUPPLEMENT_SHA, job=job, chain=done["chain"],
+                          quality_sha256=done["quality_sha256"]))
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--check", action="store_true", help="verify the schedule without starting MD")
+    args = cli.parse_args()
+    if args.check:
+        print(approved())
+    elif (ROOT / "STOP").exists():
+        print("Paused: STOP exists")
+    elif not (ROOT / "finished.json").is_file():
+        print("No supplement started: r11 is not finished")
+    else:
+        launch(ROOT)
+
+
+if __name__ == "__main__":
+    main()

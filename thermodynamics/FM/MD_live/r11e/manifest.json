@@ -1,0 +1,50 @@
+{
+  "accepted_candidates": [
+    1,
+    3,
+    4
+  ],
+  "additional_starts": 1,
+  "excluded_for_drift": [
+    2
+  ],
+  "execution": "local only",
+  "inputs_sha256": {
+    "FM/MD_live/production/r10/AN-1.16/r1/check.json": "66ff809bfac52784b4ae3260ffd07e09cff2b38062187e6cd720b126a8e0007d",
+    "FM/MD_live/production/r10/AN-1.16/r1/done.json": "3708e27ab1791ff8282dd3803545ffa7ca2a39a09a3c1d62c3efac0fe899f8ab",
+    "FM/MD_live/production/r10/AN-1.16/r1/meta.json": "174c3b3103ce552ed2ed190ad0938b6e4d3c8021ee77e542bd57e434ba1d89b5",
+    "FM/MD_live/production/r10/AN-1.16/r1/quality.json": "c8f901a6a26d9ebfa37c3484da2b0adfb2d29d59b3d5bc57bc21e8b9e5b30c3f",
+    "FM/MD_live/production/r10/AN-1.16/r1/thermo.csv": "2f4914dcac486c8781d581dc7296b6dd87e3d38ea2261dec6cda33738e078fd8",
+    "FM/MD_live/production/r10/AN-1.16/r2/check.json": "4a9ce7e721015956cc4fed701e7df42ef607ffc31f607af78b6d2e00787d0173",
+    "FM/MD_live/production/r10/AN-1.16/r2/done.json": "539734684d940ee2533b0a9f9cd5e8019ad8aadcdba07403f11b4f5d03a5bbd5",
+    "FM/MD_live/production/r10/AN-1.16/r2/meta.json": "9f7ae0d460c34e5a8ebb728d036628a6e016bbc2859033fd6662ac1b668e9eac",
+    "FM/MD_live/production/r10/AN-1.16/r2/quality.json": "387d3163d8fbe1a8799dd7fa1ef8a30fc1d5088c9707b6a027c53c234dbdc46b",
+    "FM/MD_live/production/r10/AN-1.16/r2/thermo.csv": "921017587e9363b1d1ab44d63b9bbcbfcd0421b08943f72e3b3bc87256d50d30",
+    "FM/MD_live/r10/queue.csv": "883fcef78eb957a234254c7aab251fb8ca9a26bd1872d22f2b0d2f6d09f77692",
+    "FM/MD_live/r11/manifest.json": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
+    "FM/MD_live/r11/protocol.json": "9a612411bb428ece71fb0649ea995407f8ecf205d9668dad34ff1056edabddb2",
+    "FM/MD_live/r11/queue.csv": "42bd34518b11111e66bf33340c972b6b3fa269eb588a16338b3bdd785e0b370c",
+    "chapter1/SHA256SUMS.txt": "1ddea95d411c36bb03266b1a95b010282450321c8b2a1b729ead9d065ca30a41"
+  },
+  "launch_allowed": true,
+  "list_approved": true,
+  "outputs_sha256": {
+    "blocks.csv": "1f2d1258caa7bad1ad01d173b68300d38cfbe123cd32876c4b4f6154625b4ea6",
+    "halves.csv": "c0759e0307021874e3c4d47754e51d33e16134c8f0b2af0221892ee75915900d",
+    "queue.csv": "7d409911e4897b3243e43b251b996924afbe7a82ef4bfaf0b1967f275f9a7659",
+    "windows.csv": "5d16b9cd45f812187d0e840ba6bc63205035767f662c2b7e9d0a9e823a229308"
+  },
+  "parent_schedule_sha256": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
+  "physical_input_sha256": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
+  "retain_all": true,
+  "revision": "r11e",
+  "source_commit": "0d197b277ba614eed0cdc7ba8b72fdfaf22ea9ea",
+  "start_after": "r11 finished, no other local MD worker",
+  "type": "supplement",
+  "units": {
+    "density": "g/cm3",
+    "energy": "kJ/mol of atoms",
+    "pressure": "bar",
+    "temperature": "K"
+  }
+}

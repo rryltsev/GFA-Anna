@@ -11,6 +11,7 @@ import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from route import selected, SCHEDULE
+from supplement_plan import approved as extra_jobs, SUPPLEMENT_SHA
 sys.path.pop(0)
 
 
@@ -140,8 +141,9 @@ def summarize(root):
         result = _replica(root/name/("r"+job["rep"])/"quality.json",n,int(v["T_K"]))
         if not result or result["flags"]:
             raise ValueError("missing or invalid archived crosscheck "+name)
+        # _replica already returns kJ/mol of atoms, including its uncertainty.
         controls[name] = dict(rep=job["rep"],slot=job["slot"],use="diagnostic_only",
-                              H_single=result["mean_h"]*KJ,SEM_block=result["sem_h"]*KJ)
+                              H_single=result["mean_h"],SEM_block=result["sem_h"])
     counts = {v["id"]: {e: int(v[e]) for e in ELEMENTS if int(v[e])} for v in states}
     temperatures = {v["id"]: int(v["T_K"]) for v in states}
     planned = {(name, str(rep)) for name in counts for rep in (1, 2, 3)}
@@ -160,19 +162,45 @@ def summarize(root):
         stats[name] = dict(role=v["role"], T_K=temperatures[name], counts=counts[name],
                            codes=v["codes"].split("|") if v["codes"] else [],
                            **_aggregate(replicas[name]))
+    extra_done = extra_passed = 0
+    extra = extra_jobs()
+    for job in extra:
+        name = job["id"]
+        folder = root/name/("r"+job["rep"])
+        if not (folder/"done.json").is_file():
+            continue
+        if (json.loads((folder/"done.json").read_bytes())["job"]!=job
+                or stats[name]["completed"]!=3 or
+                stats[name]["flags"].get("r2")!=["h:drift","density_g_cm3:drift"]):
+            raise ValueError("inconsistent r11e job or missing original review")
+        trial = _replica(folder/"quality.json",counts[name],temperatures[name])
+        if not trial:
+            raise ValueError("missing supplemental quality")
+        extra_done += 1
+        extra_passed += int(not trial["flags"])
+        # The excluded second start stays in the raw counts and the warning register.
+        pool = {"r1":replicas[name]["r1"],"r3":replicas[name]["r3"],"r4":trial}
+        value = _aggregate(pool)
+        state = stats[name]
+        raw = dict(state["flags"])
+        raw.update(value["flags"])
+        state.update(value)
+        state.update(flags=raw,candidate_reps=[1,3,4],excluded_reps=[2],completed=4)
     covariance, balances = _propagate(stats, counts, temperatures)
     rows = list(stats.values())
     done = sum(v["completed"] for v in rows)
     passed = sum(v["approved_reps"] for v in rows)
-    progress = dict(planned_reps=len(queue)+len(controls), completed_reps=done+len(controls),
+    progress = dict(planned_reps=len(queue)+len(controls)+len(extra), completed_reps=done+len(controls),
                     passed_reps=passed+len(controls), diagnostics=len(controls),
-                    series_reps=len(queue), series_done=done, series_passed=passed,
-                    flagged_reps=done-passed, missing_reps=len(queue)-done,
-                    planned_states=len(rows), complete_states=sum(v["completed"] == 3 for v in rows),
+                    series_reps=len(queue), series_done=done-extra_done, series_passed=passed-extra_passed,
+                    supplement_reps=len(extra), supplement_done=extra_done, supplement_passed=extra_passed,
+                    flagged_reps=done-passed, missing_reps=len(queue)+len(extra)-done,
+                    planned_states=len(rows), complete_states=sum(v["completed"] >= 3 for v in rows),
                     accepted_states=sum(v["accepted"] for v in rows),
                     accepted_mixtures=sum(v["accepted"] and v["role"] != "pure" for v in rows),
                     linked_observations=sum(len(v["codes"]) for v in rows if v["accepted"]))
     report = dict(revision="r11", schedule=SCHEDULE, protocol_revision="r10", single_controls=controls,
+                  supplement=dict(revision="r11e", schedule=SUPPLEMENT_SHA, jobs=extra),
                   units="kJ/mol of atoms", covariance_units="(kJ/mol of atoms)^2",
                   covariance_order="dH by state ID, addition/ denotes the run 5 balance",
                   sem_limit=TARGET, progress=progress, states=stats, covariance=covariance, run5=balances)

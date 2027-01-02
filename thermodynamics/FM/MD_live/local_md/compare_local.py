@@ -38,7 +38,9 @@ def sensitivity(root,states):
         if not a["accepted"]:
             continue
         runs = []
-        for m in (1,2,3):
+        pool = a.get("candidate_reps",[1,2,3])
+        check(pool==[1,2,3] or (key=="AN-1.16" and pool==[1,3,4] and a["excluded_reps"]==[2]),key)
+        for m in pool:
             folder = root/key/("r"+str(m))
             data = (folder/"thermo.csv").read_bytes()
             meta = json.loads((folder/"check.json").read_bytes())
@@ -61,18 +63,32 @@ def sensitivity(root,states):
             continue
         weights = {key:1.0,**{k:-w for k,w in s["reference_fractions"].items()}}
         def mix(field,omit=None):
-            return math.fsum(w*fmean(x[field] for x in details[k] if x["rep"]!=omit)
+            return math.fsum(w*fmean(x[field] for n,x in enumerate(details[k],1) if n!=omit)
                              for k,w in weights.items())
         full = mix("H")
         check(abs(full-s["dH"])<1e-7,key)
         changes[key] = dict(last15_minus_full=mix("H_last15")-full,
                             omit_one_alloy=[(s["mean_h"]-x["H"])/2 for x in runs],
                             omit_same_index_all_states=[mix("H",m)-full for m in (1,2,3)])
+        if "candidate_reps" in s:
+            item = changes[key]
+            item["omit_same_position_all_states"] = item.pop("omit_same_index_all_states")
+            item["order_by_state"] = {k:[x["rep"] for x in details[k]] for k in weights}
     return dict(replica_H=details,delta_mixing=changes)
 
 
 def compare(summary,root):
     check(summary["schedule"]==SCHEDULE and summary["revision"]=="r11","schedule mismatch")
+    if root is not None:
+        for key,c in summary["single_controls"].items():
+            folder = root/key/("r"+c["rep"])
+            q = json.loads((folder/"quality.json").read_bytes())
+            samples = list(csv.DictReader(io.StringIO((folder/"thermo.csv").read_text(encoding="utf-8-sig"))))[-3000:]
+            check([int(r["step"]) for r in samples]==list(range(50010,80001,10)),key)
+            h = fmean((float(r["Epot_eV"])+float(r["Ekin_eV"]))*96.48533212331/800+
+                      1.01325*float(r["V_A3_atom"])*6.02214076e-5 for r in samples)
+            check(abs(h-c["H_single"])<1e-7 and abs(q["sem_h"]*96.48533212331-c["SEM_block"])<1e-9,
+                  "control units "+key)
     old = {x["code"]:x for x in read("r11a/AN10.csv")}
     estimates = {x["code"]:x for x in read("r11d/AN10.csv")}
     check(len(estimates)==10 and estimates.keys()==old.keys(),"archive coverage")

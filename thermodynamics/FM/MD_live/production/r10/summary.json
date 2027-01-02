@@ -7,38 +7,54 @@
       "rep": "1",
       "slot": "6",
       "use": "diagnostic_only",
-      "H_single": -63700.60120130236,
-      "SEM_block": 5.522101832640149
+      "H_single": -660.2102081163158,
+      "SEM_block": 0.05723255246282204
     },
     "AN-5.11": {
       "rep": "1",
       "slot": "7",
       "use": "diagnostic_only",
-      "H_single": -62608.87015626206,
-      "SEM_block": 9.4523950319859
+      "H_single": -648.8952131734053,
+      "SEM_block": 0.09796717100901478
     },
     "AN-1.10": {
       "rep": "1",
       "slot": "8",
       "use": "diagnostic_only",
-      "H_single": -36363.06765339217,
-      "SEM_block": 9.963851109772646
+      "H_single": -376.87663868866105,
+      "SEM_block": 0.10326803971653083
     }
+  },
+  "supplement": {
+    "revision": "r11e",
+    "schedule": "b79b3f2340661f7cd3b594d8ef794588d4b5c582dd6827cd741975f50779266a",
+    "jobs": [
+      {
+        "slot": "319",
+        "group": "AN",
+        "id": "AN-1.16",
+        "rep": "4",
+        "seed": "271010319"
+      }
+    ]
   },
   "units": "kJ/mol of atoms",
   "covariance_units": "(kJ/mol of atoms)^2",
   "covariance_order": "dH by state ID, addition/ denotes the run 5 balance",
   "sem_limit": 0.5,
   "progress": {
-    "planned_reps": 126,
+    "planned_reps": 127,
     "completed_reps": 29,
     "passed_reps": 28,
     "diagnostics": 3,
     "series_reps": 123,
     "series_done": 26,
     "series_passed": 25,
+    "supplement_reps": 1,
+    "supplement_done": 0,
+    "supplement_passed": 0,
     "flagged_reps": 1,
-    "missing_reps": 97,
+    "missing_reps": 98,
     "planned_states": 41,
     "complete_states": 5,
     "accepted_states": 5,

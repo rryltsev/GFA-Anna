@@ -13,6 +13,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
 from summarize import summarize
 from route import selected, SCHEDULE
+from supplement_plan import approved as extra_jobs, SUPPLEMENT_SHA
 from compare_local import compare
 sys.path.pop(0)
 PLAN = HERE.parent/"r10"
@@ -115,6 +116,14 @@ def main(root,output,freeze):
     with (PLAN/"queue.csv").open(encoding="utf-8-sig",newline="") as f:
         jobs = list(csv.DictReader(f))
     _,approved,controls = selected()
+    extra = extra_jobs()
+    for job in extra:
+        if (root/job["id"]/("r"+job["rep"])/"s00000.npz").exists():
+            end = json.loads((root/"finished.json").read_bytes())
+            check(end["schedule"]==SCHEDULE and end["plan"]==EXPECTED and end["n"]==len(approved),
+                  "supplement before r11 completion")
+    jobs.extend(extra)
+    approved.extend(extra)
     for job in jobs:
         p = job["id"]+"/r"+job["rep"]
         slot = int(job["slot"])
@@ -159,7 +168,8 @@ def main(root,output,freeze):
     check(sum(r["complete"] for r in runs)==summary["progress"]["completed_reps"],"inconsistent completions")
     if freeze:
         write(output/"comparison.json",compare(summary,output))
-    write(output/"progress.json",dict(plan=EXPECTED,schedule=SCHEDULE,starts=runs,progress=summary["progress"],
+    write(output/"progress.json",dict(plan=EXPECTED,schedule=SCHEDULE,supplement=SUPPLEMENT_SHA,
+          starts=runs,progress=summary["progress"],
           steps=sum(x["step"] for x in runs),verified_assets=len(assets)))
     print(summary["progress"],"last",runs[-1] if runs else None,"assets",len(assets))
 

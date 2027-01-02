@@ -1,0 +1,3 @@
+﻿rep,seed,max_ordered_atoms,max_cluster,msd10_A2,flags,delta_h,delta_density_g_cm3,delta_epot,delta_ekin,delta_external_pV,delta_temperature_K,delta_pressure_bar
+1,271010036,0,0,22.067006938758695,,-0.36477743,0.006177613,-0.324066712,-0.040708922,-1.797e-06,-3.264106393,-33.044189158
+2,271010107,0,0,23.803920694993053,h:drift|density_g_cm3:drift,0.820612496,-0.013690371,0.732331228,0.08827729,3.978e-06,7.078214087,4.995083072
