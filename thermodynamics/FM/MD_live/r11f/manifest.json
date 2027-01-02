@@ -1,0 +1,78 @@
+{
+  "accepted_candidates": {
+    "AN-1.16": [
+      1,
+      3,
+      4
+    ],
+    "AN-3.26": [
+      1,
+      2,
+      4
+    ]
+  },
+  "additional_starts": 2,
+  "excluded": {
+    "AN-1.16": {
+      "r2": [
+        "h:drift",
+        "density_g_cm3:drift"
+      ]
+    },
+    "AN-3.26": {
+      "r3": [
+        "h:short"
+      ]
+    }
+  },
+  "execution": "local only",
+  "inputs_sha256": {
+    "FM/MD_live/local_md/quality.py": "ec3414076a79062e267012bde7b2eb94dce837dcb12a05d139d1de87b09c36a2",
+    "FM/MD_live/production/r10/AN-3.26/r1/check.json": "1128e431c698d1816bed7d6bc3d295ad335b4c11ca838f2403cc14961120d20d",
+    "FM/MD_live/production/r10/AN-3.26/r1/done.json": "f86c834d18c621f58e934b52c5017385ff6c648c32c478556e3ee25c23bdecc4",
+    "FM/MD_live/production/r10/AN-3.26/r1/meta.json": "8475409e5102c798e6ed0ed65287a953d84c0e1b4d3faec399c55613acab54dc",
+    "FM/MD_live/production/r10/AN-3.26/r1/quality.json": "06af39c3889a1f32e4ffb0a7dde6572c87124ccee668016a3e257fd927da06c5",
+    "FM/MD_live/production/r10/AN-3.26/r1/thermo.csv": "4d4cfeb342bb2a3d5bec53e455c7521e7a7ed900f4e0bb798f9c8c27017975ca",
+    "FM/MD_live/production/r10/AN-3.26/r2/check.json": "ce60f8515ececb0b0bbaca40dc1f245f5dcd86b72e205e766b80db7aed1acbcc",
+    "FM/MD_live/production/r10/AN-3.26/r2/done.json": "646317683ec054762647c65e4dd118864b3f5dc19dfbd3a07a65ded18e524fcc",
+    "FM/MD_live/production/r10/AN-3.26/r2/meta.json": "968a0964966be5cf82da367965ffa41cd327a4655c3a49f2e7a53ece7f4039e0",
+    "FM/MD_live/production/r10/AN-3.26/r2/quality.json": "bc52bd1a6a6a490754e09bf07de6c0f4c9faa6d32394eba2aa9d5073c99a26cf",
+    "FM/MD_live/production/r10/AN-3.26/r2/thermo.csv": "5cc495514a76c89c3fd6cbb6ff6caff96dd7786afae5d5e05ad3681b38a141c0",
+    "FM/MD_live/production/r10/AN-3.26/r3/check.json": "eeafdf26c92d39c886c38bd8fe65c28e0fde8a05faaa6e8cf246259803c02be2",
+    "FM/MD_live/production/r10/AN-3.26/r3/done.json": "5fb859c4b6c7a31e775a82f815bf225b8dec136f9c45b5ef721427201e160f1a",
+    "FM/MD_live/production/r10/AN-3.26/r3/meta.json": "6db137f3310ac3f4808802c9c01aa1e7a9196ab74a9629b8b5b8f14113134855",
+    "FM/MD_live/production/r10/AN-3.26/r3/quality.json": "3be0d912fc2207b1c2172e305d95630921163f1ece49a5c8e5ba9a98d005dc42",
+    "FM/MD_live/production/r10/AN-3.26/r3/thermo.csv": "6df379aa081786026cff6c3d1656348e594119dd2b6e38c9de173c37cea0f4e4",
+    "FM/MD_live/r10/queue.csv": "883fcef78eb957a234254c7aab251fb8ca9a26bd1872d22f2b0d2f6d09f77692",
+    "FM/MD_live/r11/external_an_1565.csv": "66b8a6a7dc69e4834c72ebe7f4a3721a8cb0efa6d14e9a37d41b1ce81c8005eb",
+    "FM/MD_live/r11/manifest.json": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
+    "FM/MD_live/r11/protocol.json": "9a612411bb428ece71fb0649ea995407f8ecf205d9668dad34ff1056edabddb2",
+    "FM/MD_live/r11/queue.csv": "42bd34518b11111e66bf33340c972b6b3fa269eb588a16338b3bdd785e0b370c",
+    "FM/MD_live/r11d/AN10.csv": "44bb2bcc72b9434c606ab2deca46a93779fcfa87770ae464d3a7ba58d84c612e",
+    "FM/MD_live/r11e/manifest.json": "b79b3f2340661f7cd3b594d8ef794588d4b5c582dd6827cd741975f50779266a",
+    "FM/MD_live/r11e/queue.csv": "7d409911e4897b3243e43b251b996924afbe7a82ef4bfaf0b1967f275f9a7659",
+    "chapter1/SHA256SUMS.txt": "1ddea95d411c36bb03266b1a95b010282450321c8b2a1b729ead9d065ca30a41"
+  },
+  "launch_allowed": true,
+  "list_approved": true,
+  "new_starts": 1,
+  "outputs_sha256": {
+    "blocks.csv": "59a9d6768a3d641fe3175000457c1cec0b24eb2148fcd4e0314e15b98a9a2232",
+    "queue.csv": "7227c107293a194a884aeac4d7403f993bb53900f6af0963b235cd0f65cdf579",
+    "windows.csv": "a43109ae636afa5896de5f8423567459182dd1759136a1d77ad6d2ef39209199"
+  },
+  "parent_schedule_sha256": "75ca5fe127b873fb026462d55ea6cc6c32d86223e8b7d433cd2f90aa7d5a8ce4",
+  "physical_input_sha256": "840f6348bb048f559a7d7b4f071e964553021be7ddf4d209c599c278a2606e75",
+  "prior_supplement_sha256": "b79b3f2340661f7cd3b594d8ef794588d4b5c582dd6827cd741975f50779266a",
+  "retain_all": true,
+  "revision": "r11f",
+  "source_commit": "cfa2fb507f24fc9f58f526a3796cd7a29dee2adb",
+  "start_after": "r11 finished, no other local MD worker",
+  "type": "cumulative_supplement",
+  "units": {
+    "density": "g/cm3",
+    "energy": "kJ/mol of atoms",
+    "pressure": "bar",
+    "temperature": "K"
+  }
+}

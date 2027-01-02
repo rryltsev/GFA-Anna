@@ -39,7 +39,11 @@ def sensitivity(root,states):
             continue
         runs = []
         pool = a.get("candidate_reps",[1,2,3])
-        check(pool==[1,2,3] or (key=="AN-1.16" and pool==[1,3,4] and a["excluded_reps"]==[2]),key)
+        if key in ("AN-1.16","AN-3.26"):
+            candidates,excluded = ([1,3,4],[2]) if key=="AN-1.16" else ([1,2,4],[3])
+            check(pool==candidates and a.get("excluded_reps")==excluded,key)
+        else:
+            check(pool==[1,2,3],key)
         for m in pool:
             folder = root/key/("r"+str(m))
             data = (folder/"thermo.csv").read_bytes()

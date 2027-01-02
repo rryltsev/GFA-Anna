@@ -1,4 +1,4 @@
-"""Run the single r11e replica only after all r11 and diagnostic runs finish."""
+"""Run the two r11f replicas sequentially after all r11 and diagnostic runs finish."""
 import argparse
 from hashlib import sha256
 import json
@@ -57,7 +57,8 @@ def launch(root):
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         if not (root / "finished.json").is_file() or (root / "STOP").exists():
             return
-        job, = approved()
+        jobs = approved()
+        require(len(jobs) == 2, "expected two approved r11f jobs")
         sys.path.insert(0, str(HERE))
         try:
             from worker import EXPECTED, data, digest, dump, gr, run, utc
@@ -66,33 +67,39 @@ def launch(root):
         require(EXPECTED == PARENT, "wrong worker protocol")
         rows, original, cfg = data()
         check_parent(root, rows, original, cfg)
-        state = rows[job["id"]]
-        out = root / job["id"] / ("r" + job["rep"])
         finish = root / "supplement_finished.json"
-        if finish.exists():
+        sealed = finish.exists()
+        identity = dict(plan=PARENT, parent_schedule=SCHEDULE, schedule=SUPPLEMENT_SHA)
+        results = []
+        started = utc()
+        gpu = cpu = None
+        for index, job in enumerate(jobs, 1):
+            state = rows[job["id"]]
+            out = root / job["id"] / ("r" + job["rep"])
+            if not (out / "done.json").exists():
+                require(not sealed, f"missing result for completed supplement: {out}")
+                if (root / "STOP").exists():
+                    return
+                if gpu is None:
+                    model = Path(os.environ["GRACE_CACHE"]) / cfg["model"] / "kokkos.npz"
+                    require(digest(model) == cfg["model_sha256"], "model mismatch")
+                    gpu = gr.GRACERuntimeCalculator(str(model), device="cuda:0", num_threads=4)
+                    cpu = gr.GRACERuntimeCalculator(str(model), device="cpu", num_threads=1)
+                    require("cuda" in str(gpu.backend).lower(), "not using GPU")
+                dump(root / "supplement_worker.json",
+                     dict(**identity, pid=os.getpid(), started=started, scheduled=len(jobs),
+                          index=index, job=job, job_started=utc(), version=digest(HERE / "supplement.py"),
+                          worker=digest(HERE / "worker.py")))
+                run(root, state, job, cfg, gpu, cpu)
+            # Revalidate earlier jobs on restart, including a crash just before the final receipt.
             done = completed(root, job, state, cfg["model_sha256"])
+            results.append(dict(job=job, chain=done["chain"], quality_sha256=done["quality_sha256"]))
+        receipt = dict(**identity, n=len(jobs), results=results)
+        if sealed:
             saved = load(finish)
-            require(saved["schedule"] == SUPPLEMENT_SHA and saved["plan"] == PARENT
-                    and saved["job"] == job and saved["chain"] == done["chain"], "r11e receipt mismatch")
-            return
-        if not (out / "done.json").exists():
-            if (root / "STOP").exists():
-                return
-            model = Path(os.environ["GRACE_CACHE"]) / cfg["model"] / "kokkos.npz"
-            require(digest(model) == cfg["model_sha256"], "model mismatch")
-            gpu = gr.GRACERuntimeCalculator(str(model), device="cuda:0", num_threads=4)
-            cpu = gr.GRACERuntimeCalculator(str(model), device="cpu", num_threads=1)
-            require("cuda" in str(gpu.backend).lower(), "not using GPU")
-            dump(root / "supplement_worker.json",
-                 dict(pid=os.getpid(), started=utc(), plan=PARENT, parent_schedule=SCHEDULE,
-                      schedule=SUPPLEMENT_SHA, scheduled=1, job=job, version=digest(HERE / "supplement.py"),
-                      worker=digest(HERE / "worker.py")))
-            run(root, state, job, cfg, gpu, cpu)
-        # A restart between done.json and the final receipt must not repeat the calculation.
-        done = completed(root, job, state, cfg["model_sha256"])
-        dump(finish, dict(n=1, utc=utc(), plan=PARENT, parent_schedule=SCHEDULE,
-                          schedule=SUPPLEMENT_SHA, job=job, chain=done["chain"],
-                          quality_sha256=done["quality_sha256"]))
+            require(all(saved.get(k) == v for k, v in receipt.items()), "r11f receipt mismatch")
+        else:
+            dump(finish, dict(**receipt, utc=utc()))
 
 
 def main():

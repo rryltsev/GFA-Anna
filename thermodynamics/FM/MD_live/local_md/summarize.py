@@ -11,7 +11,7 @@ import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from route import selected, SCHEDULE
-from supplement_plan import approved as extra_jobs, SUPPLEMENT_SHA
+from supplement_plan import approved as extra_jobs, SUPPLEMENT_SHA, POOLS, REVIEW
 sys.path.pop(0)
 
 
@@ -171,21 +171,22 @@ def summarize(root):
             continue
         if (json.loads((folder/"done.json").read_bytes())["job"]!=job
                 or stats[name]["completed"]!=3 or
-                stats[name]["flags"].get("r2")!=["h:drift","density_g_cm3:drift"]):
-            raise ValueError("inconsistent r11e job or missing original review")
+                stats[name]["flags"]!=REVIEW[name]):
+            raise ValueError("inconsistent r11f job or changed original review")
         trial = _replica(folder/"quality.json",counts[name],temperatures[name])
         if not trial:
             raise ValueError("missing supplemental quality")
         extra_done += 1
         extra_passed += int(not trial["flags"])
-        # The excluded second start stays in the raw counts and the warning register.
-        pool = {"r1":replicas[name]["r1"],"r3":replicas[name]["r3"],"r4":trial}
+        # Preserve the flagged original start alongside the pre-registered pool.
+        pool = {"r"+str(k):replicas[name]["r"+str(k)] if k!=4 else trial for k in POOLS[name]}
         value = _aggregate(pool)
         state = stats[name]
         raw = dict(state["flags"])
         raw.update(value["flags"])
         state.update(value)
-        state.update(flags=raw,candidate_reps=[1,3,4],excluded_reps=[2],completed=4)
+        state.update(flags=raw,candidate_reps=POOLS[name],completed=4,
+                     excluded_reps=[int(k[1:]) for k in REVIEW[name]])
     covariance, balances = _propagate(stats, counts, temperatures)
     rows = list(stats.values())
     done = sum(v["completed"] for v in rows)
@@ -200,7 +201,7 @@ def summarize(root):
                     accepted_mixtures=sum(v["accepted"] and v["role"] != "pure" for v in rows),
                     linked_observations=sum(len(v["codes"]) for v in rows if v["accepted"]))
     report = dict(revision="r11", schedule=SCHEDULE, protocol_revision="r10", single_controls=controls,
-                  supplement=dict(revision="r11e", schedule=SUPPLEMENT_SHA, jobs=extra),
+                  supplement=dict(revision="r11f", schedule=SUPPLEMENT_SHA, jobs=extra),
                   units="kJ/mol of atoms", covariance_units="(kJ/mol of atoms)^2",
                   covariance_order="dH by state ID, addition/ denotes the run 5 balance",
                   sem_limit=TARGET, progress=progress, states=stats, covariance=covariance, run5=balances)
