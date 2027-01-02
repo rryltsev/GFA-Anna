@@ -418,18 +418,18 @@
       "thermo_sha256": "72983eeb9220cac30231ded11dd40f92a8f7fc0c0068926be2efa6deeb3e77f1"
     },
     {
-      "chain": "e8320c250418d9d7b41e6109e78c79fccd90e467fe4238c682aa27f09683d467",
+      "chain": "e579fe02eff5b7911b3924247beed6ce26c011325e5f915c44798718eceae1c5",
       "complete": false,
       "id": "AN-1.15",
-      "production_samples": 0,
+      "production_samples": 2100,
       "rep": 3,
-      "samples": 101,
+      "samples": 7101,
       "slot": 177,
-      "step": 1000,
-      "thermo_sha256": "737a00b65ba0653f97d4fdbe1605798d619c0d022e35f09da1f69daf9b1d111c"
+      "step": 71000,
+      "thermo_sha256": "5727ebadb75ed17932b4cc38ca8e72011a6a2546e240ccbead931f7c723f8c16"
     }
   ],
-  "steps": 2881000,
+  "steps": 2951000,
   "supplement": "b79b3f2340661f7cd3b594d8ef794588d4b5c582dd6827cd741975f50779266a",
-  "verified_assets": 85
+  "verified_assets": 86
 }
