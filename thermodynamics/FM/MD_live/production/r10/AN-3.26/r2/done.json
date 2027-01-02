@@ -1,0 +1,14 @@
+{
+  "accepted_for_pooling": true,
+  "chain": "3a88b09e57d77ac02486e835cb90dfa8f926a399a6df093c3568ba960ccd10f3",
+  "finished": "2027-01-02T04:26:23Z",
+  "flags": [],
+  "job": {
+    "group": "AN",
+    "id": "AN-3.26",
+    "rep": "2",
+    "seed": "271010143",
+    "slot": "143"
+  },
+  "quality_sha256": "bc52bd1a6a6a490754e09bf07de6c0f4c9faa6d32394eba2aa9d5073c99a26cf"
+}
